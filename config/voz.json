@@ -1,8 +1,8 @@
 {
   "provedor": "kokoro",
   "kokoro": {
-    "voz": "pf_dora",
-    "velocidade": 1,
+    "voz": "pm_alex",
+    "velocidade": 0.9,
     "modelo": "kokoro-v1.0.onnx",
     "vozes": "voices-v1.0.bin",
     "whisper": "base"
@@ -12,8 +12,5 @@
     "veredito": "ok",
     "velocidadeRelativa": 2.79,
     "coberturaTempos": 0.938
-  },
-  "elevenlabs": {
-    "voiceId": "JBFqnCBsd6RMkjVDRZzb"
   }
 }
