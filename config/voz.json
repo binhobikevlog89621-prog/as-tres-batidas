@@ -1,5 +1,5 @@
 {
-  "provedor": "elevenlabs",
+  "provedor": "kokoro",
   "kokoro": {
     "voz": "pf_dora",
     "velocidade": 1,
@@ -8,9 +8,9 @@
     "whisper": "base"
   },
   "instalacao": {
-    "em": "2026-12-19T08:57:26.245Z",
+    "em": "2026-12-19T16:31:20.546Z",
     "veredito": "ok",
-    "velocidadeRelativa": 2.16,
+    "velocidadeRelativa": 2.79,
     "coberturaTempos": 0.938
   },
   "elevenlabs": {
