@@ -1,146 +1,5282 @@
 {
-  "versao": 1,
-  "titulo": "As Três Batidas",
-  "formato": {
-    "largura": 1080,
-    "altura": 1920,
-    "fps": 30
-  },
-  "duracao": 10,
-  "audio": "narracao.wav",
-  "palavras": "palavras.json",
-  "legendas": {
-    "ativo": true,
-    "palavrasPorBloco": 3
-  },
-  "ambiente": {
-    "horario": "dia",
-    "chao": "grama"
-  },
-  "cenas": [
+ "versao": 1,
+ "titulo": "As Três Batidas",
+ "formato": {
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30
+ },
+ "duracao": 102.33,
+ "audio": "narracao.wav",
+ "palavras": "palavras.json",
+ "legendas": {
+  "ativo": true,
+  "palavrasPorBloco": 1,
+  "corDestaque": "#ffd60a"
+ },
+ "ambiente": {
+  "horario": "nublado",
+  "clima": "chuva",
+  "fundo": "cidade",
+  "chao": "concreto"
+ },
+ "cenas": [
+  {
+   "inicio": 0,
+   "fim": 5.16,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "chuva",
+    "fundo": "cidade",
+    "chao": "concreto"
+   },
+   "transicao": "fade",
+   "objetos": [
     {
-      "inicio": 0,
-      "fim": 5,
-      "objetos": [
-        {
-          "id": "casa",
-          "asset": "casa_simples",
-          "pos": [
-            0,
-            0,
-            0
-          ]
-        },
-        {
-          "id": "arvore",
-          "asset": "arvore_redonda",
-          "pos": [
-            -8,
-            0,
-            -3
-          ]
-        }
-      ],
-      "personagens": [
-        {
-          "id": "guia",
-          "preset": "construtor",
-          "pos": [
-            3.5,
-            0,
-            6.5
-          ],
-          "viraPara": [
-            {
-              "em": 0,
-              "alvo": "camera"
-            }
-          ],
-          "acoes": [
-            {
-              "clip": "talk",
-              "de": 0,
-              "ate": 5,
-              "fala": true
-            }
-          ]
-        }
-      ],
-      "camera": {
-        "tipo": "enquadrar",
-        "alvo": "casa",
-        "plano": "geral",
-        "angulo": 25,
-        "elevacao": 14,
-        "deriva": -18
-      },
-      "textos": [
-        {
-          "texto": "A PERGUNTA DO GANCHO?",
-          "de": 0.2,
-          "ate": 4.8,
-          "estilo": "titulo"
-        }
-      ]
+     "id": "rua",
+     "asset": "rua_reta",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 70
+     }
     },
     {
-      "inicio": 5,
-      "fim": 10,
-      "transicao": "flash",
-      "objetos": [
-        {
-          "id": "casa",
-          "asset": "casa_simples",
-          "pos": [
-            0,
-            0,
-            0
-          ]
-        }
-      ],
-      "personagens": [
-        {
-          "id": "guia",
-          "preset": "construtor",
-          "pos": [
-            0,
-            0,
-            7
-          ],
-          "giro": 0,
-          "viraPara": [
-            {
-              "em": 5,
-              "alvo": "camera"
-            }
-          ],
-          "acoes": [
-            {
-              "clip": "talk",
-              "de": 5,
-              "ate": 10,
-              "fala": true,
-              "expressao": "happy"
-            }
-          ]
-        }
-      ],
-      "camera": {
-        "tipo": "enquadrar",
-        "alvo": "guia",
-        "plano": "medio",
-        "angulo": 0,
-        "elevacao": 6,
-        "aproxima": 0.85
-      },
-      "textos": [
-        {
-          "texto": "E VOCÊ, O QUE ACHA? COMENTA!",
-          "de": 5.3,
-          "ate": 10,
-          "estilo": "pergunta"
-        }
-      ]
+     "id": "casa",
+     "asset": "casa_simples",
+     "pos": [
+      -13,
+      0,
+      -4
+     ],
+     "giro": 90
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      -15
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      9
+     ]
+    },
+    {
+     "id": "banco",
+     "asset": "banco",
+     "pos": [
+      -4.8,
+      0.2,
+      -4
+     ],
+     "giro": -90
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9,
+      0,
+      -11
+     ],
+     "params": {
+      "seed": 2
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9.5,
+      0,
+      4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "pos": [
+      -8.2,
+      0,
+      -8.2
+     ]
     }
-  ]
+   ],
+   "personagens": [
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      -6.4,
+      0,
+      -4
+     ],
+     "giro": 90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "viraPara": [
+      {
+       "em": 0,
+       "alvo": "camera"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "surprised",
+       "de": 0.3,
+       "ate": 5.16,
+       "expressao": "worried"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "dan",
+    "plano": "close",
+    "angulo": 0,
+    "elevacao": 3,
+    "aproxima": 0.85
+   },
+   "fluxos": [
+    {
+     "material": "fumaca",
+     "origem": [
+      -6,
+      0.1,
+      -9
+     ],
+     "destino": [
+      -4,
+      1.2,
+      -1
+     ],
+     "taxa": 10,
+     "dispersao": 2.5,
+     "subida": 0.2,
+     "de": 0,
+     "ate": 5.16
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "zoom",
+     "de": 0,
+     "ate": 5.16,
+     "para": 1.12
+    }
+   ],
+   "textos": [
+    {
+     "texto": "ELE OUVIU A PRÓPRIA VOZ",
+     "de": 0.2,
+     "ate": 5.06,
+     "estilo": "titulo"
+    }
+   ]
+  },
+  {
+   "inicio": 5.16,
+   "fim": 6.94,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "chuva",
+    "fundo": "cidade",
+    "chao": "concreto"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 70
+     }
+    },
+    {
+     "id": "casa",
+     "asset": "casa_simples",
+     "pos": [
+      -13,
+      0,
+      -4
+     ],
+     "giro": 90
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      -15
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      9
+     ]
+    },
+    {
+     "id": "banco",
+     "asset": "banco",
+     "pos": [
+      -4.8,
+      0.2,
+      -4
+     ],
+     "giro": -90
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9,
+      0,
+      -11
+     ],
+     "params": {
+      "seed": 2
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9.5,
+      0,
+      4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "pos": [
+      -8.2,
+      0,
+      -8.2
+     ]
+    },
+    {
+     "id": "carro",
+     "asset": "carro_sedan",
+     "variante": "azul",
+     "pos": [
+      0.2,
+      0.06,
+      26
+     ],
+     "giro": 180,
+     "movimentos": [
+      {
+       "de": 5.16,
+       "ate": 6.94,
+       "para": [
+        0.2,
+        -34
+       ]
+      }
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      -6.8,
+      0,
+      -4
+     ],
+     "giro": -90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "look_around",
+       "de": 5.16,
+       "ate": 6.94,
+       "expressao": "worried"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "casa",
+    "plano": "geral",
+    "angulo": 10,
+    "elevacao": 12,
+    "deriva": -12,
+    "aproxima": 0.92
+   },
+   "fluxos": [
+    {
+     "material": "fumaca",
+     "origem": [
+      -6,
+      0.1,
+      -9
+     ],
+     "destino": [
+      -4,
+      1.2,
+      -1
+     ],
+     "taxa": 8,
+     "dispersao": 2.5,
+     "subida": 0.2,
+     "de": 5.16,
+     "ate": 6.94
+    }
+   ]
+  },
+  {
+   "inicio": 6.94,
+   "fim": 11.12,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "chuva",
+    "fundo": "cidade",
+    "chao": "concreto"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 70
+     }
+    },
+    {
+     "id": "casa",
+     "asset": "casa_simples",
+     "pos": [
+      -13,
+      0,
+      -4
+     ],
+     "giro": 90
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      -15
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      9
+     ]
+    },
+    {
+     "id": "banco",
+     "asset": "banco",
+     "pos": [
+      -4.8,
+      0.2,
+      -4
+     ],
+     "giro": -90
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9,
+      0,
+      -11
+     ],
+     "params": {
+      "seed": 2
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9.5,
+      0,
+      4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "pos": [
+      -8.2,
+      0,
+      -8.2
+     ]
+    },
+    {
+     "id": "luzA0",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -5.8
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 8.36,
+     "some": 8.76
+    },
+    {
+     "id": "luzB0",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -2.2
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 8.36,
+     "some": 8.76
+    },
+    {
+     "id": "luzA1",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -5.8
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 8.88,
+     "some": 9.280000000000001
+    },
+    {
+     "id": "luzB1",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -2.2
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 8.88,
+     "some": 9.280000000000001
+    },
+    {
+     "id": "luzA2",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -5.8
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 9.2,
+     "some": 9.6
+    },
+    {
+     "id": "luzB2",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -2.2
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 9.2,
+     "some": 9.6
+    },
+    {
+     "id": "carro",
+     "asset": "carro_sedan",
+     "variante": "azul",
+     "pos": [
+      0.2,
+      0.06,
+      26
+     ],
+     "giro": 180,
+     "movimentos": [
+      {
+       "de": 6.94,
+       "ate": 11.12,
+       "para": [
+        0.2,
+        -34
+       ]
+      }
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      -6.6,
+      0,
+      -1.2
+     ],
+     "giro": -75,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "look_around",
+       "de": 6.94,
+       "ate": 11.12,
+       "expressao": "worried"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "casa",
+    "plano": "geral",
+    "angulo": 20,
+    "elevacao": 8,
+    "aproxima": 0.92
+   },
+   "textos": [
+    {
+     "texto": "23:13",
+     "de": 7.14,
+     "ate": 11.02,
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "inicio": 11.12,
+   "fim": 14.14,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "limpo",
+    "fundo": "interior",
+    "chao": "madeira"
+   },
+   "objetos": [
+    {
+     "id": "lamp",
+     "asset": "forma",
+     "pos": [
+      2.6,
+      2.4,
+      -1.8
+     ],
+     "params": {
+      "tipo": "esfera",
+      "tamanho": [
+       0.35,
+       0.35,
+       0.35
+      ],
+      "cor": "#ffe9a8",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "anim": {
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.08,
+       "freq": 0.7
+      },
+      "pulsa": 0.12
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "giro": 0,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "look_around",
+       "de": 11.12,
+       "ate": 14.14,
+       "expressao": "worried"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "dan",
+    "plano": "medio",
+    "angulo": 25,
+    "elevacao": 6,
+    "deriva": 15,
+    "aproxima": 0.9
+   },
+   "fluxos": [
+    {
+     "material": "luz",
+     "origem": {
+      "ancora": "lamp",
+      "desloca": [
+       0,
+       0,
+       0
+      ]
+     },
+     "destino": {
+      "ancora": "lamp",
+      "desloca": [
+       0,
+       -1.5,
+       0.6
+      ]
+     },
+     "taxa": 8,
+     "de": 11.12,
+     "ate": 14.14
+    }
+   ]
+  },
+  {
+   "inicio": 14.14,
+   "fim": 20.78,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "limpo",
+    "fundo": "interior",
+    "chao": "madeira"
+   },
+   "objetos": [
+    {
+     "id": "lamp",
+     "asset": "forma",
+     "pos": [
+      2.6,
+      2.4,
+      -1.8
+     ],
+     "params": {
+      "tipo": "esfera",
+      "tamanho": [
+       0.35,
+       0.35,
+       0.35
+      ],
+      "cor": "#ffe9a8",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "anim": {
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.08,
+       "freq": 0.7
+      },
+      "pulsa": 0.12
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      -2.5,
+      0,
+      1
+     ],
+     "giro": 0,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "movimentos": [
+      {
+       "de": 14.14,
+       "ate": 20.58,
+       "para": [
+        2,
+        -1.5
+       ],
+       "clip": "walk"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "look_around",
+       "de": 14.14,
+       "ate": 20.78,
+       "camada": 1,
+       "mascara": [
+        "head",
+        "face"
+       ],
+       "expressao": "worried"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "dan",
+    "plano": "medio",
+    "angulo": 35,
+    "elevacao": 5,
+    "deriva": 22
+   }
+  },
+  {
+   "inicio": 20.78,
+   "fim": 23.78,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "limpo",
+    "fundo": "interior",
+    "chao": "madeira"
+   },
+   "objetos": [
+    {
+     "id": "lamp",
+     "asset": "forma",
+     "pos": [
+      2.6,
+      2.4,
+      -1.8
+     ],
+     "params": {
+      "tipo": "esfera",
+      "tamanho": [
+       0.35,
+       0.35,
+       0.35
+      ],
+      "cor": "#ffe9a8",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "anim": {
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.08,
+       "freq": 0.7
+      },
+      "pulsa": 0.12
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      0.5,
+      0,
+      -0.5
+     ],
+     "giro": 0,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "viraPara": [
+      {
+       "em": 20.78,
+       "alvo": "camera"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "look_around",
+       "de": 20.78,
+       "ate": 23.78,
+       "expressao": "worried"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "dan",
+    "plano": "close",
+    "angulo": 10,
+    "elevacao": 2,
+    "aproxima": 0.85
+   },
+   "fluxos": [
+    {
+     "material": "luz",
+     "origem": {
+      "ancora": "lamp",
+      "desloca": [
+       0,
+       0,
+       0
+      ]
+     },
+     "destino": {
+      "ancora": "lamp",
+      "desloca": [
+       0,
+       -1.5,
+       0.6
+      ]
+     },
+     "taxa": 8,
+     "de": 20.78,
+     "ate": 23.78
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "zoom",
+     "de": 20.78,
+     "ate": 23.78,
+     "para": 1.15
+    }
+   ]
+  },
+  {
+   "inicio": 23.78,
+   "fim": 26.34,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "chuva",
+    "fundo": "cidade",
+    "chao": "concreto"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 70
+     }
+    },
+    {
+     "id": "casa",
+     "asset": "casa_simples",
+     "pos": [
+      -13,
+      0,
+      -4
+     ],
+     "giro": 90
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      -15
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      9
+     ]
+    },
+    {
+     "id": "banco",
+     "asset": "banco",
+     "pos": [
+      -4.8,
+      0.2,
+      -4
+     ],
+     "giro": -90
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9,
+      0,
+      -11
+     ],
+     "params": {
+      "seed": 2
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9.5,
+      0,
+      4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "pos": [
+      -8.2,
+      0,
+      -8.2
+     ]
+    },
+    {
+     "id": "luzA",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -5.8
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 24.18,
+     "anim": {
+      "pulsa": 0.08
+     }
+    },
+    {
+     "id": "luzB",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -2.2
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 24.18,
+     "anim": {
+      "pulsa": 0.08
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      -7,
+      0,
+      -3
+     ],
+     "giro": -70,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "surprised",
+       "de": 24.28,
+       "ate": 26.34,
+       "expressao": "surprised"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     -3.4,
+     1.7,
+     2
+    ],
+    "olha": [
+     -8,
+     1.6,
+     -3.2
+    ],
+    "fov": 40
+   },
+   "efeitos": [
+    {
+     "tipo": "tremor",
+     "de": 24.18,
+     "ate": 24.58,
+     "intensidade": 0.4
+    }
+   ]
+  },
+  {
+   "inicio": 26.34,
+   "fim": 30.14,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "chuva",
+    "fundo": "cidade",
+    "chao": "concreto"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 70
+     }
+    },
+    {
+     "id": "casa",
+     "asset": "casa_simples",
+     "pos": [
+      -13,
+      0,
+      -4
+     ],
+     "giro": 90
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      -15
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      9
+     ]
+    },
+    {
+     "id": "banco",
+     "asset": "banco",
+     "pos": [
+      -4.8,
+      0.2,
+      -4
+     ],
+     "giro": -90
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9,
+      0,
+      -11
+     ],
+     "params": {
+      "seed": 2
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9.5,
+      0,
+      4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "pos": [
+      -8.2,
+      0,
+      -8.2
+     ]
+    },
+    {
+     "id": "luzA",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -5.8
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 26.34,
+     "anim": {
+      "pulsa": 0.08
+     }
+    },
+    {
+     "id": "luzB",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -2.2
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 26.34,
+     "anim": {
+      "pulsa": 0.08
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "velho",
+     "preset": "velhinho",
+     "pos": [
+      -4.8999999999999995,
+      0.2,
+      -4
+     ],
+     "giro": -90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "long"
+      },
+      "hair": {
+       "color": "#bdbdbd"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "sit",
+       "de": 26.34,
+       "ate": 30.14
+      },
+      {
+       "clip": "look_around",
+       "de": 26.34,
+       "ate": 30.14,
+       "camada": 1,
+       "mascara": [
+        "head"
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "velho",
+    "plano": "medio",
+    "angulo": 50,
+    "elevacao": 4,
+    "aproxima": 0.9
+   },
+   "fluxos": [
+    {
+     "material": "fumaca",
+     "origem": [
+      -6,
+      0.1,
+      -9
+     ],
+     "destino": [
+      -4,
+      1.2,
+      -1
+     ],
+     "taxa": 6,
+     "dispersao": 2.5,
+     "subida": 0.2,
+     "de": 26.34,
+     "ate": 30.14
+    }
+   ]
+  },
+  {
+   "inicio": 30.14,
+   "fim": 32.68,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "chuva",
+    "fundo": "cidade",
+    "chao": "concreto"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 70
+     }
+    },
+    {
+     "id": "casa",
+     "asset": "casa_simples",
+     "pos": [
+      -13,
+      0,
+      -4
+     ],
+     "giro": 90
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      -15
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      9
+     ]
+    },
+    {
+     "id": "banco",
+     "asset": "banco",
+     "pos": [
+      -4.8,
+      0.2,
+      -4
+     ],
+     "giro": -90
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9,
+      0,
+      -11
+     ],
+     "params": {
+      "seed": 2
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9.5,
+      0,
+      4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "pos": [
+      -8.2,
+      0,
+      -8.2
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "velho",
+     "preset": "velhinho",
+     "pos": [
+      -4.8999999999999995,
+      0.2,
+      -4
+     ],
+     "giro": -90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "long"
+      },
+      "hair": {
+       "color": "#bdbdbd"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "sit",
+       "de": 30.14,
+       "ate": 32.68
+      }
+     ]
+    },
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      -8,
+      0,
+      -2.6
+     ],
+     "giro": 90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "movimentos": [
+      {
+       "de": 30.14,
+       "ate": 32.34,
+       "para": [
+        -6.3,
+        -3.4
+       ],
+       "clip": "walk"
+      }
+     ],
+     "viraPara": [
+      {
+       "em": 32.34,
+       "alvo": "velho"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "talk",
+       "de": 31.3,
+       "ate": 32.58,
+       "fala": true,
+       "camada": 1,
+       "mascara": [
+        "head",
+        "face",
+        "armL"
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "dan",
+    "plano": "medio",
+    "angulo": 70,
+    "elevacao": 3,
+    "aproxima": 0.9
+   }
+  },
+  {
+   "inicio": 32.68,
+   "fim": 36.52,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "chuva",
+    "fundo": "cidade",
+    "chao": "concreto"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 70
+     }
+    },
+    {
+     "id": "casa",
+     "asset": "casa_simples",
+     "pos": [
+      -13,
+      0,
+      -4
+     ],
+     "giro": 90
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      -15
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      9
+     ]
+    },
+    {
+     "id": "banco",
+     "asset": "banco",
+     "pos": [
+      -4.8,
+      0.2,
+      -4
+     ],
+     "giro": -90
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9,
+      0,
+      -11
+     ],
+     "params": {
+      "seed": 2
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9.5,
+      0,
+      4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "pos": [
+      -8.2,
+      0,
+      -8.2
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "velho",
+     "preset": "velhinho",
+     "pos": [
+      -4.8999999999999995,
+      0.2,
+      -4
+     ],
+     "giro": -90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "long"
+      },
+      "hair": {
+       "color": "#bdbdbd"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "sit",
+       "de": 32.68,
+       "ate": 36.52
+      },
+      {
+       "clip": "point",
+       "de": 33.68,
+       "ate": 36.52,
+       "params": {
+        "side": "R",
+        "dir": "forward"
+       },
+       "camada": 1,
+       "mascara": [
+        "armR"
+       ]
+      },
+      {
+       "clip": "talk",
+       "de": 32.68,
+       "ate": 36.42,
+       "fala": true,
+       "camada": 1,
+       "mascara": [
+        "head",
+        "face",
+        "armL"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      -6.3,
+      0,
+      -3.4
+     ],
+     "giro": 90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "viraPara": [
+      {
+       "em": 33.88,
+       "alvo": "casa"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "look_around",
+       "de": 32.68,
+       "ate": 36.52,
+       "camada": 1,
+       "mascara": [
+        "head"
+       ],
+       "expressao": "worried"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "velho",
+    "plano": "medio",
+    "angulo": 85,
+    "elevacao": 3,
+    "aproxima": 0.92
+   }
+  },
+  {
+   "inicio": 36.52,
+   "fim": 39.1,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "chuva",
+    "fundo": "cidade",
+    "chao": "concreto"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 70
+     }
+    },
+    {
+     "id": "casa",
+     "asset": "casa_simples",
+     "pos": [
+      -13,
+      0,
+      -4
+     ],
+     "giro": 90
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      -15
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      9
+     ]
+    },
+    {
+     "id": "banco",
+     "asset": "banco",
+     "pos": [
+      -4.8,
+      0.2,
+      -4
+     ],
+     "giro": -90
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9,
+      0,
+      -11
+     ],
+     "params": {
+      "seed": 2
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9.5,
+      0,
+      4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "pos": [
+      -8.2,
+      0,
+      -8.2
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "velho",
+     "preset": "velhinho",
+     "pos": [
+      -4.8999999999999995,
+      0.2,
+      -4
+     ],
+     "giro": -90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "long"
+      },
+      "hair": {
+       "color": "#bdbdbd"
+      }
+     },
+     "viraPara": [
+      {
+       "em": 36.52,
+       "alvo": "dan"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "sit",
+       "de": 36.52,
+       "ate": 39.1
+      },
+      {
+       "clip": "point",
+       "de": 37.82,
+       "ate": 39.1,
+       "params": {
+        "side": "R",
+        "dir": "forward"
+       },
+       "camada": 1,
+       "mascara": [
+        "armR"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      -6.3,
+      0,
+      -3.4
+     ],
+     "giro": 90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "viraPara": [
+      {
+       "em": 36.52,
+       "alvo": "velho"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "shake_head",
+       "de": 36.52,
+       "ate": 37.92,
+       "expressao": "laugh"
+      },
+      {
+       "clip": "idle",
+       "de": 37.92,
+       "ate": 39.1,
+       "expressao": "worried"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "velho",
+    "plano": "medio",
+    "angulo": 65,
+    "elevacao": 3,
+    "deriva": -8
+   },
+   "fluxos": [
+    {
+     "material": "fumaca",
+     "origem": [
+      -6,
+      0.1,
+      -9
+     ],
+     "destino": [
+      -4,
+      1.2,
+      -1
+     ],
+     "taxa": 6,
+     "dispersao": 2.5,
+     "subida": 0.2,
+     "de": 36.52,
+     "ate": 39.1
+    }
+   ]
+  },
+  {
+   "inicio": 39.1,
+   "fim": 41.58,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "chuva",
+    "fundo": "cidade",
+    "chao": "concreto"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 70
+     }
+    },
+    {
+     "id": "casa",
+     "asset": "casa_simples",
+     "pos": [
+      -13,
+      0,
+      -4
+     ],
+     "giro": 90
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      -15
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      9
+     ]
+    },
+    {
+     "id": "banco",
+     "asset": "banco",
+     "pos": [
+      -4.8,
+      0.2,
+      -4
+     ],
+     "giro": -90
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9,
+      0,
+      -11
+     ],
+     "params": {
+      "seed": 2
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9.5,
+      0,
+      4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "pos": [
+      -8.2,
+      0,
+      -8.2
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "velho",
+     "preset": "velhinho",
+     "pos": [
+      -4.8999999999999995,
+      0.2,
+      -4
+     ],
+     "giro": -90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "long"
+      },
+      "hair": {
+       "color": "#bdbdbd"
+      }
+     },
+     "viraPara": [
+      {
+       "em": 39.1,
+       "alvo": "dan"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "sit",
+       "de": 39.1,
+       "ate": 41.58
+      },
+      {
+       "clip": "talk",
+       "de": 39.1,
+       "ate": 41.48,
+       "fala": true,
+       "camada": 1,
+       "mascara": [
+        "head",
+        "face",
+        "armR",
+        "armL"
+       ],
+       "expressao": "worried"
+      }
+     ]
+    },
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      -6,
+      0,
+      -3
+     ],
+     "giro": 90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "viraPara": [
+      {
+       "em": 39.1,
+       "alvo": "velho"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "surprised",
+       "de": 39.5,
+       "ate": 41.58,
+       "expressao": "surprised"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "velho",
+    "plano": "close",
+    "angulo": 40,
+    "elevacao": 2,
+    "aproxima": 0.85
+   },
+   "efeitos": [
+    {
+     "tipo": "zoom",
+     "de": 39.1,
+     "ate": 41.58,
+     "para": 1.1
+    }
+   ]
+  },
+  {
+   "inicio": 41.58,
+   "fim": 45.12,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "chuva",
+    "fundo": "cidade",
+    "chao": "concreto"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 70
+     }
+    },
+    {
+     "id": "casa",
+     "asset": "casa_simples",
+     "pos": [
+      -13,
+      0,
+      -4
+     ],
+     "giro": 90
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      -15
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      9
+     ]
+    },
+    {
+     "id": "banco",
+     "asset": "banco",
+     "pos": [
+      -4.8,
+      0.2,
+      -4
+     ],
+     "giro": -90
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9,
+      0,
+      -11
+     ],
+     "params": {
+      "seed": 2
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9.5,
+      0,
+      4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "pos": [
+      -8.2,
+      0,
+      -8.2
+     ]
+    },
+    {
+     "id": "luzA",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -5.8
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 41.58,
+     "anim": {
+      "pulsa": 0.08
+     }
+    },
+    {
+     "id": "luzB",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -2.2
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 41.58,
+     "anim": {
+      "pulsa": 0.08
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      -4,
+      0.06,
+      -1
+     ],
+     "giro": 90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "movimentos": [
+      {
+       "de": 41.58,
+       "ate": 44.92,
+       "para": [
+        -7.9,
+        -4
+       ],
+       "clip": "walk"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "nod",
+       "de": 41.78,
+       "ate": 42.48,
+       "expressao": "angry"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "dan",
+    "plano": "medio",
+    "angulo": 25,
+    "elevacao": 4,
+    "deriva": 15
+   },
+   "fluxos": [
+    {
+     "material": "fumaca",
+     "origem": [
+      -6,
+      0.1,
+      -9
+     ],
+     "destino": [
+      -4,
+      1.2,
+      -1
+     ],
+     "taxa": 6,
+     "dispersao": 2.5,
+     "subida": 0.2,
+     "de": 41.58,
+     "ate": 45.12
+    }
+   ]
+  },
+  {
+   "inicio": 45.12,
+   "fim": 46.6,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "chuva",
+    "fundo": "cidade",
+    "chao": "concreto"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 70
+     }
+    },
+    {
+     "id": "casa",
+     "asset": "casa_simples",
+     "pos": [
+      -13,
+      0,
+      -4
+     ],
+     "giro": 90
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      -15
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      9
+     ]
+    },
+    {
+     "id": "banco",
+     "asset": "banco",
+     "pos": [
+      -4.8,
+      0.2,
+      -4
+     ],
+     "giro": -90
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9,
+      0,
+      -11
+     ],
+     "params": {
+      "seed": 2
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9.5,
+      0,
+      4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "pos": [
+      -8.2,
+      0,
+      -8.2
+     ]
+    },
+    {
+     "id": "luzA0",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -5.8
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 45.27,
+     "some": 45.62
+    },
+    {
+     "id": "luzB0",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -2.2
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 45.27,
+     "some": 45.62
+    },
+    {
+     "id": "luzA1",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -5.8
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 45.72,
+     "some": 46.07
+    },
+    {
+     "id": "luzB1",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -2.2
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 45.72,
+     "some": 46.07
+    },
+    {
+     "id": "luzA2",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -5.8
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 46.17,
+     "some": 46.52
+    },
+    {
+     "id": "luzB2",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -2.2
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 46.17,
+     "some": 46.52
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      -7.9,
+      0,
+      -4
+     ],
+     "giro": -90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "think",
+       "de": 45.12,
+       "ate": 46.6,
+       "expressao": "worried"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     -3.6,
+     1.7,
+     -1.4
+    ],
+    "olha": [
+     -9,
+     1.4,
+     -4
+    ],
+    "fov": 40
+   },
+   "textos": [
+    {
+     "texto": "TOC!",
+     "de": 45.27,
+     "ate": 45.77,
+     "estilo": "destaque"
+    },
+    {
+     "texto": "TOC! TOC!",
+     "de": 45.72,
+     "ate": 46.22,
+     "estilo": "destaque"
+    },
+    {
+     "texto": "TOC! TOC! TOC!",
+     "de": 46.17,
+     "ate": 46.6,
+     "estilo": "destaque"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "tremor",
+     "de": 45.27,
+     "ate": 45.47,
+     "intensidade": 0.3
+    },
+    {
+     "tipo": "tremor",
+     "de": 45.72,
+     "ate": 45.92,
+     "intensidade": 0.3
+    },
+    {
+     "tipo": "tremor",
+     "de": 46.17,
+     "ate": 46.37,
+     "intensidade": 0.3
+    }
+   ]
+  },
+  {
+   "inicio": 46.6,
+   "fim": 48.08,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "chuva",
+    "fundo": "cidade",
+    "chao": "concreto"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 70
+     }
+    },
+    {
+     "id": "casa",
+     "asset": "casa_simples",
+     "pos": [
+      -13,
+      0,
+      -4
+     ],
+     "giro": 90
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      -15
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      9
+     ]
+    },
+    {
+     "id": "banco",
+     "asset": "banco",
+     "pos": [
+      -4.8,
+      0.2,
+      -4
+     ],
+     "giro": -90
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9,
+      0,
+      -11
+     ],
+     "params": {
+      "seed": 2
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9.5,
+      0,
+      4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "pos": [
+      -8.2,
+      0,
+      -8.2
+     ]
+    },
+    {
+     "id": "luzA",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -5.8
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 46.6
+    },
+    {
+     "id": "luzB",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -2.2
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 46.6
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      -7.9,
+      0,
+      -4
+     ],
+     "giro": -90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "movimentos": [
+      {
+       "de": 46.6,
+       "ate": 48.03,
+       "para": [
+        -8.6,
+        -4
+       ],
+       "clip": "push"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "push",
+       "de": 46.6,
+       "ate": 48.08,
+       "expressao": "angry"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     -4.8,
+     1.6,
+     -2
+    ],
+    "olha": [
+     -9,
+     1.3,
+     -4
+    ],
+    "fov": 34
+   },
+   "efeitos": [
+    {
+     "tipo": "zoom",
+     "de": 46.6,
+     "ate": 48.08,
+     "para": 1.2
+    }
+   ]
+  },
+  {
+   "inicio": 48.08,
+   "fim": 53.08,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "limpo",
+    "fundo": "interior",
+    "chao": "madeira"
+   },
+   "transicao": "flash",
+   "objetos": [
+    {
+     "id": "lamp",
+     "asset": "forma",
+     "pos": [
+      2.6,
+      2.4,
+      -1.8
+     ],
+     "params": {
+      "tipo": "esfera",
+      "tamanho": [
+       0.35,
+       0.35,
+       0.35
+      ],
+      "cor": "#ffe9a8",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "anim": {
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.08,
+       "freq": 0.7
+      },
+      "pulsa": 0.12
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      0,
+      0,
+      6
+     ],
+     "giro": 180,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "movimentos": [
+      {
+       "de": 48.08,
+       "ate": 49.88,
+       "para": [
+        0,
+        3.6
+       ],
+       "clip": "walk"
+      }
+     ]
+    },
+    {
+     "id": "dani2",
+     "preset": "homem",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "giro": 0,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "aparece": 48.58,
+     "acoes": [
+      {
+       "clip": "surprised",
+       "de": 48.68,
+       "ate": 53.08,
+       "expressao": "worried"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     0,
+     1.9,
+     9
+    ],
+    "olha": [
+     0,
+     1.1,
+     0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "inicio": 53.08,
+   "fim": 55.14,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "limpo",
+    "fundo": "interior",
+    "chao": "madeira"
+   },
+   "objetos": [
+    {
+     "id": "lamp",
+     "asset": "forma",
+     "pos": [
+      2.6,
+      2.4,
+      -1.8
+     ],
+     "params": {
+      "tipo": "esfera",
+      "tamanho": [
+       0.35,
+       0.35,
+       0.35
+      ],
+      "cor": "#ffe9a8",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "anim": {
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.08,
+       "freq": 0.7
+      },
+      "pulsa": 0.12
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dani2",
+     "preset": "homem",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "giro": 0,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "surprised",
+       "de": 53.08,
+       "ate": 55.14,
+       "expressao": "worried"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "dani2",
+    "plano": "close",
+    "angulo": 0,
+    "elevacao": 2,
+    "aproxima": 0.85
+   },
+   "efeitos": [
+    {
+     "tipo": "zoom",
+     "de": 53.08,
+     "ate": 55.14,
+     "para": 1.12
+    }
+   ]
+  },
+  {
+   "inicio": 55.14,
+   "fim": 59.28,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "limpo",
+    "fundo": "interior",
+    "chao": "madeira"
+   },
+   "objetos": [
+    {
+     "id": "lamp",
+     "asset": "forma",
+     "pos": [
+      2.6,
+      2.4,
+      -1.8
+     ],
+     "params": {
+      "tipo": "esfera",
+      "tamanho": [
+       0.35,
+       0.35,
+       0.35
+      ],
+      "cor": "#ffe9a8",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "anim": {
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.08,
+       "freq": 0.7
+      },
+      "pulsa": 0.12
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dani2",
+     "preset": "homem",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "giro": 0,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "point",
+       "de": 55.34,
+       "ate": 59.28,
+       "params": {
+        "side": "R",
+        "dir": "forward"
+       }
+      },
+      {
+       "clip": "talk",
+       "de": 55.14,
+       "ate": 59.23,
+       "fala": true,
+       "camada": 1,
+       "mascara": [
+        "head",
+        "face",
+        "armL"
+       ],
+       "expressao": "surprised"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "dani2",
+    "plano": "medio",
+    "angulo": 90,
+    "elevacao": 3,
+    "aproxima": 0.9
+   },
+   "efeitos": [
+    {
+     "tipo": "tremor",
+     "de": 56.74,
+     "ate": 57.34,
+     "intensidade": 0.4
+    }
+   ]
+  },
+  {
+   "inicio": 59.28,
+   "fim": 60.62,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "limpo",
+    "fundo": "interior",
+    "chao": "madeira"
+   },
+   "objetos": [
+    {
+     "id": "lamp",
+     "asset": "forma",
+     "pos": [
+      2.6,
+      2.4,
+      -1.8
+     ],
+     "params": {
+      "tipo": "esfera",
+      "tamanho": [
+       0.35,
+       0.35,
+       0.35
+      ],
+      "cor": "#ffe9a8",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "anim": {
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.08,
+       "freq": 0.7
+      },
+      "pulsa": 0.12
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "giro": 180,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "viraPara": [
+      {
+       "em": 59.53,
+       "alvo": 0
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "surprised",
+       "de": 59.78,
+       "ate": 60.62,
+       "expressao": "surprised"
+      }
+     ]
+    },
+    {
+     "id": "dani2",
+     "preset": "homem",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "giro": 0,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "point",
+       "de": 59.28,
+       "ate": 60.62,
+       "params": {
+        "side": "R",
+        "dir": "forward"
+       },
+       "expressao": "worried"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     0.7,
+     1.6,
+     5.2
+    ],
+    "olha": [
+     0,
+     1.2,
+     0.8
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "inicio": 60.62,
+   "fim": 66.84,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "limpo",
+    "fundo": "interior",
+    "chao": "madeira"
+   },
+   "objetos": [
+    {
+     "id": "lamp",
+     "asset": "forma",
+     "pos": [
+      2.6,
+      2.4,
+      -1.8
+     ],
+     "params": {
+      "tipo": "esfera",
+      "tamanho": [
+       0.35,
+       0.35,
+       0.35
+      ],
+      "cor": "#ffe9a8",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "anim": {
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.08,
+       "freq": 0.7
+      },
+      "pulsa": 0.12
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "giro": 0,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "surprised",
+       "de": 60.62,
+       "ate": 66.84,
+       "expressao": "worried"
+      }
+     ]
+    },
+    {
+     "id": "velho",
+     "preset": "velhinho",
+     "pos": [
+      0,
+      0,
+      4.6
+     ],
+     "giro": 180,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "long"
+      },
+      "hair": {
+       "color": "#bdbdbd"
+      }
+     },
+     "aparece": 60.82,
+     "movimentos": [
+      {
+       "de": 61.12,
+       "ate": 66.84,
+       "para": [
+        0,
+        3.6
+       ],
+       "clip": "walk"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "nod",
+       "de": 61.02,
+       "ate": 66.84,
+       "expressao": "happy"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     -2.8,
+     1.6,
+     -0.5
+    ],
+    "olha": [
+     0.2,
+     1.2,
+     3.6
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "inicio": 66.84,
+   "fim": 71.88,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "limpo",
+    "fundo": "interior",
+    "chao": "madeira"
+   },
+   "objetos": [
+    {
+     "id": "lamp",
+     "asset": "forma",
+     "pos": [
+      2.6,
+      2.4,
+      -1.8
+     ],
+     "params": {
+      "tipo": "esfera",
+      "tamanho": [
+       0.35,
+       0.35,
+       0.35
+      ],
+      "cor": "#ffe9a8",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "anim": {
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.08,
+       "freq": 0.7
+      },
+      "pulsa": 0.12
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      -0.85,
+      0,
+      0.5
+     ],
+     "giro": 0,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "surprised",
+       "de": 66.84,
+       "ate": 71.88,
+       "expressao": "worried"
+      }
+     ]
+    },
+    {
+     "id": "velho",
+     "preset": "velhinho",
+     "pos": [
+      0.85,
+      0,
+      0.5
+     ],
+     "giro": 0,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "long"
+      },
+      "hair": {
+       "color": "#bdbdbd"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "nod",
+       "de": 66.84,
+       "ate": 71.88,
+       "expressao": "happy"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     0,
+     1.3,
+     5.2
+    ],
+    "olha": [
+     0,
+     1.2,
+     0.5
+    ],
+    "fov": 32
+   },
+   "elementos": [
+    {
+     "tipo": "seta",
+     "direcao": "baixo",
+     "ancora": "dan",
+     "alturaRel": 0.92,
+     "tamanho": 0.14,
+     "pulsa": true,
+     "de": 67.14,
+     "ate": 71.88
+    },
+    {
+     "tipo": "seta",
+     "direcao": "baixo",
+     "ancora": "velho",
+     "alturaRel": 0.92,
+     "tamanho": 0.14,
+     "pulsa": true,
+     "de": 67.14,
+     "ate": 71.88
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "zoom",
+     "de": 66.84,
+     "ate": 71.88,
+     "para": 1.1
+    }
+   ]
+  },
+  {
+   "inicio": 71.88,
+   "fim": 74.8,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "limpo",
+    "fundo": "interior",
+    "chao": "madeira"
+   },
+   "objetos": [
+    {
+     "id": "lamp",
+     "asset": "forma",
+     "pos": [
+      2.6,
+      2.4,
+      -1.8
+     ],
+     "params": {
+      "tipo": "esfera",
+      "tamanho": [
+       0.35,
+       0.35,
+       0.35
+      ],
+      "cor": "#ffe9a8",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "anim": {
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.08,
+       "freq": 0.7
+      },
+      "pulsa": 0.12
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "velho",
+     "preset": "velhinho",
+     "pos": [
+      0.6,
+      0,
+      2.4
+     ],
+     "giro": 180,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "long"
+      },
+      "hair": {
+       "color": "#bdbdbd"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "talk",
+       "de": 71.88,
+       "ate": 74.75,
+       "fala": true,
+       "expressao": "happy"
+      }
+     ]
+    },
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      -0.6,
+      0,
+      0.6
+     ],
+     "giro": 0,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "surprised",
+       "de": 71.88,
+       "ate": 74.8,
+       "expressao": "worried"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     -4.6,
+     1.4,
+     1.5
+    ],
+    "olha": [
+     0,
+     1.2,
+     1.5
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "inicio": 74.8,
+   "fim": 79.44,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "limpo",
+    "fundo": "interior",
+    "chao": "madeira"
+   },
+   "objetos": [
+    {
+     "id": "lamp",
+     "asset": "forma",
+     "pos": [
+      2.6,
+      2.4,
+      -1.8
+     ],
+     "params": {
+      "tipo": "esfera",
+      "tamanho": [
+       0.35,
+       0.35,
+       0.35
+      ],
+      "cor": "#ffe9a8",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "anim": {
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.08,
+       "freq": 0.7
+      },
+      "pulsa": 0.12
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "velho",
+     "preset": "velhinho",
+     "pos": [
+      0.6,
+      0,
+      2.4
+     ],
+     "giro": 180,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "long"
+      },
+      "hair": {
+       "color": "#bdbdbd"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "talk",
+       "de": 74.8,
+       "ate": 79.39,
+       "fala": true,
+       "expressao": "sad"
+      }
+     ]
+    },
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      -0.6,
+      0,
+      0.6
+     ],
+     "giro": 0,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "movimentos": [
+      {
+       "de": 74.8,
+       "ate": 79.14,
+       "para": [
+        -0.6,
+        -1.8
+       ],
+       "clip": "walk"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "velho",
+    "plano": "close",
+    "angulo": 15,
+    "elevacao": 2,
+    "aproxima": 0.88
+   },
+   "efeitos": [
+    {
+     "tipo": "zoom",
+     "de": 74.8,
+     "ate": 79.44,
+     "para": 1.12
+    }
+   ]
+  },
+  {
+   "inicio": 79.44,
+   "fim": 80.76,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "chuva",
+    "fundo": "cidade",
+    "chao": "concreto"
+   },
+   "transicao": "flash",
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 70
+     }
+    },
+    {
+     "id": "casa",
+     "asset": "casa_simples",
+     "pos": [
+      -13,
+      0,
+      -4
+     ],
+     "giro": 90
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      -15
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      9
+     ]
+    },
+    {
+     "id": "banco",
+     "asset": "banco",
+     "pos": [
+      -4.8,
+      0.2,
+      -4
+     ],
+     "giro": -90
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9,
+      0,
+      -11
+     ],
+     "params": {
+      "seed": 2
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9.5,
+      0,
+      4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "pos": [
+      -8.2,
+      0,
+      -8.2
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      -3.2,
+      0.06,
+      -9.5
+     ],
+     "giro": 0,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "movimentos": [
+      {
+       "de": 79.44,
+       "ate": 80.76,
+       "para": [
+        -3.2,
+        -5.83039999999998
+       ],
+       "clip": "run"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "run",
+       "de": 79.44,
+       "ate": 80.76,
+       "expressao": "worried"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "dan",
+    "plano": "medio",
+    "angulo": 20,
+    "elevacao": 5
+   },
+   "fluxos": [
+    {
+     "material": "poeira",
+     "origem": {
+      "ancora": "dan",
+      "desloca": [
+       0,
+       0.05,
+       -0.2
+      ]
+     },
+     "destino": {
+      "ancora": "dan",
+      "desloca": [
+       0,
+       0.4,
+       -1.2
+      ]
+     },
+     "taxa": 25,
+     "de": 79.44,
+     "ate": 80.76
+    }
+   ]
+  },
+  {
+   "inicio": 80.76,
+   "fim": 83.02,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "chuva",
+    "fundo": "cidade",
+    "chao": "concreto"
+   },
+   "transicao": "fade",
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 70
+     }
+    },
+    {
+     "id": "casa",
+     "asset": "casa_simples",
+     "pos": [
+      -13,
+      0,
+      -4
+     ],
+     "giro": 90
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      -15
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      9
+     ]
+    },
+    {
+     "id": "banco",
+     "asset": "banco",
+     "pos": [
+      -4.8,
+      0.2,
+      -4
+     ],
+     "giro": -90
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9,
+      0,
+      -11
+     ],
+     "params": {
+      "seed": 2
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9.5,
+      0,
+      4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "pos": [
+      -8.2,
+      0,
+      -8.2
+     ]
+    },
+    {
+     "id": "luzA",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -5.8
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 80.76,
+     "some": 81.66
+    },
+    {
+     "id": "luzB",
+     "asset": "forma",
+     "pos": [
+      -9.43,
+      2,
+      -2.2
+     ],
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.06,
+       1,
+       1.1
+      ],
+      "cor": "#ffd36b",
+      "emissivo": true,
+      "brilho": true,
+      "apoiada": false
+     },
+     "aparece": 80.76,
+     "some": 81.66
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      -2.5,
+      0.06,
+      0
+     ],
+     "giro": 90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "movimentos": [
+      {
+       "de": 80.76,
+       "ate": 83.02,
+       "para": [
+        -2.5,
+        5
+       ],
+       "clip": "run"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "casa",
+    "plano": "geral",
+    "angulo": 25,
+    "elevacao": 3,
+    "aproxima": 0.88
+   },
+   "efeitos": [
+    {
+     "tipo": "tremor",
+     "de": 81.56,
+     "ate": 81.96,
+     "intensidade": 0.5
+    },
+    {
+     "tipo": "pretoebranco",
+     "de": 81.66,
+     "ate": 83.02,
+     "zoom": 1.1
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "fumaca",
+     "origem": [
+      -6,
+      0.1,
+      -9
+     ],
+     "destino": [
+      -4,
+      1.2,
+      -1
+     ],
+     "taxa": 10,
+     "dispersao": 2.5,
+     "subida": 0.2,
+     "de": 80.76,
+     "ate": 83.02
+    }
+   ]
+  },
+  {
+   "inicio": 83.02,
+   "fim": 86.78,
+   "ambiente": {
+    "horario": "nublado",
+    "clima": "chuva",
+    "fundo": "cidade",
+    "chao": "concreto"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 70
+     }
+    },
+    {
+     "id": "casa",
+     "asset": "casa_simples",
+     "pos": [
+      -13,
+      0,
+      -4
+     ],
+     "giro": 90
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      -15
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      9
+     ]
+    },
+    {
+     "id": "banco",
+     "asset": "banco",
+     "pos": [
+      -4.8,
+      0.2,
+      -4
+     ],
+     "giro": -90
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9,
+      0,
+      -11
+     ],
+     "params": {
+      "seed": 2
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9.5,
+      0,
+      4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "pos": [
+      -8.2,
+      0,
+      -8.2
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dan",
+     "preset": "homem",
+     "pos": [
+      -2.8,
+      0.06,
+      -3
+     ],
+     "giro": -90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "surprised",
+       "de": 83.02,
+       "ate": 86.78,
+       "expressao": "worried"
+      },
+      {
+       "clip": "look_around",
+       "de": 83.02,
+       "ate": 86.78,
+       "camada": 1,
+       "mascara": [
+        "head"
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "dan",
+    "plano": "medio",
+    "angulo": 0,
+    "elevacao": 3,
+    "aproxima": 0.9
+   },
+   "textos": [
+    {
+     "texto": "TOC!",
+     "de": 83.22,
+     "ate": 83.72,
+     "estilo": "destaque"
+    },
+    {
+     "texto": "TOC! TOC!",
+     "de": 84.39,
+     "ate": 84.89,
+     "estilo": "destaque"
+    },
+    {
+     "texto": "TOC! TOC! TOC!",
+     "de": 85.57,
+     "ate": 86.07,
+     "estilo": "destaque"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "tremor",
+     "de": 83.22,
+     "ate": 83.42,
+     "intensidade": 0.3
+    },
+    {
+     "tipo": "tremor",
+     "de": 84.39,
+     "ate": 84.59,
+     "intensidade": 0.3
+    },
+    {
+     "tipo": "tremor",
+     "de": 85.57,
+     "ate": 85.77,
+     "intensidade": 0.3
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "fumaca",
+     "origem": [
+      -6,
+      0.1,
+      -9
+     ],
+     "destino": [
+      -4,
+      1.2,
+      -1
+     ],
+     "taxa": 8,
+     "dispersao": 2.5,
+     "subida": 0.2,
+     "de": 83.02,
+     "ate": 86.78
+    }
+   ]
+  },
+  {
+   "inicio": 86.78,
+   "fim": 90.32,
+   "ambiente": {
+    "horario": "dia",
+    "clima": "limpo",
+    "fundo": "cidade",
+    "chao": "concreto"
+   },
+   "transicao": "fade",
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 70
+     }
+    },
+    {
+     "id": "casa",
+     "asset": "casa_simples",
+     "pos": [
+      -13,
+      0,
+      -4
+     ],
+     "giro": 90
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      -15
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      9
+     ]
+    },
+    {
+     "id": "banco",
+     "asset": "banco",
+     "pos": [
+      -4.8,
+      0.2,
+      -4
+     ],
+     "giro": -90
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9,
+      0,
+      -11
+     ],
+     "params": {
+      "seed": 2
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9.5,
+      0,
+      4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "pos": [
+      -8.2,
+      0,
+      -8.2
+     ]
+    },
+    {
+     "id": "carro",
+     "asset": "carro_sedan",
+     "variante": "azul",
+     "pos": [
+      0.2,
+      0.06,
+      26
+     ],
+     "giro": 180,
+     "movimentos": [
+      {
+       "de": 86.78,
+       "ate": 90.32,
+       "para": [
+        0.2,
+        -34
+       ]
+      }
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "velho",
+     "preset": "velhinho",
+     "pos": [
+      -4.8999999999999995,
+      0.2,
+      -4
+     ],
+     "giro": -90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "long"
+      },
+      "hair": {
+       "color": "#bdbdbd"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "sit",
+       "de": 86.78,
+       "ate": 90.32,
+       "expressao": "happy"
+      },
+      {
+       "clip": "look_around",
+       "de": 86.78,
+       "ate": 90.32,
+       "camada": 1,
+       "mascara": [
+        "head"
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "velho",
+    "plano": "medio",
+    "angulo": 55,
+    "elevacao": 4,
+    "aproxima": 0.92
+   }
+  },
+  {
+   "inicio": 90.32,
+   "fim": 93.9,
+   "ambiente": {
+    "horario": "dia",
+    "clima": "limpo",
+    "fundo": "cidade",
+    "chao": "concreto"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 70
+     }
+    },
+    {
+     "id": "casa",
+     "asset": "casa_simples",
+     "pos": [
+      -13,
+      0,
+      -4
+     ],
+     "giro": 90
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      -15
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      9
+     ]
+    },
+    {
+     "id": "banco",
+     "asset": "banco",
+     "pos": [
+      -4.8,
+      0.2,
+      -4
+     ],
+     "giro": -90
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9,
+      0,
+      -11
+     ],
+     "params": {
+      "seed": 2
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9.5,
+      0,
+      4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "pos": [
+      -8.2,
+      0,
+      -8.2
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "velho",
+     "preset": "velhinho",
+     "pos": [
+      -4.8999999999999995,
+      0.2,
+      -4
+     ],
+     "giro": -90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "long"
+      },
+      "hair": {
+       "color": "#bdbdbd"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "sit",
+       "de": 90.32,
+       "ate": 93.9,
+       "expressao": "happy"
+      }
+     ]
+    },
+    {
+     "id": "dan2",
+     "preset": "homem",
+     "pos": [
+      -3.9,
+      0.2,
+      -8.8
+     ],
+     "giro": 0,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "movimentos": [
+      {
+       "de": 90.32,
+       "ate": 93.7,
+       "para": [
+        -3.9,
+        -5.6
+       ],
+       "clip": "walk"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "look_around",
+       "de": 90.32,
+       "ate": 93.9,
+       "camada": 1,
+       "mascara": [
+        "head"
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "velho",
+    "plano": "geral",
+    "angulo": 100,
+    "elevacao": 6,
+    "aproxima": 0.9
+   }
+  },
+  {
+   "inicio": 93.9,
+   "fim": 97.72,
+   "ambiente": {
+    "horario": "dia",
+    "clima": "limpo",
+    "fundo": "cidade",
+    "chao": "concreto"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 70
+     }
+    },
+    {
+     "id": "casa",
+     "asset": "casa_simples",
+     "pos": [
+      -13,
+      0,
+      -4
+     ],
+     "giro": 90
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      -15
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      9
+     ]
+    },
+    {
+     "id": "banco",
+     "asset": "banco",
+     "pos": [
+      -4.8,
+      0.2,
+      -4
+     ],
+     "giro": -90
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9,
+      0,
+      -11
+     ],
+     "params": {
+      "seed": 2
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9.5,
+      0,
+      4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "pos": [
+      -8.2,
+      0,
+      -8.2
+     ]
+    },
+    {
+     "id": "carro",
+     "asset": "carro_sedan",
+     "variante": "azul",
+     "pos": [
+      0.2,
+      0.06,
+      26
+     ],
+     "giro": 180,
+     "movimentos": [
+      {
+       "de": 93.9,
+       "ate": 97.72,
+       "para": [
+        0.2,
+        -34
+       ]
+      }
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "velho",
+     "preset": "velhinho",
+     "pos": [
+      -4.8999999999999995,
+      0.2,
+      -4
+     ],
+     "giro": -90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "long"
+      },
+      "hair": {
+       "color": "#bdbdbd"
+      }
+     },
+     "viraPara": [
+      {
+       "em": 93.9,
+       "alvo": "dan2"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "sit",
+       "de": 93.9,
+       "ate": 97.72,
+       "expressao": "happy"
+      }
+     ]
+    },
+    {
+     "id": "dan2",
+     "preset": "homem",
+     "pos": [
+      -3.6,
+      0.2,
+      -5.6
+     ],
+     "giro": 0,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "viraPara": [
+      {
+       "em": 93.9,
+       "alvo": "velho"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "think",
+       "de": 93.9,
+       "ate": 97.72
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "banco",
+    "plano": "geral",
+    "angulo": 95,
+    "elevacao": 8,
+    "deriva": 8
+   },
+   "textos": [
+    {
+     "texto": "VOCÊ ABRIRIA A PORTA?",
+     "de": 94,
+     "ate": 97.72,
+     "estilo": "pergunta"
+    }
+   ]
+  },
+  {
+   "inicio": 97.72,
+   "fim": 102.33,
+   "ambiente": {
+    "horario": "dia",
+    "clima": "limpo",
+    "fundo": "cidade",
+    "chao": "concreto"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 70
+     }
+    },
+    {
+     "id": "casa",
+     "asset": "casa_simples",
+     "pos": [
+      -13,
+      0,
+      -4
+     ],
+     "giro": 90
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      -15
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      -5.2,
+      0.2,
+      9
+     ]
+    },
+    {
+     "id": "banco",
+     "asset": "banco",
+     "pos": [
+      -4.8,
+      0.2,
+      -4
+     ],
+     "giro": -90
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9,
+      0,
+      -11
+     ],
+     "params": {
+      "seed": 2
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      -9.5,
+      0,
+      4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "pos": [
+      -8.2,
+      0,
+      -8.2
+     ]
+    },
+    {
+     "id": "carro",
+     "asset": "carro_sedan",
+     "variante": "azul",
+     "pos": [
+      0.2,
+      0.06,
+      26
+     ],
+     "giro": 180,
+     "movimentos": [
+      {
+       "de": 97.72,
+       "ate": 102.33,
+       "para": [
+        0.2,
+        -34
+       ]
+      }
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "velho",
+     "preset": "velhinho",
+     "pos": [
+      -4.8999999999999995,
+      0.2,
+      -4
+     ],
+     "giro": -90,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "long"
+      },
+      "hair": {
+       "color": "#bdbdbd"
+      }
+     },
+     "acoes": [
+      {
+       "clip": "sit",
+       "de": 97.72,
+       "ate": 102.33,
+       "expressao": "happy"
+      }
+     ]
+    },
+    {
+     "id": "dan2",
+     "preset": "homem",
+     "pos": [
+      -3.6,
+      0.2,
+      -5.6
+     ],
+     "giro": 0,
+     "overrides": {
+      "top": {
+       "color": "#1b2f66",
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#23262e",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#1a1a1a"
+      }
+     },
+     "viraPara": [
+      {
+       "em": 97.72,
+       "alvo": "casa"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "look_around",
+       "de": 97.72,
+       "ate": 102.33,
+       "camada": 1,
+       "mascara": [
+        "head"
+       ],
+       "expressao": "worried"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "casa",
+    "plano": "geral",
+    "angulo": 25,
+    "elevacao": 14,
+    "aproxima": 1.15
+   },
+   "textos": [
+    {
+     "texto": "VOCÊ ABRIRIA A PORTA?",
+     "de": 97.72,
+     "ate": 102.33,
+     "estilo": "pergunta"
+    }
+   ]
+  }
+ ]
 }
