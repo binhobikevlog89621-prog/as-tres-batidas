@@ -8,9 +8,9 @@
     "whisper": "base"
   },
   "instalacao": {
-    "em": "2026-12-19T19:42:10.299Z",
+    "em": "2026-12-19T22:05:02.864Z",
     "veredito": "ok",
-    "velocidadeRelativa": 3.78,
+    "velocidadeRelativa": 2,
     "coberturaTempos": 0.938
   }
 }

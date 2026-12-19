@@ -1,0 +1,697 @@
+[
+ {
+  "palavra": "E",
+  "inicio": 0.0,
+  "fim": 0.12
+ },
+ {
+  "palavra": "se",
+  "inicio": 0.12,
+  "fim": 0.26
+ },
+ {
+  "palavra": "eu",
+  "inicio": 0.26,
+  "fim": 0.34
+ },
+ {
+  "palavra": "te",
+  "inicio": 0.34,
+  "fim": 0.48
+ },
+ {
+  "palavra": "dissesse",
+  "inicio": 0.48,
+  "fim": 1.24
+ },
+ {
+  "palavra": "que",
+  "inicio": 1.24,
+  "fim": 1.42
+ },
+ {
+  "palavra": "você",
+  "inicio": 1.42,
+  "fim": 1.66
+ },
+ {
+  "palavra": "poderia",
+  "inicio": 1.66,
+  "fim": 2.12
+ },
+ {
+  "palavra": "ganhar",
+  "inicio": 2.12,
+  "fim": 2.46
+ },
+ {
+  "palavra": "dinheiro",
+  "inicio": 2.46,
+  "fim": 3.02
+ },
+ {
+  "palavra": "todos",
+  "inicio": 3.02,
+  "fim": 3.46
+ },
+ {
+  "palavra": "os",
+  "inicio": 3.46,
+  "fim": 3.78
+ },
+ {
+  "palavra": "meses",
+  "inicio": 3.78,
+  "fim": 4.0
+ },
+ {
+  "palavra": "sem",
+  "inicio": 4.0,
+  "fim": 4.4
+ },
+ {
+  "palavra": "precisar",
+  "inicio": 4.4,
+  "fim": 5.18
+ },
+ {
+  "palavra": "vender",
+  "inicio": 5.18,
+  "fim": 5.6
+ },
+ {
+  "palavra": "absolutamente",
+  "inicio": 5.6,
+  "fim": 6.16
+ },
+ {
+  "palavra": "nada?",
+  "inicio": 6.16,
+  "fim": 7.02
+ },
+ {
+  "palavra": "Imagine",
+  "inicio": 7.42,
+  "fim": 7.78
+ },
+ {
+  "palavra": "ter",
+  "inicio": 7.78,
+  "fim": 8.08
+ },
+ {
+  "palavra": "várias",
+  "inicio": 8.08,
+  "fim": 8.44
+ },
+ {
+  "palavra": "casas",
+  "inicio": 8.44,
+  "fim": 9.0
+ },
+ {
+  "palavra": "e",
+  "inicio": 9.0,
+  "fim": 9.28
+ },
+ {
+  "palavra": "viver",
+  "inicio": 9.28,
+  "fim": 9.54
+ },
+ {
+  "palavra": "apenas",
+  "inicio": 9.54,
+  "fim": 9.82
+ },
+ {
+  "palavra": "dos",
+  "inicio": 9.82,
+  "fim": 10.16
+ },
+ {
+  "palavra": "aluguéis!",
+  "inicio": 10.16,
+  "fim": 11.16
+ },
+ {
+  "palavra": "Imagine",
+  "inicio": 11.16,
+  "fim": 11.56
+ },
+ {
+  "palavra": "que",
+  "inicio": 11.56,
+  "fim": 11.82
+ },
+ {
+  "palavra": "você",
+  "inicio": 11.82,
+  "fim": 12.1
+ },
+ {
+  "palavra": "comprou",
+  "inicio": 12.1,
+  "fim": 12.48
+ },
+ {
+  "palavra": "três",
+  "inicio": 12.48,
+  "fim": 12.82
+ },
+ {
+  "palavra": "casas",
+  "inicio": 12.82,
+  "fim": 13.4
+ },
+ {
+  "palavra": "e",
+  "inicio": 13.4,
+  "fim": 13.7
+ },
+ {
+  "palavra": "alugou",
+  "inicio": 13.7,
+  "fim": 14.04
+ },
+ {
+  "palavra": "cada",
+  "inicio": 14.04,
+  "fim": 14.46
+ },
+ {
+  "palavra": "uma",
+  "inicio": 14.46,
+  "fim": 14.62
+ },
+ {
+  "palavra": "por",
+  "inicio": 14.62,
+  "fim": 14.84
+ },
+ {
+  "palavra": "mil",
+  "inicio": 14.84,
+  "fim": 15.04
+ },
+ {
+  "palavra": "e",
+  "inicio": 15.04,
+  "fim": 15.2
+ },
+ {
+  "palavra": "quinhentos",
+  "inicio": 15.2,
+  "fim": 15.64
+ },
+ {
+  "palavra": "reais.",
+  "inicio": 15.64,
+  "fim": 15.92
+ },
+ {
+  "palavra": "Isso",
+  "inicio": 16.5,
+  "fim": 16.78
+ },
+ {
+  "palavra": "significa",
+  "inicio": 16.78,
+  "fim": 17.28
+ },
+ {
+  "palavra": "quatro",
+  "inicio": 17.28,
+  "fim": 17.78
+ },
+ {
+  "palavra": "mil",
+  "inicio": 17.78,
+  "fim": 18.08
+ },
+ {
+  "palavra": "e",
+  "inicio": 18.08,
+  "fim": 18.28
+ },
+ {
+  "palavra": "quinhentos",
+  "inicio": 18.28,
+  "fim": 18.7
+ },
+ {
+  "palavra": "reais",
+  "inicio": 18.7,
+  "fim": 19.02
+ },
+ {
+  "palavra": "entrando",
+  "inicio": 19.02,
+  "fim": 19.6
+ },
+ {
+  "palavra": "todo",
+  "inicio": 19.6,
+  "fim": 19.9
+ },
+ {
+  "palavra": "mês!",
+  "inicio": 19.9,
+  "fim": 20.24
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 20.76,
+  "fim": 20.94
+ },
+ {
+  "palavra": "sempre",
+  "inicio": 20.94,
+  "fim": 21.26
+ },
+ {
+  "palavra": "aparece",
+  "inicio": 21.26,
+  "fim": 21.74
+ },
+ {
+  "palavra": "aquele",
+  "inicio": 21.74,
+  "fim": 22.22
+ },
+ {
+  "palavra": "inquilino",
+  "inicio": 22.22,
+  "fim": 22.82
+ },
+ {
+  "palavra": "especial…",
+  "inicio": 22.82,
+  "fim": 23.5
+ },
+ {
+  "palavra": "O",
+  "inicio": 23.5,
+  "fim": 24.06
+ },
+ {
+  "palavra": "sujeito",
+  "inicio": 24.06,
+  "fim": 24.56
+ },
+ {
+  "palavra": "já",
+  "inicio": 24.56,
+  "fim": 24.74
+ },
+ {
+  "palavra": "está",
+  "inicio": 24.74,
+  "fim": 24.98
+ },
+ {
+  "palavra": "devendo",
+  "inicio": 24.98,
+  "fim": 25.38
+ },
+ {
+  "palavra": "três",
+  "inicio": 25.38,
+  "fim": 25.74
+ },
+ {
+  "palavra": "meses",
+  "inicio": 25.74,
+  "fim": 26.04
+ },
+ {
+  "palavra": "de",
+  "inicio": 26.04,
+  "fim": 26.34
+ },
+ {
+  "palavra": "aluguel,",
+  "inicio": 26.34,
+  "fim": 26.72
+ },
+ {
+  "palavra": "mas",
+  "inicio": 27.12,
+  "fim": 27.22
+ },
+ {
+  "palavra": "continua",
+  "inicio": 27.22,
+  "fim": 27.72
+ },
+ {
+  "palavra": "vivendo",
+  "inicio": 27.72,
+  "fim": 28.26
+ },
+ {
+  "palavra": "como",
+  "inicio": 28.26,
+  "fim": 28.54
+ },
+ {
+  "palavra": "se",
+  "inicio": 28.54,
+  "fim": 28.74
+ },
+ {
+  "palavra": "fosse",
+  "inicio": 28.74,
+  "fim": 29.02
+ },
+ {
+  "palavra": "dono",
+  "inicio": 29.02,
+  "fim": 29.36
+ },
+ {
+  "palavra": "da",
+  "inicio": 29.36,
+  "fim": 29.5
+ },
+ {
+  "palavra": "casa!",
+  "inicio": 29.5,
+  "fim": 29.9
+ },
+ {
+  "palavra": "E",
+  "inicio": 30.4,
+  "fim": 30.5
+ },
+ {
+  "palavra": "agora?",
+  "inicio": 30.5,
+  "fim": 30.86
+ },
+ {
+  "palavra": "Você",
+  "inicio": 31.42,
+  "fim": 31.82
+ },
+ {
+  "palavra": "precisa",
+  "inicio": 31.82,
+  "fim": 32.48
+ },
+ {
+  "palavra": "resolver",
+  "inicio": 32.48,
+  "fim": 33.1
+ },
+ {
+  "palavra": "a",
+  "inicio": 33.1,
+  "fim": 33.32
+ },
+ {
+  "palavra": "situação!",
+  "inicio": 33.32,
+  "fim": 33.9
+ },
+ {
+  "palavra": "Primeiro,",
+  "inicio": 34.42,
+  "fim": 34.92
+ },
+ {
+  "palavra": "tente",
+  "inicio": 35.1,
+  "fim": 35.36
+ },
+ {
+  "palavra": "conversar",
+  "inicio": 35.36,
+  "fim": 36.1
+ },
+ {
+  "palavra": "e",
+  "inicio": 36.1,
+  "fim": 36.28
+ },
+ {
+  "palavra": "formalizar",
+  "inicio": 36.28,
+  "fim": 36.82
+ },
+ {
+  "palavra": "a",
+  "inicio": 36.82,
+  "fim": 37.02
+ },
+ {
+  "palavra": "cobrança.",
+  "inicio": 37.02,
+  "fim": 37.58
+ },
+ {
+  "palavra": "Se",
+  "inicio": 38.02,
+  "fim": 38.14
+ },
+ {
+  "palavra": "não",
+  "inicio": 38.14,
+  "fim": 38.26
+ },
+ {
+  "palavra": "funcionar,",
+  "inicio": 38.26,
+  "fim": 38.94
+ },
+ {
+  "palavra": "existem",
+  "inicio": 39.18,
+  "fim": 39.58
+ },
+ {
+  "palavra": "procedimentos",
+  "inicio": 39.58,
+  "fim": 40.46
+ },
+ {
+  "palavra": "legais",
+  "inicio": 40.46,
+  "fim": 40.98
+ },
+ {
+  "palavra": "para",
+  "inicio": 40.98,
+  "fim": 41.22
+ },
+ {
+  "palavra": "recuperar",
+  "inicio": 41.22,
+  "fim": 41.72
+ },
+ {
+  "palavra": "o",
+  "inicio": 41.72,
+  "fim": 41.88
+ },
+ {
+  "palavra": "imóvel.",
+  "inicio": 41.88,
+  "fim": 42.28
+ },
+ {
+  "palavra": "Brincadeiras",
+  "inicio": 42.76,
+  "fim": 43.38
+ },
+ {
+  "palavra": "à",
+  "inicio": 43.38,
+  "fim": 43.52
+ },
+ {
+  "palavra": "parte,",
+  "inicio": 43.52,
+  "fim": 43.98
+ },
+ {
+  "palavra": "investir",
+  "inicio": 43.98,
+  "fim": 44.92
+ },
+ {
+  "palavra": "em",
+  "inicio": 44.92,
+  "fim": 44.98
+ },
+ {
+  "palavra": "aluguel",
+  "inicio": 44.98,
+  "fim": 45.32
+ },
+ {
+  "palavra": "exige",
+  "inicio": 45.32,
+  "fim": 45.68
+ },
+ {
+  "palavra": "planejamento,",
+  "inicio": 45.68,
+  "fim": 46.6
+ },
+ {
+  "palavra": "contratos",
+  "inicio": 46.84,
+  "fim": 47.3
+ },
+ {
+  "palavra": "bem",
+  "inicio": 47.3,
+  "fim": 47.52
+ },
+ {
+  "palavra": "feitos,",
+  "inicio": 47.52,
+  "fim": 48.18
+ },
+ {
+  "palavra": "reserva",
+  "inicio": 48.56,
+  "fim": 49.0
+ },
+ {
+  "palavra": "para",
+  "inicio": 49.0,
+  "fim": 49.16
+ },
+ {
+  "palavra": "manutenção",
+  "inicio": 49.16,
+  "fim": 49.86
+ },
+ {
+  "palavra": "e",
+  "inicio": 49.86,
+  "fim": 50.06
+ },
+ {
+  "palavra": "cuidado",
+  "inicio": 50.06,
+  "fim": 50.36
+ },
+ {
+  "palavra": "na",
+  "inicio": 50.36,
+  "fim": 50.64
+ },
+ {
+  "palavra": "escolha",
+  "inicio": 50.64,
+  "fim": 51.02
+ },
+ {
+  "palavra": "dos",
+  "inicio": 51.02,
+  "fim": 51.18
+ },
+ {
+  "palavra": "inquilinos.",
+  "inicio": 51.18,
+  "fim": 51.74
+ },
+ {
+  "palavra": "Agora",
+  "inicio": 51.74,
+  "fim": 52.52
+ },
+ {
+  "palavra": "me",
+  "inicio": 52.7,
+  "fim": 52.76
+ },
+ {
+  "palavra": "conta:",
+  "inicio": 52.76,
+  "fim": 53.2
+ },
+ {
+  "palavra": "você",
+  "inicio": 53.56,
+  "fim": 53.72
+ },
+ {
+  "palavra": "preferiria",
+  "inicio": 53.72,
+  "fim": 54.36
+ },
+ {
+  "palavra": "ter",
+  "inicio": 54.36,
+  "fim": 54.5
+ },
+ {
+  "palavra": "três",
+  "inicio": 54.5,
+  "fim": 54.88
+ },
+ {
+  "palavra": "casas",
+  "inicio": 54.88,
+  "fim": 55.26
+ },
+ {
+  "palavra": "alugadas",
+  "inicio": 55.26,
+  "fim": 55.86
+ },
+ {
+  "palavra": "ou",
+  "inicio": 55.86,
+  "fim": 56.16
+ },
+ {
+  "palavra": "continuar",
+  "inicio": 56.16,
+  "fim": 56.72
+ },
+ {
+  "palavra": "trabalhando",
+  "inicio": 56.72,
+  "fim": 57.42
+ },
+ {
+  "palavra": "todos",
+  "inicio": 57.42,
+  "fim": 57.76
+ },
+ {
+  "palavra": "os",
+  "inicio": 57.76,
+  "fim": 58.08
+ },
+ {
+  "palavra": "dias",
+  "inicio": 58.08,
+  "fim": 58.38
+ },
+ {
+  "palavra": "para",
+  "inicio": 58.38,
+  "fim": 58.64
+ },
+ {
+  "palavra": "ganhar",
+  "inicio": 58.64,
+  "fim": 58.9
+ },
+ {
+  "palavra": "seu",
+  "inicio": 58.9,
+  "fim": 59.12
+ },
+ {
+  "palavra": "dinheiro?",
+  "inicio": 59.12,
+  "fim": 59.54
+ }
+]
