@@ -1,0 +1,200 @@
+{
+ "duracao": 134.33,
+ "efeitos": [
+  {
+   "som": "escavadeira",
+   "t": 0,
+   "ganho": 0.4
+  },
+  {
+   "som": "rangido",
+   "t": 5.56,
+   "ganho": 0.4
+  },
+  {
+   "som": "escavadeira",
+   "t": 12.5,
+   "ganho": 0.5
+  },
+  {
+   "som": "concreto",
+   "t": 15.5,
+   "ganho": 0.8
+  },
+  {
+   "som": "concreto",
+   "t": 18.2,
+   "ganho": 0.5
+  },
+  {
+   "som": "concreto",
+   "t": 19.4,
+   "ganho": 0.5
+  },
+  {
+   "som": "rangido",
+   "t": 23.88,
+   "ganho": 0.35
+  },
+  {
+   "som": "trinco",
+   "t": 29.04,
+   "ganho": 0.7
+  },
+  {
+   "som": "trinco",
+   "t": 31.2,
+   "ganho": 0.7
+  },
+  {
+   "som": "concreto",
+   "t": 32.74,
+   "ganho": 0.6
+  },
+  {
+   "som": "concreto",
+   "t": 33.44,
+   "ganho": 0.6
+  },
+  {
+   "som": "concreto",
+   "t": 34.14,
+   "ganho": 0.6
+  },
+  {
+   "som": "arrombar",
+   "t": 34.92,
+   "ganho": 0.9
+  },
+  {
+   "som": "passos",
+   "t": 36.82,
+   "ganho": 0.4
+  },
+  {
+   "som": "passos",
+   "t": 53.96,
+   "ganho": 0.5
+  },
+  {
+   "som": "passos",
+   "t": 60.22,
+   "ganho": 0.5
+  },
+  {
+   "som": "passos",
+   "t": 61.82,
+   "ganho": 0.5
+  },
+  {
+   "som": "batida",
+   "t": 63.6,
+   "ganho": 0.8
+  },
+  {
+   "som": "batida",
+   "t": 64.1,
+   "ganho": 0.8
+  },
+  {
+   "som": "batida",
+   "t": 64.6,
+   "ganho": 0.8
+  },
+  {
+   "som": "passos",
+   "t": 66.58,
+   "ganho": 0.35
+  },
+  {
+   "som": "rangido",
+   "t": 73,
+   "ganho": 0.5
+  },
+  {
+   "som": "susto",
+   "t": 73.6,
+   "ganho": 0.7
+  },
+  {
+   "som": "passos",
+   "t": 74.98,
+   "ganho": 0.6
+  },
+  {
+   "som": "passos",
+   "t": 76.28,
+   "ganho": 0.6
+  },
+  {
+   "som": "chiado",
+   "t": 84.94,
+   "ganho": 0.45
+  },
+  {
+   "som": "chiado",
+   "t": 86.08,
+   "ganho": 0.35
+  },
+  {
+   "som": "susto",
+   "t": 91.1,
+   "ganho": 0.4
+  },
+  {
+   "som": "chiado",
+   "t": 93.22,
+   "ganho": 0.3
+  },
+  {
+   "som": "susto",
+   "t": 94.56,
+   "ganho": 0.8
+  },
+  {
+   "som": "chiado",
+   "t": 98.8,
+   "ganho": 0.5
+  },
+  {
+   "som": "susto",
+   "t": 101.82,
+   "ganho": 0.9
+  },
+  {
+   "som": "passos",
+   "t": 104.04,
+   "ganho": 0.6
+  },
+  {
+   "som": "passos",
+   "t": 105.24,
+   "ganho": 0.6
+  },
+  {
+   "som": "susto",
+   "t": 113.4,
+   "ganho": 0.5
+  },
+  {
+   "som": "chiado",
+   "t": 114.72,
+   "ganho": 0.3
+  },
+  {
+   "som": "rangido",
+   "t": 120.1,
+   "ganho": 0.3
+  },
+  {
+   "som": "susto",
+   "t": 121.92,
+   "ganho": 0.9
+  },
+  {
+   "som": "rangido",
+   "t": 124.44,
+   "ganho": 0.35
+  }
+ ]
+}
