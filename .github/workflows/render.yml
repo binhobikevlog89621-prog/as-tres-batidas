@@ -1,0 +1,124 @@
+name: Renderizar As Três Batidas
+
+on:
+  workflow_dispatch:
+    inputs:
+      etapa:
+        description: "teste = só prova que o motor 3D renderiza | vozes = lista as vozes da conta | voz = gera só a narração | completo = voz (se faltar) + vídeo final"
+        type: choice
+        default: teste
+        options: [teste, vozes, voz, completo]
+
+permissions:
+  contents: write
+
+env:
+  PROJETO: projects/as-tres-batidas
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar ffmpeg e dependências do kit
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          npm install --no-audit --no-fund
+          echo "CHROME_PATH=$(which google-chrome || which chromium-browser || which chromium)" >> "$GITHUB_ENV"
+          ffmpeg -version | head -1
+          nproc; free -g | head -2
+
+      # ---------- TESTE: prova que Chrome + WebGL + ffmpeg rendem o motor do kit ----------
+      - name: Teste de render (trecho do exemplo do kit, 1080x1920)
+        if: inputs.etapa == 'teste'
+        run: |
+          mkdir -p saida
+          START=$(date +%s)
+          node tools/render.mjs projects/exemplo-casa --de 3 --ate 6 --saida saida/teste-trecho.mp4
+          END=$(date +%s)
+          FRAMES=90
+          echo "## Resultado do teste" >> "$GITHUB_STEP_SUMMARY"
+          echo "- 3 s de vídeo (90 quadros, 1080x1920) renderizados em $((END-START)) s" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Estimativa para ~100 s de vídeo (3000 quadros): $(( (END-START) * 3000 / FRAMES / 60 )) min" >> "$GITHUB_STEP_SUMMARY"
+          ffprobe -v error -show_entries stream=width,height,r_frame_rate -of csv=p=0 saida/teste-trecho.mp4 | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Guardar o trecho de teste
+        if: inputs.etapa == 'teste'
+        uses: actions/upload-artifact@v4
+        with:
+          name: teste-trecho
+          path: saida/teste-trecho.mp4
+
+      # ---------- VOZES: lista as vozes que a chave consegue usar ----------
+      - name: Listar vozes da conta ElevenLabs
+        if: inputs.etapa == 'vozes'
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: node tools/voz.mjs vozes
+
+      # ---------- VOZ: só a narração (ElevenLabs), reaproveita se já existir ----------
+      - name: Gerar narração (ElevenLabs, somente áudio)
+        if: inputs.etapa == 'voz' || inputs.etapa == 'completo'
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+        run: |
+          if [ -f "$PROJETO/narracao.mp3" ] && [ -f "$PROJETO/palavras.json" ] && [ -f "$PROJETO/voz.json" ]; then
+            echo "Narração já existe: não gero de novo e não gasto créditos."
+          else
+            test -n "$ELEVENLABS_API_KEY" || { echo "ERRO: falta o segredo ELEVENLABS_API_KEY."; exit 1; }
+            test -n "$ELEVENLABS_VOICE_ID" || { echo "ERRO: falta o segredo ELEVENLABS_VOICE_ID."; exit 1; }
+            node tools/voz.mjs configurar-paga --voz "$ELEVENLABS_VOICE_ID"
+            node tools/voz.mjs gerar "$PROJETO"
+          fi
+          cat "$PROJETO/voz.json"
+      - name: Montar storyboard, validar e gerar legendas
+        if: inputs.etapa == 'voz' || inputs.etapa == 'completo'
+        run: |
+          node tools/montar-tres-batidas.mjs "$PROJETO"
+          node tools/validar.mjs "$PROJETO"
+          node tools/gerar-srt.mjs "$PROJETO"
+      - name: Guardar a narração no repositório (para não gastar créditos de novo)
+        if: inputs.etapa == 'voz' || inputs.etapa == 'completo'
+        run: |
+          git config user.name "render-bot"
+          git config user.email "render-bot@users.noreply.github.com"
+          git add -f "$PROJETO"/narracao.mp3 "$PROJETO"/narracao.falado.txt "$PROJETO"/palavras.json "$PROJETO"/frases.json "$PROJETO"/voz.json "$PROJETO"/storyboard.json "$PROJETO"/plano-animacao.md "$PROJETO"/legendas.srt config/voz.json || true
+          git commit -m "Narração e storyboard de As Três Batidas" || echo "nada novo para guardar"
+          git push || true
+      - name: Guardar áudio, storyboard e legendas
+        if: inputs.etapa == 'voz'
+        uses: actions/upload-artifact@v4
+        with:
+          name: narracao-e-storyboard
+          path: |
+            projects/as-tres-batidas/narracao.mp3
+            projects/as-tres-batidas/palavras.json
+            projects/as-tres-batidas/frases.json
+            projects/as-tres-batidas/storyboard.json
+            projects/as-tres-batidas/plano-animacao.md
+            projects/as-tres-batidas/legendas.srt
+
+      # ---------- COMPLETO: render final 1080x1920 e publicação ----------
+      - name: Render final (1080x1920, 30 fps)
+        if: inputs.etapa == 'completo'
+        run: node tools/render.mjs "$PROJETO"
+      - name: Publicar vídeo, áudio, legendas e arquivos do projeto
+        if: inputs.etapa == 'completo'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p saida
+          cp "$PROJETO/render/video.mp4" saida/as-tres-batidas.mp4
+          cp "$PROJETO/narracao.mp3" saida/narracao.mp3
+          cp "$PROJETO/legendas.srt" saida/legendas.srt
+          zip -q -r saida/projeto-e-storyboard.zip "$PROJETO" -x "$PROJETO/render/*"
+          ffprobe -v error -show_entries stream=width,height,r_frame_rate,duration -of default=nw=1 saida/as-tres-batidas.mp4
+          TAG="video-$(date +%Y%m%d-%H%M%S)"
+          gh release create "$TAG" saida/* --title "As Três Batidas" --notes "Vídeo vertical 1080x1920, 30 fps, com narração ElevenLabs. Baixe o arquivo as-tres-batidas.mp4."
+          echo "## Pronto" >> "$GITHUB_STEP_SUMMARY"
+          echo "Vídeo na aba Releases do repositório: $TAG" >> "$GITHUB_STEP_SUMMARY"
