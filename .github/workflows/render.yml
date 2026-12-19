@@ -8,17 +8,41 @@ on:
         type: choice
         default: teste
         options: [teste, vozes, voz, completo]
+      projeto:
+        description: "Pasta do vídeo dentro de projects/ (ex.: as-tres-batidas, a-construcao)"
+        type: string
+        default: as-tres-batidas
+      provedor:
+        description: "Voz da narração: kokoro (padrão do canal: Alex, grátis) ou elevenlabs (paga)"
+        type: choice
+        default: kokoro
+        options: [kokoro, elevenlabs]
+      voz_elevenlabs:
+        description: "Só para elevenlabs: id de voz para usar no lugar do segredo ELEVENLABS_VOICE_ID (vazio = usa o segredo)"
+        type: string
+        default: ""
+      voz_kokoro:
+        description: "Só para kokoro: pm_alex (masculina), pf_dora (feminina), pm_santa (masculina)"
+        type: choice
+        default: pm_alex
+        options: [pm_alex, pf_dora, pm_santa]
+      velocidade:
+        description: "Velocidade da fala (padrão do canal: 0.9; 1.0 normal, 1.1 mais rápida)"
+        type: string
+        default: "0.9"
 
 permissions:
   contents: write
 
 env:
-  PROJETO: projects/as-tres-batidas
+  PROJETO: projects/${{ inputs.projeto }}
+  PARTES: 6
 
 jobs:
-  render:
+  # ================= PREPARAR: teste, vozes, narração, storyboard e legendas =================
+  preparar:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -32,6 +56,21 @@ jobs:
           echo "CHROME_PATH=$(which google-chrome || which chromium-browser || which chromium)" >> "$GITHUB_ENV"
           ffmpeg -version | head -1
           nproc; free -g | head -2
+          test -d "$PROJETO" || { echo "ERRO: não existe a pasta $PROJETO"; exit 1; }
+
+      # ---------- KOKORO (voz grátis): Python 3.11 + cache da pasta .voz/ ----------
+      - name: Instalar Python 3.11 (voz grátis Kokoro)
+        id: py
+        if: inputs.provedor == 'kokoro' && (inputs.etapa == 'voz' || inputs.etapa == 'completo')
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Reaproveitar a voz grátis já baixada (cache)
+        if: inputs.provedor == 'kokoro' && (inputs.etapa == 'voz' || inputs.etapa == 'completo')
+        uses: actions/cache@v4
+        with:
+          path: .voz
+          key: voz-kokoro-v1-${{ runner.os }}-py${{ steps.py.outputs.python-version }}
 
       # ---------- TESTE: prova que Chrome + WebGL + ffmpeg rendem o motor do kit ----------
       - name: Teste de render (trecho do exemplo do kit, 1080x1920)
@@ -60,65 +99,158 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: node tools/voz.mjs vozes
 
-      # ---------- VOZ: só a narração (ElevenLabs), reaproveita se já existir ----------
+      # ---------- VOZ: só a narração, reaproveita se já existir ----------
+      - name: Gerar narração (Kokoro grátis, somente áudio)
+        if: inputs.provedor == 'kokoro' && (inputs.etapa == 'voz' || inputs.etapa == 'completo')
+        env:
+          VOZ_KOKORO: ${{ inputs.voz_kokoro }}
+          VELOCIDADE: ${{ inputs.velocidade }}
+        run: |
+          if { [ -f "$PROJETO/narracao.mp3" ] || [ -f "$PROJETO/narracao.wav" ]; } && [ -f "$PROJETO/palavras.json" ] && [ -f "$PROJETO/voz.json" ]; then
+            echo "Narração já existe: não gero de novo."
+          else
+            node tools/voz.mjs instalar
+            node tools/voz.mjs gerar "$PROJETO" --provedor kokoro --voz "$VOZ_KOKORO" --velocidade "$VELOCIDADE"
+          fi
+          cat "$PROJETO/voz.json"
       - name: Gerar narração (ElevenLabs, somente áudio)
-        if: inputs.etapa == 'voz' || inputs.etapa == 'completo'
+        if: inputs.provedor != 'kokoro' && (inputs.etapa == 'voz' || inputs.etapa == 'completo')
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+          ELEVENLABS_VOICE_ID: ${{ inputs.voz_elevenlabs || secrets.ELEVENLABS_VOICE_ID }}
+          VELOCIDADE: ${{ inputs.velocidade }}
         run: |
-          if [ -f "$PROJETO/narracao.mp3" ] && [ -f "$PROJETO/palavras.json" ] && [ -f "$PROJETO/voz.json" ]; then
+          if { [ -f "$PROJETO/narracao.mp3" ] || [ -f "$PROJETO/narracao.wav" ]; } && [ -f "$PROJETO/palavras.json" ] && [ -f "$PROJETO/voz.json" ]; then
             echo "Narração já existe: não gero de novo e não gasto créditos."
           else
             test -n "$ELEVENLABS_API_KEY" || { echo "ERRO: falta o segredo ELEVENLABS_API_KEY."; exit 1; }
             test -n "$ELEVENLABS_VOICE_ID" || { echo "ERRO: falta o segredo ELEVENLABS_VOICE_ID."; exit 1; }
             node tools/voz.mjs configurar-paga --voz "$ELEVENLABS_VOICE_ID"
-            node tools/voz.mjs gerar "$PROJETO"
+            node tools/voz.mjs gerar "$PROJETO" --velocidade "$VELOCIDADE"
           fi
           cat "$PROJETO/voz.json"
       - name: Montar storyboard, validar e gerar legendas
         if: inputs.etapa == 'voz' || inputs.etapa == 'completo'
         run: |
-          node tools/montar-tres-batidas.mjs "$PROJETO"
+          if [ -f "$PROJETO/gerar-storyboard.mjs" ]; then
+            node "$PROJETO/gerar-storyboard.mjs" "$PROJETO"
+          elif [ "$(basename "$PROJETO")" = "as-tres-batidas" ]; then
+            node tools/montar-tres-batidas.mjs "$PROJETO"
+          else
+            echo "Sem gerador de storyboard: uso o storyboard.json que já está no projeto."
+          fi
           node tools/validar.mjs "$PROJETO"
           node tools/gerar-srt.mjs "$PROJETO"
       - name: Guardar a narração no repositório (para não gastar créditos de novo)
-        if: inputs.etapa == 'voz' || inputs.etapa == 'completo'
+        if: (inputs.etapa == 'voz' || inputs.etapa == 'completo') && !cancelled()
         run: |
           git config user.name "render-bot"
           git config user.email "render-bot@users.noreply.github.com"
-          git add -f "$PROJETO"/narracao.mp3 "$PROJETO"/narracao.falado.txt "$PROJETO"/palavras.json "$PROJETO"/frases.json "$PROJETO"/voz.json "$PROJETO"/storyboard.json "$PROJETO"/plano-animacao.md "$PROJETO"/legendas.srt config/voz.json || true
-          git commit -m "Narração e storyboard de As Três Batidas" || echo "nada novo para guardar"
-          git push || true
+          for f in "$PROJETO"/narracao.mp3 "$PROJETO"/narracao.wav "$PROJETO"/narracao.falado.txt "$PROJETO"/palavras.json "$PROJETO"/frases.json "$PROJETO"/voz.json "$PROJETO"/storyboard.json "$PROJETO"/plano-animacao.md "$PROJETO"/legendas.srt config/voz.json; do
+            [ -f "$f" ] && git add -f "$f"
+          done
+          git commit -m "Narração e storyboard de $(basename "$PROJETO")" || echo "nada novo para guardar"
+          git push || { echo "ERRO: não consegui guardar a narração no repositório."; exit 1; }
       - name: Guardar áudio, storyboard e legendas
-        if: inputs.etapa == 'voz'
+        if: inputs.etapa == 'voz' && !cancelled()
         uses: actions/upload-artifact@v4
         with:
           name: narracao-e-storyboard
           path: |
-            projects/as-tres-batidas/narracao.mp3
-            projects/as-tres-batidas/palavras.json
-            projects/as-tres-batidas/frases.json
-            projects/as-tres-batidas/storyboard.json
-            projects/as-tres-batidas/plano-animacao.md
-            projects/as-tres-batidas/legendas.srt
+            ${{ env.PROJETO }}/narracao.mp3
+            ${{ env.PROJETO }}/narracao.wav
+            ${{ env.PROJETO }}/palavras.json
+            ${{ env.PROJETO }}/frases.json
+            ${{ env.PROJETO }}/storyboard.json
+            ${{ env.PROJETO }}/plano-animacao.md
+            ${{ env.PROJETO }}/legendas.srt
 
-      # ---------- COMPLETO: render final 1080x1920 e publicação ----------
-      - name: Render final (1080x1920, 30 fps)
-        if: inputs.etapa == 'completo'
-        run: node tools/render.mjs "$PROJETO"
-      - name: Publicar vídeo, áudio, legendas e arquivos do projeto
-        if: inputs.etapa == 'completo'
+  # ================= RENDER: o vídeo é dividido em partes renderizadas em paralelo =================
+  render:
+    needs: preparar
+    if: inputs.etapa == 'completo'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [1, 2, 3, 4, 5, 6]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar ffmpeg e dependências do kit
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          npm install --no-audit --no-fund
+          echo "CHROME_PATH=$(which google-chrome || which chromium-browser || which chromium)" >> "$GITHUB_ENV"
+      - name: Renderizar a parte ${{ matrix.parte }} de ${{ env.PARTES }} (1080x1920, 30 fps)
+        env:
+          P: ${{ matrix.parte }}
+        run: |
+          read DE ATE < <(node -e '
+            const sb = require("./" + process.env.PROJETO + "/storyboard.json");
+            const n = Number(process.env.PARTES), p = Number(process.env.P), d = sb.duracao;
+            const b = (i) => (i >= n ? d : Math.round((d * i) / n));
+            console.log(b(p - 1), b(p));')
+          echo "Parte $P: de $DE s até $ATE s"
+          mkdir -p partes
+          node tools/render.mjs "$PROJETO" --de "$DE" --ate "$ATE" --saida "partes/parte-$P.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parte-${{ matrix.parte }}
+          path: partes/parte-${{ matrix.parte }}.mp4
+          retention-days: 3
+
+  # ================= PUBLICAR: junta as partes, põe a narração e publica a Release =================
+  publicar:
+    needs: render
+    if: inputs.etapa == 'completo'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Instalar ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg zip
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: parte-*
+          path: partes
+          merge-multiple: true
+      - name: Juntar as partes, colocar a narração e conferir o vídeo
+        run: |
+          NOME=$(basename "$PROJETO")
+          AUDIO="$PROJETO/$(node -p 'require("./" + process.env.PROJETO + "/storyboard.json").audio')"
+          DUR=$(node -p 'require("./" + process.env.PROJETO + "/storyboard.json").duracao')
+          test -f "$AUDIO" || { echo "ERRO: não achei o áudio $AUDIO"; exit 1; }
+          : > lista.txt
+          for i in $(seq 1 "$PARTES"); do
+            test -f "partes/parte-$i.mp4" || { echo "ERRO: falta a parte $i"; exit 1; }
+            echo "file 'partes/parte-$i.mp4'" >> lista.txt
+          done
+          ffmpeg -y -loglevel error -f concat -safe 0 -i lista.txt -map 0:v -c:v copy video-mudo.mp4
+          mkdir -p saida
+          ffmpeg -y -loglevel error -i video-mudo.mp4 -i "$AUDIO" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -af apad -t "$DUR" -movflags +faststart "saida/$NOME.mp4"
+          echo "## Conferência do vídeo" >> "$GITHUB_STEP_SUMMARY"
+          ffprobe -v error -show_entries stream=codec_type,width,height,r_frame_rate:format=duration -of default=nw=1 "saida/$NOME.mp4" | tee -a "$GITHUB_STEP_SUMMARY"
+          PRETAS=$(ffmpeg -i "saida/$NOME.mp4" -vf "blackdetect=d=0.3:pix_th=0.08" -an -f null - 2>&1 | grep -c black_start || true)
+          echo "- Trechos pretos (>0,3 s): $PRETAS" | tee -a "$GITHUB_STEP_SUMMARY"
+          cp "$AUDIO" saida/
+          cp "$PROJETO/legendas.srt" saida/legendas.srt
+          zip -q -r saida/projeto-e-storyboard.zip "$PROJETO" -x "$PROJETO/render/*"
+          echo "NOME=$NOME" >> "$GITHUB_ENV"
+      - name: Publicar a Release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir -p saida
-          cp "$PROJETO/render/video.mp4" saida/as-tres-batidas.mp4
-          cp "$PROJETO/narracao.mp3" saida/narracao.mp3
-          cp "$PROJETO/legendas.srt" saida/legendas.srt
-          zip -q -r saida/projeto-e-storyboard.zip "$PROJETO" -x "$PROJETO/render/*"
-          ffprobe -v error -show_entries stream=width,height,r_frame_rate,duration -of default=nw=1 saida/as-tres-batidas.mp4
-          TAG="video-$(date +%Y%m%d-%H%M%S)"
-          gh release create "$TAG" saida/* --title "As Três Batidas" --notes "Vídeo vertical 1080x1920, 30 fps, com narração ElevenLabs. Baixe o arquivo as-tres-batidas.mp4."
+          TITULO=$(node -p 'require("./" + process.env.PROJETO + "/storyboard.json").titulo')
+          TAG="video-$NOME-$(date +%Y%m%d-%H%M%S)"
+          gh release create "$TAG" saida/* --target "$(git rev-parse HEAD)" --title "$TITULO" --notes "Vídeo vertical 1080x1920, 30 fps, com narração e legendas. Baixe o arquivo $NOME.mp4."
           echo "## Pronto" >> "$GITHUB_STEP_SUMMARY"
           echo "Vídeo na aba Releases do repositório: $TAG" >> "$GITHUB_STEP_SUMMARY"
