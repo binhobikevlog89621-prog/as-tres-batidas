@@ -13,10 +13,10 @@ on:
         type: string
         default: as-tres-batidas
       provedor:
-        description: "Voz da narração: elevenlabs (paga) ou kokoro (grátis, roda no próprio GitHub)"
+        description: "Voz da narração: kokoro (padrão do canal: Alex, grátis) ou elevenlabs (paga)"
         type: choice
-        default: elevenlabs
-        options: [elevenlabs, kokoro]
+        default: kokoro
+        options: [kokoro, elevenlabs]
       voz_elevenlabs:
         description: "Só para elevenlabs: id de voz para usar no lugar do segredo ELEVENLABS_VOICE_ID (vazio = usa o segredo)"
         type: string
@@ -27,9 +27,9 @@ on:
         default: pm_alex
         options: [pm_alex, pf_dora, pm_santa]
       velocidade:
-        description: "Velocidade da fala (ex.: 0.9 mais lenta, 1.0 normal, 1.1 mais rápida)"
+        description: "Velocidade da fala (padrão do canal: 0.9; 1.0 normal, 1.1 mais rápida)"
         type: string
-        default: "1.0"
+        default: "0.9"
 
 permissions:
   contents: write
