@@ -1,146 +1,6479 @@
 {
-  "versao": 1,
-  "titulo": "E se você comprasse casas para viver de aluguel",
-  "formato": {
-    "largura": 1080,
-    "altura": 1920,
-    "fps": 30
-  },
-  "duracao": 10,
-  "audio": "narracao.wav",
-  "palavras": "palavras.json",
-  "legendas": {
-    "ativo": true,
-    "palavrasPorBloco": 3
-  },
-  "ambiente": {
-    "horario": "dia",
-    "chao": "grama"
-  },
-  "cenas": [
+ "versao": 1,
+ "titulo": "E se você comprasse casas para viver de aluguel?",
+ "formato": {
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30
+ },
+ "duracao": 63.58,
+ "audio": "trilha.wav",
+ "palavras": "palavras.json",
+ "legendas": {
+  "ativo": true,
+  "palavrasPorBloco": 1
+ },
+ "ambiente": {
+  "fundo": "campo",
+  "chao": "grama",
+  "horario": "dia"
+ },
+ "cenas": [
+  {
+   "inicio": 0,
+   "fim": 3.02,
+   "ambiente": {
+    "fundo": "campo",
+    "chao": "grama",
+    "horario": "dia"
+   },
+   "objetos": [
     {
-      "inicio": 0,
-      "fim": 5,
-      "objetos": [
-        {
-          "id": "casa",
-          "asset": "casa_simples",
-          "pos": [
-            0,
-            0,
-            0
-          ]
-        },
-        {
-          "id": "arvore",
-          "asset": "arvore_redonda",
-          "pos": [
-            -8,
-            0,
-            -3
-          ]
-        }
-      ],
-      "personagens": [
-        {
-          "id": "guia",
-          "preset": "construtor",
-          "pos": [
-            3.5,
-            0,
-            6.5
-          ],
-          "viraPara": [
-            {
-              "em": 0,
-              "alvo": "camera"
-            }
-          ],
-          "acoes": [
-            {
-              "clip": "talk",
-              "de": 0,
-              "ate": 5,
-              "fala": true
-            }
-          ]
-        }
-      ],
-      "camera": {
-        "tipo": "enquadrar",
-        "alvo": "casa",
-        "plano": "geral",
-        "angulo": 25,
-        "elevacao": 14,
-        "deriva": -18
-      },
-      "textos": [
-        {
-          "texto": "A PERGUNTA DO GANCHO?",
-          "de": 0.2,
-          "ate": 4.8,
-          "estilo": "titulo"
-        }
-      ]
+     "id": "rua",
+     "asset": "rua_reta",
+     "giro": 90,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 44
+     }
     },
     {
-      "inicio": 5,
-      "fim": 10,
-      "transicao": "flash",
-      "objetos": [
-        {
-          "id": "casa",
-          "asset": "casa_simples",
-          "pos": [
-            0,
-            0,
-            0
-          ]
-        }
-      ],
-      "personagens": [
-        {
-          "id": "guia",
-          "preset": "construtor",
-          "pos": [
-            0,
-            0,
-            7
-          ],
-          "giro": 0,
-          "viraPara": [
-            {
-              "em": 5,
-              "alvo": "camera"
-            }
-          ],
-          "acoes": [
-            {
-              "clip": "talk",
-              "de": 5,
-              "ate": 10,
-              "fala": true,
-              "expressao": "happy"
-            }
-          ]
-        }
-      ],
-      "camera": {
-        "tipo": "enquadrar",
-        "alvo": "guia",
-        "plano": "medio",
-        "angulo": 0,
-        "elevacao": 6,
-        "aproxima": 0.85
-      },
-      "textos": [
-        {
-          "texto": "E VOCÊ, O QUE ACHA? COMENTA!",
-          "de": 5.3,
-          "ate": 10,
-          "estilo": "pergunta"
-        }
-      ]
+     "id": "arb1",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      -5.6,
+      0,
+      -6.4
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 2
+     }
+    },
+    {
+     "id": "arb2",
+     "asset": "arbusto",
+     "pos": [
+      5,
+      0,
+      -6.4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb3",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      17.5,
+      0,
+      -6.6
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 7
+     }
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -16,
+      0,
+      -9
+     ],
+     "params": {
+      "seed": 3
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      5.4,
+      0,
+      -13
+     ],
+     "params": {
+      "seed": 8
+     }
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      6,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "lix",
+     "asset": "lixeira",
+     "pos": [
+      -7.6,
+      0,
+      -4.6
+     ]
+    },
+    {
+     "id": "casaFrente1",
+     "asset": "casa_moderna",
+     "variante": "quente",
+     "pos": [
+      -8,
+      0,
+      17
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casaFrente2",
+     "asset": "casa_simples",
+     "variante": "amarela",
+     "pos": [
+      6,
+      0,
+      16.5
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casa1",
+     "asset": "casa_simples",
+     "variante": "azul",
+     "pos": [
+      -10,
+      0,
+      -10
+     ]
+    },
+    {
+     "id": "casa2",
+     "asset": "sobrado",
+     "variante": "salmao",
+     "pos": [
+      0,
+      0,
+      -10.5
+     ]
+    },
+    {
+     "id": "casa3",
+     "asset": "casa_colonial",
+     "variante": "rosa",
+     "pos": [
+      11,
+      0,
+      -11
+     ]
     }
-  ]
+   ],
+   "personagens": [
+    {
+     "id": "dono",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#3d6fb6",
+       "stripe": null,
+       "sleeves": "long"
+      },
+      "bottom": {
+       "color": "#2f3640",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#3a2a1a"
+      },
+      "face": {
+       "mustache": true
+      },
+      "shoes": "#5a3a22"
+     },
+     "pos": [
+      -6,
+      0,
+      -2.5
+     ],
+     "giro": 90,
+     "movimentos": [
+      {
+       "de": 0,
+       "ate": 2.62,
+       "para": [
+        -1.2,
+        -4.4
+       ],
+       "clip": "walk"
+      }
+     ],
+     "viraPara": [
+      {
+       "em": 2.72,
+       "alvo": "camera"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "luz",
+     "origem": [
+      -1,
+      3.5,
+      -6
+     ],
+     "tamanho": 0.05,
+     "taxa": 10,
+     "dispersao": 3
+    }
+   ],
+   "camera": {
+    "tipo": "travelling",
+    "de": {
+     "pos": [
+      3,
+      3,
+      7
+     ],
+     "olha": [
+      0,
+      3,
+      -10
+     ]
+    },
+    "para": {
+     "pos": [
+      1.5,
+      2.2,
+      4
+     ],
+     "olha": [
+      -0.6,
+      2.4,
+      -9
+     ]
+    },
+    "fov": 52
+   },
+   "textos": [
+    {
+     "texto": "E SE VOCÊ VIVESSE DE ALUGUEL?",
+     "de": 0.1,
+     "ate": 3.02,
+     "estilo": "titulo"
+    }
+   ]
+  },
+  {
+   "inicio": 3.02,
+   "fim": 7.42,
+   "transicao": "corte",
+   "ambiente": {
+    "fundo": "campo",
+    "chao": "grama",
+    "horario": "dia"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "giro": 90,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 44
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      -5.6,
+      0,
+      -6.4
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 2
+     }
+    },
+    {
+     "id": "arb2",
+     "asset": "arbusto",
+     "pos": [
+      5,
+      0,
+      -6.4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb3",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      17.5,
+      0,
+      -6.6
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 7
+     }
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -16,
+      0,
+      -9
+     ],
+     "params": {
+      "seed": 3
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      5.4,
+      0,
+      -13
+     ],
+     "params": {
+      "seed": 8
+     }
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      6,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "lix",
+     "asset": "lixeira",
+     "pos": [
+      -7.6,
+      0,
+      -4.6
+     ]
+    },
+    {
+     "id": "casaFrente1",
+     "asset": "casa_moderna",
+     "variante": "quente",
+     "pos": [
+      -8,
+      0,
+      17
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casaFrente2",
+     "asset": "casa_simples",
+     "variante": "amarela",
+     "pos": [
+      6,
+      0,
+      16.5
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casa1",
+     "asset": "casa_simples",
+     "variante": "azul",
+     "pos": [
+      -10,
+      0,
+      -10
+     ]
+    },
+    {
+     "id": "casa2",
+     "asset": "sobrado",
+     "variante": "salmao",
+     "pos": [
+      0,
+      0,
+      -10.5
+     ]
+    },
+    {
+     "id": "casa3",
+     "asset": "casa_colonial",
+     "variante": "rosa",
+     "pos": [
+      11,
+      0,
+      -11
+     ]
+    },
+    {
+     "id": "n1",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.42,
+       0.02,
+       0.2
+      ],
+      "cor": "#3fae5a",
+      "apoiada": false
+     },
+     "pos": [
+      -2.1,
+      1.6,
+      -3.6
+     ],
+     "aparece": 3.22,
+     "anim": {
+      "gira": 140,
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.12,
+       "freq": 0.8
+      }
+     }
+    },
+    {
+     "id": "m1",
+     "asset": "forma",
+     "params": {
+      "tipo": "cilindro",
+      "tamanho": [
+       0.3,
+       0.05,
+       0.3
+      ],
+      "cor": "#f2c94c",
+      "brilho": true,
+      "apoiada": false
+     },
+     "pos": [
+      -0.3,
+      2.1,
+      -3.8
+     ],
+     "aparece": 3.92,
+     "anim": {
+      "gira": 200,
+      "eixo": "x",
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.1,
+       "freq": 1
+      }
+     }
+    },
+    {
+     "id": "n2",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.42,
+       0.02,
+       0.2
+      ],
+      "cor": "#3fae5a",
+      "apoiada": false
+     },
+     "pos": [
+      0.1,
+      1.4,
+      -3.4
+     ],
+     "aparece": 4.62,
+     "anim": {
+      "gira": 140,
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.12,
+       "freq": 0.8
+      }
+     }
+    },
+    {
+     "id": "m2",
+     "asset": "forma",
+     "params": {
+      "tipo": "cilindro",
+      "tamanho": [
+       0.3,
+       0.05,
+       0.3
+      ],
+      "cor": "#f2c94c",
+      "brilho": true,
+      "apoiada": false
+     },
+     "pos": [
+      -2.4,
+      2.3,
+      -3.9
+     ],
+     "aparece": 5.32,
+     "anim": {
+      "gira": 200,
+      "eixo": "x",
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.1,
+       "freq": 1
+      }
+     }
+    },
+    {
+     "id": "n3",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.42,
+       0.02,
+       0.2
+      ],
+      "cor": "#3fae5a",
+      "apoiada": false
+     },
+     "pos": [
+      -1.2,
+      2.6,
+      -4
+     ],
+     "aparece": 5.82,
+     "anim": {
+      "gira": 140,
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.12,
+       "freq": 0.8
+      }
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dono",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#3d6fb6",
+       "stripe": null,
+       "sleeves": "long"
+      },
+      "bottom": {
+       "color": "#2f3640",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#3a2a1a"
+      },
+      "face": {
+       "mustache": true
+      },
+      "shoes": "#5a3a22"
+     },
+     "pos": [
+      -1.2,
+      0,
+      -4.4
+     ],
+     "giro": 0,
+     "viraPara": [
+      {
+       "em": 3.02,
+       "alvo": "camera"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "talk",
+       "de": 3.02,
+       "ate": 7.42,
+       "fala": true,
+       "expressao": "happy"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "luz",
+     "origem": [
+      -1.2,
+      1.8,
+      -4
+     ],
+     "tamanho": 0.05,
+     "taxa": 12,
+     "dispersao": 1
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "dono",
+    "plano": "medio",
+    "angulo": 0,
+    "elevacao": 8,
+    "deriva": 10
+   }
+  },
+  {
+   "inicio": 7.42,
+   "fim": 11.16,
+   "transicao": "flash",
+   "ambiente": {
+    "fundo": "campo",
+    "chao": "grama",
+    "horario": "dia"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "giro": 90,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 44
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      -5.6,
+      0,
+      -6.4
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 2
+     }
+    },
+    {
+     "id": "arb2",
+     "asset": "arbusto",
+     "pos": [
+      5,
+      0,
+      -6.4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb3",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      17.5,
+      0,
+      -6.6
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 7
+     }
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -16,
+      0,
+      -9
+     ],
+     "params": {
+      "seed": 3
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      5.4,
+      0,
+      -13
+     ],
+     "params": {
+      "seed": 8
+     }
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      6,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "lix",
+     "asset": "lixeira",
+     "pos": [
+      -7.6,
+      0,
+      -4.6
+     ]
+    },
+    {
+     "id": "casaFrente1",
+     "asset": "casa_moderna",
+     "variante": "quente",
+     "pos": [
+      -8,
+      0,
+      17
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casaFrente2",
+     "asset": "casa_simples",
+     "variante": "amarela",
+     "pos": [
+      6,
+      0,
+      16.5
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casa1",
+     "asset": "casa_simples",
+     "variante": "azul",
+     "pos": [
+      -10,
+      0,
+      -10
+     ]
+    },
+    {
+     "id": "casa2",
+     "asset": "sobrado",
+     "variante": "salmao",
+     "pos": [
+      0,
+      0,
+      -10.5
+     ]
+    },
+    {
+     "id": "casa3",
+     "asset": "casa_colonial",
+     "variante": "rosa",
+     "pos": [
+      11,
+      0,
+      -11
+     ]
+    },
+    {
+     "id": "carro",
+     "asset": "carro_hatch",
+     "variante": "vermelho",
+     "giro": 90,
+     "pos": [
+      -22,
+      0,
+      1.6
+     ],
+     "movimentos": [
+      {
+       "de": 7.42,
+       "ate": 11.16,
+       "para": [
+        22,
+        1.6
+       ]
+      }
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dono",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#3d6fb6",
+       "stripe": null,
+       "sleeves": "long"
+      },
+      "bottom": {
+       "color": "#2f3640",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#3a2a1a"
+      },
+      "face": {
+       "mustache": true
+      },
+      "shoes": "#5a3a22"
+     },
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "giro": 0,
+     "acoes": [
+      {
+       "clip": "cheer",
+       "de": 7.82,
+       "ate": 11.16,
+       "expressao": "laugh"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "luz",
+     "origem": [
+      0,
+      2,
+      -4
+     ],
+     "tamanho": 0.05,
+     "taxa": 12,
+     "dispersao": 1.2
+    }
+   ],
+   "camera": {
+    "tipo": "travelling",
+    "de": {
+     "pos": [
+      -10,
+      5,
+      11
+     ],
+     "olha": [
+      0,
+      2,
+      -6
+     ]
+    },
+    "para": {
+     "pos": [
+      8,
+      5,
+      11
+     ],
+     "olha": [
+      2,
+      2,
+      -6
+     ]
+    },
+    "fov": 52
+   }
+  },
+  {
+   "inicio": 11.16,
+   "fim": 16.5,
+   "transicao": "corte",
+   "ambiente": {
+    "fundo": "campo",
+    "chao": "grama",
+    "horario": "dia"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "giro": 90,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 44
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      -5.6,
+      0,
+      -6.4
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 2
+     }
+    },
+    {
+     "id": "arb2",
+     "asset": "arbusto",
+     "pos": [
+      5,
+      0,
+      -6.4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb3",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      17.5,
+      0,
+      -6.6
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 7
+     }
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -16,
+      0,
+      -9
+     ],
+     "params": {
+      "seed": 3
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      5.4,
+      0,
+      -13
+     ],
+     "params": {
+      "seed": 8
+     }
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      6,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "lix",
+     "asset": "lixeira",
+     "pos": [
+      -7.6,
+      0,
+      -4.6
+     ]
+    },
+    {
+     "id": "casaFrente1",
+     "asset": "casa_moderna",
+     "variante": "quente",
+     "pos": [
+      -8,
+      0,
+      17
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casaFrente2",
+     "asset": "casa_simples",
+     "variante": "amarela",
+     "pos": [
+      6,
+      0,
+      16.5
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casa1",
+     "asset": "casa_simples",
+     "variante": "azul",
+     "pos": [
+      -10,
+      0,
+      -10
+     ],
+     "aparece": 12.06
+    },
+    {
+     "id": "casa2",
+     "asset": "sobrado",
+     "variante": "salmao",
+     "pos": [
+      0,
+      0,
+      -10.5
+     ],
+     "aparece": 12.46
+    },
+    {
+     "id": "casa3",
+     "asset": "casa_colonial",
+     "variante": "rosa",
+     "pos": [
+      11,
+      0,
+      -11
+     ],
+     "aparece": 12.86
+    }
+   ],
+   "personagens": [
+    {
+     "id": "inqA",
+     "preset": "mulher",
+     "pos": [
+      -10,
+      0,
+      -1.6
+     ],
+     "giro": 180,
+     "movimentos": [
+      {
+       "de": 13.299999999999999,
+       "ate": 16.5,
+       "para": [
+        -10,
+        -5.6
+       ],
+       "clip": "walk"
+      }
+     ]
+    },
+    {
+     "id": "inqB",
+     "preset": "velhinho",
+     "pos": [
+      -1.2,
+      0,
+      -1.4
+     ],
+     "giro": 180,
+     "movimentos": [
+      {
+       "de": 13.5,
+       "ate": 16.5,
+       "para": [
+        -1.2,
+        -5.6
+       ],
+       "clip": "walk"
+      }
+     ]
+    },
+    {
+     "id": "inq",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#f2c94c",
+       "stripe": null,
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#5b8f3a",
+       "type": "shorts"
+      },
+      "hair": {
+       "style": "curly",
+       "color": "#1f1a16"
+      },
+      "face": {
+       "beard": true
+      },
+      "build": 1.25,
+      "shoes": "#c94f3a"
+     },
+     "pos": [
+      11,
+      0,
+      -1.6
+     ],
+     "giro": 180,
+     "movimentos": [
+      {
+       "de": 13.7,
+       "ate": 16.5,
+       "para": [
+        11,
+        -5.8
+       ],
+       "clip": "walk"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "poeira",
+     "origem": [
+      -10,
+      0.3,
+      -7
+     ],
+     "tamanho": 0.05,
+     "taxa": 30,
+     "de": 12.06,
+     "ate": 12.56,
+     "dispersao": 2
+    },
+    {
+     "material": "poeira",
+     "origem": [
+      0,
+      0.3,
+      -7.5
+     ],
+     "tamanho": 0.05,
+     "taxa": 30,
+     "de": 12.46,
+     "ate": 12.96,
+     "dispersao": 2
+    },
+    {
+     "material": "poeira",
+     "origem": [
+      11,
+      0.3,
+      -8
+     ],
+     "tamanho": 0.05,
+     "taxa": 30,
+     "de": 12.86,
+     "ate": 13.36,
+     "dispersao": 2
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     25,
+     10,
+     7
+    ],
+    "olha": [
+     -1,
+     2,
+     -10
+    ],
+    "fov": 50
+   },
+   "elementos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "R$ 1.500",
+     "ancora": "casa1",
+     "alturaRel": 1.05,
+     "de": 14.04,
+     "ate": 16.5,
+     "ponto": "#3fae5a"
+    },
+    {
+     "tipo": "etiqueta",
+     "texto": "R$ 1.500",
+     "ancora": "casa2",
+     "alturaRel": 1.05,
+     "de": 14.29,
+     "ate": 16.5,
+     "ponto": "#3fae5a"
+    },
+    {
+     "tipo": "etiqueta",
+     "texto": "R$ 1.500",
+     "ancora": "casa3",
+     "alturaRel": 1.05,
+     "de": 14.54,
+     "ate": 16.5,
+     "ponto": "#3fae5a"
+    }
+   ]
+  },
+  {
+   "inicio": 16.5,
+   "fim": 20.76,
+   "transicao": "corte",
+   "ambiente": {
+    "fundo": "campo",
+    "chao": "grama",
+    "horario": "dia"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "giro": 90,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 44
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      -5.6,
+      0,
+      -6.4
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 2
+     }
+    },
+    {
+     "id": "arb2",
+     "asset": "arbusto",
+     "pos": [
+      5,
+      0,
+      -6.4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb3",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      17.5,
+      0,
+      -6.6
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 7
+     }
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -16,
+      0,
+      -9
+     ],
+     "params": {
+      "seed": 3
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      5.4,
+      0,
+      -13
+     ],
+     "params": {
+      "seed": 8
+     }
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      6,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "lix",
+     "asset": "lixeira",
+     "pos": [
+      -7.6,
+      0,
+      -4.6
+     ]
+    },
+    {
+     "id": "casaFrente1",
+     "asset": "casa_moderna",
+     "variante": "quente",
+     "pos": [
+      -8,
+      0,
+      17
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casaFrente2",
+     "asset": "casa_simples",
+     "variante": "amarela",
+     "pos": [
+      6,
+      0,
+      16.5
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casa1",
+     "asset": "casa_simples",
+     "variante": "azul",
+     "pos": [
+      -10,
+      0,
+      -10
+     ]
+    },
+    {
+     "id": "casa2",
+     "asset": "sobrado",
+     "variante": "salmao",
+     "pos": [
+      0,
+      0,
+      -10.5
+     ]
+    },
+    {
+     "id": "casa3",
+     "asset": "casa_colonial",
+     "variante": "rosa",
+     "pos": [
+      11,
+      0,
+      -11
+     ]
+    },
+    {
+     "id": "mesaRua",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       1.4,
+       0.75,
+       0.7
+      ],
+      "cor": "#a9743f"
+     },
+     "pos": [
+      0,
+      0,
+      -1.6
+     ]
+    },
+    {
+     "id": "maco1",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.5,
+       0.3,
+       0.25
+      ],
+      "cor": "#2f9a4c"
+     },
+     "pos": [
+      -0.35,
+      0.75,
+      -1.6
+     ],
+     "anim": {
+      "escala": [
+       [
+        16.5,
+        0.2
+       ],
+       [
+        20.76,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "id": "maco2",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.5,
+       0.3,
+       0.25
+      ],
+      "cor": "#2f9a4c"
+     },
+     "pos": [
+      0.25,
+      0.75,
+      -1.6
+     ],
+     "anim": {
+      "escala": [
+       [
+        17.3,
+        0.01
+       ],
+       [
+        20.76,
+        0.9
+       ]
+      ]
+     }
+    },
+    {
+     "id": "maco3",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.5,
+       0.3,
+       0.25
+      ],
+      "cor": "#2f9a4c"
+     },
+     "pos": [
+      -0.05,
+      1.05,
+      -1.6
+     ],
+     "anim": {
+      "escala": [
+       [
+        18.3,
+        0.01
+       ],
+       [
+        20.76,
+        0.8
+       ]
+      ]
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dono",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#3d6fb6",
+       "stripe": null,
+       "sleeves": "long"
+      },
+      "bottom": {
+       "color": "#2f3640",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#3a2a1a"
+      },
+      "face": {
+       "mustache": true
+      },
+      "shoes": "#5a3a22"
+     },
+     "pos": [
+      0,
+      0,
+      -2.4
+     ],
+     "giro": 0,
+     "viraPara": [
+      {
+       "em": 16.5,
+       "alvo": "camera"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "read_clipboard",
+       "de": 16.5,
+       "ate": 17.880000000000003,
+       "expressao": "happy"
+      },
+      {
+       "clip": "cheer",
+       "de": 17.880000000000003,
+       "ate": 20.76,
+       "expressao": "laugh"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "luz",
+     "origem": null,
+     "tamanho": 0.07,
+     "caminho": [
+      [
+       -10,
+       1.2,
+       -5.6
+      ],
+      [
+       -5,
+       2.6,
+       -3
+      ],
+      [
+       0,
+       1.2,
+       -1.6
+      ]
+     ],
+     "velocidade": 4,
+     "taxa": 14
+    },
+    {
+     "material": "luz",
+     "origem": null,
+     "tamanho": 0.07,
+     "caminho": [
+      [
+       -1.2,
+       1.2,
+       -5.6
+      ],
+      [
+       0,
+       2.6,
+       -3
+      ],
+      [
+       0,
+       1.2,
+       -1.6
+      ]
+     ],
+     "velocidade": 4,
+     "taxa": 14
+    },
+    {
+     "material": "luz",
+     "origem": null,
+     "tamanho": 0.07,
+     "caminho": [
+      [
+       11,
+       1.2,
+       -5.8
+      ],
+      [
+       5.5,
+       2.6,
+       -3
+      ],
+      [
+       0,
+       1.2,
+       -1.6
+      ]
+     ],
+     "velocidade": 4,
+     "taxa": 14
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     0,
+     2.3,
+     4.6
+    ],
+    "olha": [
+     0,
+     1.3,
+     -2
+    ],
+    "fov": 50
+   },
+   "textos": [
+    {
+     "texto": "R$ 4.500 POR MÊS",
+     "de": 17.28,
+     "ate": 20.76,
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "inicio": 20.76,
+   "fim": 23.5,
+   "transicao": "fade",
+   "ambiente": {
+    "fundo": "interior",
+    "chao": "madeira",
+    "horario": "dia"
+   },
+   "objetos": [
+    {
+     "id": "paredeFundo",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       9,
+       3.2,
+       0.2
+      ],
+      "cor": "#f3d9a4"
+     },
+     "pos": [
+      0,
+      0,
+      -2.2
+     ]
+    },
+    {
+     "id": "paredeLado",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.2,
+       3.2,
+       8
+      ],
+      "cor": "#e9c98a"
+     },
+     "pos": [
+      -4.5,
+      0,
+      1.6
+     ]
+    },
+    {
+     "id": "rodape",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       9,
+       0.15,
+       0.24
+      ],
+      "cor": "#9c6b3f"
+     },
+     "pos": [
+      0,
+      0,
+      -2.08
+     ]
+    },
+    {
+     "id": "janela",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       1.8,
+       1.2,
+       0.08
+      ],
+      "cor": "#bfe3f7"
+     },
+     "pos": [
+      2.6,
+      1.2,
+      -2.05
+     ]
+    },
+    {
+     "id": "janelaMoldura",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       2,
+       1.4,
+       0.05
+      ],
+      "cor": "#ffffff"
+     },
+     "pos": [
+      2.6,
+      1.1,
+      -2.09
+     ]
+    },
+    {
+     "id": "quadro",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       1.1,
+       0.75,
+       0.05
+      ],
+      "cor": "#e07a5f"
+     },
+     "pos": [
+      -1.2,
+      1.5,
+      -2.06
+     ]
+    },
+    {
+     "id": "tapete",
+     "asset": "forma",
+     "params": {
+      "tipo": "cilindro",
+      "tamanho": [
+       4,
+       0.02,
+       2.6
+      ],
+      "cor": "#7b9e89"
+     },
+     "pos": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "id": "sofaBase",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       2.6,
+       0.45,
+       0.95
+      ],
+      "cor": "#c0503a"
+     },
+     "pos": [
+      0,
+      0,
+      -0.9
+     ]
+    },
+    {
+     "id": "sofaEncosto",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       2.6,
+       0.55,
+       0.28
+      ],
+      "cor": "#a8412f"
+     },
+     "pos": [
+      0,
+      0.45,
+      -1.28
+     ]
+    },
+    {
+     "id": "sofaBraco1",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.28,
+       0.68,
+       0.95
+      ],
+      "cor": "#a8412f"
+     },
+     "pos": [
+      -1.44,
+      0,
+      -0.9
+     ]
+    },
+    {
+     "id": "sofaBraco2",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.28,
+       0.68,
+       0.95
+      ],
+      "cor": "#a8412f"
+     },
+     "pos": [
+      1.44,
+      0,
+      -0.9
+     ]
+    },
+    {
+     "id": "almofada",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.5,
+       0.4,
+       0.16
+      ],
+      "cor": "#f2c94c"
+     },
+     "pos": [
+      0.85,
+      0.45,
+      -1.05
+     ],
+     "giro": -10
+    },
+    {
+     "id": "rack",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       2,
+       0.5,
+       0.5
+      ],
+      "cor": "#6b4a2f"
+     },
+     "pos": [
+      0,
+      0,
+      3.4
+     ]
+    },
+    {
+     "id": "tvCorpo",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       1.7,
+       1,
+       0.1
+      ],
+      "cor": "#1d1f24"
+     },
+     "pos": [
+      0,
+      0.6,
+      3.45
+     ]
+    },
+    {
+     "id": "tvTela",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       1.55,
+       0.86,
+       0.02
+      ],
+      "cor": "#7fd0ff",
+      "emissivo": true
+     },
+     "pos": [
+      0,
+      0.67,
+      3.39
+     ],
+     "anim": {
+      "pulsa": 0.02
+     }
+    },
+    {
+     "id": "mesinha",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.9,
+       0.4,
+       0.6
+      ],
+      "cor": "#8b5e3c"
+     },
+     "pos": [
+      1.9,
+      0,
+      -0.5
+     ]
+    },
+    {
+     "id": "pipoca",
+     "asset": "forma",
+     "params": {
+      "tipo": "cilindro",
+      "tamanho": [
+       0.3,
+       0.32,
+       0.3
+      ],
+      "cor": "#e74c3c"
+     },
+     "pos": [
+      1.8,
+      0.4,
+      -0.5
+     ]
+    },
+    {
+     "id": "pipocaTopo",
+     "asset": "forma",
+     "params": {
+      "tipo": "esfera",
+      "tamanho": [
+       0.3,
+       0.16,
+       0.3
+      ],
+      "cor": "#fff3c4",
+      "apoiada": false
+     },
+     "pos": [
+      1.8,
+      0.74,
+      -0.5
+     ]
+    },
+    {
+     "id": "refri",
+     "asset": "forma",
+     "params": {
+      "tipo": "cilindro",
+      "tamanho": [
+       0.12,
+       0.26,
+       0.12
+      ],
+      "cor": "#2e86de"
+     },
+     "pos": [
+      2.15,
+      0.4,
+      -0.4
+     ]
+    },
+    {
+     "id": "planta",
+     "asset": "arbusto",
+     "escala": 0.55,
+     "pos": [
+      -3.6,
+      0,
+      -1.4
+     ],
+     "params": {
+      "seed": 4
+     }
+    },
+    {
+     "id": "porta",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.08,
+       2.1,
+       1
+      ],
+      "cor": "#7a4a2b"
+     },
+     "pos": [
+      -4.38,
+      0,
+      3
+     ]
+    },
+    {
+     "id": "portaAberta",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       1,
+       2.1,
+       0.08
+      ],
+      "cor": "#7a4a2b"
+     },
+     "pos": [
+      -3.9,
+      0,
+      2.5
+     ],
+     "aparece": 9999
+    }
+   ],
+   "personagens": [
+    {
+     "id": "inq",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#f2c94c",
+       "stripe": null,
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#5b8f3a",
+       "type": "shorts"
+      },
+      "hair": {
+       "style": "curly",
+       "color": "#1f1a16"
+      },
+      "face": {
+       "beard": true
+      },
+      "build": 1.25,
+      "shoes": "#c94f3a"
+     },
+     "pos": [
+      0,
+      0,
+      -0.75
+     ],
+     "giro": 0,
+     "acoes": [
+      {
+       "clip": "sit",
+       "de": 20.76,
+       "ate": 23.5,
+       "params": {
+        "seatHeight": 0.45
+       }
+      },
+      {
+       "clip": "talk",
+       "de": 20.76,
+       "ate": 23.5,
+       "mascara": [
+        "face"
+       ],
+       "camada": 1,
+       "expressao": "happy"
+      },
+      {
+       "clip": "wave",
+       "de": 21.76,
+       "ate": 23.5,
+       "mascara": [
+        "armR"
+       ],
+       "camada": 2,
+       "velocidade": 0.4
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "neve",
+     "origem": [
+      1.8,
+      0.8,
+      -0.5
+     ],
+     "tamanho": 0.05,
+     "caminho": [
+      [
+       1.8,
+       0.8,
+       -0.5
+      ],
+      [
+       1,
+       1.3,
+       -0.5
+      ],
+      [
+       0.15,
+       1.25,
+       -0.75
+      ]
+     ],
+     "velocidade": 1.6,
+     "taxa": 8,
+     "de": 20.76,
+     "ate": 23.5
+    },
+    {
+     "material": "luz",
+     "origem": [
+      0,
+      0.9,
+      3.3
+     ],
+     "destino": [
+      0,
+      1,
+      -0.6
+     ],
+     "tamanho": 0.04,
+     "taxa": 6
+    }
+   ],
+   "camera": {
+    "tipo": "travelling",
+    "de": {
+     "pos": [
+      3.4,
+      2.4,
+      4.2
+     ],
+     "olha": [
+      0,
+      0.9,
+      -0.6
+     ]
+    },
+    "para": {
+     "pos": [
+      2.2,
+      1.9,
+      2.8
+     ],
+     "olha": [
+      0,
+      0.9,
+      -0.6
+     ]
+    },
+    "fov": 50
+   }
+  },
+  {
+   "inicio": 23.5,
+   "fim": 27.12,
+   "transicao": "corte",
+   "ambiente": {
+    "fundo": "campo",
+    "chao": "grama",
+    "horario": "dia"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "giro": 90,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 44
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      -5.6,
+      0,
+      -6.4
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 2
+     }
+    },
+    {
+     "id": "arb2",
+     "asset": "arbusto",
+     "pos": [
+      5,
+      0,
+      -6.4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb3",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      17.5,
+      0,
+      -6.6
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 7
+     }
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -16,
+      0,
+      -9
+     ],
+     "params": {
+      "seed": 3
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      5.4,
+      0,
+      -13
+     ],
+     "params": {
+      "seed": 8
+     }
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      6,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "lix",
+     "asset": "lixeira",
+     "pos": [
+      -7.6,
+      0,
+      -4.6
+     ]
+    },
+    {
+     "id": "casaFrente1",
+     "asset": "casa_moderna",
+     "variante": "quente",
+     "pos": [
+      -8,
+      0,
+      17
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casaFrente2",
+     "asset": "casa_simples",
+     "variante": "amarela",
+     "pos": [
+      6,
+      0,
+      16.5
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casa1",
+     "asset": "casa_simples",
+     "variante": "azul",
+     "pos": [
+      -10,
+      0,
+      -10
+     ]
+    },
+    {
+     "id": "casa2",
+     "asset": "sobrado",
+     "variante": "salmao",
+     "pos": [
+      0,
+      0,
+      -10.5
+     ]
+    },
+    {
+     "id": "casa3",
+     "asset": "casa_colonial",
+     "variante": "rosa",
+     "pos": [
+      11,
+      0,
+      -11
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dono",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#3d6fb6",
+       "stripe": null,
+       "sleeves": "long"
+      },
+      "bottom": {
+       "color": "#2f3640",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#3a2a1a"
+      },
+      "face": {
+       "mustache": true
+      },
+      "shoes": "#5a3a22"
+     },
+     "pos": [
+      9,
+      0,
+      -4
+     ],
+     "giro": 160,
+     "movimentos": [
+      {
+       "de": 23.5,
+       "ate": 24,
+       "para": [
+        11,
+        -6.1
+       ],
+       "clip": "walk"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "hammer",
+       "de": 24,
+       "ate": 27.12,
+       "mascara": [
+        "armR"
+       ],
+       "expressao": "angry"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "poeira",
+     "origem": [
+      11,
+      1.3,
+      -6.5
+     ],
+     "tamanho": 0.05,
+     "taxa": 10,
+     "de": 24,
+     "ate": 27.12
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     14.5,
+     2.2,
+     -1
+    ],
+    "olha": [
+     11,
+     1.4,
+     -6.4
+    ],
+    "fov": 48
+   },
+   "textos": [
+    {
+     "texto": "3 MESES DEVENDO",
+     "de": 24.98,
+     "ate": 27.12,
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "inicio": 27.12,
+   "fim": 30.4,
+   "transicao": "corte",
+   "ambiente": {
+    "fundo": "interior",
+    "chao": "madeira",
+    "horario": "dia"
+   },
+   "objetos": [
+    {
+     "id": "paredeFundo",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       9,
+       3.2,
+       0.2
+      ],
+      "cor": "#f3d9a4"
+     },
+     "pos": [
+      0,
+      0,
+      -2.2
+     ]
+    },
+    {
+     "id": "paredeLado",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.2,
+       3.2,
+       8
+      ],
+      "cor": "#e9c98a"
+     },
+     "pos": [
+      -4.5,
+      0,
+      1.6
+     ]
+    },
+    {
+     "id": "rodape",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       9,
+       0.15,
+       0.24
+      ],
+      "cor": "#9c6b3f"
+     },
+     "pos": [
+      0,
+      0,
+      -2.08
+     ]
+    },
+    {
+     "id": "janela",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       1.8,
+       1.2,
+       0.08
+      ],
+      "cor": "#bfe3f7"
+     },
+     "pos": [
+      2.6,
+      1.2,
+      -2.05
+     ]
+    },
+    {
+     "id": "janelaMoldura",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       2,
+       1.4,
+       0.05
+      ],
+      "cor": "#ffffff"
+     },
+     "pos": [
+      2.6,
+      1.1,
+      -2.09
+     ]
+    },
+    {
+     "id": "quadro",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       1.1,
+       0.75,
+       0.05
+      ],
+      "cor": "#e07a5f"
+     },
+     "pos": [
+      -1.2,
+      1.5,
+      -2.06
+     ]
+    },
+    {
+     "id": "tapete",
+     "asset": "forma",
+     "params": {
+      "tipo": "cilindro",
+      "tamanho": [
+       4,
+       0.02,
+       2.6
+      ],
+      "cor": "#7b9e89"
+     },
+     "pos": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "id": "sofaBase",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       2.6,
+       0.45,
+       0.95
+      ],
+      "cor": "#c0503a"
+     },
+     "pos": [
+      0,
+      0,
+      -0.9
+     ]
+    },
+    {
+     "id": "sofaEncosto",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       2.6,
+       0.55,
+       0.28
+      ],
+      "cor": "#a8412f"
+     },
+     "pos": [
+      0,
+      0.45,
+      -1.28
+     ]
+    },
+    {
+     "id": "sofaBraco1",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.28,
+       0.68,
+       0.95
+      ],
+      "cor": "#a8412f"
+     },
+     "pos": [
+      -1.44,
+      0,
+      -0.9
+     ]
+    },
+    {
+     "id": "sofaBraco2",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.28,
+       0.68,
+       0.95
+      ],
+      "cor": "#a8412f"
+     },
+     "pos": [
+      1.44,
+      0,
+      -0.9
+     ]
+    },
+    {
+     "id": "almofada",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.5,
+       0.4,
+       0.16
+      ],
+      "cor": "#f2c94c"
+     },
+     "pos": [
+      0.85,
+      0.45,
+      -1.05
+     ],
+     "giro": -10
+    },
+    {
+     "id": "rack",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       2,
+       0.5,
+       0.5
+      ],
+      "cor": "#6b4a2f"
+     },
+     "pos": [
+      0,
+      0,
+      3.4
+     ]
+    },
+    {
+     "id": "tvCorpo",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       1.7,
+       1,
+       0.1
+      ],
+      "cor": "#1d1f24"
+     },
+     "pos": [
+      0,
+      0.6,
+      3.45
+     ]
+    },
+    {
+     "id": "tvTela",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       1.55,
+       0.86,
+       0.02
+      ],
+      "cor": "#7fd0ff",
+      "emissivo": true
+     },
+     "pos": [
+      0,
+      0.67,
+      3.39
+     ],
+     "anim": {
+      "pulsa": 0.02
+     }
+    },
+    {
+     "id": "mesinha",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.9,
+       0.4,
+       0.6
+      ],
+      "cor": "#8b5e3c"
+     },
+     "pos": [
+      1.9,
+      0,
+      -0.5
+     ]
+    },
+    {
+     "id": "pipoca",
+     "asset": "forma",
+     "params": {
+      "tipo": "cilindro",
+      "tamanho": [
+       0.3,
+       0.32,
+       0.3
+      ],
+      "cor": "#e74c3c"
+     },
+     "pos": [
+      1.8,
+      0.4,
+      -0.5
+     ]
+    },
+    {
+     "id": "pipocaTopo",
+     "asset": "forma",
+     "params": {
+      "tipo": "esfera",
+      "tamanho": [
+       0.3,
+       0.16,
+       0.3
+      ],
+      "cor": "#fff3c4",
+      "apoiada": false
+     },
+     "pos": [
+      1.8,
+      0.74,
+      -0.5
+     ]
+    },
+    {
+     "id": "refri",
+     "asset": "forma",
+     "params": {
+      "tipo": "cilindro",
+      "tamanho": [
+       0.12,
+       0.26,
+       0.12
+      ],
+      "cor": "#2e86de"
+     },
+     "pos": [
+      2.15,
+      0.4,
+      -0.4
+     ]
+    },
+    {
+     "id": "planta",
+     "asset": "arbusto",
+     "escala": 0.55,
+     "pos": [
+      -3.6,
+      0,
+      -1.4
+     ],
+     "params": {
+      "seed": 4
+     }
+    },
+    {
+     "id": "porta",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.08,
+       2.1,
+       1
+      ],
+      "cor": "#7a4a2b"
+     },
+     "pos": [
+      -4.38,
+      0,
+      3
+     ],
+     "some": 27.32
+    },
+    {
+     "id": "portaAberta",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       1,
+       2.1,
+       0.08
+      ],
+      "cor": "#7a4a2b"
+     },
+     "pos": [
+      -3.9,
+      0,
+      2.5
+     ],
+     "aparece": 27.32
+    }
+   ],
+   "personagens": [
+    {
+     "id": "inq",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#f2c94c",
+       "stripe": null,
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#5b8f3a",
+       "type": "shorts"
+      },
+      "hair": {
+       "style": "curly",
+       "color": "#1f1a16"
+      },
+      "face": {
+       "beard": true
+      },
+      "build": 1.25,
+      "shoes": "#c94f3a"
+     },
+     "pos": [
+      0,
+      0,
+      -0.75
+     ],
+     "giro": 0,
+     "acoes": [
+      {
+       "clip": "sit",
+       "de": 27.12,
+       "ate": 30.4,
+       "params": {
+        "seatHeight": 0.45
+       }
+      },
+      {
+       "clip": "shake_head",
+       "de": 27.92,
+       "ate": 29.12,
+       "mascara": [
+        "head",
+        "face"
+       ],
+       "camada": 1,
+       "expressao": "happy"
+      },
+      {
+       "clip": "look_around",
+       "de": 29.12,
+       "ate": 30.4,
+       "mascara": [
+        "head",
+        "face"
+       ],
+       "camada": 1,
+       "expressao": "laugh"
+      }
+     ]
+    },
+    {
+     "id": "dono",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#3d6fb6",
+       "stripe": null,
+       "sleeves": "long"
+      },
+      "bottom": {
+       "color": "#2f3640",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#3a2a1a"
+      },
+      "face": {
+       "mustache": true
+      },
+      "shoes": "#5a3a22"
+     },
+     "pos": [
+      -3.8,
+      0,
+      2.6
+     ],
+     "giro": 120,
+     "movimentos": [
+      {
+       "de": 27.32,
+       "ate": 28.52,
+       "para": [
+        -1.8,
+        1.1
+       ],
+       "clip": "walk"
+      }
+     ],
+     "viraPara": [
+      {
+       "em": 28.62,
+       "alvo": "inq"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "point",
+       "de": 28.62,
+       "ate": 30.4,
+       "params": {
+        "dir": "forward"
+       },
+       "expressao": "angry"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "neve",
+     "origem": [
+      1.8,
+      0.8,
+      -0.5
+     ],
+     "tamanho": 0.05,
+     "caminho": [
+      [
+       1.8,
+       0.8,
+       -0.5
+      ],
+      [
+       1,
+       1.3,
+       -0.5
+      ],
+      [
+       0.15,
+       1.25,
+       -0.75
+      ]
+     ],
+     "velocidade": 1.6,
+     "taxa": 8,
+     "de": 27.12,
+     "ate": 30.4
+    },
+    {
+     "material": "luz",
+     "origem": [
+      0,
+      0.9,
+      3.3
+     ],
+     "destino": [
+      0,
+      1,
+      -0.6
+     ],
+     "tamanho": 0.04,
+     "taxa": 6
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     4.4,
+     2.4,
+     3
+    ],
+    "olha": [
+     -0.7,
+     0.9,
+     0.1
+    ],
+    "fov": 54
+   },
+   "elementos": [
+    {
+     "tipo": "icone",
+     "icone": "interrogacao",
+     "ancora": "inq",
+     "alturaRel": 1.05,
+     "tamanho": 0.12,
+     "de": 28.52,
+     "ate": 30.4,
+     "pulsa": true
+    }
+   ]
+  },
+  {
+   "inicio": 30.4,
+   "fim": 34.42,
+   "transicao": "flash",
+   "ambiente": {
+    "fundo": "campo",
+    "chao": "grama",
+    "horario": "dia"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "giro": 90,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 44
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      -5.6,
+      0,
+      -6.4
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 2
+     }
+    },
+    {
+     "id": "arb2",
+     "asset": "arbusto",
+     "pos": [
+      5,
+      0,
+      -6.4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb3",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      17.5,
+      0,
+      -6.6
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 7
+     }
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -16,
+      0,
+      -9
+     ],
+     "params": {
+      "seed": 3
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      5.4,
+      0,
+      -13
+     ],
+     "params": {
+      "seed": 8
+     }
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      6,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "lix",
+     "asset": "lixeira",
+     "pos": [
+      -7.6,
+      0,
+      -4.6
+     ]
+    },
+    {
+     "id": "casaFrente1",
+     "asset": "casa_moderna",
+     "variante": "quente",
+     "pos": [
+      -8,
+      0,
+      17
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casaFrente2",
+     "asset": "casa_simples",
+     "variante": "amarela",
+     "pos": [
+      6,
+      0,
+      16.5
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casa1",
+     "asset": "casa_simples",
+     "variante": "azul",
+     "pos": [
+      -10,
+      0,
+      -10
+     ]
+    },
+    {
+     "id": "casa2",
+     "asset": "sobrado",
+     "variante": "salmao",
+     "pos": [
+      0,
+      0,
+      -10.5
+     ]
+    },
+    {
+     "id": "casa3",
+     "asset": "casa_colonial",
+     "variante": "rosa",
+     "pos": [
+      11,
+      0,
+      -11
+     ]
+    },
+    {
+     "id": "conta0",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.32,
+       0.02,
+       0.44
+      ],
+      "cor": "#ffffff",
+      "apoiada": false
+     },
+     "pos": [
+      -1.6,
+      1.6,
+      -3.2
+     ],
+     "aparece": 30.8,
+     "anim": {
+      "gira": 160,
+      "eixo": "z",
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.15,
+       "freq": 0.7
+      }
+     }
+    },
+    {
+     "id": "conta1",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.32,
+       0.02,
+       0.44
+      ],
+      "cor": "#ffffff",
+      "apoiada": false
+     },
+     "pos": [
+      -0.8,
+      2.2,
+      -3.2
+     ],
+     "aparece": 31.15,
+     "anim": {
+      "gira": 200,
+      "eixo": "x",
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.15,
+       "freq": 0.7999999999999999
+      }
+     }
+    },
+    {
+     "id": "conta2",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.32,
+       0.02,
+       0.44
+      ],
+      "cor": "#ffffff",
+      "apoiada": false
+     },
+     "pos": [
+      0,
+      1.6,
+      -3.2
+     ],
+     "aparece": 31.5,
+     "anim": {
+      "gira": 240,
+      "eixo": "z",
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.15,
+       "freq": 0.8999999999999999
+      }
+     }
+    },
+    {
+     "id": "conta3",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.32,
+       0.02,
+       0.44
+      ],
+      "cor": "#ffffff",
+      "apoiada": false
+     },
+     "pos": [
+      0.8,
+      2.2,
+      -3.2
+     ],
+     "aparece": 31.85,
+     "anim": {
+      "gira": 280,
+      "eixo": "x",
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.15,
+       "freq": 1
+      }
+     }
+    },
+    {
+     "id": "conta4",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.32,
+       0.02,
+       0.44
+      ],
+      "cor": "#ffffff",
+      "apoiada": false
+     },
+     "pos": [
+      1.6,
+      1.6,
+      -3.2
+     ],
+     "aparece": 32.2,
+     "anim": {
+      "gira": 320,
+      "eixo": "z",
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.15,
+       "freq": 1.1
+      }
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dono",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#3d6fb6",
+       "stripe": null,
+       "sleeves": "long"
+      },
+      "bottom": {
+       "color": "#2f3640",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#3a2a1a"
+      },
+      "face": {
+       "mustache": true
+      },
+      "shoes": "#5a3a22",
+      "held": {
+       "L": "clipboard"
+      }
+     },
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "giro": 0,
+     "viraPara": [
+      {
+       "em": 30.4,
+       "alvo": "camera"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "read_clipboard",
+       "de": 30.4,
+       "ate": 31.7,
+       "expressao": "worried"
+      },
+      {
+       "clip": "surprised",
+       "de": 31.7,
+       "ate": 34.42,
+       "expressao": "surprised"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "ar",
+     "origem": [
+      -2,
+      1.5,
+      -3
+     ],
+     "destino": [
+      2,
+      2,
+      -3
+     ],
+     "tamanho": 0.04,
+     "taxa": 6
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "dono",
+    "plano": "medio",
+    "angulo": 0,
+    "elevacao": 6,
+    "aproxima": 0.95
+   },
+   "efeitos": [
+    {
+     "tipo": "pretoebranco",
+     "de": 30.4,
+     "ate": 34.42,
+     "zoom": 1.08
+    }
+   ]
+  },
+  {
+   "inicio": 34.42,
+   "fim": 38.02,
+   "transicao": "corte",
+   "ambiente": {
+    "fundo": "campo",
+    "chao": "grama",
+    "horario": "dia"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "giro": 90,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 44
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      -5.6,
+      0,
+      -6.4
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 2
+     }
+    },
+    {
+     "id": "arb2",
+     "asset": "arbusto",
+     "pos": [
+      5,
+      0,
+      -6.4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb3",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      17.5,
+      0,
+      -6.6
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 7
+     }
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -16,
+      0,
+      -9
+     ],
+     "params": {
+      "seed": 3
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      5.4,
+      0,
+      -13
+     ],
+     "params": {
+      "seed": 8
+     }
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      6,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "lix",
+     "asset": "lixeira",
+     "pos": [
+      -7.6,
+      0,
+      -4.6
+     ]
+    },
+    {
+     "id": "casaFrente1",
+     "asset": "casa_moderna",
+     "variante": "quente",
+     "pos": [
+      -8,
+      0,
+      17
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casaFrente2",
+     "asset": "casa_simples",
+     "variante": "amarela",
+     "pos": [
+      6,
+      0,
+      16.5
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casa1",
+     "asset": "casa_simples",
+     "variante": "azul",
+     "pos": [
+      -10,
+      0,
+      -10
+     ]
+    },
+    {
+     "id": "casa2",
+     "asset": "sobrado",
+     "variante": "salmao",
+     "pos": [
+      0,
+      0,
+      -10.5
+     ]
+    },
+    {
+     "id": "casa3",
+     "asset": "casa_colonial",
+     "variante": "rosa",
+     "pos": [
+      11,
+      0,
+      -11
+     ]
+    },
+    {
+     "id": "notificacao",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.3,
+       0.42,
+       0.02
+      ],
+      "cor": "#ffffff",
+      "apoiada": false
+     },
+     "pos": [
+      10.55,
+      1.25,
+      -5.45
+     ],
+     "aparece": 36.28,
+     "anim": {
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.04,
+       "freq": 1
+      }
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dono",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#3d6fb6",
+       "stripe": null,
+       "sleeves": "long"
+      },
+      "bottom": {
+       "color": "#2f3640",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#3a2a1a"
+      },
+      "face": {
+       "mustache": true
+      },
+      "shoes": "#5a3a22",
+      "held": {
+       "L": "clipboard"
+      }
+     },
+     "pos": [
+      10,
+      0,
+      -4.4
+     ],
+     "giro": 150,
+     "viraPara": [
+      {
+       "em": 34.42,
+       "alvo": "inq"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "talk",
+       "de": 34.42,
+       "ate": 36.28,
+       "fala": true,
+       "expressao": "neutral"
+      },
+      {
+       "clip": "read_clipboard",
+       "de": 36.28,
+       "ate": 38.02,
+       "expressao": "thinking"
+      }
+     ]
+    },
+    {
+     "id": "inq",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#f2c94c",
+       "stripe": null,
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#5b8f3a",
+       "type": "shorts"
+      },
+      "hair": {
+       "style": "curly",
+       "color": "#1f1a16"
+      },
+      "face": {
+       "beard": true
+      },
+      "build": 1.25,
+      "shoes": "#c94f3a"
+     },
+     "pos": [
+      11,
+      0,
+      -6.1
+     ],
+     "giro": -30,
+     "viraPara": [
+      {
+       "em": 34.42,
+       "alvo": "dono"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "shrug",
+       "de": 35.02,
+       "ate": 36.28,
+       "expressao": "happy"
+      },
+      {
+       "clip": "nod",
+       "de": 36.58,
+       "ate": 38.02,
+       "expressao": "sad"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "ar",
+     "origem": [
+      10.2,
+      1.6,
+      -4.6
+     ],
+     "destino": [
+      11,
+      1.6,
+      -5.9
+     ],
+     "tamanho": 0.04,
+     "taxa": 5
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     15.5,
+     2.1,
+     -1.4
+    ],
+    "olha": [
+     10.6,
+     1.2,
+     -5.2
+    ],
+    "fov": 46
+   }
+  },
+  {
+   "inicio": 38.02,
+   "fim": 40.98,
+   "transicao": "corte",
+   "ambiente": {
+    "fundo": "campo",
+    "chao": "grama",
+    "horario": "dia"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "giro": 90,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 44
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      -5.6,
+      0,
+      -6.4
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 2
+     }
+    },
+    {
+     "id": "arb2",
+     "asset": "arbusto",
+     "pos": [
+      5,
+      0,
+      -6.4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb3",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      17.5,
+      0,
+      -6.6
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 7
+     }
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -16,
+      0,
+      -9
+     ],
+     "params": {
+      "seed": 3
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      5.4,
+      0,
+      -13
+     ],
+     "params": {
+      "seed": 8
+     }
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      6,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "lix",
+     "asset": "lixeira",
+     "pos": [
+      -7.6,
+      0,
+      -4.6
+     ]
+    },
+    {
+     "id": "casaFrente1",
+     "asset": "casa_moderna",
+     "variante": "quente",
+     "pos": [
+      -8,
+      0,
+      17
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casaFrente2",
+     "asset": "casa_simples",
+     "variante": "amarela",
+     "pos": [
+      6,
+      0,
+      16.5
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casa1",
+     "asset": "casa_simples",
+     "variante": "azul",
+     "pos": [
+      -10,
+      0,
+      -10
+     ]
+    },
+    {
+     "id": "casa2",
+     "asset": "sobrado",
+     "variante": "salmao",
+     "pos": [
+      0,
+      0,
+      -10.5
+     ]
+    },
+    {
+     "id": "casa3",
+     "asset": "casa_colonial",
+     "variante": "rosa",
+     "pos": [
+      11,
+      0,
+      -11
+     ]
+    },
+    {
+     "id": "mala1",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.6,
+       0.45,
+       0.22
+      ],
+      "cor": "#8e44ad"
+     },
+     "pos": [
+      11.7,
+      0,
+      -6
+     ],
+     "movimentos": [
+      {
+       "de": 38.02,
+       "ate": 40.98,
+       "para": [
+        11.7,
+        -3.6
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mala2",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.5,
+       0.4,
+       0.22
+      ],
+      "cor": "#16a085"
+     },
+     "pos": [
+      10.3,
+      0,
+      -6
+     ],
+     "movimentos": [
+      {
+       "de": 38.02,
+       "ate": 40.98,
+       "para": [
+        10.3,
+        -3.6
+       ]
+      }
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "inq",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#f2c94c",
+       "stripe": null,
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#5b8f3a",
+       "type": "shorts"
+      },
+      "hair": {
+       "style": "curly",
+       "color": "#1f1a16"
+      },
+      "face": {
+       "beard": true
+      },
+      "build": 1.25,
+      "shoes": "#c94f3a"
+     },
+     "pos": [
+      11,
+      0,
+      -6.1
+     ],
+     "giro": 0,
+     "movimentos": [
+      {
+       "de": 38.02,
+       "ate": 40.98,
+       "para": [
+        11,
+        -3.7
+       ],
+       "clip": "carry"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "carry",
+       "de": 38.02,
+       "ate": 40.98,
+       "expressao": "sad"
+      }
+     ]
+    },
+    {
+     "id": "dono",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#3d6fb6",
+       "stripe": null,
+       "sleeves": "long"
+      },
+      "bottom": {
+       "color": "#2f3640",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#3a2a1a"
+      },
+      "face": {
+       "mustache": true
+      },
+      "shoes": "#5a3a22",
+      "held": {
+       "L": "clipboard"
+      }
+     },
+     "pos": [
+      8.6,
+      0,
+      -3.2
+     ],
+     "giro": 90,
+     "acoes": [
+      {
+       "clip": "point",
+       "de": 38.32,
+       "ate": 40.98,
+       "params": {
+        "dir": "forward"
+       },
+       "expressao": "angry"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "poeira",
+     "origem": {
+      "ancora": "inq",
+      "desloca": [
+       0,
+       0.1,
+       -0.4
+      ]
+     },
+     "tamanho": 0.05,
+     "taxa": 8
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     16,
+     2.3,
+     2.6
+    ],
+    "olha": [
+     10.4,
+     1.1,
+     -4.4
+    ],
+    "fov": 48
+   }
+  },
+  {
+   "inicio": 40.98,
+   "fim": 42.84,
+   "transicao": "flash",
+   "ambiente": {
+    "fundo": "campo",
+    "chao": "grama",
+    "horario": "dia"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "giro": 90,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 44
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      -5.6,
+      0,
+      -6.4
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 2
+     }
+    },
+    {
+     "id": "arb2",
+     "asset": "arbusto",
+     "pos": [
+      5,
+      0,
+      -6.4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb3",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      17.5,
+      0,
+      -6.6
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 7
+     }
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -16,
+      0,
+      -9
+     ],
+     "params": {
+      "seed": 3
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      5.4,
+      0,
+      -13
+     ],
+     "params": {
+      "seed": 8
+     }
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      6,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "lix",
+     "asset": "lixeira",
+     "pos": [
+      -7.6,
+      0,
+      -4.6
+     ]
+    },
+    {
+     "id": "casaFrente1",
+     "asset": "casa_moderna",
+     "variante": "quente",
+     "pos": [
+      -8,
+      0,
+      17
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casaFrente2",
+     "asset": "casa_simples",
+     "variante": "amarela",
+     "pos": [
+      6,
+      0,
+      16.5
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casa1",
+     "asset": "casa_simples",
+     "variante": "azul",
+     "pos": [
+      -10,
+      0,
+      -10
+     ]
+    },
+    {
+     "id": "casa2",
+     "asset": "sobrado",
+     "variante": "salmao",
+     "pos": [
+      0,
+      0,
+      -10.5
+     ]
+    },
+    {
+     "id": "casa3",
+     "asset": "casa_colonial",
+     "variante": "rosa",
+     "pos": [
+      11,
+      0,
+      -11
+     ]
+    },
+    {
+     "id": "mala1",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.6,
+       0.45,
+       0.22
+      ],
+      "cor": "#8e44ad"
+     },
+     "pos": [
+      11.7,
+      0,
+      -3.6
+     ],
+     "movimentos": [
+      {
+       "de": 40.98,
+       "ate": 42.84,
+       "para": [
+        12.2,
+        4.6
+       ]
+      }
+     ],
+     "anim": {
+      "oscila": {
+       "eixo": "y",
+       "amp": 2.6,
+       "freq": 0.26842
+      },
+      "gira": 400,
+      "eixo": "x"
+     }
+    },
+    {
+     "id": "mala2",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.5,
+       0.4,
+       0.22
+      ],
+      "cor": "#16a085"
+     },
+     "pos": [
+      10.3,
+      0,
+      -3.6
+     ],
+     "movimentos": [
+      {
+       "de": 40.98,
+       "ate": 42.84,
+       "para": [
+        9.6,
+        4.2
+       ]
+      }
+     ],
+     "anim": {
+      "oscila": {
+       "eixo": "y",
+       "amp": 2.6,
+       "freq": 0.26842
+      },
+      "gira": -380,
+      "eixo": "z"
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "inq",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#f2c94c",
+       "stripe": null,
+       "sleeves": "short"
+      },
+      "bottom": {
+       "color": "#5b8f3a",
+       "type": "shorts"
+      },
+      "hair": {
+       "style": "curly",
+       "color": "#1f1a16"
+      },
+      "face": {
+       "beard": true
+      },
+      "build": 1.25,
+      "shoes": "#c94f3a"
+     },
+     "pos": [
+      11,
+      0,
+      -3.7
+     ],
+     "giro": 0,
+     "movimentos": [
+      {
+       "de": 40.98,
+       "ate": 42.84,
+       "para": [
+        11,
+        4.4
+       ],
+       "clip": "run"
+      }
+     ],
+     "anim": {
+      "oscila": {
+       "eixo": "y",
+       "amp": 2.6,
+       "freq": 0.26842
+      },
+      "giro": [
+       [
+        40.98,
+        0
+       ],
+       [
+        42.84,
+        360
+       ]
+      ],
+      "eixo": "x"
+     },
+     "acoes": [
+      {
+       "clip": "surprised",
+       "de": 40.98,
+       "ate": 42.84,
+       "expressao": "surprised"
+      }
+     ]
+    },
+    {
+     "id": "dono",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#3d6fb6",
+       "stripe": null,
+       "sleeves": "long"
+      },
+      "bottom": {
+       "color": "#2f3640",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#3a2a1a"
+      },
+      "face": {
+       "mustache": true
+      },
+      "shoes": "#5a3a22",
+      "held": {
+       "L": "clipboard"
+      }
+     },
+     "pos": [
+      11,
+      0,
+      -4.7
+     ],
+     "giro": 0,
+     "acoes": [
+      {
+       "clip": "walk",
+       "de": 40.93,
+       "ate": 41.33,
+       "mascara": [
+        "legs"
+       ],
+       "velocidade": 2.4
+      },
+      {
+       "clip": "cheer",
+       "de": 41.48,
+       "ate": 42.84,
+       "expressao": "laugh"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "poeira",
+     "origem": [
+      11,
+      0.3,
+      -4
+     ],
+     "tamanho": 0.05,
+     "taxa": 40,
+     "de": 40.98,
+     "ate": 41.58,
+     "dispersao": 0.8
+    },
+    {
+     "material": "fagulha",
+     "origem": [
+      11,
+      1,
+      -4
+     ],
+     "tamanho": 0.04,
+     "taxa": 40,
+     "de": 40.98,
+     "ate": 41.379999999999995
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     19,
+     3.2,
+     2.5
+    ],
+    "olha": [
+     10.6,
+     2,
+     -1.4
+    ],
+    "fov": 54
+   },
+   "efeitos": [
+    {
+     "tipo": "tremor",
+     "de": 40.98,
+     "ate": 41.33,
+     "intensidade": 0.6
+    }
+   ],
+   "textos": [
+    {
+     "texto": "SÓ NO DESENHO!",
+     "de": 41.379999999999995,
+     "ate": 42.84,
+     "estilo": "destaque"
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "icone",
+     "icone": "estrela",
+     "ancora": "inq",
+     "alturaRel": 1.1,
+     "tamanho": 0.12,
+     "de": 40.98,
+     "ate": 42.18,
+     "pulsa": true
+    }
+   ]
+  },
+  {
+   "inicio": 42.84,
+   "fim": 48.56,
+   "transicao": "fade",
+   "ambiente": {
+    "fundo": "campo",
+    "chao": "grama",
+    "horario": "dia"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "giro": 90,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 44
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      -5.6,
+      0,
+      -6.4
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 2
+     }
+    },
+    {
+     "id": "arb2",
+     "asset": "arbusto",
+     "pos": [
+      5,
+      0,
+      -6.4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb3",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      17.5,
+      0,
+      -6.6
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 7
+     }
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -16,
+      0,
+      -9
+     ],
+     "params": {
+      "seed": 3
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      5.4,
+      0,
+      -13
+     ],
+     "params": {
+      "seed": 8
+     }
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      6,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "lix",
+     "asset": "lixeira",
+     "pos": [
+      -7.6,
+      0,
+      -4.6
+     ]
+    },
+    {
+     "id": "casaFrente1",
+     "asset": "casa_moderna",
+     "variante": "quente",
+     "pos": [
+      -8,
+      0,
+      17
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casaFrente2",
+     "asset": "casa_simples",
+     "variante": "amarela",
+     "pos": [
+      6,
+      0,
+      16.5
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casa1",
+     "asset": "casa_simples",
+     "variante": "azul",
+     "pos": [
+      -10,
+      0,
+      -10
+     ]
+    },
+    {
+     "id": "casa2",
+     "asset": "sobrado",
+     "variante": "salmao",
+     "pos": [
+      0,
+      0,
+      -10.5
+     ]
+    },
+    {
+     "id": "casa3",
+     "asset": "casa_colonial",
+     "variante": "rosa",
+     "pos": [
+      11,
+      0,
+      -11
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dono",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#3d6fb6",
+       "stripe": null,
+       "sleeves": "long"
+      },
+      "bottom": {
+       "color": "#2f3640",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#3a2a1a"
+      },
+      "face": {
+       "mustache": true
+      },
+      "shoes": "#5a3a22",
+      "held": {
+       "L": "clipboard"
+      }
+     },
+     "pos": [
+      -8,
+      0,
+      -3.6
+     ],
+     "giro": 90,
+     "movimentos": [
+      {
+       "de": 42.84,
+       "ate": 48.56,
+       "para": [
+        3,
+        -3.6
+       ],
+       "clip": "walk"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "read_clipboard",
+       "de": 42.84,
+       "ate": 48.56,
+       "mascara": [
+        "arms"
+       ],
+       "expressao": "thinking"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "luz",
+     "origem": {
+      "ancora": "dono",
+      "desloca": [
+       0,
+       1.3,
+       0.4
+      ]
+     },
+     "tamanho": 0.05,
+     "taxa": 8
+    }
+   ],
+   "camera": {
+    "tipo": "travelling",
+    "de": {
+     "pos": [
+      -7,
+      3,
+      7
+     ],
+     "olha": [
+      -5,
+      2,
+      -6
+     ]
+    },
+    "para": {
+     "pos": [
+      3,
+      3,
+      7
+     ],
+     "olha": [
+      2,
+      2,
+      -6
+     ]
+    },
+    "fov": 52
+   },
+   "elementos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "planejamento",
+     "pos": [
+      0.5,
+      0.3
+     ],
+     "ponto": "#3fae5a",
+     "de": 45.68,
+     "ate": 46.84
+    },
+    {
+     "tipo": "etiqueta",
+     "texto": "contrato bem feito",
+     "pos": [
+      0.5,
+      0.3
+     ],
+     "ponto": "#3fae5a",
+     "de": 46.84,
+     "ate": 48.56
+    }
+   ]
+  },
+  {
+   "inicio": 48.56,
+   "fim": 50.06,
+   "transicao": "corte",
+   "ambiente": {
+    "fundo": "campo",
+    "chao": "grama",
+    "horario": "dia"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "giro": 90,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 44
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      -5.6,
+      0,
+      -6.4
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 2
+     }
+    },
+    {
+     "id": "arb2",
+     "asset": "arbusto",
+     "pos": [
+      5,
+      0,
+      -6.4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb3",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      17.5,
+      0,
+      -6.6
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 7
+     }
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -16,
+      0,
+      -9
+     ],
+     "params": {
+      "seed": 3
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      5.4,
+      0,
+      -13
+     ],
+     "params": {
+      "seed": 8
+     }
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      6,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "lix",
+     "asset": "lixeira",
+     "pos": [
+      -7.6,
+      0,
+      -4.6
+     ]
+    },
+    {
+     "id": "casaFrente1",
+     "asset": "casa_moderna",
+     "variante": "quente",
+     "pos": [
+      -8,
+      0,
+      17
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casaFrente2",
+     "asset": "casa_simples",
+     "variante": "amarela",
+     "pos": [
+      6,
+      0,
+      16.5
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casa1",
+     "asset": "casa_simples",
+     "variante": "azul",
+     "pos": [
+      -10,
+      0,
+      -10
+     ]
+    },
+    {
+     "id": "casa2",
+     "asset": "sobrado",
+     "variante": "salmao",
+     "pos": [
+      0,
+      0,
+      -10.5
+     ]
+    },
+    {
+     "id": "casa3",
+     "asset": "casa_colonial",
+     "variante": "rosa",
+     "pos": [
+      11,
+      0,
+      -11
+     ]
+    },
+    {
+     "id": "escada",
+     "asset": "escada",
+     "pos": [
+      -11.6,
+      0,
+      -6.2
+     ],
+     "giro": 180
+    },
+    {
+     "id": "cofre",
+     "asset": "forma",
+     "params": {
+      "tipo": "esfera",
+      "tamanho": [
+       0.6,
+       0.5,
+       0.5
+      ],
+      "cor": "#ff8fab"
+     },
+     "pos": [
+      -8,
+      0.55,
+      -4.2
+     ],
+     "anim": {
+      "pulsa": 0.06
+     }
+    },
+    {
+     "id": "cofreMesa",
+     "asset": "caixa_madeira",
+     "pos": [
+      -8,
+      0,
+      -4.2
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "pintor",
+     "preset": "construtor",
+     "pos": [
+      -11.2,
+      0,
+      -5.4
+     ],
+     "giro": 180,
+     "acoes": [
+      {
+       "clip": "hammer",
+       "de": 48.56,
+       "ate": 50.06
+      }
+     ]
+    },
+    {
+     "id": "dono",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#3d6fb6",
+       "stripe": null,
+       "sleeves": "long"
+      },
+      "bottom": {
+       "color": "#2f3640",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#3a2a1a"
+      },
+      "face": {
+       "mustache": true
+      },
+      "shoes": "#5a3a22",
+      "held": {
+       "L": "clipboard"
+      }
+     },
+     "pos": [
+      -7,
+      0,
+      -3.4
+     ],
+     "giro": -60,
+     "acoes": [
+      {
+       "clip": "nod",
+       "de": 48.96,
+       "ate": 50.06,
+       "expressao": "happy"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "fagulha",
+     "origem": [
+      -11.2,
+      1.4,
+      -6
+     ],
+     "tamanho": 0.04,
+     "taxa": 14
+    },
+    {
+     "material": "luz",
+     "origem": null,
+     "tamanho": 0.05,
+     "caminho": [
+      [
+       -7.4,
+       1.3,
+       -3.6
+      ],
+      [
+       -7.8,
+       1.6,
+       -4
+      ],
+      [
+       -8,
+       1,
+       -4.2
+      ]
+     ],
+     "velocidade": 1.5,
+     "taxa": 10
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     -6,
+     2.4,
+     2.4
+    ],
+    "olha": [
+     -9.4,
+     1.4,
+     -5
+    ],
+    "fov": 50
+   },
+   "elementos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "reserva p/ manutenção",
+     "pos": [
+      0.5,
+      0.3
+     ],
+     "ponto": "#f2c94c",
+     "de": 48.760000000000005,
+     "ate": 50.06
+    }
+   ]
+  },
+  {
+   "inicio": 50.06,
+   "fim": 51.74,
+   "transicao": "corte",
+   "ambiente": {
+    "fundo": "campo",
+    "chao": "grama",
+    "horario": "dia"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "giro": 90,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 44
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      -5.6,
+      0,
+      -6.4
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 2
+     }
+    },
+    {
+     "id": "arb2",
+     "asset": "arbusto",
+     "pos": [
+      5,
+      0,
+      -6.4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb3",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      17.5,
+      0,
+      -6.6
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 7
+     }
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -16,
+      0,
+      -9
+     ],
+     "params": {
+      "seed": 3
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      5.4,
+      0,
+      -13
+     ],
+     "params": {
+      "seed": 8
+     }
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      6,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "lix",
+     "asset": "lixeira",
+     "pos": [
+      -7.6,
+      0,
+      -4.6
+     ]
+    },
+    {
+     "id": "casaFrente1",
+     "asset": "casa_moderna",
+     "variante": "quente",
+     "pos": [
+      -8,
+      0,
+      17
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casaFrente2",
+     "asset": "casa_simples",
+     "variante": "amarela",
+     "pos": [
+      6,
+      0,
+      16.5
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casa1",
+     "asset": "casa_simples",
+     "variante": "azul",
+     "pos": [
+      -10,
+      0,
+      -10
+     ]
+    },
+    {
+     "id": "casa2",
+     "asset": "sobrado",
+     "variante": "salmao",
+     "pos": [
+      0,
+      0,
+      -10.5
+     ]
+    },
+    {
+     "id": "casa3",
+     "asset": "casa_colonial",
+     "variante": "rosa",
+     "pos": [
+      11,
+      0,
+      -11
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "nova",
+     "preset": "mulher",
+     "pos": [
+      14,
+      0,
+      -2.6
+     ],
+     "giro": -90,
+     "movimentos": [
+      {
+       "de": 50.06,
+       "ate": 51.46,
+       "para": [
+        12,
+        -4
+       ],
+       "clip": "walk"
+      }
+     ],
+     "viraPara": [
+      {
+       "em": 51.56,
+       "alvo": "dono"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "wave",
+       "de": 51.56,
+       "ate": 51.74,
+       "expressao": "happy"
+      }
+     ]
+    },
+    {
+     "id": "dono",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#3d6fb6",
+       "stripe": null,
+       "sleeves": "long"
+      },
+      "bottom": {
+       "color": "#2f3640",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#3a2a1a"
+      },
+      "face": {
+       "mustache": true
+      },
+      "shoes": "#5a3a22",
+      "held": {
+       "L": "clipboard"
+      }
+     },
+     "pos": [
+      10.4,
+      0,
+      -4.4
+     ],
+     "giro": 90,
+     "viraPara": [
+      {
+       "em": 50.06,
+       "alvo": "nova"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "read_clipboard",
+       "de": 50.06,
+       "ate": 51.74,
+       "expressao": "thinking"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "poeira",
+     "origem": {
+      "ancora": "nova",
+      "desloca": [
+       0,
+       0.1,
+       -0.4
+      ]
+     },
+     "tamanho": 0.05,
+     "taxa": 6
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     11.6,
+     2,
+     3
+    ],
+    "olha": [
+     11.5,
+     1.1,
+     -4.2
+    ],
+    "fov": 52
+   },
+   "elementos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "escolher bem o inquilino",
+     "pos": [
+      0.5,
+      0.3
+     ],
+     "ponto": "#3fae5a",
+     "de": 50.260000000000005,
+     "ate": 51.74
+    }
+   ]
+  },
+  {
+   "inicio": 51.74,
+   "fim": 55.86,
+   "transicao": "corte",
+   "ambiente": {
+    "fundo": "campo",
+    "chao": "grama",
+    "horario": "tarde"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "giro": 90,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 44
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      -5.6,
+      0,
+      -6.4
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 2
+     }
+    },
+    {
+     "id": "arb2",
+     "asset": "arbusto",
+     "pos": [
+      5,
+      0,
+      -6.4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb3",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      17.5,
+      0,
+      -6.6
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 7
+     }
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -16,
+      0,
+      -9
+     ],
+     "params": {
+      "seed": 3
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      5.4,
+      0,
+      -13
+     ],
+     "params": {
+      "seed": 8
+     }
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      6,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "lix",
+     "asset": "lixeira",
+     "pos": [
+      -7.6,
+      0,
+      -4.6
+     ]
+    },
+    {
+     "id": "casaFrente1",
+     "asset": "casa_moderna",
+     "variante": "quente",
+     "pos": [
+      -8,
+      0,
+      17
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casaFrente2",
+     "asset": "casa_simples",
+     "variante": "amarela",
+     "pos": [
+      6,
+      0,
+      16.5
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casa1",
+     "asset": "casa_simples",
+     "variante": "azul",
+     "pos": [
+      -10,
+      0,
+      -10
+     ]
+    },
+    {
+     "id": "casa2",
+     "asset": "sobrado",
+     "variante": "salmao",
+     "pos": [
+      0,
+      0,
+      -10.5
+     ]
+    },
+    {
+     "id": "casa3",
+     "asset": "casa_colonial",
+     "variante": "rosa",
+     "pos": [
+      11,
+      0,
+      -11
+     ]
+    },
+    {
+     "id": "n1",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.42,
+       0.02,
+       0.2
+      ],
+      "cor": "#3fae5a",
+      "apoiada": false
+     },
+     "pos": [
+      -2,
+      2.2,
+      -3.4
+     ],
+     "aparece": 52.04,
+     "anim": {
+      "gira": 140,
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.12,
+       "freq": 0.8
+      }
+     }
+    },
+    {
+     "id": "m1",
+     "asset": "forma",
+     "params": {
+      "tipo": "cilindro",
+      "tamanho": [
+       0.3,
+       0.05,
+       0.3
+      ],
+      "cor": "#f2c94c",
+      "brilho": true,
+      "apoiada": false
+     },
+     "pos": [
+      2,
+      2.4,
+      -3.6
+     ],
+     "aparece": 53.24,
+     "anim": {
+      "gira": 200,
+      "eixo": "x",
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.1,
+       "freq": 1
+      }
+     }
+    },
+    {
+     "id": "n2",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.42,
+       0.02,
+       0.2
+      ],
+      "cor": "#3fae5a",
+      "apoiada": false
+     },
+     "pos": [
+      0.2,
+      2.9,
+      -3.8
+     ],
+     "aparece": 54.44,
+     "anim": {
+      "gira": 140,
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.12,
+       "freq": 0.8
+      }
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dono",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#3d6fb6",
+       "stripe": null,
+       "sleeves": "long"
+      },
+      "bottom": {
+       "color": "#2f3640",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#3a2a1a"
+      },
+      "face": {
+       "mustache": true
+      },
+      "shoes": "#5a3a22"
+     },
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "giro": 0,
+     "viraPara": [
+      {
+       "em": 51.74,
+       "alvo": "camera"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "talk",
+       "de": 51.74,
+       "ate": 55.86,
+       "fala": true,
+       "expressao": "happy"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "luz",
+     "origem": [
+      0,
+      2,
+      -4
+     ],
+     "tamanho": 0.05,
+     "taxa": 10,
+     "dispersao": 2
+    }
+   ],
+   "camera": {
+    "tipo": "travelling",
+    "de": {
+     "pos": [
+      -9,
+      3.2,
+      6
+     ],
+     "olha": [
+      4,
+      2.2,
+      -8
+     ]
+    },
+    "para": {
+     "pos": [
+      -7.5,
+      2.8,
+      4.5
+     ],
+     "olha": [
+      4,
+      2,
+      -8
+     ]
+    },
+    "fov": 54
+   },
+   "textos": [
+    {
+     "texto": "3 CASAS ALUGADAS…",
+     "de": 51.940000000000005,
+     "ate": 55.86,
+     "estilo": "pergunta"
+    }
+   ]
+  },
+  {
+   "inicio": 55.86,
+   "fim": 60.08,
+   "transicao": "corte",
+   "ambiente": {
+    "fundo": "campo",
+    "chao": "grama",
+    "horario": "tarde"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "giro": 90,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 44
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      -5.6,
+      0,
+      -6.4
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 2
+     }
+    },
+    {
+     "id": "arb2",
+     "asset": "arbusto",
+     "pos": [
+      5,
+      0,
+      -6.4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb3",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      17.5,
+      0,
+      -6.6
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 7
+     }
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -16,
+      0,
+      -9
+     ],
+     "params": {
+      "seed": 3
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      5.4,
+      0,
+      -13
+     ],
+     "params": {
+      "seed": 8
+     }
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      6,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "lix",
+     "asset": "lixeira",
+     "pos": [
+      -7.6,
+      0,
+      -4.6
+     ]
+    },
+    {
+     "id": "casaFrente1",
+     "asset": "casa_moderna",
+     "variante": "quente",
+     "pos": [
+      -8,
+      0,
+      17
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casaFrente2",
+     "asset": "casa_simples",
+     "variante": "amarela",
+     "pos": [
+      6,
+      0,
+      16.5
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casa1",
+     "asset": "casa_simples",
+     "variante": "azul",
+     "pos": [
+      -10,
+      0,
+      -10
+     ]
+    },
+    {
+     "id": "casa2",
+     "asset": "sobrado",
+     "variante": "salmao",
+     "pos": [
+      0,
+      0,
+      -10.5
+     ]
+    },
+    {
+     "id": "casa3",
+     "asset": "casa_colonial",
+     "variante": "rosa",
+     "pos": [
+      11,
+      0,
+      -11
+     ]
+    },
+    {
+     "id": "bancoRua",
+     "asset": "banco",
+     "pos": [
+      2.4,
+      0,
+      -4.4
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "trab",
+     "preset": "construtor",
+     "pos": [
+      -1.8,
+      0,
+      -3
+     ],
+     "giro": 90,
+     "movimentos": [
+      {
+       "de": 55.86,
+       "ate": 60.08,
+       "para": [
+        0.5,
+        -3
+       ],
+       "clip": "walk",
+       "velocidade": 0.7
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "carry",
+       "de": 55.86,
+       "ate": 60.08,
+       "expressao": "sleepy"
+      }
+     ]
+    },
+    {
+     "id": "dono",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#3d6fb6",
+       "stripe": null,
+       "sleeves": "long"
+      },
+      "bottom": {
+       "color": "#2f3640",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#3a2a1a"
+      },
+      "face": {
+       "mustache": true
+      },
+      "shoes": "#5a3a22"
+     },
+     "pos": [
+      2.4,
+      0,
+      -4.3
+     ],
+     "giro": 0,
+     "acoes": [
+      {
+       "clip": "sit",
+       "de": 55.86,
+       "ate": 60.08
+      },
+      {
+       "clip": "wave",
+       "de": 56.46,
+       "ate": 60.08,
+       "mascara": [
+        "armR",
+        "face"
+       ],
+       "camada": 1,
+       "expressao": "laugh"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "vapor",
+     "origem": {
+      "ancora": "trab",
+      "desloca": [
+       0,
+       1.9,
+       0
+      ]
+     },
+     "taxa": 6,
+     "tamanho": 0.05
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     0.4,
+     2,
+     5.6
+    ],
+    "olha": [
+     0.6,
+     1,
+     -3.6
+    ],
+    "fov": 54
+   },
+   "textos": [
+    {
+     "texto": "…OU TRABALHAR TODO DIA?",
+     "de": 56.06,
+     "ate": 60.08,
+     "estilo": "pergunta"
+    }
+   ]
+  },
+  {
+   "inicio": 60.08,
+   "fim": 63.58,
+   "transicao": "corte",
+   "ambiente": {
+    "fundo": "campo",
+    "chao": "grama",
+    "horario": "tarde"
+   },
+   "objetos": [
+    {
+     "id": "rua",
+     "asset": "rua_reta",
+     "giro": 90,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "params": {
+      "length": 44
+     }
+    },
+    {
+     "id": "arb1",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      -5.6,
+      0,
+      -6.4
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 2
+     }
+    },
+    {
+     "id": "arb2",
+     "asset": "arbusto",
+     "pos": [
+      5,
+      0,
+      -6.4
+     ],
+     "params": {
+      "seed": 5
+     }
+    },
+    {
+     "id": "arb3",
+     "asset": "arbusto",
+     "variante": "florido",
+     "pos": [
+      17.5,
+      0,
+      -6.6
+     ],
+     "params": {
+      "flowers": true,
+      "seed": 7
+     }
+    },
+    {
+     "id": "arv1",
+     "asset": "arvore_redonda",
+     "pos": [
+      -16,
+      0,
+      -9
+     ],
+     "params": {
+      "seed": 3
+     }
+    },
+    {
+     "id": "arv2",
+     "asset": "arvore_redonda",
+     "pos": [
+      5.4,
+      0,
+      -13
+     ],
+     "params": {
+      "seed": 8
+     }
+    },
+    {
+     "id": "poste1",
+     "asset": "poste_luz",
+     "pos": [
+      -5,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "poste2",
+     "asset": "poste_luz",
+     "pos": [
+      6,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "id": "lix",
+     "asset": "lixeira",
+     "pos": [
+      -7.6,
+      0,
+      -4.6
+     ]
+    },
+    {
+     "id": "casaFrente1",
+     "asset": "casa_moderna",
+     "variante": "quente",
+     "pos": [
+      -8,
+      0,
+      17
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casaFrente2",
+     "asset": "casa_simples",
+     "variante": "amarela",
+     "pos": [
+      6,
+      0,
+      16.5
+     ],
+     "giro": 180
+    },
+    {
+     "id": "casa1",
+     "asset": "casa_simples",
+     "variante": "azul",
+     "pos": [
+      -10,
+      0,
+      -10
+     ]
+    },
+    {
+     "id": "casa2",
+     "asset": "sobrado",
+     "variante": "salmao",
+     "pos": [
+      0,
+      0,
+      -10.5
+     ]
+    },
+    {
+     "id": "casa3",
+     "asset": "casa_colonial",
+     "variante": "rosa",
+     "pos": [
+      11,
+      0,
+      -11
+     ]
+    },
+    {
+     "id": "n1",
+     "asset": "forma",
+     "params": {
+      "tipo": "caixa",
+      "tamanho": [
+       0.42,
+       0.02,
+       0.2
+      ],
+      "cor": "#3fae5a",
+      "apoiada": false
+     },
+     "pos": [
+      -1.6,
+      2.4,
+      -3.4
+     ],
+     "aparece": 60.48,
+     "anim": {
+      "gira": 140,
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.12,
+       "freq": 0.8
+      }
+     }
+    },
+    {
+     "id": "m1",
+     "asset": "forma",
+     "params": {
+      "tipo": "cilindro",
+      "tamanho": [
+       0.3,
+       0.05,
+       0.3
+      ],
+      "cor": "#f2c94c",
+      "brilho": true,
+      "apoiada": false
+     },
+     "pos": [
+      1.6,
+      2.6,
+      -3.6
+     ],
+     "aparece": 61.28,
+     "anim": {
+      "gira": 200,
+      "eixo": "x",
+      "oscila": {
+       "eixo": "y",
+       "amp": 0.1,
+       "freq": 1
+      }
+     }
+    }
+   ],
+   "personagens": [
+    {
+     "id": "dono",
+     "preset": "homem",
+     "overrides": {
+      "top": {
+       "color": "#3d6fb6",
+       "stripe": null,
+       "sleeves": "long"
+      },
+      "bottom": {
+       "color": "#2f3640",
+       "type": "pants"
+      },
+      "hair": {
+       "style": "short",
+       "color": "#3a2a1a"
+      },
+      "face": {
+       "mustache": true
+      },
+      "shoes": "#5a3a22"
+     },
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "giro": 0,
+     "viraPara": [
+      {
+       "em": 60.08,
+       "alvo": "camera"
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "shrug",
+       "de": 60.08,
+       "ate": 61.48,
+       "expressao": "laugh"
+      },
+      {
+       "clip": "point",
+       "de": 61.48,
+       "ate": 63.58,
+       "params": {
+        "dir": "forward"
+       },
+       "expressao": "happy"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "luz",
+     "origem": [
+      0,
+      2,
+      -4
+     ],
+     "tamanho": 0.05,
+     "taxa": 10,
+     "dispersao": 2
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "dono",
+    "plano": "medio",
+    "angulo": 0,
+    "elevacao": 6,
+    "aproxima": 0.9
+   },
+   "textos": [
+    {
+     "texto": "3 CASAS OU TRABALHAR? COMENTA!",
+     "de": 60.08,
+     "ate": 63.58,
+     "estilo": "pergunta"
+    }
+   ]
+  }
+ ]
 }

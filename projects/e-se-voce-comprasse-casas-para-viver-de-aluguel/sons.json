@@ -1,0 +1,220 @@
+{
+ "duracao": 63.58,
+ "efeitos": [
+  {
+   "som": "plim",
+   "t": 0.2,
+   "ganho": 0.4
+  },
+  {
+   "som": "passos",
+   "t": 0.3,
+   "ganho": 0.6
+  },
+  {
+   "som": "moeda",
+   "t": 3.22,
+   "ganho": 0.45
+  },
+  {
+   "som": "moeda",
+   "t": 3.92,
+   "ganho": 0.45
+  },
+  {
+   "som": "moeda",
+   "t": 4.62,
+   "ganho": 0.45
+  },
+  {
+   "som": "moeda",
+   "t": 5.32,
+   "ganho": 0.45
+  },
+  {
+   "som": "apito_sobe",
+   "t": 8.62,
+   "ganho": 0.35
+  },
+  {
+   "som": "plim",
+   "t": 12.06,
+   "ganho": 0.35
+  },
+  {
+   "som": "plim",
+   "t": 12.46,
+   "ganho": 0.35
+  },
+  {
+   "som": "plim",
+   "t": 12.86,
+   "ganho": 0.35
+  },
+  {
+   "som": "passos",
+   "t": 13.7,
+   "ganho": 0.5
+  },
+  {
+   "som": "moeda",
+   "t": 16.9,
+   "ganho": 0.4
+  },
+  {
+   "som": "caixa",
+   "t": 17.28,
+   "ganho": 0.55
+  },
+  {
+   "som": "moeda",
+   "t": 17.7,
+   "ganho": 0.4
+  },
+  {
+   "som": "moeda",
+   "t": 18.9,
+   "ganho": 0.4
+  },
+  {
+   "som": "tv",
+   "t": 20.76,
+   "ganho": 0.3
+  },
+  {
+   "som": "apito_desce",
+   "t": 22.22,
+   "ganho": 0.4
+  },
+  {
+   "som": "batida",
+   "t": 24,
+   "ganho": 0.7
+  },
+  {
+   "som": "batida",
+   "t": 25.38,
+   "ganho": 0.7
+  },
+  {
+   "som": "porta",
+   "t": 27.12,
+   "ganho": 0.55
+  },
+  {
+   "som": "apito_sobe",
+   "t": 28.62,
+   "ganho": 0.35
+  },
+  {
+   "som": "risada",
+   "t": 29.22,
+   "ganho": 0.35
+  },
+  {
+   "som": "apito_desce",
+   "t": 30.6,
+   "ganho": 0.35
+  },
+  {
+   "som": "campainha",
+   "t": 34.52,
+   "ganho": 0.45
+  },
+  {
+   "som": "plim",
+   "t": 36.68,
+   "ganho": 0.35
+  },
+  {
+   "som": "passos",
+   "t": 38.32,
+   "ganho": 0.5
+  },
+  {
+   "som": "apito_sobe",
+   "t": 40.48,
+   "ganho": 0.3
+  },
+  {
+   "som": "whoosh",
+   "t": 40.83,
+   "ganho": 0.5
+  },
+  {
+   "som": "pancada",
+   "t": 40.98,
+   "ganho": 0.8
+  },
+  {
+   "som": "boing",
+   "t": 41.03,
+   "ganho": 0.7
+  },
+  {
+   "som": "apito_sobe",
+   "t": 41.28,
+   "ganho": 0.35
+  },
+  {
+   "som": "pancada",
+   "t": 42.79,
+   "ganho": 0.5
+  },
+  {
+   "som": "plim",
+   "t": 45.68,
+   "ganho": 0.35
+  },
+  {
+   "som": "plim",
+   "t": 46.84,
+   "ganho": 0.35
+  },
+  {
+   "som": "moeda",
+   "t": 48.76,
+   "ganho": 0.4
+  },
+  {
+   "som": "campainha",
+   "t": 50.26,
+   "ganho": 0.35
+  },
+  {
+   "som": "moeda",
+   "t": 52.04,
+   "ganho": 0.4
+  },
+  {
+   "som": "moeda",
+   "t": 53.24,
+   "ganho": 0.4
+  },
+  {
+   "som": "moeda",
+   "t": 54.44,
+   "ganho": 0.4
+  },
+  {
+   "som": "passos",
+   "t": 56.06,
+   "ganho": 0.4
+  },
+  {
+   "som": "apito_sobe",
+   "t": 60.38,
+   "ganho": 0.35
+  },
+  {
+   "som": "risada",
+   "t": 61.08,
+   "ganho": 0.35
+  },
+  {
+   "som": "plim",
+   "t": 62.38,
+   "ganho": 0.3
+  }
+ ]
+}
