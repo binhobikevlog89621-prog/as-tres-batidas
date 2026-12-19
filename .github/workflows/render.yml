@@ -8,6 +8,20 @@ on:
         type: choice
         default: teste
         options: [teste, vozes, voz, completo]
+      provedor:
+        description: "Voz da narração: elevenlabs (paga) ou kokoro (grátis, roda no próprio GitHub)"
+        type: choice
+        default: elevenlabs
+        options: [elevenlabs, kokoro]
+      voz_kokoro:
+        description: "Só para kokoro: pm_alex (masculina), pf_dora (feminina), pm_santa (masculina)"
+        type: choice
+        default: pm_alex
+        options: [pm_alex, pf_dora, pm_santa]
+      velocidade:
+        description: "Só para kokoro: velocidade da fala (ex.: 0.9 mais lenta, 1.0 normal)"
+        type: string
+        default: "1.0"
 
 permissions:
   contents: write
@@ -32,6 +46,20 @@ jobs:
           echo "CHROME_PATH=$(which google-chrome || which chromium-browser || which chromium)" >> "$GITHUB_ENV"
           ffmpeg -version | head -1
           nproc; free -g | head -2
+
+      # ---------- KOKORO (voz grátis): Python 3.11 + cache da pasta .voz/ ----------
+      - name: Instalar Python 3.11 (voz grátis Kokoro)
+        id: py
+        if: inputs.provedor == 'kokoro' && (inputs.etapa == 'voz' || inputs.etapa == 'completo')
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Reaproveitar a voz grátis já baixada (cache)
+        if: inputs.provedor == 'kokoro' && (inputs.etapa == 'voz' || inputs.etapa == 'completo')
+        uses: actions/cache@v4
+        with:
+          path: .voz
+          key: voz-kokoro-v1-${{ runner.os }}-py${{ steps.py.outputs.python-version }}
 
       # ---------- TESTE: prova que Chrome + WebGL + ffmpeg rendem o motor do kit ----------
       - name: Teste de render (trecho do exemplo do kit, 1080x1920)
@@ -60,14 +88,27 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: node tools/voz.mjs vozes
 
-      # ---------- VOZ: só a narração (ElevenLabs), reaproveita se já existir ----------
+      # ---------- VOZ: só a narração, reaproveita se já existir ----------
+      - name: Gerar narração (Kokoro grátis, somente áudio)
+        if: inputs.provedor == 'kokoro' && (inputs.etapa == 'voz' || inputs.etapa == 'completo')
+        env:
+          VOZ_KOKORO: ${{ inputs.voz_kokoro }}
+          VELOCIDADE: ${{ inputs.velocidade }}
+        run: |
+          if { [ -f "$PROJETO/narracao.mp3" ] || [ -f "$PROJETO/narracao.wav" ]; } && [ -f "$PROJETO/palavras.json" ] && [ -f "$PROJETO/voz.json" ]; then
+            echo "Narração já existe: não gero de novo."
+          else
+            node tools/voz.mjs instalar
+            node tools/voz.mjs gerar "$PROJETO" --provedor kokoro --voz "$VOZ_KOKORO" --velocidade "$VELOCIDADE"
+          fi
+          cat "$PROJETO/voz.json"
       - name: Gerar narração (ElevenLabs, somente áudio)
-        if: inputs.etapa == 'voz' || inputs.etapa == 'completo'
+        if: inputs.provedor != 'kokoro' && (inputs.etapa == 'voz' || inputs.etapa == 'completo')
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
         run: |
-          if [ -f "$PROJETO/narracao.mp3" ] && [ -f "$PROJETO/palavras.json" ] && [ -f "$PROJETO/voz.json" ]; then
+          if { [ -f "$PROJETO/narracao.mp3" ] || [ -f "$PROJETO/narracao.wav" ]; } && [ -f "$PROJETO/palavras.json" ] && [ -f "$PROJETO/voz.json" ]; then
             echo "Narração já existe: não gero de novo e não gasto créditos."
           else
             test -n "$ELEVENLABS_API_KEY" || { echo "ERRO: falta o segredo ELEVENLABS_API_KEY."; exit 1; }
@@ -87,7 +128,10 @@ jobs:
         run: |
           git config user.name "render-bot"
           git config user.email "render-bot@users.noreply.github.com"
-          git add -f "$PROJETO"/narracao.mp3 "$PROJETO"/narracao.falado.txt "$PROJETO"/palavras.json "$PROJETO"/frases.json "$PROJETO"/voz.json "$PROJETO"/storyboard.json "$PROJETO"/plano-animacao.md "$PROJETO"/legendas.srt config/voz.json || true
+          for f in "$PROJETO"/narracao.mp3 "$PROJETO"/narracao.wav "$PROJETO"/narracao.falado.txt "$PROJETO"/palavras.json "$PROJETO"/frases.json "$PROJETO"/voz.json "$PROJETO"/storyboard.json "$PROJETO"/plano-animacao.md "$PROJETO"/legendas.srt config/voz.json; do
+            [ -f "$f" ] && git add -f "$f"
+          done
+          true
           git commit -m "Narração e storyboard de As Três Batidas" || echo "nada novo para guardar"
           git push || true
       - name: Guardar áudio, storyboard e legendas
@@ -97,6 +141,7 @@ jobs:
           name: narracao-e-storyboard
           path: |
             projects/as-tres-batidas/narracao.mp3
+            projects/as-tres-batidas/narracao.wav
             projects/as-tres-batidas/palavras.json
             projects/as-tres-batidas/frases.json
             projects/as-tres-batidas/storyboard.json
@@ -114,11 +159,11 @@ jobs:
         run: |
           mkdir -p saida
           cp "$PROJETO/render/video.mp4" saida/as-tres-batidas.mp4
-          cp "$PROJETO/narracao.mp3" saida/narracao.mp3
+          for ext in mp3 wav; do [ -f "$PROJETO/narracao.$ext" ] && cp "$PROJETO/narracao.$ext" "saida/narracao.$ext"; done
           cp "$PROJETO/legendas.srt" saida/legendas.srt
           zip -q -r saida/projeto-e-storyboard.zip "$PROJETO" -x "$PROJETO/render/*"
           ffprobe -v error -show_entries stream=width,height,r_frame_rate,duration -of default=nw=1 saida/as-tres-batidas.mp4
           TAG="video-$(date +%Y%m%d-%H%M%S)"
-          gh release create "$TAG" saida/* --title "As Três Batidas" --notes "Vídeo vertical 1080x1920, 30 fps, com narração ElevenLabs. Baixe o arquivo as-tres-batidas.mp4."
+          gh release create "$TAG" saida/* --title "As Três Batidas" --notes "Vídeo vertical 1080x1920, 30 fps, com narração. Baixe o arquivo as-tres-batidas.mp4."
           echo "## Pronto" >> "$GITHUB_STEP_SUMMARY"
           echo "Vídeo na aba Releases do repositório: $TAG" >> "$GITHUB_STEP_SUMMARY"
