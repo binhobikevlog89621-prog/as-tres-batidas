@@ -1,5 +1,5 @@
 {
-  "provedor": "kokoro",
+  "provedor": "elevenlabs",
   "kokoro": {
     "voz": "pf_dora",
     "velocidade": 1,
@@ -12,5 +12,8 @@
     "veredito": "ok",
     "velocidadeRelativa": 2.16,
     "coberturaTempos": 0.938
+  },
+  "elevenlabs": {
+    "voiceId": "acdKA5HckGxoxxvy40dA"
   }
 }
