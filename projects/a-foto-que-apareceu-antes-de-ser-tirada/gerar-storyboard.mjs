@@ -182,7 +182,7 @@ cena((a, b) => {
     fluxos: [fl('poeira', [0, 2, 0], null, { taxa: 6, dispersao: 4 })],
     camera: { tipo: 'travelling', de: { pos: [0.6, 2.6, 9], olha: [0.8, 3.4, -4] }, para: { pos: [1.2, 3.2, 6.5], olha: [JX, 4, -3.5] }, fov: 50 },
     efeitos: [pb(a, b, 1.1)],
-    elementos: [FOTO(a, b)],
+    elementos: [{ ...FOTO(a, b), pos: [0.5, 0.17] }],
     textos: [{ texto: 'ESSA FOTO É DE AMANHÃ', de: 0.1, ate: b, estilo: 'titulo' }],
     transicao: 'flash',
   };
