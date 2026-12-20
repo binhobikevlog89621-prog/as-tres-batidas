@@ -1,0 +1,11 @@
+{
+  "provedor": "kokoro",
+  "audio": "narracao.wav",
+  "duracao": 121.7,
+  "palavras": 300,
+  "frases": 36,
+  "voz": "pm_alex",
+  "coberturaTempos": 0.98,
+  "tempoSintese": 33.11,
+  "geradoEm": "2026-12-20T03:51:52.635Z"
+}
