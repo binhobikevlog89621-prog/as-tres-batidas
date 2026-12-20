@@ -1,0 +1,260 @@
+{
+ "duracao": 122.2,
+ "efeitos": [
+  {
+   "som": "vento",
+   "t": 0,
+   "ganho": 0.5
+  },
+  {
+   "som": "clique",
+   "t": 0.05,
+   "ganho": 0.8
+  },
+  {
+   "som": "impacto",
+   "t": 2.04,
+   "ganho": 0.8
+  },
+  {
+   "som": "impacto",
+   "t": 7.24,
+   "ganho": 0.7
+  },
+  {
+   "som": "vento",
+   "t": 8.16,
+   "ganho": 0.5
+  },
+  {
+   "som": "passos",
+   "t": 8.76,
+   "ganho": 0.45
+  },
+  {
+   "som": "passos",
+   "t": 10.36,
+   "ganho": 0.45
+  },
+  {
+   "som": "passos",
+   "t": 12.08,
+   "ganho": 0.4
+  },
+  {
+   "som": "rangido",
+   "t": 13.38,
+   "ganho": 0.3
+  },
+  {
+   "som": "papel",
+   "t": 16.64,
+   "ganho": 0.7
+  },
+  {
+   "som": "papel",
+   "t": 17.44,
+   "ganho": 0.6
+  },
+  {
+   "som": "clique",
+   "t": 18.3,
+   "ganho": 0.7
+  },
+  {
+   "som": "clique",
+   "t": 23.9,
+   "ganho": 0.7
+  },
+  {
+   "som": "papel",
+   "t": 24.1,
+   "ganho": 0.4
+  },
+  {
+   "som": "clique",
+   "t": 27.78,
+   "ganho": 0.7
+  },
+  {
+   "som": "impacto",
+   "t": 29.18,
+   "ganho": 0.5
+  },
+  {
+   "som": "papel",
+   "t": 31.78,
+   "ganho": 0.45
+  },
+  {
+   "som": "papel",
+   "t": 32.68,
+   "ganho": 0.45
+  },
+  {
+   "som": "papel",
+   "t": 33.58,
+   "ganho": 0.45
+  },
+  {
+   "som": "impacto",
+   "t": 37.5,
+   "ganho": 0.9
+  },
+  {
+   "som": "clique",
+   "t": 38.32,
+   "ganho": 0.8
+  },
+  {
+   "som": "passos",
+   "t": 46.14,
+   "ganho": 0.6
+  },
+  {
+   "som": "vento",
+   "t": 47.24,
+   "ganho": 0.5
+  },
+  {
+   "som": "papel",
+   "t": 52.66,
+   "ganho": 0.6
+  },
+  {
+   "som": "impacto",
+   "t": 57.18,
+   "ganho": 0.9
+  },
+  {
+   "som": "passos",
+   "t": 58.96,
+   "ganho": 0.6
+  },
+  {
+   "som": "passos",
+   "t": 60.16,
+   "ganho": 0.6
+  },
+  {
+   "som": "porta",
+   "t": 61.5,
+   "ganho": 0.6
+  },
+  {
+   "som": "vento",
+   "t": 61.8,
+   "ganho": 0.6
+  },
+  {
+   "som": "papel",
+   "t": 64.36,
+   "ganho": 0.6
+  },
+  {
+   "som": "clique",
+   "t": 65.58,
+   "ganho": 0.8
+  },
+  {
+   "som": "impacto",
+   "t": 71.06,
+   "ganho": 0.9
+  },
+  {
+   "som": "susto",
+   "t": 76.06,
+   "ganho": 0.8
+  },
+  {
+   "som": "vento",
+   "t": 77.66,
+   "ganho": 0.5
+  },
+  {
+   "som": "rangido",
+   "t": 78.26,
+   "ganho": 0.3
+  },
+  {
+   "som": "papel",
+   "t": 79.36,
+   "ganho": 0.5
+  },
+  {
+   "som": "clique",
+   "t": 84.22,
+   "ganho": 0.6
+  },
+  {
+   "som": "susto",
+   "t": 85.96,
+   "ganho": 0.9
+  },
+  {
+   "som": "impacto",
+   "t": 90.88,
+   "ganho": 0.9
+  },
+  {
+   "som": "clique",
+   "t": 93.36,
+   "ganho": 0.6
+  },
+  {
+   "som": "clique",
+   "t": 97.36,
+   "ganho": 0.6
+  },
+  {
+   "som": "vento",
+   "t": 97.36,
+   "ganho": 0.4
+  },
+  {
+   "som": "impacto",
+   "t": 102.36,
+   "ganho": 0.9
+  },
+  {
+   "som": "susto",
+   "t": 102.46,
+   "ganho": 0.6
+  },
+  {
+   "som": "papel",
+   "t": 105.24,
+   "ganho": 0.6
+  },
+  {
+   "som": "vento",
+   "t": 108.96,
+   "ganho": 0.5
+  },
+  {
+   "som": "clique",
+   "t": 109.16,
+   "ganho": 0.7
+  },
+  {
+   "som": "impacto",
+   "t": 112.86,
+   "ganho": 0.9
+  },
+  {
+   "som": "susto",
+   "t": 114.18,
+   "ganho": 0.9
+  },
+  {
+   "som": "vento",
+   "t": 115.44,
+   "ganho": 0.5
+  },
+  {
+   "som": "clique",
+   "t": 121.85,
+   "ganho": 0.8
+  }
+ ]
+}
