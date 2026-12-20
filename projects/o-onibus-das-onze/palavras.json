@@ -1,0 +1,1087 @@
+[
+ {
+  "palavra": "Todo",
+  "inicio": 0.0,
+  "fim": 0.14
+ },
+ {
+  "palavra": "dia,",
+  "inicio": 0.14,
+  "fim": 0.64
+ },
+ {
+  "palavra": "às",
+  "inicio": 0.78,
+  "fim": 0.9
+ },
+ {
+  "palavra": "onze",
+  "inicio": 0.9,
+  "fim": 0.98
+ },
+ {
+  "palavra": "da",
+  "inicio": 0.98,
+  "fim": 1.24
+ },
+ {
+  "palavra": "noite,",
+  "inicio": 1.24,
+  "fim": 1.6
+ },
+ {
+  "palavra": "um",
+  "inicio": 1.94,
+  "fim": 2.04
+ },
+ {
+  "palavra": "ônibus",
+  "inicio": 2.04,
+  "fim": 2.36
+ },
+ {
+  "palavra": "vazio",
+  "inicio": 2.36,
+  "fim": 2.74
+ },
+ {
+  "palavra": "para",
+  "inicio": 2.74,
+  "fim": 2.94
+ },
+ {
+  "palavra": "nesse",
+  "inicio": 2.94,
+  "fim": 3.16
+ },
+ {
+  "palavra": "ponto.",
+  "inicio": 3.16,
+  "fim": 3.56
+ },
+ {
+  "palavra": "E",
+  "inicio": 4.0,
+  "fim": 4.1
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 4.1,
+  "fim": 4.44
+ },
+ {
+  "palavra": "nunca",
+  "inicio": 4.44,
+  "fim": 4.96
+ },
+ {
+  "palavra": "entra",
+  "inicio": 4.96,
+  "fim": 5.34
+ },
+ {
+  "palavra": "nele.",
+  "inicio": 5.34,
+  "fim": 6.2
+ },
+ {
+  "palavra": "Rafael",
+  "inicio": 6.2,
+  "fim": 6.46
+ },
+ {
+  "palavra": "saía",
+  "inicio": 6.46,
+  "fim": 6.9
+ },
+ {
+  "palavra": "tarde",
+  "inicio": 6.9,
+  "fim": 7.28
+ },
+ {
+  "palavra": "do",
+  "inicio": 7.28,
+  "fim": 7.44
+ },
+ {
+  "palavra": "trabalho",
+  "inicio": 7.44,
+  "fim": 7.76
+ },
+ {
+  "palavra": "e",
+  "inicio": 7.76,
+  "fim": 8.04
+ },
+ {
+  "palavra": "sempre",
+  "inicio": 8.04,
+  "fim": 8.38
+ },
+ {
+  "palavra": "esperava",
+  "inicio": 8.38,
+  "fim": 8.82
+ },
+ {
+  "palavra": "ali,",
+  "inicio": 8.82,
+  "fim": 9.16
+ },
+ {
+  "palavra": "debaixo",
+  "inicio": 9.44,
+  "fim": 9.78
+ },
+ {
+  "palavra": "do",
+  "inicio": 9.78,
+  "fim": 9.9
+ },
+ {
+  "palavra": "mesmo",
+  "inicio": 9.9,
+  "fim": 10.16
+ },
+ {
+  "palavra": "poste.",
+  "inicio": 10.16,
+  "fim": 11.1
+ },
+ {
+  "palavra": "Naquela",
+  "inicio": 11.1,
+  "fim": 11.4
+ },
+ {
+  "palavra": "noite",
+  "inicio": 11.4,
+  "fim": 11.86
+ },
+ {
+  "palavra": "chovia",
+  "inicio": 11.86,
+  "fim": 12.4
+ },
+ {
+  "palavra": "muito.",
+  "inicio": 12.4,
+  "fim": 12.86
+ },
+ {
+  "palavra": "E",
+  "inicio": 13.28,
+  "fim": 13.42
+ },
+ {
+  "palavra": "o",
+  "inicio": 13.42,
+  "fim": 13.54
+ },
+ {
+  "palavra": "ônibus",
+  "inicio": 13.54,
+  "fim": 13.96
+ },
+ {
+  "palavra": "chegou",
+  "inicio": 13.96,
+  "fim": 14.22
+ },
+ {
+  "palavra": "sem",
+  "inicio": 14.22,
+  "fim": 14.56
+ },
+ {
+  "palavra": "fazer",
+  "inicio": 14.56,
+  "fim": 14.92
+ },
+ {
+  "palavra": "nenhum",
+  "inicio": 14.92,
+  "fim": 15.32
+ },
+ {
+  "palavra": "barulho.",
+  "inicio": 15.32,
+  "fim": 15.9
+ },
+ {
+  "palavra": "A",
+  "inicio": 16.26,
+  "fim": 16.38
+ },
+ {
+  "palavra": "porta",
+  "inicio": 16.38,
+  "fim": 16.7
+ },
+ {
+  "palavra": "abriu",
+  "inicio": 16.7,
+  "fim": 17.14
+ },
+ {
+  "palavra": "sozinha.",
+  "inicio": 17.14,
+  "fim": 17.74
+ },
+ {
+  "palavra": "Lá",
+  "inicio": 18.2,
+  "fim": 18.28
+ },
+ {
+  "palavra": "dentro,",
+  "inicio": 18.28,
+  "fim": 18.7
+ },
+ {
+  "palavra": "só",
+  "inicio": 18.86,
+  "fim": 18.98
+ },
+ {
+  "palavra": "o",
+  "inicio": 18.98,
+  "fim": 19.04
+ },
+ {
+  "palavra": "motorista,",
+  "inicio": 19.04,
+  "fim": 19.62
+ },
+ {
+  "palavra": "sorrindo.",
+  "inicio": 19.62,
+  "fim": 20.68
+ },
+ {
+  "palavra": "Rafael",
+  "inicio": 20.68,
+  "fim": 20.92
+ },
+ {
+  "palavra": "deu",
+  "inicio": 20.92,
+  "fim": 21.3
+ },
+ {
+  "palavra": "um",
+  "inicio": 21.3,
+  "fim": 21.52
+ },
+ {
+  "palavra": "passo",
+  "inicio": 21.52,
+  "fim": 21.66
+ },
+ {
+  "palavra": "para",
+  "inicio": 21.66,
+  "fim": 22.02
+ },
+ {
+  "palavra": "entrar.",
+  "inicio": 22.02,
+  "fim": 22.38
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 22.84,
+  "fim": 23.0
+ },
+ {
+  "palavra": "uma",
+  "inicio": 23.0,
+  "fim": 23.2
+ },
+ {
+  "palavra": "senhora",
+  "inicio": 23.2,
+  "fim": 23.7
+ },
+ {
+  "palavra": "segurou",
+  "inicio": 23.7,
+  "fim": 24.26
+ },
+ {
+  "palavra": "o",
+  "inicio": 24.26,
+  "fim": 24.44
+ },
+ {
+  "palavra": "braço",
+  "inicio": 24.44,
+  "fim": 24.76
+ },
+ {
+  "palavra": "dele.",
+  "inicio": 24.76,
+  "fim": 25.1
+ },
+ {
+  "palavra": "Ela",
+  "inicio": 25.56,
+  "fim": 25.7
+ },
+ {
+  "palavra": "disse,",
+  "inicio": 25.7,
+  "fim": 26.04
+ },
+ {
+  "palavra": "baixinho:",
+  "inicio": 26.24,
+  "fim": 26.74
+ },
+ {
+  "palavra": "não",
+  "inicio": 26.74,
+  "fim": 26.98
+ },
+ {
+  "palavra": "entra",
+  "inicio": 26.98,
+  "fim": 27.3
+ },
+ {
+  "palavra": "nesse.",
+  "inicio": 27.3,
+  "fim": 27.72
+ },
+ {
+  "palavra": "Esse",
+  "inicio": 27.72,
+  "fim": 28.36
+ },
+ {
+  "palavra": "não",
+  "inicio": 28.36,
+  "fim": 28.56
+ },
+ {
+  "palavra": "volta.",
+  "inicio": 28.56,
+  "fim": 29.04
+ },
+ {
+  "palavra": "O",
+  "inicio": 29.56,
+  "fim": 29.7
+ },
+ {
+  "palavra": "ônibus",
+  "inicio": 29.7,
+  "fim": 30.06
+ },
+ {
+  "palavra": "fechou",
+  "inicio": 30.06,
+  "fim": 30.4
+ },
+ {
+  "palavra": "a",
+  "inicio": 30.4,
+  "fim": 30.6
+ },
+ {
+  "palavra": "porta",
+  "inicio": 30.6,
+  "fim": 30.82
+ },
+ {
+  "palavra": "e",
+  "inicio": 30.82,
+  "fim": 31.06
+ },
+ {
+  "palavra": "sumiu",
+  "inicio": 31.06,
+  "fim": 31.34
+ },
+ {
+  "palavra": "no",
+  "inicio": 31.34,
+  "fim": 31.48
+ },
+ {
+  "palavra": "fim",
+  "inicio": 31.48,
+  "fim": 31.6
+ },
+ {
+  "palavra": "da",
+  "inicio": 31.6,
+  "fim": 31.78
+ },
+ {
+  "palavra": "rua.",
+  "inicio": 31.78,
+  "fim": 32.06
+ },
+ {
+  "palavra": "Na",
+  "inicio": 32.56,
+  "fim": 32.62
+ },
+ {
+  "palavra": "noite",
+  "inicio": 32.62,
+  "fim": 32.86
+ },
+ {
+  "palavra": "seguinte,",
+  "inicio": 33.06,
+  "fim": 33.5
+ },
+ {
+  "palavra": "a",
+  "inicio": 33.74,
+  "fim": 33.82
+ },
+ {
+  "palavra": "senhora",
+  "inicio": 33.82,
+  "fim": 34.18
+ },
+ {
+  "palavra": "não",
+  "inicio": 34.18,
+  "fim": 34.44
+ },
+ {
+  "palavra": "estava",
+  "inicio": 34.44,
+  "fim": 34.74
+ },
+ {
+  "palavra": "no",
+  "inicio": 34.74,
+  "fim": 34.92
+ },
+ {
+  "palavra": "ponto.",
+  "inicio": 34.92,
+  "fim": 35.28
+ },
+ {
+  "palavra": "Às",
+  "inicio": 35.8,
+  "fim": 36.02
+ },
+ {
+  "palavra": "onze",
+  "inicio": 36.02,
+  "fim": 36.14
+ },
+ {
+  "palavra": "em",
+  "inicio": 36.14,
+  "fim": 36.32
+ },
+ {
+  "palavra": "ponto,",
+  "inicio": 36.32,
+  "fim": 36.62
+ },
+ {
+  "palavra": "o",
+  "inicio": 36.88,
+  "fim": 37.0
+ },
+ {
+  "palavra": "ônibus",
+  "inicio": 37.0,
+  "fim": 37.34
+ },
+ {
+  "palavra": "parou",
+  "inicio": 37.34,
+  "fim": 37.6
+ },
+ {
+  "palavra": "de",
+  "inicio": 37.6,
+  "fim": 37.76
+ },
+ {
+  "palavra": "novo.",
+  "inicio": 37.76,
+  "fim": 38.1
+ },
+ {
+  "palavra": "Só",
+  "inicio": 38.56,
+  "fim": 38.68
+ },
+ {
+  "palavra": "que",
+  "inicio": 38.68,
+  "fim": 38.86
+ },
+ {
+  "palavra": "dessa",
+  "inicio": 38.86,
+  "fim": 39.12
+ },
+ {
+  "palavra": "vez,",
+  "inicio": 39.12,
+  "fim": 39.46
+ },
+ {
+  "palavra": "ele",
+  "inicio": 39.7,
+  "fim": 39.82
+ },
+ {
+  "palavra": "não",
+  "inicio": 39.82,
+  "fim": 40.0
+ },
+ {
+  "palavra": "estava",
+  "inicio": 40.0,
+  "fim": 40.36
+ },
+ {
+  "palavra": "vazio.",
+  "inicio": 40.36,
+  "fim": 40.88
+ },
+ {
+  "palavra": "Na",
+  "inicio": 41.36,
+  "fim": 41.42
+ },
+ {
+  "palavra": "janela,",
+  "inicio": 41.42,
+  "fim": 41.9
+ },
+ {
+  "palavra": "sentada,",
+  "inicio": 42.06,
+  "fim": 42.56
+ },
+ {
+  "palavra": "estava",
+  "inicio": 42.72,
+  "fim": 43.02
+ },
+ {
+  "palavra": "a",
+  "inicio": 43.02,
+  "fim": 43.18
+ },
+ {
+  "palavra": "senhora.",
+  "inicio": 43.18,
+  "fim": 43.6
+ },
+ {
+  "palavra": "Acenando",
+  "inicio": 43.6,
+  "fim": 44.48
+ },
+ {
+  "palavra": "para",
+  "inicio": 44.48,
+  "fim": 44.8
+ },
+ {
+  "palavra": "ele.",
+  "inicio": 44.8,
+  "fim": 45.14
+ },
+ {
+  "palavra": "Rafael",
+  "inicio": 45.14,
+  "fim": 46.1
+ },
+ {
+  "palavra": "correu",
+  "inicio": 46.1,
+  "fim": 46.4
+ },
+ {
+  "palavra": "para",
+  "inicio": 46.4,
+  "fim": 46.62
+ },
+ {
+  "palavra": "casa",
+  "inicio": 46.62,
+  "fim": 46.94
+ },
+ {
+  "palavra": "e",
+  "inicio": 46.94,
+  "fim": 47.22
+ },
+ {
+  "palavra": "não",
+  "inicio": 47.22,
+  "fim": 47.32
+ },
+ {
+  "palavra": "dormiu.",
+  "inicio": 47.32,
+  "fim": 47.78
+ },
+ {
+  "palavra": "De",
+  "inicio": 48.22,
+  "fim": 48.3
+ },
+ {
+  "palavra": "manhã,",
+  "inicio": 48.3,
+  "fim": 48.66
+ },
+ {
+  "palavra": "a",
+  "inicio": 48.86,
+  "fim": 48.92
+ },
+ {
+  "palavra": "vizinha",
+  "inicio": 48.92,
+  "fim": 49.22
+ },
+ {
+  "palavra": "contou",
+  "inicio": 49.22,
+  "fim": 49.6
+ },
+ {
+  "palavra": "uma",
+  "inicio": 49.6,
+  "fim": 49.78
+ },
+ {
+  "palavra": "coisa",
+  "inicio": 49.78,
+  "fim": 50.12
+ },
+ {
+  "palavra": "que",
+  "inicio": 50.12,
+  "fim": 50.42
+ },
+ {
+  "palavra": "gelou",
+  "inicio": 50.42,
+  "fim": 50.74
+ },
+ {
+  "palavra": "o",
+  "inicio": 50.74,
+  "fim": 50.88
+ },
+ {
+  "palavra": "sangue",
+  "inicio": 50.88,
+  "fim": 51.2
+ },
+ {
+  "palavra": "dele.",
+  "inicio": 51.2,
+  "fim": 51.5
+ },
+ {
+  "palavra": "A",
+  "inicio": 51.9,
+  "fim": 52.0
+ },
+ {
+  "palavra": "senhora",
+  "inicio": 52.0,
+  "fim": 52.4
+ },
+ {
+  "palavra": "do",
+  "inicio": 52.4,
+  "fim": 52.54
+ },
+ {
+  "palavra": "ponto",
+  "inicio": 52.54,
+  "fim": 52.78
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 52.78,
+  "fim": 53.16
+ },
+ {
+  "palavra": "morrido",
+  "inicio": 53.16,
+  "fim": 53.64
+ },
+ {
+  "palavra": "três",
+  "inicio": 53.64,
+  "fim": 53.98
+ },
+ {
+  "palavra": "dias",
+  "inicio": 53.98,
+  "fim": 54.28
+ },
+ {
+  "palavra": "antes.",
+  "inicio": 54.28,
+  "fim": 54.74
+ },
+ {
+  "palavra": "Antes",
+  "inicio": 54.74,
+  "fim": 55.52
+ },
+ {
+  "palavra": "mesmo",
+  "inicio": 55.52,
+  "fim": 56.02
+ },
+ {
+  "palavra": "de",
+  "inicio": 56.02,
+  "fim": 56.24
+ },
+ {
+  "palavra": "segurar",
+  "inicio": 56.24,
+  "fim": 56.68
+ },
+ {
+  "palavra": "o",
+  "inicio": 56.68,
+  "fim": 56.86
+ },
+ {
+  "palavra": "braço",
+  "inicio": 56.86,
+  "fim": 57.22
+ },
+ {
+  "palavra": "dele.",
+  "inicio": 57.22,
+  "fim": 57.54
+ },
+ {
+  "palavra": "Ela",
+  "inicio": 58.02,
+  "fim": 58.16
+ },
+ {
+  "palavra": "não",
+  "inicio": 58.16,
+  "fim": 58.36
+ },
+ {
+  "palavra": "estava",
+  "inicio": 58.36,
+  "fim": 58.68
+ },
+ {
+  "palavra": "esperando",
+  "inicio": 58.68,
+  "fim": 59.2
+ },
+ {
+  "palavra": "o",
+  "inicio": 59.2,
+  "fim": 59.46
+ },
+ {
+  "palavra": "ônibus.",
+  "inicio": 59.46,
+  "fim": 59.98
+ },
+ {
+  "palavra": "Ela",
+  "inicio": 60.38,
+  "fim": 60.58
+ },
+ {
+  "palavra": "estava",
+  "inicio": 60.58,
+  "fim": 60.88
+ },
+ {
+  "palavra": "esperando",
+  "inicio": 60.88,
+  "fim": 61.44
+ },
+ {
+  "palavra": "o",
+  "inicio": 61.44,
+  "fim": 61.66
+ },
+ {
+  "palavra": "Rafael.",
+  "inicio": 61.66,
+  "fim": 61.96
+ },
+ {
+  "palavra": "Para",
+  "inicio": 62.58,
+  "fim": 62.72
+ },
+ {
+  "palavra": "avisar.",
+  "inicio": 62.72,
+  "fim": 63.32
+ },
+ {
+  "palavra": "Hoje",
+  "inicio": 63.62,
+  "fim": 64.0
+ },
+ {
+  "palavra": "é",
+  "inicio": 64.0,
+  "fim": 64.22
+ },
+ {
+  "palavra": "a",
+  "inicio": 64.22,
+  "fim": 64.3
+ },
+ {
+  "palavra": "terceira",
+  "inicio": 64.3,
+  "fim": 64.78
+ },
+ {
+  "palavra": "noite.",
+  "inicio": 64.78,
+  "fim": 65.12
+ },
+ {
+  "palavra": "E",
+  "inicio": 65.12,
+  "fim": 65.86
+ },
+ {
+  "palavra": "está",
+  "inicio": 65.86,
+  "fim": 66.14
+ },
+ {
+  "palavra": "chovendo",
+  "inicio": 66.14,
+  "fim": 66.72
+ },
+ {
+  "palavra": "de",
+  "inicio": 66.72,
+  "fim": 66.96
+ },
+ {
+  "palavra": "novo.",
+  "inicio": 66.96,
+  "fim": 67.38
+ },
+ {
+  "palavra": "O",
+  "inicio": 67.84,
+  "fim": 67.96
+ },
+ {
+  "palavra": "ônibus",
+  "inicio": 67.96,
+  "fim": 68.52
+ },
+ {
+  "palavra": "acabou",
+  "inicio": 68.52,
+  "fim": 68.82
+ },
+ {
+  "palavra": "de",
+  "inicio": 68.82,
+  "fim": 69.1
+ },
+ {
+  "palavra": "parar.",
+  "inicio": 69.1,
+  "fim": 69.38
+ },
+ {
+  "palavra": "A",
+  "inicio": 69.9,
+  "fim": 70.02
+ },
+ {
+  "palavra": "porta",
+  "inicio": 70.02,
+  "fim": 70.34
+ },
+ {
+  "palavra": "abriu.",
+  "inicio": 70.34,
+  "fim": 70.9
+ },
+ {
+  "palavra": "E",
+  "inicio": 71.06,
+  "fim": 71.4
+ },
+ {
+  "palavra": "o",
+  "inicio": 71.4,
+  "fim": 71.48
+ },
+ {
+  "palavra": "motorista",
+  "inicio": 71.48,
+  "fim": 72.1
+ },
+ {
+  "palavra": "chamou",
+  "inicio": 72.1,
+  "fim": 72.54
+ },
+ {
+  "palavra": "o",
+  "inicio": 72.54,
+  "fim": 72.68
+ },
+ {
+  "palavra": "Rafael",
+  "inicio": 72.68,
+  "fim": 73.0
+ },
+ {
+  "palavra": "pelo",
+  "inicio": 73.0,
+  "fim": 73.3
+ },
+ {
+  "palavra": "nome.",
+  "inicio": 73.3,
+  "fim": 73.64
+ },
+ {
+  "palavra": "Só",
+  "inicio": 74.04,
+  "fim": 74.2
+ },
+ {
+  "palavra": "que",
+  "inicio": 74.2,
+  "fim": 74.34
+ },
+ {
+  "palavra": "dessa",
+  "inicio": 74.34,
+  "fim": 74.58
+ },
+ {
+  "palavra": "vez,",
+  "inicio": 74.58,
+  "fim": 74.9
+ },
+ {
+  "palavra": "não",
+  "inicio": 74.9,
+  "fim": 75.26
+ },
+ {
+  "palavra": "tem",
+  "inicio": 75.26,
+  "fim": 75.44
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 75.44,
+  "fim": 75.82
+ },
+ {
+  "palavra": "para",
+  "inicio": 75.82,
+  "fim": 76.16
+ },
+ {
+  "palavra": "segurar",
+  "inicio": 76.16,
+  "fim": 76.58
+ },
+ {
+  "palavra": "o",
+  "inicio": 76.58,
+  "fim": 76.72
+ },
+ {
+  "palavra": "braço",
+  "inicio": 76.72,
+  "fim": 77.08
+ },
+ {
+  "palavra": "dele.",
+  "inicio": 77.08,
+  "fim": 77.42
+ },
+ {
+  "palavra": "E",
+  "inicio": 77.86,
+  "fim": 77.94
+ },
+ {
+  "palavra": "você?",
+  "inicio": 77.94,
+  "fim": 78.34
+ },
+ {
+  "palavra": "Entraria",
+  "inicio": 78.8,
+  "fim": 79.34
+ },
+ {
+  "palavra": "nesse",
+  "inicio": 79.34,
+  "fim": 79.56
+ },
+ {
+  "palavra": "ônibus,",
+  "inicio": 79.56,
+  "fim": 80.2
+ },
+ {
+  "palavra": "ou",
+  "inicio": 80.2,
+  "fim": 80.36
+ },
+ {
+  "palavra": "sairia",
+  "inicio": 80.36,
+  "fim": 80.82
+ },
+ {
+  "palavra": "correndo?",
+  "inicio": 80.82,
+  "fim": 81.34
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 81.78,
+  "fim": 82.22
+ },
+ {
+  "palavra": "aqui",
+  "inicio": 82.22,
+  "fim": 82.5
+ },
+ {
+  "palavra": "embaixo.",
+  "inicio": 82.5,
+  "fim": 83.16
+ }
+]
