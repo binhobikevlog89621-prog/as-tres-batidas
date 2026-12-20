@@ -1,0 +1,125 @@
+{
+  "duracao": 84.15,
+  "efeitos": [
+    {
+      "som": "chuva",
+      "t": 0,
+      "ganho": 0.35,
+      "dur": 48.22
+    },
+    {
+      "som": "passos",
+      "t": 6.4,
+      "ganho": 0.35
+    },
+    {
+      "som": "passos",
+      "t": 8,
+      "ganho": 0.35
+    },
+    {
+      "som": "pneumatica",
+      "t": 16.56,
+      "ganho": 0.7
+    },
+    {
+      "som": "passos",
+      "t": 20.78,
+      "ganho": 0.4
+    },
+    {
+      "som": "impacto",
+      "t": 23.44,
+      "ganho": 0.7
+    },
+    {
+      "som": "impacto",
+      "t": 27.72,
+      "ganho": 0.55
+    },
+    {
+      "som": "pneumatica",
+      "t": 29.66,
+      "ganho": 0.5
+    },
+    {
+      "som": "motor",
+      "t": 30.06,
+      "ganho": 0.45,
+      "dur": 3.0000000000000036
+    },
+    {
+      "som": "impacto",
+      "t": 38.56,
+      "ganho": 0.8
+    },
+    {
+      "som": "susto",
+      "t": 43.6,
+      "ganho": 0.7
+    },
+    {
+      "som": "passos",
+      "t": 45.14,
+      "ganho": 0.45
+    },
+    {
+      "som": "passos",
+      "t": 46.04,
+      "ganho": 0.45
+    },
+    {
+      "som": "impacto",
+      "t": 50.42,
+      "ganho": 0.6
+    },
+    {
+      "som": "impacto",
+      "t": 52.2,
+      "ganho": 0.9
+    },
+    {
+      "som": "chuva",
+      "t": 54.74,
+      "ganho": 0.3,
+      "dur": 23.119999999999997
+    },
+    {
+      "som": "impacto",
+      "t": 62.42,
+      "ganho": 0.6
+    },
+    {
+      "som": "pneumatica",
+      "t": 69.9,
+      "ganho": 0.75
+    },
+    {
+      "som": "impacto",
+      "t": 73.3,
+      "ganho": 0.9
+    },
+    {
+      "som": "passos",
+      "t": 75.24,
+      "ganho": 0.35
+    },
+    {
+      "som": "chuva",
+      "t": 77.86,
+      "ganho": 0.35,
+      "dur": 6.290000000000006
+    },
+    {
+      "som": "pneumatica",
+      "t": 79.86,
+      "ganho": 0.5
+    },
+    {
+      "som": "motor",
+      "t": 80.46,
+      "ganho": 0.4,
+      "dur": 3.690000000000006
+    }
+  ]
+}
