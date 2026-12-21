@@ -1,0 +1,146 @@
+{
+  "duracao": 74.95,
+  "silencio": [
+    [
+      35.36,
+      39.059999999999995
+    ]
+  ],
+  "efeitos": [
+    {
+      "som": "chuva",
+      "t": 0,
+      "ganho": 0.35,
+      "dur": 35.36
+    },
+    {
+      "som": "motor",
+      "t": 0,
+      "ganho": 0.35,
+      "dur": 1.86
+    },
+    {
+      "som": "impacto",
+      "t": 1.56,
+      "ganho": 1
+    },
+    {
+      "som": "chiado",
+      "t": 1.56,
+      "ganho": 0.25
+    },
+    {
+      "som": "impacto",
+      "t": 4.94,
+      "ganho": 0.7
+    },
+    {
+      "som": "chiado",
+      "t": 4.94,
+      "ganho": 0.25
+    },
+    {
+      "som": "motor",
+      "t": 9.84,
+      "ganho": 0.35,
+      "dur": 3.0999999999999996
+    },
+    {
+      "som": "impacto",
+      "t": 14.9,
+      "ganho": 0.9
+    },
+    {
+      "som": "chiado",
+      "t": 14.9,
+      "ganho": 0.25
+    },
+    {
+      "som": "impacto",
+      "t": 23.22,
+      "ganho": 0.35
+    },
+    {
+      "som": "impacto",
+      "t": 23.91,
+      "ganho": 0.35
+    },
+    {
+      "som": "impacto",
+      "t": 24.59,
+      "ganho": 0.35
+    },
+    {
+      "som": "impacto",
+      "t": 25.28,
+      "ganho": 0.35
+    },
+    {
+      "som": "passos",
+      "t": 27.74,
+      "ganho": 0.35
+    },
+    {
+      "som": "passos",
+      "t": 29.44,
+      "ganho": 0.35
+    },
+    {
+      "som": "passos",
+      "t": 31.96,
+      "ganho": 0.4
+    },
+    {
+      "som": "impacto",
+      "t": 31.96,
+      "ganho": 0.45
+    },
+    {
+      "som": "impacto",
+      "t": 45.5,
+      "ganho": 0.5
+    },
+    {
+      "som": "impacto",
+      "t": 52.64,
+      "ganho": 0.8
+    },
+    {
+      "som": "impacto",
+      "t": 57.12,
+      "ganho": 1
+    },
+    {
+      "som": "chiado",
+      "t": 57.12,
+      "ganho": 0.3
+    },
+    {
+      "som": "chuva",
+      "t": 58.82,
+      "ganho": 0.35,
+      "dur": 16.130000000000003
+    },
+    {
+      "som": "passos",
+      "t": 63.38,
+      "ganho": 0.3
+    },
+    {
+      "som": "impacto",
+      "t": 66.02,
+      "ganho": 1
+    },
+    {
+      "som": "chiado",
+      "t": 66.02,
+      "ganho": 0.25
+    },
+    {
+      "som": "motor",
+      "t": 69.7,
+      "ganho": 0.3,
+      "dur": 5.25
+    }
+  ]
+}
