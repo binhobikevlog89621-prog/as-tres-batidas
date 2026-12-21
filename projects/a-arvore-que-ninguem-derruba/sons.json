@@ -1,0 +1,157 @@
+{
+  "duracao": 75.34,
+  "efeitos": [
+    {
+      "som": "escavadeira",
+      "t": 0,
+      "ganho": 0.5
+    },
+    {
+      "som": "vento",
+      "t": 0,
+      "ganho": 0.35
+    },
+    {
+      "som": "impacto",
+      "t": 2.88,
+      "ganho": 0.7
+    },
+    {
+      "som": "motor",
+      "t": 5.04,
+      "ganho": 0.3,
+      "dur": 4.659999999999999
+    },
+    {
+      "som": "escavadeira",
+      "t": 5.54,
+      "ganho": 0.35
+    },
+    {
+      "som": "impacto",
+      "t": 11.72,
+      "ganho": 0.6
+    },
+    {
+      "som": "escavadeira",
+      "t": 21.06,
+      "ganho": 0.45
+    },
+    {
+      "som": "escavadeira",
+      "t": 22.56,
+      "ganho": 0.4
+    },
+    {
+      "som": "pancada",
+      "t": 22.93,
+      "ganho": 0.45
+    },
+    {
+      "som": "pancada",
+      "t": 23.67,
+      "ganho": 0.45
+    },
+    {
+      "som": "pancada",
+      "t": 24.41,
+      "ganho": 0.45
+    },
+    {
+      "som": "pancada",
+      "t": 25.15,
+      "ganho": 0.45
+    },
+    {
+      "som": "passos",
+      "t": 28.06,
+      "ganho": 0.35
+    },
+    {
+      "som": "escavadeira",
+      "t": 28.76,
+      "ganho": 0.45
+    },
+    {
+      "som": "escavadeira",
+      "t": 31.8,
+      "ganho": 0.5
+    },
+    {
+      "som": "impacto",
+      "t": 39.22,
+      "ganho": 0.9
+    },
+    {
+      "som": "susto",
+      "t": 40.88,
+      "ganho": 0.5
+    },
+    {
+      "som": "escavadeira",
+      "t": 44.08,
+      "ganho": 0.3
+    },
+    {
+      "som": "vento",
+      "t": 48.08,
+      "ganho": 0.4
+    },
+    {
+      "som": "impacto",
+      "t": 48.28,
+      "ganho": 0.7
+    },
+    {
+      "som": "vento",
+      "t": 53.06,
+      "ganho": 0.5
+    },
+    {
+      "som": "impacto",
+      "t": 53.46,
+      "ganho": 0.6
+    },
+    {
+      "som": "motor",
+      "t": 55.52,
+      "ganho": 0.5,
+      "dur": 2.180000000000007
+    },
+    {
+      "som": "impacto",
+      "t": 55.52,
+      "ganho": 0.6
+    },
+    {
+      "som": "escavadeira",
+      "t": 57.7,
+      "ganho": 0.5
+    },
+    {
+      "som": "escavadeira",
+      "t": 60.2,
+      "ganho": 0.5
+    },
+    {
+      "som": "vento",
+      "t": 62.1,
+      "ganho": 0.45
+    },
+    {
+      "som": "impacto",
+      "t": 67.12,
+      "ganho": 1
+    },
+    {
+      "som": "vento",
+      "t": 68.62,
+      "ganho": 0.35
+    },
+    {
+      "som": "escavadeira",
+      "t": 69.12,
+      "ganho": 0.45
+    }
+  ]
+}
