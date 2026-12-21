@@ -1,0 +1,962 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.18
+ },
+ {
+  "palavra": "carro",
+  "inicio": 0.18,
+  "fim": 0.48
+ },
+ {
+  "palavra": "entrou",
+  "inicio": 0.48,
+  "fim": 1.0
+ },
+ {
+  "palavra": "na",
+  "inicio": 1.0,
+  "fim": 1.14
+ },
+ {
+  "palavra": "ponte.",
+  "inicio": 1.14,
+  "fim": 1.56
+ },
+ {
+  "palavra": "E",
+  "inicio": 1.56,
+  "fim": 2.1
+ },
+ {
+  "palavra": "nunca",
+  "inicio": 2.1,
+  "fim": 2.32
+ },
+ {
+  "palavra": "chegou",
+  "inicio": 2.32,
+  "fim": 2.78
+ },
+ {
+  "palavra": "do",
+  "inicio": 2.78,
+  "fim": 3.02
+ },
+ {
+  "palavra": "outro",
+  "inicio": 3.02,
+  "fim": 3.28
+ },
+ {
+  "palavra": "lado.",
+  "inicio": 3.28,
+  "fim": 3.74
+ },
+ {
+  "palavra": "E",
+  "inicio": 4.04,
+  "fim": 4.26
+ },
+ {
+  "palavra": "ele",
+  "inicio": 4.26,
+  "fim": 4.4
+ },
+ {
+  "palavra": "não",
+  "inicio": 4.4,
+  "fim": 4.58
+ },
+ {
+  "palavra": "foi",
+  "inicio": 4.58,
+  "fim": 4.86
+ },
+ {
+  "palavra": "o",
+  "inicio": 4.86,
+  "fim": 4.98
+ },
+ {
+  "palavra": "primeiro.",
+  "inicio": 4.98,
+  "fim": 5.4
+ },
+ {
+  "palavra": "Caio",
+  "inicio": 5.96,
+  "fim": 6.16
+ },
+ {
+  "palavra": "era",
+  "inicio": 6.16,
+  "fim": 6.3
+ },
+ {
+  "palavra": "vigia",
+  "inicio": 6.3,
+  "fim": 6.62
+ },
+ {
+  "palavra": "noturno,",
+  "inicio": 6.62,
+  "fim": 7.14
+ },
+ {
+  "palavra": "numa",
+  "inicio": 7.14,
+  "fim": 7.46
+ },
+ {
+  "palavra": "cabine",
+  "inicio": 7.46,
+  "fim": 7.88
+ },
+ {
+  "palavra": "bem",
+  "inicio": 7.88,
+  "fim": 8.18
+ },
+ {
+  "palavra": "na",
+  "inicio": 8.18,
+  "fim": 8.42
+ },
+ {
+  "palavra": "entrada",
+  "inicio": 8.42,
+  "fim": 8.74
+ },
+ {
+  "palavra": "da",
+  "inicio": 8.74,
+  "fim": 8.96
+ },
+ {
+  "palavra": "ponte.",
+  "inicio": 8.96,
+  "fim": 9.44
+ },
+ {
+  "palavra": "Todo",
+  "inicio": 9.84,
+  "fim": 9.94
+ },
+ {
+  "palavra": "dia,",
+  "inicio": 9.94,
+  "fim": 10.42
+ },
+ {
+  "palavra": "às",
+  "inicio": 10.54,
+  "fim": 10.66
+ },
+ {
+  "palavra": "três",
+  "inicio": 10.66,
+  "fim": 10.88
+ },
+ {
+  "palavra": "da",
+  "inicio": 10.88,
+  "fim": 11.04
+ },
+ {
+  "palavra": "manhã,",
+  "inicio": 11.04,
+  "fim": 11.34
+ },
+ {
+  "palavra": "um",
+  "inicio": 11.34,
+  "fim": 11.58
+ },
+ {
+  "palavra": "carro",
+  "inicio": 11.58,
+  "fim": 11.86
+ },
+ {
+  "palavra": "atravessava.",
+  "inicio": 11.86,
+  "fim": 12.62
+ },
+ {
+  "palavra": "E",
+  "inicio": 12.94,
+  "fim": 13.1
+ },
+ {
+  "palavra": "no",
+  "inicio": 13.1,
+  "fim": 13.2
+ },
+ {
+  "palavra": "meio",
+  "inicio": 13.2,
+  "fim": 13.44
+ },
+ {
+  "palavra": "do",
+  "inicio": 13.44,
+  "fim": 13.58
+ },
+ {
+  "palavra": "caminho,",
+  "inicio": 13.58,
+  "fim": 13.9
+ },
+ {
+  "palavra": "simplesmente",
+  "inicio": 13.9,
+  "fim": 14.8
+ },
+ {
+  "palavra": "sumia.",
+  "inicio": 14.8,
+  "fim": 15.46
+ },
+ {
+  "palavra": "Sem",
+  "inicio": 15.92,
+  "fim": 16.02
+ },
+ {
+  "palavra": "barulho.",
+  "inicio": 16.02,
+  "fim": 16.66
+ },
+ {
+  "palavra": "Sem",
+  "inicio": 17.14,
+  "fim": 17.3
+ },
+ {
+  "palavra": "batida.",
+  "inicio": 17.3,
+  "fim": 17.98
+ },
+ {
+  "palavra": "Sem",
+  "inicio": 18.5,
+  "fim": 18.66
+ },
+ {
+  "palavra": "nenhum",
+  "inicio": 18.66,
+  "fim": 19.06
+ },
+ {
+  "palavra": "pedaço",
+  "inicio": 19.06,
+  "fim": 19.6
+ },
+ {
+  "palavra": "no",
+  "inicio": 19.6,
+  "fim": 19.78
+ },
+ {
+  "palavra": "rio.",
+  "inicio": 19.78,
+  "fim": 20.06
+ },
+ {
+  "palavra": "Em",
+  "inicio": 20.5,
+  "fim": 20.64
+ },
+ {
+  "palavra": "um",
+  "inicio": 20.64,
+  "fim": 20.76
+ },
+ {
+  "palavra": "mês,",
+  "inicio": 20.76,
+  "fim": 20.98
+ },
+ {
+  "palavra": "Caio",
+  "inicio": 20.98,
+  "fim": 21.38
+ },
+ {
+  "palavra": "contou",
+  "inicio": 21.38,
+  "fim": 21.68
+ },
+ {
+  "palavra": "sete",
+  "inicio": 21.86,
+  "fim": 22.14
+ },
+ {
+  "palavra": "carros.",
+  "inicio": 22.14,
+  "fim": 22.54
+ },
+ {
+  "palavra": "Sete",
+  "inicio": 22.92,
+  "fim": 23.34
+ },
+ {
+  "palavra": "carros",
+  "inicio": 23.34,
+  "fim": 23.66
+ },
+ {
+  "palavra": "que",
+  "inicio": 23.66,
+  "fim": 23.82
+ },
+ {
+  "palavra": "entraram,",
+  "inicio": 23.82,
+  "fim": 24.4
+ },
+ {
+  "palavra": "e",
+  "inicio": 24.4,
+  "fim": 24.6
+ },
+ {
+  "palavra": "nunca",
+  "inicio": 24.6,
+  "fim": 24.82
+ },
+ {
+  "palavra": "saíram.",
+  "inicio": 24.82,
+  "fim": 25.34
+ },
+ {
+  "palavra": "Ninguém",
+  "inicio": 25.82,
+  "fim": 26.12
+ },
+ {
+  "palavra": "acreditava",
+  "inicio": 26.12,
+  "fim": 27.02
+ },
+ {
+  "palavra": "nele.",
+  "inicio": 27.02,
+  "fim": 27.44
+ },
+ {
+  "palavra": "Então,",
+  "inicio": 27.44,
+  "fim": 28.18
+ },
+ {
+  "palavra": "numa",
+  "inicio": 28.36,
+  "fim": 28.56
+ },
+ {
+  "palavra": "noite",
+  "inicio": 28.56,
+  "fim": 28.84
+ },
+ {
+  "palavra": "de",
+  "inicio": 28.84,
+  "fim": 29.06
+ },
+ {
+  "palavra": "chuva,",
+  "inicio": 29.06,
+  "fim": 29.48
+ },
+ {
+  "palavra": "ele",
+  "inicio": 29.78,
+  "fim": 29.86
+ },
+ {
+  "palavra": "decidiu",
+  "inicio": 29.86,
+  "fim": 30.46
+ },
+ {
+  "palavra": "atravessar",
+  "inicio": 30.46,
+  "fim": 31.0
+ },
+ {
+  "palavra": "a",
+  "inicio": 31.0,
+  "fim": 31.1
+ },
+ {
+  "palavra": "pé.",
+  "inicio": 31.1,
+  "fim": 31.3
+ },
+ {
+  "palavra": "Às",
+  "inicio": 31.76,
+  "fim": 31.9
+ },
+ {
+  "palavra": "três",
+  "inicio": 31.9,
+  "fim": 32.1
+ },
+ {
+  "palavra": "em",
+  "inicio": 32.1,
+  "fim": 32.28
+ },
+ {
+  "palavra": "ponto,",
+  "inicio": 32.28,
+  "fim": 32.6
+ },
+ {
+  "palavra": "ele",
+  "inicio": 32.6,
+  "fim": 33.0
+ },
+ {
+  "palavra": "pisou",
+  "inicio": 33.0,
+  "fim": 33.32
+ },
+ {
+  "palavra": "na",
+  "inicio": 33.32,
+  "fim": 33.46
+ },
+ {
+  "palavra": "ponte.",
+  "inicio": 33.46,
+  "fim": 33.9
+ },
+ {
+  "palavra": "No",
+  "inicio": 34.34,
+  "fim": 34.42
+ },
+ {
+  "palavra": "meio",
+  "inicio": 34.42,
+  "fim": 34.64
+ },
+ {
+  "palavra": "do",
+  "inicio": 34.64,
+  "fim": 34.8
+ },
+ {
+  "palavra": "caminho,",
+  "inicio": 34.8,
+  "fim": 35.1
+ },
+ {
+  "palavra": "a",
+  "inicio": 35.36,
+  "fim": 35.44
+ },
+ {
+  "palavra": "chuva",
+  "inicio": 35.44,
+  "fim": 35.74
+ },
+ {
+  "palavra": "parou",
+  "inicio": 35.74,
+  "fim": 36.04
+ },
+ {
+  "palavra": "de",
+  "inicio": 36.04,
+  "fim": 36.18
+ },
+ {
+  "palavra": "repente.",
+  "inicio": 36.18,
+  "fim": 36.64
+ },
+ {
+  "palavra": "E",
+  "inicio": 37.2,
+  "fim": 37.3
+ },
+ {
+  "palavra": "tudo",
+  "inicio": 37.3,
+  "fim": 37.56
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 37.56,
+  "fim": 37.96
+ },
+ {
+  "palavra": "em",
+  "inicio": 37.96,
+  "fim": 38.18
+ },
+ {
+  "palavra": "silêncio.",
+  "inicio": 38.18,
+  "fim": 38.82
+ },
+ {
+  "palavra": "Do",
+  "inicio": 39.26,
+  "fim": 39.34
+ },
+ {
+  "palavra": "outro",
+  "inicio": 39.34,
+  "fim": 39.6
+ },
+ {
+  "palavra": "lado,",
+  "inicio": 39.6,
+  "fim": 40.0
+ },
+ {
+  "palavra": "ele",
+  "inicio": 40.1,
+  "fim": 40.3
+ },
+ {
+  "palavra": "viu",
+  "inicio": 40.3,
+  "fim": 40.5
+ },
+ {
+  "palavra": "a",
+  "inicio": 40.5,
+  "fim": 40.64
+ },
+ {
+  "palavra": "cidade",
+  "inicio": 40.64,
+  "fim": 40.9
+ },
+ {
+  "palavra": "dele.",
+  "inicio": 40.9,
+  "fim": 41.44
+ },
+ {
+  "palavra": "Igualzinha.",
+  "inicio": 42.16,
+  "fim": 42.72
+ },
+ {
+  "palavra": "Só",
+  "inicio": 43.16,
+  "fim": 43.3
+ },
+ {
+  "palavra": "que",
+  "inicio": 43.3,
+  "fim": 43.48
+ },
+ {
+  "palavra": "lá",
+  "inicio": 43.48,
+  "fim": 43.66
+ },
+ {
+  "palavra": "estavam",
+  "inicio": 43.66,
+  "fim": 44.04
+ },
+ {
+  "palavra": "os",
+  "inicio": 44.04,
+  "fim": 44.3
+ },
+ {
+  "palavra": "sete",
+  "inicio": 44.3,
+  "fim": 44.58
+ },
+ {
+  "palavra": "carros.",
+  "inicio": 44.58,
+  "fim": 45.02
+ },
+ {
+  "palavra": "Parados.",
+  "inicio": 45.5,
+  "fim": 46.02
+ },
+ {
+  "palavra": "Com",
+  "inicio": 46.02,
+  "fim": 46.64
+ },
+ {
+  "palavra": "os",
+  "inicio": 46.64,
+  "fim": 46.82
+ },
+ {
+  "palavra": "faróis",
+  "inicio": 46.82,
+  "fim": 47.22
+ },
+ {
+  "palavra": "acesos.",
+  "inicio": 47.22,
+  "fim": 47.94
+ },
+ {
+  "palavra": "E",
+  "inicio": 47.94,
+  "fim": 48.36
+ },
+ {
+  "palavra": "os",
+  "inicio": 48.36,
+  "fim": 48.52
+ },
+ {
+  "palavra": "motoristas,",
+  "inicio": 48.52,
+  "fim": 49.2
+ },
+ {
+  "palavra": "de",
+  "inicio": 49.2,
+  "fim": 49.46
+ },
+ {
+  "palavra": "pé,",
+  "inicio": 49.46,
+  "fim": 49.7
+ },
+ {
+  "palavra": "olhando",
+  "inicio": 49.7,
+  "fim": 50.04
+ },
+ {
+  "palavra": "para",
+  "inicio": 50.04,
+  "fim": 50.3
+ },
+ {
+  "palavra": "ele.",
+  "inicio": 50.3,
+  "fim": 50.62
+ },
+ {
+  "palavra": "Um",
+  "inicio": 51.04,
+  "fim": 51.14
+ },
+ {
+  "palavra": "velhinho",
+  "inicio": 51.14,
+  "fim": 51.48
+ },
+ {
+  "palavra": "sorriu",
+  "inicio": 51.48,
+  "fim": 51.94
+ },
+ {
+  "palavra": "e",
+  "inicio": 51.94,
+  "fim": 52.06
+ },
+ {
+  "palavra": "disse:",
+  "inicio": 52.06,
+  "fim": 52.42
+ },
+ {
+  "palavra": "você",
+  "inicio": 52.64,
+  "fim": 52.82
+ },
+ {
+  "palavra": "demorou.",
+  "inicio": 52.82,
+  "fim": 53.32
+ },
+ {
+  "palavra": "Caio",
+  "inicio": 53.8,
+  "fim": 54.1
+ },
+ {
+  "palavra": "se",
+  "inicio": 54.1,
+  "fim": 54.3
+ },
+ {
+  "palavra": "virou",
+  "inicio": 54.3,
+  "fim": 54.64
+ },
+ {
+  "palavra": "para",
+  "inicio": 54.64,
+  "fim": 54.88
+ },
+ {
+  "palavra": "voltar.",
+  "inicio": 54.88,
+  "fim": 55.28
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 55.28,
+  "fim": 55.92
+ },
+ {
+  "palavra": "a",
+  "inicio": 55.92,
+  "fim": 56.08
+ },
+ {
+  "palavra": "ponte",
+  "inicio": 56.08,
+  "fim": 56.4
+ },
+ {
+  "palavra": "atrás",
+  "inicio": 56.4,
+  "fim": 56.74
+ },
+ {
+  "palavra": "dele",
+  "inicio": 56.74,
+  "fim": 57.117
+ },
+ {
+  "palavra": "não",
+  "inicio": 57.117,
+  "fim": 57.4
+ },
+ {
+  "palavra": "existia",
+  "inicio": 57.4,
+  "fim": 57.96
+ },
+ {
+  "palavra": "mais.",
+  "inicio": 57.96,
+  "fim": 58.36
+ },
+ {
+  "palavra": "Na",
+  "inicio": 58.82,
+  "fim": 58.9
+ },
+ {
+  "palavra": "noite",
+  "inicio": 58.9,
+  "fim": 59.1
+ },
+ {
+  "palavra": "seguinte,",
+  "inicio": 59.1,
+  "fim": 59.58
+ },
+ {
+  "palavra": "um",
+  "inicio": 60.12,
+  "fim": 60.22
+ },
+ {
+  "palavra": "novo",
+  "inicio": 60.22,
+  "fim": 60.38
+ },
+ {
+  "palavra": "vigia",
+  "inicio": 60.38,
+  "fim": 60.76
+ },
+ {
+  "palavra": "começou",
+  "inicio": 60.76,
+  "fim": 61.24
+ },
+ {
+  "palavra": "a",
+  "inicio": 61.24,
+  "fim": 61.44
+ },
+ {
+  "palavra": "trabalhar",
+  "inicio": 61.44,
+  "fim": 61.74
+ },
+ {
+  "palavra": "na",
+  "inicio": 61.74,
+  "fim": 62.06
+ },
+ {
+  "palavra": "cabine.",
+  "inicio": 62.06,
+  "fim": 62.54
+ },
+ {
+  "palavra": "E",
+  "inicio": 62.98,
+  "fim": 63.06
+ },
+ {
+  "palavra": "às",
+  "inicio": 63.06,
+  "fim": 63.18
+ },
+ {
+  "palavra": "três",
+  "inicio": 63.18,
+  "fim": 63.42
+ },
+ {
+  "palavra": "da",
+  "inicio": 63.42,
+  "fim": 63.58
+ },
+ {
+  "palavra": "manhã,",
+  "inicio": 63.58,
+  "fim": 63.94
+ },
+ {
+  "palavra": "ele",
+  "inicio": 63.94,
+  "fim": 64.32
+ },
+ {
+  "palavra": "viu",
+  "inicio": 64.32,
+  "fim": 64.5
+ },
+ {
+  "palavra": "um",
+  "inicio": 64.5,
+  "fim": 64.7
+ },
+ {
+  "palavra": "homem",
+  "inicio": 64.7,
+  "fim": 64.92
+ },
+ {
+  "palavra": "entrar",
+  "inicio": 64.92,
+  "fim": 65.34
+ },
+ {
+  "palavra": "na",
+  "inicio": 65.34,
+  "fim": 65.58
+ },
+ {
+  "palavra": "ponte.",
+  "inicio": 65.58,
+  "fim": 66.02
+ },
+ {
+  "palavra": "E",
+  "inicio": 66.02,
+  "fim": 66.54
+ },
+ {
+  "palavra": "nunca",
+  "inicio": 66.54,
+  "fim": 66.76
+ },
+ {
+  "palavra": "chegar",
+  "inicio": 66.76,
+  "fim": 67.2
+ },
+ {
+  "palavra": "do",
+  "inicio": 67.2,
+  "fim": 67.52
+ },
+ {
+  "palavra": "outro",
+  "inicio": 67.52,
+  "fim": 67.82
+ },
+ {
+  "palavra": "lado.",
+  "inicio": 67.82,
+  "fim": 68.26
+ },
+ {
+  "palavra": "E",
+  "inicio": 68.7,
+  "fim": 68.78
+ },
+ {
+  "palavra": "você?",
+  "inicio": 68.78,
+  "fim": 69.18
+ },
+ {
+  "palavra": "Atravessaria",
+  "inicio": 69.84,
+  "fim": 70.38
+ },
+ {
+  "palavra": "essa",
+  "inicio": 70.38,
+  "fim": 70.72
+ },
+ {
+  "palavra": "ponte",
+  "inicio": 70.72,
+  "fim": 71.1
+ },
+ {
+  "palavra": "às",
+  "inicio": 71.1,
+  "fim": 71.28
+ },
+ {
+  "palavra": "três",
+  "inicio": 71.28,
+  "fim": 71.54
+ },
+ {
+  "palavra": "da",
+  "inicio": 71.54,
+  "fim": 71.72
+ },
+ {
+  "palavra": "manhã?",
+  "inicio": 71.72,
+  "fim": 72.1
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 72.58,
+  "fim": 73.02
+ },
+ {
+  "palavra": "aqui",
+  "inicio": 73.02,
+  "fim": 73.3
+ },
+ {
+  "palavra": "embaixo.",
+  "inicio": 73.3,
+  "fim": 73.8
+ }
+]
