@@ -1,0 +1,912 @@
+[
+ {
+  "palavra": "Essa",
+  "inicio": 0.0,
+  "fim": 0.24
+ },
+ {
+  "palavra": "escavadeira",
+  "inicio": 0.24,
+  "fim": 0.96
+ },
+ {
+  "palavra": "está",
+  "inicio": 0.96,
+  "fim": 1.28
+ },
+ {
+  "palavra": "cavando",
+  "inicio": 1.28,
+  "fim": 1.7
+ },
+ {
+  "palavra": "sozinha.",
+  "inicio": 1.7,
+  "fim": 2.34
+ },
+ {
+  "palavra": "E",
+  "inicio": 2.68,
+  "fim": 2.86
+ },
+ {
+  "palavra": "não",
+  "inicio": 2.86,
+  "fim": 2.98
+ },
+ {
+  "palavra": "tem",
+  "inicio": 2.98,
+  "fim": 3.2
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 3.2,
+  "fim": 3.68
+ },
+ {
+  "palavra": "dentro",
+  "inicio": 3.68,
+  "fim": 4.18
+ },
+ {
+  "palavra": "dela.",
+  "inicio": 4.18,
+  "fim": 4.56
+ },
+ {
+  "palavra": "Tudo",
+  "inicio": 5.04,
+  "fim": 5.18
+ },
+ {
+  "palavra": "começou",
+  "inicio": 5.18,
+  "fim": 5.74
+ },
+ {
+  "palavra": "com",
+  "inicio": 5.74,
+  "fim": 6.0
+ },
+ {
+  "palavra": "uma",
+  "inicio": 6.0,
+  "fim": 6.18
+ },
+ {
+  "palavra": "obra",
+  "inicio": 6.18,
+  "fim": 6.34
+ },
+ {
+  "palavra": "simples:",
+  "inicio": 6.34,
+  "fim": 6.92
+ },
+ {
+  "palavra": "abrir",
+  "inicio": 7.28,
+  "fim": 7.46
+ },
+ {
+  "palavra": "uma",
+  "inicio": 7.46,
+  "fim": 7.68
+ },
+ {
+  "palavra": "estrada",
+  "inicio": 7.68,
+  "fim": 8.0
+ },
+ {
+  "palavra": "no",
+  "inicio": 8.0,
+  "fim": 8.3
+ },
+ {
+  "palavra": "meio",
+  "inicio": 8.3,
+  "fim": 8.5
+ },
+ {
+  "palavra": "da",
+  "inicio": 8.5,
+  "fim": 8.7
+ },
+ {
+  "palavra": "floresta.",
+  "inicio": 8.7,
+  "fim": 9.3
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 9.7,
+  "fim": 9.86
+ },
+ {
+  "palavra": "bem",
+  "inicio": 9.86,
+  "fim": 10.16
+ },
+ {
+  "palavra": "no",
+  "inicio": 10.16,
+  "fim": 10.42
+ },
+ {
+  "palavra": "caminho",
+  "inicio": 10.42,
+  "fim": 10.74
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 10.74,
+  "fim": 11.06
+ },
+ {
+  "palavra": "uma",
+  "inicio": 11.06,
+  "fim": 11.3
+ },
+ {
+  "palavra": "árvore.",
+  "inicio": 11.3,
+  "fim": 11.72
+ },
+ {
+  "palavra": "Enorme.",
+  "inicio": 11.72,
+  "fim": 12.78
+ },
+ {
+  "palavra": "Sozinha",
+  "inicio": 12.78,
+  "fim": 13.7
+ },
+ {
+  "palavra": "no",
+  "inicio": 13.7,
+  "fim": 13.86
+ },
+ {
+  "palavra": "meio",
+  "inicio": 13.86,
+  "fim": 14.16
+ },
+ {
+  "palavra": "de",
+  "inicio": 14.16,
+  "fim": 14.36
+ },
+ {
+  "palavra": "uma",
+  "inicio": 14.36,
+  "fim": 14.48
+ },
+ {
+  "palavra": "clareira.",
+  "inicio": 14.48,
+  "fim": 15.08
+ },
+ {
+  "palavra": "Um",
+  "inicio": 15.48,
+  "fim": 15.58
+ },
+ {
+  "palavra": "velhinho",
+  "inicio": 15.58,
+  "fim": 15.94
+ },
+ {
+  "palavra": "da",
+  "inicio": 15.94,
+  "fim": 16.1
+ },
+ {
+  "palavra": "região",
+  "inicio": 16.1,
+  "fim": 16.44
+ },
+ {
+  "palavra": "avisou:",
+  "inicio": 16.44,
+  "fim": 16.94
+ },
+ {
+  "palavra": "essa",
+  "inicio": 16.94,
+  "fim": 17.42
+ },
+ {
+  "palavra": "árvore",
+  "inicio": 17.42,
+  "fim": 17.76
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 17.76,
+  "fim": 18.04
+ },
+ {
+  "palavra": "derruba.",
+  "inicio": 18.04,
+  "fim": 18.66
+ },
+ {
+  "palavra": "O",
+  "inicio": 19.1,
+  "fim": 19.18
+ },
+ {
+  "palavra": "chefe",
+  "inicio": 19.18,
+  "fim": 19.44
+ },
+ {
+  "palavra": "da",
+  "inicio": 19.44,
+  "fim": 19.6
+ },
+ {
+  "palavra": "obra",
+  "inicio": 19.6,
+  "fim": 19.82
+ },
+ {
+  "palavra": "riu,",
+  "inicio": 19.82,
+  "fim": 20.16
+ },
+ {
+  "palavra": "e",
+  "inicio": 20.16,
+  "fim": 20.42
+ },
+ {
+  "palavra": "mandou",
+  "inicio": 20.42,
+  "fim": 20.7
+ },
+ {
+  "palavra": "passar",
+  "inicio": 20.7,
+  "fim": 21.06
+ },
+ {
+  "palavra": "a",
+  "inicio": 21.06,
+  "fim": 21.24
+ },
+ {
+  "palavra": "máquina",
+  "inicio": 21.24,
+  "fim": 21.48
+ },
+ {
+  "palavra": "por",
+  "inicio": 21.48,
+  "fim": 21.76
+ },
+ {
+  "palavra": "cima.",
+  "inicio": 21.76,
+  "fim": 22.14
+ },
+ {
+  "palavra": "A",
+  "inicio": 22.56,
+  "fim": 22.62
+ },
+ {
+  "palavra": "escavadeira",
+  "inicio": 22.62,
+  "fim": 23.28
+ },
+ {
+  "palavra": "empurrou",
+  "inicio": 23.28,
+  "fim": 23.72
+ },
+ {
+  "palavra": "a",
+  "inicio": 23.72,
+  "fim": 23.92
+ },
+ {
+  "palavra": "árvore",
+  "inicio": 23.92,
+  "fim": 24.26
+ },
+ {
+  "palavra": "o",
+  "inicio": 24.26,
+  "fim": 24.4
+ },
+ {
+  "palavra": "dia",
+  "inicio": 24.4,
+  "fim": 24.58
+ },
+ {
+  "palavra": "inteiro.",
+  "inicio": 24.58,
+  "fim": 25.08
+ },
+ {
+  "palavra": "E",
+  "inicio": 25.52,
+  "fim": 25.62
+ },
+ {
+  "palavra": "ela",
+  "inicio": 25.62,
+  "fim": 25.8
+ },
+ {
+  "palavra": "não",
+  "inicio": 25.8,
+  "fim": 25.98
+ },
+ {
+  "palavra": "se",
+  "inicio": 25.98,
+  "fim": 26.16
+ },
+ {
+  "palavra": "mexeu",
+  "inicio": 26.16,
+  "fim": 26.52
+ },
+ {
+  "palavra": "nem",
+  "inicio": 26.52,
+  "fim": 26.76
+ },
+ {
+  "palavra": "um",
+  "inicio": 26.76,
+  "fim": 27.0
+ },
+ {
+  "palavra": "centímetro.",
+  "inicio": 27.0,
+  "fim": 27.76
+ },
+ {
+  "palavra": "Na",
+  "inicio": 27.76,
+  "fim": 28.26
+ },
+ {
+  "palavra": "manhã",
+  "inicio": 28.26,
+  "fim": 28.56
+ },
+ {
+  "palavra": "seguinte,",
+  "inicio": 28.56,
+  "fim": 29.0
+ },
+ {
+  "palavra": "a",
+  "inicio": 29.36,
+  "fim": 29.44
+ },
+ {
+  "palavra": "escavadeira",
+  "inicio": 29.44,
+  "fim": 30.06
+ },
+ {
+  "palavra": "estava",
+  "inicio": 30.06,
+  "fim": 30.34
+ },
+ {
+  "palavra": "em",
+  "inicio": 30.34,
+  "fim": 30.62
+ },
+ {
+  "palavra": "outro",
+  "inicio": 30.62,
+  "fim": 30.9
+ },
+ {
+  "palavra": "lugar.",
+  "inicio": 30.9,
+  "fim": 31.3
+ },
+ {
+  "palavra": "Cavando",
+  "inicio": 31.8,
+  "fim": 32.2
+ },
+ {
+  "palavra": "sozinha.",
+  "inicio": 32.2,
+  "fim": 32.86
+ },
+ {
+  "palavra": "E",
+  "inicio": 32.86,
+  "fim": 33.4
+ },
+ {
+  "palavra": "o",
+  "inicio": 33.4,
+  "fim": 33.5
+ },
+ {
+  "palavra": "operador",
+  "inicio": 33.5,
+  "fim": 33.98
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 33.98,
+  "fim": 34.38
+ },
+ {
+  "palavra": "sumido.",
+  "inicio": 34.38,
+  "fim": 35.36
+ },
+ {
+  "palavra": "No",
+  "inicio": 35.36,
+  "fim": 35.44
+ },
+ {
+  "palavra": "buraco",
+  "inicio": 35.44,
+  "fim": 35.84
+ },
+ {
+  "palavra": "que",
+  "inicio": 35.84,
+  "fim": 36.02
+ },
+ {
+  "palavra": "ela",
+  "inicio": 36.02,
+  "fim": 36.14
+ },
+ {
+  "palavra": "cavou,",
+  "inicio": 36.14,
+  "fim": 36.54
+ },
+ {
+  "palavra": "os",
+  "inicio": 36.82,
+  "fim": 36.9
+ },
+ {
+  "palavra": "operários",
+  "inicio": 36.9,
+  "fim": 37.4
+ },
+ {
+  "palavra": "encontraram",
+  "inicio": 37.4,
+  "fim": 38.1
+ },
+ {
+  "palavra": "uma",
+  "inicio": 38.1,
+  "fim": 38.28
+ },
+ {
+  "palavra": "coisa.",
+  "inicio": 38.28,
+  "fim": 38.76
+ },
+ {
+  "palavra": "Capacetes.",
+  "inicio": 39.22,
+  "fim": 39.84
+ },
+ {
+  "palavra": "Dezenas",
+  "inicio": 40.58,
+  "fim": 40.92
+ },
+ {
+  "palavra": "de",
+  "inicio": 40.92,
+  "fim": 41.1
+ },
+ {
+  "palavra": "capacetes",
+  "inicio": 41.1,
+  "fim": 41.72
+ },
+ {
+  "palavra": "amarelos,",
+  "inicio": 41.72,
+  "fim": 42.34
+ },
+ {
+  "palavra": "enterrados.",
+  "inicio": 42.34,
+  "fim": 43.08
+ },
+ {
+  "palavra": "O",
+  "inicio": 43.58,
+  "fim": 43.68
+ },
+ {
+  "palavra": "velhinho",
+  "inicio": 43.68,
+  "fim": 43.96
+ },
+ {
+  "palavra": "contou:",
+  "inicio": 43.96,
+  "fim": 44.46
+ },
+ {
+  "palavra": "há",
+  "inicio": 44.62,
+  "fim": 44.68
+ },
+ {
+  "palavra": "trinta",
+  "inicio": 44.68,
+  "fim": 44.96
+ },
+ {
+  "palavra": "anos,",
+  "inicio": 44.96,
+  "fim": 45.28
+ },
+ {
+  "palavra": "outra",
+  "inicio": 45.66,
+  "fim": 45.86
+ },
+ {
+  "palavra": "obra",
+  "inicio": 45.86,
+  "fim": 46.1
+ },
+ {
+  "palavra": "tentou",
+  "inicio": 46.1,
+  "fim": 46.56
+ },
+ {
+  "palavra": "derrubar",
+  "inicio": 46.56,
+  "fim": 47.0
+ },
+ {
+  "palavra": "essa",
+  "inicio": 47.0,
+  "fim": 47.28
+ },
+ {
+  "palavra": "mesma",
+  "inicio": 47.28,
+  "fim": 47.6
+ },
+ {
+  "palavra": "árvore.",
+  "inicio": 47.6,
+  "fim": 48.08
+ },
+ {
+  "palavra": "Nenhum",
+  "inicio": 48.08,
+  "fim": 48.88
+ },
+ {
+  "palavra": "operário",
+  "inicio": 48.88,
+  "fim": 49.34
+ },
+ {
+  "palavra": "voltou",
+  "inicio": 49.34,
+  "fim": 49.82
+ },
+ {
+  "palavra": "para",
+  "inicio": 49.82,
+  "fim": 50.02
+ },
+ {
+  "palavra": "casa.",
+  "inicio": 50.02,
+  "fim": 50.48
+ },
+ {
+  "palavra": "O",
+  "inicio": 50.92,
+  "fim": 51.0
+ },
+ {
+  "palavra": "chefe",
+  "inicio": 51.0,
+  "fim": 51.36
+ },
+ {
+  "palavra": "mandou",
+  "inicio": 51.36,
+  "fim": 51.8
+ },
+ {
+  "palavra": "parar",
+  "inicio": 51.8,
+  "fim": 52.02
+ },
+ {
+  "palavra": "tudo.",
+  "inicio": 52.02,
+  "fim": 52.54
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 53.06,
+  "fim": 53.18
+ },
+ {
+  "palavra": "já",
+  "inicio": 53.18,
+  "fim": 53.46
+ },
+ {
+  "palavra": "era",
+  "inicio": 53.46,
+  "fim": 53.66
+ },
+ {
+  "palavra": "tarde.",
+  "inicio": 53.66,
+  "fim": 54.22
+ },
+ {
+  "palavra": "Naquela",
+  "inicio": 54.72,
+  "fim": 55.0
+ },
+ {
+  "palavra": "noite,",
+  "inicio": 55.1,
+  "fim": 55.48
+ },
+ {
+  "palavra": "todas",
+  "inicio": 55.48,
+  "fim": 55.96
+ },
+ {
+  "palavra": "as",
+  "inicio": 55.96,
+  "fim": 56.28
+ },
+ {
+  "palavra": "máquinas",
+  "inicio": 56.28,
+  "fim": 56.7
+ },
+ {
+  "palavra": "ligaram",
+  "inicio": 56.7,
+  "fim": 57.1
+ },
+ {
+  "palavra": "sozinhas.",
+  "inicio": 57.1,
+  "fim": 57.7
+ },
+ {
+  "palavra": "E",
+  "inicio": 57.7,
+  "fim": 58.32
+ },
+ {
+  "palavra": "começaram",
+  "inicio": 58.32,
+  "fim": 58.82
+ },
+ {
+  "palavra": "a",
+  "inicio": 58.82,
+  "fim": 58.96
+ },
+ {
+  "palavra": "cavar",
+  "inicio": 58.96,
+  "fim": 59.28
+ },
+ {
+  "palavra": "em",
+  "inicio": 59.28,
+  "fim": 59.46
+ },
+ {
+  "palavra": "volta",
+  "inicio": 59.46,
+  "fim": 59.76
+ },
+ {
+  "palavra": "da",
+  "inicio": 59.76,
+  "fim": 60.0
+ },
+ {
+  "palavra": "árvore,",
+  "inicio": 60.0,
+  "fim": 60.36
+ },
+ {
+  "palavra": "fazendo",
+  "inicio": 60.36,
+  "fim": 60.88
+ },
+ {
+  "palavra": "um",
+  "inicio": 60.88,
+  "fim": 61.2
+ },
+ {
+  "palavra": "círculo.",
+  "inicio": 61.2,
+  "fim": 61.64
+ },
+ {
+  "palavra": "De",
+  "inicio": 62.1,
+  "fim": 62.18
+ },
+ {
+  "palavra": "manhã,",
+  "inicio": 62.18,
+  "fim": 62.54
+ },
+ {
+  "palavra": "a",
+  "inicio": 62.54,
+  "fim": 62.84
+ },
+ {
+  "palavra": "obra",
+  "inicio": 62.84,
+  "fim": 63.08
+ },
+ {
+  "palavra": "estava",
+  "inicio": 63.08,
+  "fim": 63.36
+ },
+ {
+  "palavra": "vazia.",
+  "inicio": 63.36,
+  "fim": 63.9
+ },
+ {
+  "palavra": "Só",
+  "inicio": 64.22,
+  "fim": 64.4
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 64.4,
+  "fim": 64.66
+ },
+ {
+  "palavra": "um",
+  "inicio": 64.66,
+  "fim": 64.78
+ },
+ {
+  "palavra": "capacete",
+  "inicio": 64.78,
+  "fim": 65.16
+ },
+ {
+  "palavra": "novo,",
+  "inicio": 65.16,
+  "fim": 65.58
+ },
+ {
+  "palavra": "em",
+  "inicio": 65.58,
+  "fim": 65.88
+ },
+ {
+  "palavra": "cima",
+  "inicio": 65.88,
+  "fim": 66.16
+ },
+ {
+  "palavra": "da",
+  "inicio": 66.16,
+  "fim": 66.32
+ },
+ {
+  "palavra": "terra.",
+  "inicio": 66.32,
+  "fim": 66.72
+ },
+ {
+  "palavra": "O",
+  "inicio": 67.12,
+  "fim": 67.22
+ },
+ {
+  "palavra": "capacete",
+  "inicio": 67.22,
+  "fim": 67.84
+ },
+ {
+  "palavra": "do",
+  "inicio": 67.84,
+  "fim": 68.12
+ },
+ {
+  "palavra": "chefe.",
+  "inicio": 68.12,
+  "fim": 68.62
+ },
+ {
+  "palavra": "E",
+  "inicio": 68.62,
+  "fim": 69.16
+ },
+ {
+  "palavra": "você?",
+  "inicio": 69.16,
+  "fim": 69.56
+ },
+ {
+  "palavra": "Teria",
+  "inicio": 69.56,
+  "fim": 70.38
+ },
+ {
+  "palavra": "coragem",
+  "inicio": 70.38,
+  "fim": 70.96
+ },
+ {
+  "palavra": "de",
+  "inicio": 70.96,
+  "fim": 71.28
+ },
+ {
+  "palavra": "derrubar",
+  "inicio": 71.28,
+  "fim": 71.78
+ },
+ {
+  "palavra": "essa",
+  "inicio": 71.78,
+  "fim": 72.08
+ },
+ {
+  "palavra": "árvore?",
+  "inicio": 72.08,
+  "fim": 72.58
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 72.94,
+  "fim": 73.4
+ },
+ {
+  "palavra": "aqui",
+  "inicio": 73.4,
+  "fim": 73.7
+ },
+ {
+  "palavra": "embaixo.",
+  "inicio": 73.7,
+  "fim": 74.843
+ }
+]
