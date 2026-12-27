@@ -1,5 +1,16 @@
 {
-  "provedor": "kokoro",
+  "provedor": "edge",
+  "edge": {
+    "voz": "pt-BR-AntonioNeural",
+    "velocidade": 0.95,
+    "tom": "-4Hz",
+    "pausas": {
+      "ponto": 0.35,
+      "exclamacao": 0.3,
+      "pergunta": 0.5,
+      "reticencias": 0.7
+    }
+  },
   "kokoro": {
     "voz": "pm_alex",
     "velocidade": 0.9,

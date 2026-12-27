@@ -16,6 +16,8 @@ O agente faz o resto: pesquisa, roteiro viral, narração, cenas 3D, legendas, v
 
 ## Voz da narração (você escolhe)
 
+Padrão: **Antônio** (Microsoft Edge TTS), grátis e automático, precisa de internet. Se falhar, entra o Kokoro Alex. Se quiser outra:
+
 | | Grátis | Paga |
 |---|---|---|
 | Ferramenta | Kokoro + Whisper (rodam no seu computador) | ElevenLabs |

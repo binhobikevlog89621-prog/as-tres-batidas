@@ -1,6 +1,7 @@
 node_modules/
 .env
 .voz/
+.voz-edge/
 dist/
 projects/*/render/
 projects/_teste-voz/

@@ -110,8 +110,8 @@ export async function instalarVozGratis(raiz, { forcar = false } = {}) {
   const atual = fs.existsSync(cfgArq) ? JSON.parse(fs.readFileSync(cfgArq, 'utf8')) : {};
   const cfg = {
     ...atual,
-    provedor: 'kokoro',
-    kokoro: { voz: atual.kokoro?.voz || 'pf_dora', velocidade: atual.kokoro?.velocidade || 1.0, modelo: modelo.nome, vozes: ARQUIVOS.vozes.nome, whisper: diag.whisper },
+    provedor: atual.provedor || 'edge', // instalar a reserva não troca a voz padrão
+    kokoro: { voz: atual.kokoro?.voz || 'pm_alex', velocidade: atual.kokoro?.velocidade || 1.0, modelo: modelo.nome, vozes: ARQUIVOS.vozes.nome, whisper: diag.whisper },
     instalacao: { em: new Date().toISOString(), veredito: diag.veredito, velocidadeRelativa: resumo.velocidadeRelativa, coberturaTempos: ali.cobertura },
   };
   fs.writeFileSync(cfgArq, JSON.stringify(cfg, null, 2) + '\n');

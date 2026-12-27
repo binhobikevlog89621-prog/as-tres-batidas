@@ -4,19 +4,19 @@ on:
   workflow_dispatch:
     inputs:
       etapa:
-        description: "teste = só prova que o motor 3D renderiza | vozes = lista as vozes da conta | voz = gera só a narração | completo = voz (se faltar) + vídeo final"
+        description: "teste = só prova que o motor 3D renderiza | teste-voz = gera e confere um áudio, sem mexer nos projetos | vozes = lista as vozes da conta | voz = gera só a narração | completo = voz (se faltar) + vídeo final"
         type: choice
         default: teste
-        options: [teste, vozes, voz, completo]
+        options: [teste, teste-voz, vozes, voz, completo]
       projeto:
         description: "Pasta do vídeo dentro de projects/ (ex.: as-tres-batidas, a-construcao)"
         type: string
         default: as-tres-batidas
       provedor:
-        description: "Voz da narração: kokoro (padrão do canal: Alex, grátis) ou elevenlabs (paga)"
+        description: "Voz da narração: edge (padrão do canal: Antônio, grátis; se falhar usa o Kokoro Alex), kokoro (grátis) ou elevenlabs (paga)"
         type: choice
-        default: kokoro
-        options: [kokoro, elevenlabs]
+        default: edge
+        options: [edge, kokoro, elevenlabs]
       voz_elevenlabs:
         description: "Só para elevenlabs: id de voz para usar no lugar do segredo ELEVENLABS_VOICE_ID (vazio = usa o segredo)"
         type: string
@@ -27,9 +27,17 @@ on:
         default: pm_alex
         options: [pm_alex, pf_dora, pm_santa]
       velocidade:
-        description: "Velocidade da fala (padrão do canal: 0.9; 1.0 normal, 1.1 mais rápida)"
+        description: "Velocidade da fala (vazio = padrão do canal em config/voz.json; 1.0 normal, 1.1 mais rápida)"
         type: string
-        default: "0.9"
+        default: ""
+      texto_teste:
+        description: "Só para teste-voz: texto para falar (vazio = trecho de suspense)"
+        type: string
+        default: ""
+      simular_falha:
+        description: "Só para teste-voz: finge que o Edge falhou, para conferir a voz reserva"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -58,15 +66,15 @@ jobs:
           nproc; free -g | head -2
           test -d "$PROJETO" || { echo "ERRO: não existe a pasta $PROJETO"; exit 1; }
 
-      # ---------- KOKORO (voz grátis): Python 3.11 + cache da pasta .voz/ ----------
-      - name: Instalar Python 3.11 (voz grátis Kokoro)
+      # ---------- VOZ GRÁTIS (Edge Antônio + reserva Kokoro): Python 3.11 + cache da reserva em .voz/ ----------
+      - name: Instalar Python 3.11 (voz grátis)
         id: py
-        if: inputs.provedor == 'kokoro' && (inputs.etapa == 'voz' || inputs.etapa == 'completo')
+        if: inputs.provedor != 'elevenlabs' && (inputs.etapa == 'voz' || inputs.etapa == 'completo' || inputs.etapa == 'teste-voz')
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Reaproveitar a voz grátis já baixada (cache)
-        if: inputs.provedor == 'kokoro' && (inputs.etapa == 'voz' || inputs.etapa == 'completo')
+      - name: Reaproveitar a voz reserva já baixada (cache)
+        if: inputs.provedor != 'elevenlabs' && (inputs.etapa == 'voz' || inputs.etapa == 'completo' || inputs.etapa == 'teste-voz')
         uses: actions/cache@v4
         with:
           path: .voz
@@ -99,22 +107,49 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: node tools/voz.mjs vozes
 
-      # ---------- VOZ: só a narração, reaproveita se já existir ----------
-      - name: Gerar narração (Kokoro grátis, somente áudio)
-        if: inputs.provedor == 'kokoro' && (inputs.etapa == 'voz' || inputs.etapa == 'completo')
+      # ---------- TESTE DE VOZ: gera um áudio de verdade e confere; não altera nenhum projeto ----------
+      - name: Testar a voz
+        if: inputs.etapa == 'teste-voz'
         env:
+          PROVEDOR: ${{ inputs.provedor }}
+          EDGE_SIMULAR_FALHA: ${{ inputs.simular_falha && '1' || '0' }}
+          TEXTO_TESTE: ${{ inputs.texto_teste || 'Ele ouviu três batidas na porta. Mas, naquela casa, ninguém morava há anos… Quem estava do outro lado? Em mil novecentos e setenta e um, uma menina caiu de três mil metros, e sobreviveu!' }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ inputs.voz_elevenlabs || secrets.ELEVENLABS_VOICE_ID }}
+        run: |
+          node tools/voz.mjs testar --provedor "$PROVEDOR"
+          PASTA=projects/_teste-voz
+          node tools/gerar-srt.mjs "$PASTA"
+          AUDIO="$PASTA/$(node -p 'require("./projects/_teste-voz/voz.json").audio')"
+          VOLUME=$(ffmpeg -hide_banner -i "$AUDIO" -af volumedetect -f null - 2>&1 | grep -oP 'mean_volume: \K[-0-9.]+')
+          { echo "## Teste de voz"; echo '```'; cat "$PASTA/voz.json"; echo; ffprobe -v error -show_entries stream=codec_name,sample_rate:format=duration -of default=nw=1 "$AUDIO"; echo "volume médio: $VOLUME dB"; echo '```'; } | tee -a "$GITHUB_STEP_SUMMARY"
+          awk -v v="$VOLUME" 'BEGIN { exit !(v > -40) }' || { echo "ERRO: o áudio saiu mudo ou baixo demais."; exit 1; }
+      - name: Guardar o áudio de teste
+        if: inputs.etapa == 'teste-voz'
+        uses: actions/upload-artifact@v4
+        with:
+          name: teste-voz
+          path: projects/_teste-voz/
+
+      # ---------- VOZ: só a narração, reaproveita se já existir ----------
+      - name: Gerar narração (Edge Antônio ou Kokoro, somente áudio)
+        if: inputs.provedor != 'elevenlabs' && (inputs.etapa == 'voz' || inputs.etapa == 'completo')
+        env:
+          PROVEDOR: ${{ inputs.provedor }}
           VOZ_KOKORO: ${{ inputs.voz_kokoro }}
           VELOCIDADE: ${{ inputs.velocidade }}
         run: |
           if { [ -f "$PROJETO/narracao.mp3" ] || [ -f "$PROJETO/narracao.wav" ]; } && [ -f "$PROJETO/palavras.json" ] && [ -f "$PROJETO/voz.json" ]; then
             echo "Narração já existe: não gero de novo."
           else
-            node tools/voz.mjs instalar
-            node tools/voz.mjs gerar "$PROJETO" --provedor kokoro --voz "$VOZ_KOKORO" --velocidade "$VELOCIDADE"
+            OPCOES=(--provedor "$PROVEDOR")
+            if [ "$PROVEDOR" = kokoro ]; then node tools/voz.mjs instalar; OPCOES+=(--voz "$VOZ_KOKORO"); fi
+            if [ -n "$VELOCIDADE" ]; then OPCOES+=(--velocidade "$VELOCIDADE"); fi
+            node tools/voz.mjs gerar "$PROJETO" "${OPCOES[@]}"
           fi
           cat "$PROJETO/voz.json"
       - name: Gerar narração (ElevenLabs, somente áudio)
-        if: inputs.provedor != 'kokoro' && (inputs.etapa == 'voz' || inputs.etapa == 'completo')
+        if: inputs.provedor == 'elevenlabs' && (inputs.etapa == 'voz' || inputs.etapa == 'completo')
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ inputs.voz_elevenlabs || secrets.ELEVENLABS_VOICE_ID }}
@@ -126,7 +161,7 @@ jobs:
             test -n "$ELEVENLABS_API_KEY" || { echo "ERRO: falta o segredo ELEVENLABS_API_KEY."; exit 1; }
             test -n "$ELEVENLABS_VOICE_ID" || { echo "ERRO: falta o segredo ELEVENLABS_VOICE_ID."; exit 1; }
             node tools/voz.mjs configurar-paga --voz "$ELEVENLABS_VOICE_ID"
-            node tools/voz.mjs gerar "$PROJETO" --velocidade "$VELOCIDADE"
+            node tools/voz.mjs gerar "$PROJETO" --velocidade "${VELOCIDADE:-0.9}"
           fi
           cat "$PROJETO/voz.json"
       - name: Montar storyboard, validar e gerar legendas
@@ -139,7 +174,13 @@ jobs:
           else
             echo "Sem gerador de storyboard: uso o storyboard.json que já está no projeto."
           fi
-          node tools/validar.mjs "$PROJETO"
+          if [ -f "$PROJETO/storyboard.json" ]; then
+            node tools/validar.mjs "$PROJETO"
+          elif [ "${{ inputs.etapa }}" = voz ]; then
+            echo "Vídeo novo, ainda sem storyboard: a narração sai primeiro e as cenas são alinhadas a ela."
+          else
+            echo "ERRO: falta $PROJETO/storyboard.json para renderizar."; exit 1
+          fi
           node tools/gerar-srt.mjs "$PROJETO"
       - name: Guardar a narração no repositório (para não gastar créditos de novo)
         if: (inputs.etapa == 'voz' || inputs.etapa == 'completo') && !cancelled()

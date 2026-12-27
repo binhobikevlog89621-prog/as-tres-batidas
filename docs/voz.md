@@ -1,6 +1,15 @@
-# Voz da narração: grátis ou paga
+# Voz da narração: Antônio (padrão), reserva grátis ou paga
 
-O criador escolhe **uma vez** (e pode trocar quando quiser). Tudo passa por `node tools/voz.mjs`.
+A voz padrão do canal é o **Antônio** (`pt-BR-AntonioNeural`), do **Microsoft Edge TTS**: grátis, sem chave, precisa de internet. `node tools/voz.mjs gerar projects/<nome>` já usa essa voz sozinho, sem nenhum passo manual. Tudo passa por `node tools/voz.mjs`.
+
+- A biblioteca `edge-tts` (poucos MB) é instalada sozinha em `.voz-edge/` na primeira vez. No GitHub Actions também.
+- Os tempos por palavra vêm do próprio Edge; o Whisper não é usado.
+- **Reserva automática:** se o Edge falhar (sem internet, serviço fora do ar, áudio ruim), a narração sai com o **Kokoro Alex** (`pm_alex`). O `voz.json` do projeto registra `reservaDe` e o motivo. No Actions a reserva se instala sozinha; no computador do criador, instale antes com `node tools/voz.mjs instalar` (peça permissão: ~0,5–1 GB).
+- **Ritmo de suspense e sobrevivência**, em `config/voz.json` → `edge`: `velocidade` (0.95), `tom` (`-4Hz`) e `pausas` em segundos depois de cada tipo de frase. Para segurar a tensão antes de uma revelação, termine a frase com reticências (`…`): é a pausa mais longa.
+- Se o ambiente do agente bloquear o servidor da Microsoft, gere pelo Actions: etapa `voz` (ou `completo`). Para só ouvir a voz, etapa `teste-voz`.
+- O Edge TTS é um serviço não oficial para uso em programas: a Microsoft pode mudar ou bloquear sem aviso. Por isso existe a reserva.
+
+As outras opções:
 
 | | Voz grátis | Voz paga |
 |---|---|---|

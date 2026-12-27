@@ -30,7 +30,7 @@ Regras de conduta (valem sempre):
 | `catalog/CATALOG.md` | detalhes (parâmetros, alturas de piso, exemplos) — consulte só se precisar |
 | `docs/storyboard.md` | referência do `storyboard.json` (câmera, textos, movimentos) |
 | `docs/roteiro-viral.md` | como escrever o roteiro que prende e gera comentário |
-| `docs/voz.md` | voz grátis (Kokoro + Whisper) ou paga (ElevenLabs) |
+| `docs/voz.md` | voz padrão Antônio (Edge TTS), reserva Kokoro ou paga (ElevenLabs) |
 | `docs/processos.md` | **obrigatório**: como mostrar qualquer processo em animação (plano de animação, vocabulário visual, receitas) |
 | `docs/postagem.md` | capa, título, descrição, comentário fixado |
 | `config/canal.json` | identidade do canal (criada na primeira vez) |
@@ -60,7 +60,8 @@ Rodada 1: **nome do canal**, **assunto/nicho**, **tom e estilo da narração**.
 Rodada 2: **elenco** (quem é o personagem principal e quem faz as perguntas/especialista), o **mecanismo único** (o que diferencia o canal, ex.: "o espectador constrói o objeto passo a passo"), **abertura**, **fechamento**, estilo da **capa**, **duração padrão** e o **vídeo/link relacionado** do final (se houver).
 Se o criador disser "pode sugerir", proponha padrões coerentes com o nicho usando `docs/roteiro-viral.md` (abertura = pergunta intrigante ou crença errada; fechamento = paga o gancho + uma pergunta fácil de comentar). Mostre as escolhas finais em uma lista curta e confirme.
 
-### 2.3 Voz — o criador escolhe uma
+### 2.3 Voz
+- **Padrão (Antônio, Microsoft Edge TTS):** grátis e já configurada em `config/voz.json`. Não pergunte nem configure: `gerar` instala o que falta (poucos MB, já autorizado) e usa o Kokoro Alex se o Edge falhar. As opções abaixo são só se o criador pedir outra voz.
 - **Paga (ElevenLabs):** melhor naturalidade. Ele cria uma chave de API e a coloca no `.env` (copie `.env.example`). Prefira que **ele mesmo** edite o `.env`.
 - **Grátis (Kokoro + Whisper):** roda no computador dele, sem custo. Você roda o diagnóstico, explica o resultado; se o computador aguenta, **pede permissão** (download de ~0,5–1 GB em `.voz/`) e instala sozinho.
 Siga o passo a passo de `docs/voz.md`. Termine com `node tools/voz.mjs testar` e peça para ele ouvir o arquivo de teste.
