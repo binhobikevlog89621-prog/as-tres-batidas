@@ -1,0 +1,728 @@
+[
+ {
+  "n": 1,
+  "texto": "A guerra acabou.",
+  "inicio": 0,
+  "fim": 0.967
+ },
+ {
+  "n": 2,
+  "texto": "Ele não.",
+  "inicio": 1.36,
+  "fim": 1.953
+ },
+ {
+  "n": 3,
+  "texto": "Este soldado passou vinte e nove anos escondido na selva, lutando numa guerra que já não existia mais.",
+  "inicio": 2.32,
+  "fim": 8.274
+ },
+ {
+  "n": 4,
+  "texto": "Jogaram panfletos do avião.",
+  "inicio": 8.66,
+  "fim": 10.403
+ },
+ {
+  "n": 5,
+  "texto": "Mandaram cartas da família.",
+  "inicio": 10.79,
+  "fim": 12.414
+ },
+ {
+  "n": 6,
+  "texto": "O próprio irmão foi chamar por ele, no alto-falante.",
+  "inicio": 12.83,
+  "fim": 16.119
+ },
+ {
+  "n": 7,
+  "texto": "Ele não acreditou em ninguém.",
+  "inicio": 16.49,
+  "fim": 17.998
+ },
+ {
+  "n": 8,
+  "texto": "E quem conseguiu tirar ele de lá, foi um jovem mochileiro, que estava procurando três coisas: este soldado, um panda, e o abominável homem das neves.",
+  "inicio": 18.39,
+  "fim": 28.12
+ },
+ {
+  "n": 9,
+  "texto": "Parece mentira, mas aconteceu.",
+  "inicio": 28.52,
+  "fim": 30.639
+ },
+ {
+  "n": 10,
+  "texto": "E essa história termina no Brasil.",
+  "inicio": 31.04,
+  "fim": 32.883
+ },
+ {
+  "n": 11,
+  "texto": "Dezembro de mil novecentos e quarenta e quatro.",
+  "inicio": 33.27,
+  "fim": 35.848
+ },
+ {
+  "n": 12,
+  "texto": "Segunda Guerra Mundial.",
+  "inicio": 36.22,
+  "fim": 37.747
+ },
+ {
+  "n": 13,
+  "texto": "Hiroo Onoda tem vinte e dois anos.",
+  "inicio": 38.13,
+  "fim": 40.14
+ },
+ {
+  "n": 14,
+  "texto": "É oficial do exército japonês, treinado para missões secretas.",
+  "inicio": 40.53,
+  "fim": 44.657
+ },
+ {
+  "n": 15,
+  "texto": "Ele é mandado para Lubang, uma ilha pequena das Filipinas.",
+  "inicio": 45.05,
+  "fim": 48.72
+ },
+ {
+  "n": 16,
+  "texto": "A missão: destruir a pista de pouso e o porto, e atrapalhar o inimigo.",
+  "inicio": 49.11,
+  "fim": 53.672
+ },
+ {
+  "n": 17,
+  "texto": "E a ordem é clara: não se renda, aconteça o que acontecer.",
+  "inicio": 54.07,
+  "fim": 57.952
+ },
+ {
+  "n": 18,
+  "texto": "O comandante ainda promete: pode levar três anos.",
+  "inicio": 58.41,
+  "fim": 61.738
+ },
+ {
+  "n": 19,
+  "texto": "Pode levar cinco.",
+  "inicio": 62.13,
+  "fim": 63.128
+ },
+ {
+  "n": 20,
+  "texto": "Mas nós voltamos para buscar você.",
+  "inicio": 63.53,
+  "fim": 65.644
+ },
+ {
+  "n": 21,
+  "texto": "Guarda essa frase.",
+  "inicio": 66.06,
+  "fim": 67.279
+ },
+ {
+  "n": 22,
+  "texto": "Dois meses depois, os americanos tomam a ilha.",
+  "inicio": 67.66,
+  "fim": 70.804
+ },
+ {
+  "n": 23,
+  "texto": "Quase todos os soldados japoneses morrem, ou se entregam.",
+  "inicio": 71.22,
+  "fim": 74.705
+ },
+ {
+  "n": 24,
+  "texto": "Sobram Onoda e mais três.",
+  "inicio": 75.11,
+  "fim": 76.83
+ },
+ {
+  "n": 25,
+  "texto": "Os quatro somem na montanha.",
+  "inicio": 77.22,
+  "fim": 78.95
+ },
+ {
+  "n": 26,
+  "texto": "Agosto de mil novecentos e quarenta e cinco.",
+  "inicio": 79.34,
+  "fim": 81.792
+ },
+ {
+  "n": 27,
+  "texto": "O Japão se rende.",
+  "inicio": 82.2,
+  "fim": 83.308
+ },
+ {
+  "n": 28,
+  "texto": "A guerra acabou, e muita gente comemora na rua.",
+  "inicio": 83.71,
+  "fim": 86.803
+ },
+ {
+  "n": 29,
+  "texto": "Menos quatro homens, escondidos no meio do mato.",
+  "inicio": 87.2,
+  "fim": 90.332
+ },
+ {
+  "n": 30,
+  "texto": "Em outubro, eles acham um bilhete deixado pelos moradores: a guerra acabou.",
+  "inicio": 90.72,
+  "fim": 95.308
+ },
+ {
+  "n": 31,
+  "texto": "Desçam da montanha!",
+  "inicio": 95.7,
+  "fim": 96.989
+ },
+ {
+  "n": 32,
+  "texto": "Onoda pensa, e decide: é mentira.",
+  "inicio": 97.33,
+  "fim": 100.039
+ },
+ {
+  "n": 33,
+  "texto": "Se a guerra acabou, por que ainda atiram na gente?",
+  "inicio": 100.44,
+  "fim": 103.446
+ },
+ {
+  "n": 34,
+  "texto": "Depois, um avião joga panfletos, com a ordem de rendição assinada por um general japonês.",
+  "inicio": 103.99,
+  "fim": 109.854
+ },
+ {
+  "n": 35,
+  "texto": "Eles leem cada linha…",
+  "inicio": 110.25,
+  "fim": 111.552
+ },
+ {
+  "n": 36,
+  "texto": "e concluem: isso aqui é falso.",
+  "inicio": 112.29,
+  "fim": 114.442
+ },
+ {
+  "n": 37,
+  "texto": "E assim começa a vida na selva.",
+  "inicio": 114.85,
+  "fim": 116.873
+ },
+ {
+  "n": 38,
+  "texto": "Eles comem banana, coco, arroz e gado roubado dos moradores.",
+  "inicio": 117.28,
+  "fim": 121.662
+ },
+ {
+  "n": 39,
+  "texto": "Mudam de esconderijo, e guardam cada bala como um tesouro.",
+  "inicio": 122.05,
+  "fim": 125.449
+ },
+ {
+  "n": 40,
+  "texto": "Só que essa história tem um lado sombrio.",
+  "inicio": 125.87,
+  "fim": 128.118
+ },
+ {
+  "n": 41,
+  "texto": "Para Onoda, qualquer morador podia ser um espião.",
+  "inicio": 128.52,
+  "fim": 131.467
+ },
+ {
+  "n": 42,
+  "texto": "E o grupo atacou gente inocente.",
+  "inicio": 131.85,
+  "fim": 133.77
+ },
+ {
+  "n": 43,
+  "texto": "A estimativa é de até trinta moradores mortos, ao longo dos anos.",
+  "inicio": 134.15,
+  "fim": 138.209
+ },
+ {
+  "n": 44,
+  "texto": "Gente que só queria plantar, pescar, e viver em paz.",
+  "inicio": 138.61,
+  "fim": 142.277
+ },
+ {
+  "n": 45,
+  "texto": "E o grupo começa a diminuir.",
+  "inicio": 142.67,
+  "fim": 144.307
+ },
+ {
+  "n": 46,
+  "texto": "Em mil novecentos e quarenta e nove, um dos quatro vai embora sozinho.",
+  "inicio": 144.77,
+  "fim": 148.752
+ },
+ {
+  "n": 47,
+  "texto": "Meses depois, ele se entrega.",
+  "inicio": 149.15,
+  "fim": 151.109
+ },
+ {
+  "n": 48,
+  "texto": "Para os outros, virou um traidor.",
+  "inicio": 151.53,
+  "fim": 153.392
+ },
+ {
+  "n": 49,
+  "texto": "Em cinquenta e dois, o avião volta.",
+  "inicio": 153.85,
+  "fim": 156.067
+ },
+ {
+  "n": 50,
+  "texto": "Dessa vez, com cartas e fotos das famílias.",
+  "inicio": 156.47,
+  "fim": 159.499
+ },
+ {
+  "n": 51,
+  "texto": "Imagina: a foto da sua mãe, caindo do céu, no meio da selva.",
+  "inicio": 159.89,
+  "fim": 164.506
+ },
+ {
+  "n": 52,
+  "texto": "E o que eles pensam?",
+  "inicio": 164.88,
+  "fim": 166.004
+ },
+ {
+  "n": 53,
+  "texto": "É um truque.",
+  "inicio": 166.54,
+  "fim": 167.275
+ },
+ {
+  "n": 54,
+  "texto": "Em cinquenta e quatro, mais um morre, num tiroteio.",
+  "inicio": 167.68,
+  "fim": 170.747
+ },
+ {
+  "n": 55,
+  "texto": "Sobram dois: Onoda e Kozuka.",
+  "inicio": 171.14,
+  "fim": 173.337
+ },
+ {
+  "n": 56,
+  "texto": "E os dois ficam ali, sozinhos, por mais dezoito anos.",
+  "inicio": 173.74,
+  "fim": 177.578
+ },
+ {
+  "n": 57,
+  "texto": "Numa das buscas, o irmão de Onoda sobe a montanha, com um alto-falante, e chama: Hiroo, sou eu, seu irmão!",
+  "inicio": 177.96,
+  "fim": 185.666
+ },
+ {
+  "n": 58,
+  "texto": "Onoda chega perto.",
+  "inicio": 186,
+  "fim": 187.202
+ },
+ {
+  "n": 59,
+  "texto": "Escuta.",
+  "inicio": 187.59,
+  "fim": 188.17
+ },
+ {
+  "n": 60,
+  "texto": "A voz é idêntica.",
+  "inicio": 188.58,
+  "fim": 189.776
+ },
+ {
+  "n": 61,
+  "texto": "E sabe o que ele conclui?",
+  "inicio": 190.17,
+  "fim": 191.523
+ },
+ {
+  "n": 62,
+  "texto": "Que imitador perfeito!",
+  "inicio": 192.07,
+  "fim": 193.452
+ },
+ {
+  "n": 63,
+  "texto": "As equipes vão embora.",
+  "inicio": 193.81,
+  "fim": 195.14
+ },
+ {
+  "n": 64,
+  "texto": "E em cinquenta e nove, o Japão declara Onoda morto.",
+  "inicio": 195.56,
+  "fim": 198.64
+ },
+ {
+  "n": 65,
+  "texto": "Enquanto isso, o mundo muda.",
+  "inicio": 199.04,
+  "fim": 200.96
+ },
+ {
+  "n": 66,
+  "texto": "O homem pisa na Lua.",
+  "inicio": 201.36,
+  "fim": 202.69
+ },
+ {
+  "n": 67,
+  "texto": "A televisão ganha cor.",
+  "inicio": 203.1,
+  "fim": 204.376
+ },
+ {
+  "n": 68,
+  "texto": "E na selva, ainda é mil novecentos e quarenta e cinco.",
+  "inicio": 204.84,
+  "fim": 207.985
+ },
+ {
+  "n": 69,
+  "texto": "Até que, em mil novecentos e setenta e dois, os dois estão queimando o arroz dos moradores, quando a polícia chega.",
+  "inicio": 208.38,
+  "fim": 215.197
+ },
+ {
+  "n": 70,
+  "texto": "Kozuka é baleado, e morre.",
+  "inicio": 215.61,
+  "fim": 217.714
+ },
+ {
+  "n": 71,
+  "texto": "Agora, Onoda está completamente sozinho.",
+  "inicio": 218.08,
+  "fim": 220.835
+ },
+ {
+  "n": 72,
+  "texto": "No Japão, a notícia é uma bomba: se Kozuka estava vivo esse tempo todo…",
+  "inicio": 221.22,
+  "fim": 225.844
+ },
+ {
+  "n": 73,
+  "texto": "Onoda também pode estar!",
+  "inicio": 226.61,
+  "fim": 228.211
+ },
+ {
+  "n": 74,
+  "texto": "Mandam novas equipes de busca.",
+  "inicio": 228.61,
+  "fim": 230.453
+ },
+ {
+  "n": 75,
+  "texto": "E nada.",
+  "inicio": 230.86,
+  "fim": 231.389
+ },
+ {
+  "n": 76,
+  "texto": "É aí que entra Norio Suzuki.",
+  "inicio": 231.79,
+  "fim": 233.636
+ },
+ {
+  "n": 77,
+  "texto": "Vinte e quatro anos.",
+  "inicio": 234.01,
+  "fim": 235.154
+ },
+ {
+  "n": 78,
+  "texto": "Largou a faculdade, para rodar o mundo.",
+  "inicio": 235.56,
+  "fim": 238.06
+ },
+ {
+  "n": 79,
+  "texto": "E ele tem um plano: achar o tenente Onoda, um panda, e o abominável homem das neves.",
+  "inicio": 238.44,
+  "fim": 244.02
+ },
+ {
+  "n": 80,
+  "texto": "Nessa ordem.",
+  "inicio": 244.42,
+  "fim": 245.296
+ },
+ {
+  "n": 81,
+  "texto": "Procuraram Onoda por décadas.",
+  "inicio": 245.67,
+  "fim": 247.467
+ },
+ {
+  "n": 82,
+  "texto": "Suzuki achou em quatro dias.",
+  "inicio": 247.86,
+  "fim": 249.76
+ },
+ {
+  "n": 83,
+  "texto": "Onoda aparece, com o fuzil na mão.",
+  "inicio": 250.15,
+  "fim": 252.589
+ },
+ {
+  "n": 84,
+  "texto": "E Suzuki fala rápido: Onoda, o imperador e o povo do Japão estão preocupados com você!",
+  "inicio": 252.97,
+  "fim": 258.849
+ },
+ {
+  "n": 85,
+  "texto": "E aquela frase desarma o soldado.",
+  "inicio": 259.21,
+  "fim": 261.21
+ },
+ {
+  "n": 86,
+  "texto": "Os dois conversam, e viram amigos.",
+  "inicio": 261.63,
+  "fim": 264.082
+ },
+ {
+  "n": 87,
+  "texto": "Mas Onoda não se entrega.",
+  "inicio": 264.48,
+  "fim": 266.065
+ },
+ {
+  "n": 88,
+  "texto": "Ele diz: eu só saio daqui, se o meu comandante vier me dar a ordem.",
+  "inicio": 266.48,
+  "fim": 270.916
+ },
+ {
+  "n": 89,
+  "texto": "Suzuki tira fotos com ele, como prova, e volta para o Japão.",
+  "inicio": 271.29,
+  "fim": 275.636
+ },
+ {
+  "n": 90,
+  "texto": "E o comandante?",
+  "inicio": 276.04,
+  "fim": 277.01
+ },
+ {
+  "n": 91,
+  "texto": "O major Taniguchi estava vivo.",
+  "inicio": 277.57,
+  "fim": 279.403
+ },
+ {
+  "n": 92,
+  "texto": "Tinha virado…",
+  "inicio": 279.79,
+  "fim": 280.608
+ },
+ {
+  "n": 93,
+  "texto": "vendedor de livros.",
+  "inicio": 281.37,
+  "fim": 282.659
+ },
+ {
+  "n": 94,
+  "texto": "Lembra da promessa?",
+  "inicio": 283.06,
+  "fim": 284.194
+ },
+ {
+  "n": 95,
+  "texto": "Nós voltamos para buscar você.",
+  "inicio": 284.75,
+  "fim": 286.642
+ },
+ {
+  "n": 96,
+  "texto": "Nove de março de mil novecentos e setenta e quatro.",
+  "inicio": 287.05,
+  "fim": 289.795
+ },
+ {
+  "n": 97,
+  "texto": "O velho livreiro entra na selva, e lê a ordem: a missão está encerrada.",
+  "inicio": 290.17,
+  "fim": 294.912
+ },
+ {
+  "n": 98,
+  "texto": "Vinte e nove anos depois, Onoda finalmente abaixa a arma.",
+  "inicio": 295.32,
+  "fim": 298.745
+ },
+ {
+  "n": 99,
+  "texto": "O fuzil ainda funcionava.",
+  "inicio": 299.16,
+  "fim": 300.758
+ },
+ {
+  "n": 100,
+  "texto": "Ele ainda tinha quinhentas balas, granadas, e a espada.",
+  "inicio": 301.15,
+  "fim": 304.913
+ },
+ {
+  "n": 101,
+  "texto": "Em Manila, ele entrega a espada ao presidente das Filipinas, e recebe o perdão.",
+  "inicio": 305.33,
+  "fim": 310.085
+ },
+ {
+  "n": 102,
+  "texto": "Mas não o das famílias das vítimas: décadas depois, elas ainda protestavam.",
+  "inicio": 310.48,
+  "fim": 315.277
+ },
+ {
+  "n": 103,
+  "texto": "No Japão, ele é recebido como herói.",
+  "inicio": 315.65,
+  "fim": 317.918
+ },
+ {
+  "n": 104,
+  "texto": "Só que Onoda não reconhece mais o próprio país.",
+  "inicio": 318.32,
+  "fim": 321.326
+ },
+ {
+  "n": 105,
+  "texto": "E sabe para onde ele vai?",
+  "inicio": 321.72,
+  "fim": 323.179
+ },
+ {
+  "n": 106,
+  "texto": "Para o Brasil!",
+  "inicio": 323.72,
+  "fim": 324.515
+ },
+ {
+  "n": 107,
+  "texto": "Em mil novecentos e setenta e cinco, Onoda se muda para Terenos, no atual Mato Grosso do Sul.",
+  "inicio": 324.86,
+  "fim": 330.685
+ },
+ {
+  "n": 108,
+  "texto": "E vira criador de gado.",
+  "inicio": 331.09,
+  "fim": 332.531
+ },
+ {
+  "n": 109,
+  "texto": "O soldado que não sabia parar de lutar foi cuidar de boi.",
+  "inicio": 332.94,
+  "fim": 336.226
+ },
+ {
+  "n": 110,
+  "texto": "Ele ainda ganhou o título de cidadão do estado, e morreu em dois mil e catorze, com noventa e um anos.",
+  "inicio": 336.62,
+  "fim": 342.522
+ },
+ {
+  "n": 111,
+  "texto": "Mas fica uma dúvida.",
+  "inicio": 342.92,
+  "fim": 344.147
+ },
+ {
+  "n": 112,
+  "texto": "Onoda tinha um rádio, e lia jornais.",
+  "inicio": 344.56,
+  "fim": 347.137
+ },
+ {
+  "n": 113,
+  "texto": "Tem historiador que pergunta: ele não sabia que a guerra tinha acabado…",
+  "inicio": 347.54,
+  "fim": 351.528
+ },
+ {
+  "n": 114,
+  "texto": "ou não queria saber?",
+  "inicio": 352.3,
+  "fim": 353.54
+ },
+ {
+  "n": 115,
+  "texto": "E o Suzuki?",
+  "inicio": 354.15,
+  "fim": 354.898
+ },
+ {
+  "n": 116,
+  "texto": "Achou o Onoda.",
+  "inicio": 355.47,
+  "fim": 356.398
+ },
+ {
+  "n": 117,
+  "texto": "Achou um panda.",
+  "inicio": 356.81,
+  "fim": 357.792
+ },
+ {
+  "n": 118,
+  "texto": "E morreu no Himalaia, em mil novecentos e oitenta e seis, ainda procurando o abominável homem das neves.",
+  "inicio": 358.2,
+  "fim": 364.244
+ },
+ {
+  "n": 119,
+  "texto": "Agora me diz: para você, Onoda foi herói, vítima, ou criminoso?",
+  "inicio": 364.64,
+  "fim": 369.689
+ },
+ {
+  "n": 120,
+  "texto": "Comenta aqui embaixo.",
+  "inicio": 370.23,
+  "fim": 371.473
+ },
+ {
+  "n": 121,
+  "texto": "E se inscreve no canal, que a próxima história também é real.",
+  "inicio": 371.87,
+  "fim": 375.337
+ }
+]
