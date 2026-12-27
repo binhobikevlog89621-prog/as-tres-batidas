@@ -1,11 +1,11 @@
 // Central da voz do pack. Uso: node tools/voz.mjs <comando>
 //
 //   diagnostico [--json]          vê se o computador roda a voz grátis e o que falta
-//   instalar [--forcar]           instala a voz GRÁTIS (Kokoro + Whisper) em .voz/ — pede ~0,5 GB de download
+//   instalar [--forcar]           instala a voz RESERVA grátis (Kokoro + Whisper) em .voz/ — pede ~0,5 GB de download
 //   configurar-paga [--voz ID]    usa o ElevenLabs (a chave fica no .env como ELEVENLABS_API_KEY)
 //   vozes                         lista as vozes da sua conta ElevenLabs
 //   gerar projects/<nome>         gera a narração + tempos por palavra do projeto
-//   testar                        gera uma frase curta com a voz configurada
+//   testar [--provedor X]         gera uma frase curta (ou o texto de TEXTO_TESTE) com a voz configurada
 //   status                        mostra a configuração atual
 
 import fs from 'node:fs';
@@ -58,7 +58,7 @@ try {
     }
     case 'gerar': {
       const projeto = resto.find((a) => !a.startsWith('--') && a !== valor('voz') && a !== valor('velocidade') && a !== valor('provedor'));
-      if (!projeto) { console.error('Uso: node tools/voz.mjs gerar projects/<nome> [--provedor kokoro|elevenlabs] [--voz ID] [--velocidade 1.0]'); process.exit(1); }
+      if (!projeto) { console.error('Uso: node tools/voz.mjs gerar projects/<nome> [--provedor edge|kokoro|elevenlabs] [--voz ID] [--velocidade 1.0]'); process.exit(1); }
       const r = await gerarNarracao(raiz, projeto.replace(/\\/g, '/'), {
         provedor: valor('provedor'), voz: valor('voz'), velocidade: valor('velocidade') ? Number(valor('velocidade')) : undefined,
       });
@@ -69,8 +69,8 @@ try {
     case 'testar': {
       const pasta = path.join(raiz, 'projects', '_teste-voz');
       fs.mkdirSync(pasta, { recursive: true });
-      fs.writeFileSync(path.join(pasta, 'narracao.txt'), 'Olá! Este é um teste de voz. Se você está me ouvindo, está tudo certo.\n');
-      const r = await gerarNarracao(raiz, 'projects/_teste-voz', {});
+      fs.writeFileSync(path.join(pasta, 'narracao.txt'), `${process.env.TEXTO_TESTE || 'Olá! Este é um teste de voz. Se você está me ouvindo, está tudo certo.'}\n`);
+      const r = await gerarNarracao(raiz, 'projects/_teste-voz', { provedor: valor('provedor') });
       console.log(JSON.stringify(r, null, 2));
       console.log(`Ouça: projects/_teste-voz/${r.audio}`);
       break;
@@ -79,7 +79,7 @@ try {
       const c = lerConfigVoz(raiz);
       console.log(Object.keys(c).length ? JSON.stringify(c, null, 2) : 'Nenhuma voz configurada ainda.');
       console.log(`Chave ElevenLabs: ${process.env.ELEVENLABS_API_KEY ? 'definida no .env' : 'não definida'}`);
-      console.log(`Voz grátis instalada: ${fs.existsSync(path.join(raiz, '.voz', 'venv')) ? 'sim' : 'não'}`);
+      console.log(`Voz reserva (Kokoro) instalada: ${fs.existsSync(path.join(raiz, '.voz', 'venv')) ? 'sim' : 'não'}`);
       break;
     }
     default:

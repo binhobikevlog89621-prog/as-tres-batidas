@@ -1,0 +1,2 @@
+# Voz padrão (Microsoft Edge TTS). Instalada sozinha em .voz-edge/ na primeira narração.
+edge-tts==7.4.3

@@ -18,7 +18,7 @@ fs.mkdirSync(dist, { recursive: true });
 fs.rmSync(path.join(dist, 'kit-video-3d.zip'), { force: true });
 
 const FORA = [
-  /(^|\/)node_modules(\/|$)/, /(^|\/)\.voz(\/|$)/, /(^|\/)\.git(\/|$)/, /(^|\/)dist(\/|$)/, /(^|\/)\.env$/,
+  /(^|\/)node_modules(\/|$)/, /(^|\/)\.voz(-edge)?(\/|$)/, /(^|\/)\.git(\/|$)/, /(^|\/)dist(\/|$)/, /(^|\/)\.env$/,
   /^projects\/(?!exemplo-casa(\/|$)|exemplo-asfalto(\/|$))[^/]+/, /^projects\/[^/]+\/render(\/|$)/, /\.log$/, /(^|\/)\.serve/, /^config\/(canal|voz)\.json$/,
   /^package-lock\.json$/,
 ];

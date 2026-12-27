@@ -140,7 +140,7 @@ console.log('Pack');
   const essenciais = [
     'AGENTE.md', 'PROMPT.md', 'CLAUDE.md', 'AGENTS.md', 'README.md', '.env.example', 'catalog/RESUMO.md', 'catalog/CATALOG.md',
     'docs/storyboard.md', 'docs/processos.md', 'engine/fluxos.js', 'docs/roteiro-viral.md', 'docs/voz.md', 'docs/postagem.md', 'engine/player.js', 'engine/player.html',
-    'tools/render.mjs', 'tools/validar.mjs', 'tools/voz.mjs', 'tools/voz/py/kokoro_tts.py', 'tools/voz/py/alinhar.py',
+    'tools/render.mjs', 'tools/validar.mjs', 'tools/voz.mjs', 'tools/voz/edge.mjs', 'tools/voz/requirements-edge.txt', 'tools/voz/py/edge_narrar.py', 'tools/voz/py/kokoro_tts.py', 'tools/voz/py/alinhar.py',
     'templates/canal.exemplo.json', 'templates/storyboard.minimo.json', 'projects/exemplo-casa/storyboard.json', 'projects/exemplo-asfalto/storyboard.json',
   ];
   const faltam = essenciais.filter((f) => !fs.existsSync(path.join(raiz, f)));
