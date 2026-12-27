@@ -1,0 +1,597 @@
+[
+ {
+  "palavra": "Um",
+  "inicio": 0.0,
+  "fim": 0.144
+ },
+ {
+  "palavra": "tsunami",
+  "inicio": 0.156,
+  "fim": 0.609
+ },
+ {
+  "palavra": "de",
+  "inicio": 0.62,
+  "fim": 0.704
+ },
+ {
+  "palavra": "melaço!",
+  "inicio": 0.716,
+  "fim": 1.299
+ },
+ {
+  "palavra": "Parece",
+  "inicio": 1.64,
+  "fim": 2.014
+ },
+ {
+  "palavra": "piada,",
+  "inicio": 2.026,
+  "fim": 2.395
+ },
+ {
+  "palavra": "mas",
+  "inicio": 2.645,
+  "fim": 2.752
+ },
+ {
+  "palavra": "a",
+  "inicio": 2.764,
+  "fim": 2.895
+ },
+ {
+  "palavra": "onda",
+  "inicio": 2.907,
+  "fim": 3.217
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 3.229,
+  "fim": 3.49
+ },
+ {
+  "palavra": "oito",
+  "inicio": 3.502,
+  "fim": 3.764
+ },
+ {
+  "palavra": "metros,",
+  "inicio": 3.776,
+  "fim": 4.217
+ },
+ {
+  "palavra": "e",
+  "inicio": 4.443,
+  "fim": 4.479
+ },
+ {
+  "palavra": "engoliu",
+  "inicio": 4.49,
+  "fim": 4.919
+ },
+ {
+  "palavra": "as",
+  "inicio": 4.931,
+  "fim": 5.038
+ },
+ {
+  "palavra": "ruas",
+  "inicio": 5.05,
+  "fim": 5.348
+ },
+ {
+  "palavra": "desta",
+  "inicio": 5.36,
+  "fim": 5.633
+ },
+ {
+  "palavra": "cidade.",
+  "inicio": 5.645,
+  "fim": 6.133
+ },
+ {
+  "palavra": "Boston,",
+  "inicio": 6.51,
+  "fim": 6.978
+ },
+ {
+  "palavra": "mil",
+  "inicio": 7.204,
+  "fim": 7.335
+ },
+ {
+  "palavra": "novecentos",
+  "inicio": 7.347,
+  "fim": 7.918
+ },
+ {
+  "palavra": "e",
+  "inicio": 7.93,
+  "fim": 8.049
+ },
+ {
+  "palavra": "dezenove.",
+  "inicio": 8.061,
+  "fim": 8.65
+ },
+ {
+  "palavra": "No",
+  "inicio": 9.0,
+  "fim": 9.134
+ },
+ {
+  "palavra": "meio",
+  "inicio": 9.146,
+  "fim": 9.42
+ },
+ {
+  "palavra": "do",
+  "inicio": 9.432,
+  "fim": 9.539
+ },
+ {
+  "palavra": "bairro,",
+  "inicio": 9.551,
+  "fim": 9.944
+ },
+ {
+  "palavra": "tem",
+  "inicio": 10.158,
+  "fim": 10.301
+ },
+ {
+  "palavra": "um",
+  "inicio": 10.313,
+  "fim": 10.444
+ },
+ {
+  "palavra": "tanque",
+  "inicio": 10.456,
+  "fim": 10.789
+ },
+ {
+  "palavra": "gigante",
+  "inicio": 10.801,
+  "fim": 11.289
+ },
+ {
+  "palavra": "de",
+  "inicio": 11.301,
+  "fim": 11.372
+ },
+ {
+  "palavra": "melaço.",
+  "inicio": 11.384,
+  "fim": 11.896
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 12.28,
+  "fim": 12.472
+ },
+ {
+  "palavra": "vazava",
+  "inicio": 12.484,
+  "fim": 12.924
+ },
+ {
+  "palavra": "tanto,",
+  "inicio": 12.936,
+  "fim": 13.329
+ },
+ {
+  "palavra": "que",
+  "inicio": 13.531,
+  "fim": 13.662
+ },
+ {
+  "palavra": "pintaram",
+  "inicio": 13.674,
+  "fim": 14.174
+ },
+ {
+  "palavra": "de",
+  "inicio": 14.186,
+  "fim": 14.258
+ },
+ {
+  "palavra": "marrom",
+  "inicio": 14.27,
+  "fim": 14.603
+ },
+ {
+  "palavra": "pra",
+  "inicio": 14.615,
+  "fim": 14.769
+ },
+ {
+  "palavra": "disfarçar!",
+  "inicio": 14.781,
+  "fim": 15.389
+ },
+ {
+  "palavra": "Até",
+  "inicio": 15.8,
+  "fim": 16.101
+ },
+ {
+  "palavra": "que,",
+  "inicio": 16.113,
+  "fim": 16.351
+ },
+ {
+  "palavra": "na",
+  "inicio": 16.577,
+  "fim": 16.696
+ },
+ {
+  "palavra": "hora",
+  "inicio": 16.708,
+  "fim": 16.922
+ },
+ {
+  "palavra": "do",
+  "inicio": 16.934,
+  "fim": 17.006
+ },
+ {
+  "palavra": "almoço,",
+  "inicio": 17.018,
+  "fim": 17.482
+ },
+ {
+  "palavra": "o",
+  "inicio": 17.708,
+  "fim": 17.815
+ },
+ {
+  "palavra": "tanque",
+  "inicio": 17.827,
+  "fim": 18.137
+ },
+ {
+  "palavra": "arrebenta.",
+  "inicio": 18.149,
+  "fim": 18.708
+ },
+ {
+  "palavra": "A",
+  "inicio": 19.08,
+  "fim": 19.2
+ },
+ {
+  "palavra": "onda",
+  "inicio": 19.212,
+  "fim": 19.534
+ },
+ {
+  "palavra": "desce",
+  "inicio": 19.546,
+  "fim": 19.819
+ },
+ {
+  "palavra": "a",
+  "inicio": 19.831,
+  "fim": 19.879
+ },
+ {
+  "palavra": "rua",
+  "inicio": 19.891,
+  "fim": 20.141
+ },
+ {
+  "palavra": "a",
+  "inicio": 20.153,
+  "fim": 20.183
+ },
+ {
+  "palavra": "mais",
+  "inicio": 20.189,
+  "fim": 20.486
+ },
+ {
+  "palavra": "de",
+  "inicio": 20.498,
+  "fim": 20.593
+ },
+ {
+  "palavra": "cinquenta",
+  "inicio": 20.605,
+  "fim": 21.105
+ },
+ {
+  "palavra": "quilômetros",
+  "inicio": 21.117,
+  "fim": 21.7
+ },
+ {
+  "palavra": "por",
+  "inicio": 21.712,
+  "fim": 21.891
+ },
+ {
+  "palavra": "hora!",
+  "inicio": 21.903,
+  "fim": 22.189
+ },
+ {
+  "palavra": "Arranca",
+  "inicio": 22.52,
+  "fim": 23.033
+ },
+ {
+  "palavra": "casas",
+  "inicio": 23.045,
+  "fim": 23.45
+ },
+ {
+  "palavra": "do",
+  "inicio": 23.462,
+  "fim": 23.533
+ },
+ {
+  "palavra": "lugar,",
+  "inicio": 23.545,
+  "fim": 23.938
+ },
+ {
+  "palavra": "e",
+  "inicio": 24.26,
+  "fim": 24.295
+ },
+ {
+  "palavra": "entorta",
+  "inicio": 24.307,
+  "fim": 24.807
+ },
+ {
+  "palavra": "a",
+  "inicio": 24.819,
+  "fim": 24.849
+ },
+ {
+  "palavra": "linha",
+  "inicio": 24.855,
+  "fim": 25.105
+ },
+ {
+  "palavra": "do",
+  "inicio": 25.117,
+  "fim": 25.236
+ },
+ {
+  "palavra": "trem.",
+  "inicio": 25.248,
+  "fim": 25.557
+ },
+ {
+  "palavra": "E",
+  "inicio": 25.92,
+  "fim": 25.993
+ },
+ {
+  "palavra": "quem",
+  "inicio": 26.005,
+  "fim": 26.171
+ },
+ {
+  "palavra": "fica",
+  "inicio": 26.183,
+  "fim": 26.445
+ },
+ {
+  "palavra": "preso",
+  "inicio": 26.457,
+  "fim": 26.802
+ },
+ {
+  "palavra": "não",
+  "inicio": 26.814,
+  "fim": 26.981
+ },
+ {
+  "palavra": "consegue",
+  "inicio": 26.993,
+  "fim": 27.481
+ },
+ {
+  "palavra": "sair.",
+  "inicio": 27.493,
+  "fim": 27.862
+ },
+ {
+  "palavra": "É",
+  "inicio": 28.3,
+  "fim": 28.421
+ },
+ {
+  "palavra": "grudento",
+  "inicio": 28.432,
+  "fim": 28.944
+ },
+ {
+  "palavra": "demais.",
+  "inicio": 28.956,
+  "fim": 29.528
+ },
+ {
+  "palavra": "Vinte",
+  "inicio": 29.91,
+  "fim": 30.209
+ },
+ {
+  "palavra": "e",
+  "inicio": 30.221,
+  "fim": 30.245
+ },
+ {
+  "palavra": "uma",
+  "inicio": 30.245,
+  "fim": 30.388
+ },
+ {
+  "palavra": "pessoas",
+  "inicio": 30.4,
+  "fim": 30.876
+ },
+ {
+  "palavra": "morreram.",
+  "inicio": 30.888,
+  "fim": 31.411
+ },
+ {
+  "palavra": "A",
+  "inicio": 31.79,
+  "fim": 31.841
+ },
+ {
+  "palavra": "empresa",
+  "inicio": 31.853,
+  "fim": 32.305
+ },
+ {
+  "palavra": "culpou",
+  "inicio": 32.317,
+  "fim": 32.65
+ },
+ {
+  "palavra": "anarquistas,",
+  "inicio": 32.662,
+  "fim": 33.377
+ },
+ {
+  "palavra": "mas",
+  "inicio": 33.603,
+  "fim": 33.829
+ },
+ {
+  "palavra": "perdeu",
+  "inicio": 33.841,
+  "fim": 34.246
+ },
+ {
+  "palavra": "na",
+  "inicio": 34.258,
+  "fim": 34.377
+ },
+ {
+  "palavra": "justiça.",
+  "inicio": 34.389,
+  "fim": 34.96
+ },
+ {
+  "palavra": "E",
+  "inicio": 35.33,
+  "fim": 35.405
+ },
+ {
+  "palavra": "contam",
+  "inicio": 35.417,
+  "fim": 35.81
+ },
+ {
+  "palavra": "que,",
+  "inicio": 35.821,
+  "fim": 36.036
+ },
+ {
+  "palavra": "por",
+  "inicio": 36.298,
+  "fim": 36.476
+ },
+ {
+  "palavra": "décadas,",
+  "inicio": 36.488,
+  "fim": 37.012
+ },
+ {
+  "palavra": "nos",
+  "inicio": 37.143,
+  "fim": 37.345
+ },
+ {
+  "palavra": "dias",
+  "inicio": 37.357,
+  "fim": 37.619
+ },
+ {
+  "palavra": "quentes,",
+  "inicio": 37.631,
+  "fim": 38.095
+ },
+ {
+  "palavra": "o",
+  "inicio": 38.357,
+  "fim": 38.452
+ },
+ {
+  "palavra": "bairro",
+  "inicio": 38.464,
+  "fim": 38.845
+ },
+ {
+  "palavra": "ainda",
+  "inicio": 38.857,
+  "fim": 39.143
+ },
+ {
+  "palavra": "cheirava",
+  "inicio": 39.155,
+  "fim": 39.583
+ },
+ {
+  "palavra": "a",
+  "inicio": 39.595,
+  "fim": 39.631
+ },
+ {
+  "palavra": "doce.",
+  "inicio": 39.643,
+  "fim": 40.024
+ },
+ {
+  "palavra": "Curte",
+  "inicio": 40.4,
+  "fim": 40.679
+ },
+ {
+  "palavra": "e",
+  "inicio": 40.691,
+  "fim": 40.727
+ },
+ {
+  "palavra": "segue,",
+  "inicio": 40.739,
+  "fim": 41.143
+ },
+ {
+  "palavra": "que",
+  "inicio": 41.334,
+  "fim": 41.405
+ },
+ {
+  "palavra": "a",
+  "inicio": 41.417,
+  "fim": 41.489
+ },
+ {
+  "palavra": "próxima",
+  "inicio": 41.5,
+  "fim": 41.905
+ },
+ {
+  "palavra": "também",
+  "inicio": 41.917,
+  "fim": 42.31
+ },
+ {
+  "palavra": "é",
+  "inicio": 42.322,
+  "fim": 42.352
+ },
+ {
+  "palavra": "real.",
+  "inicio": 42.358,
+  "fim": 42.715
+ }
+]
