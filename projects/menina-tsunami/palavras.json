@@ -1,0 +1,617 @@
+[
+ {
+  "palavra": "Ela",
+  "inicio": 0.0,
+  "fim": 0.243
+ },
+ {
+  "palavra": "salvou",
+  "inicio": 0.255,
+  "fim": 0.66
+ },
+ {
+  "palavra": "umas",
+  "inicio": 0.672,
+  "fim": 0.922
+ },
+ {
+  "palavra": "cem",
+  "inicio": 0.934,
+  "fim": 1.136
+ },
+ {
+  "palavra": "pessoas!",
+  "inicio": 1.148,
+  "fim": 1.827
+ },
+ {
+  "palavra": "Com",
+  "inicio": 2.16,
+  "fim": 2.334
+ },
+ {
+  "palavra": "dez",
+  "inicio": 2.346,
+  "fim": 2.572
+ },
+ {
+  "palavra": "anos,",
+  "inicio": 2.584,
+  "fim": 3.0
+ },
+ {
+  "palavra": "olhou",
+  "inicio": 3.286,
+  "fim": 3.548
+ },
+ {
+  "palavra": "pro",
+  "inicio": 3.56,
+  "fim": 3.715
+ },
+ {
+  "palavra": "mar,",
+  "inicio": 3.727,
+  "fim": 3.977
+ },
+ {
+  "palavra": "e",
+  "inicio": 4.31,
+  "fim": 4.381
+ },
+ {
+  "palavra": "entendeu",
+  "inicio": 4.393,
+  "fim": 4.858
+ },
+ {
+  "palavra": "tudo.",
+  "inicio": 4.87,
+  "fim": 5.203
+ },
+ {
+  "palavra": "Tudo",
+  "inicio": 5.6,
+  "fim": 5.843
+ },
+ {
+  "palavra": "por",
+  "inicio": 5.855,
+  "fim": 5.998
+ },
+ {
+  "palavra": "causa",
+  "inicio": 6.01,
+  "fim": 6.355
+ },
+ {
+  "palavra": "de",
+  "inicio": 6.367,
+  "fim": 6.45
+ },
+ {
+  "palavra": "uma",
+  "inicio": 6.462,
+  "fim": 6.605
+ },
+ {
+  "palavra": "aula",
+  "inicio": 6.617,
+  "fim": 6.927
+ },
+ {
+  "palavra": "de",
+  "inicio": 6.939,
+  "fim": 7.022
+ },
+ {
+  "palavra": "geografia.",
+  "inicio": 7.034,
+  "fim": 7.677
+ },
+ {
+  "palavra": "Dezembro",
+  "inicio": 8.09,
+  "fim": 8.689
+ },
+ {
+  "palavra": "de",
+  "inicio": 8.7,
+  "fim": 8.772
+ },
+ {
+  "palavra": "dois",
+  "inicio": 8.784,
+  "fim": 8.974
+ },
+ {
+  "palavra": "mil",
+  "inicio": 8.986,
+  "fim": 9.105
+ },
+ {
+  "palavra": "e",
+  "inicio": 9.117,
+  "fim": 9.153
+ },
+ {
+  "palavra": "quatro.",
+  "inicio": 9.165,
+  "fim": 9.605
+ },
+ {
+  "palavra": "Tíli",
+  "inicio": 10.0,
+  "fim": 10.216
+ },
+ {
+  "palavra": "Smith",
+  "inicio": 10.228,
+  "fim": 10.62
+ },
+ {
+  "palavra": "está",
+  "inicio": 10.632,
+  "fim": 10.811
+ },
+ {
+  "palavra": "de",
+  "inicio": 10.823,
+  "fim": 10.942
+ },
+ {
+  "palavra": "férias",
+  "inicio": 10.954,
+  "fim": 11.347
+ },
+ {
+  "palavra": "com",
+  "inicio": 11.359,
+  "fim": 11.478
+ },
+ {
+  "palavra": "a",
+  "inicio": 11.49,
+  "fim": 11.525
+ },
+ {
+  "palavra": "família,",
+  "inicio": 11.537,
+  "fim": 12.001
+ },
+ {
+  "palavra": "na",
+  "inicio": 12.251,
+  "fim": 12.382
+ },
+ {
+  "palavra": "Tailândia.",
+  "inicio": 12.394,
+  "fim": 12.954
+ },
+ {
+  "palavra": "Na",
+  "inicio": 13.34,
+  "fim": 13.506
+ },
+ {
+  "palavra": "praia,",
+  "inicio": 13.518,
+  "fim": 13.887
+ },
+ {
+  "palavra": "ela",
+  "inicio": 14.137,
+  "fim": 14.316
+ },
+ {
+  "palavra": "percebe",
+  "inicio": 14.328,
+  "fim": 14.756
+ },
+ {
+  "palavra": "uma",
+  "inicio": 14.768,
+  "fim": 14.911
+ },
+ {
+  "palavra": "coisa",
+  "inicio": 14.923,
+  "fim": 15.22
+ },
+ {
+  "palavra": "estranha.",
+  "inicio": 15.232,
+  "fim": 15.709
+ },
+ {
+  "palavra": "O",
+  "inicio": 16.09,
+  "fim": 16.167
+ },
+ {
+  "palavra": "mar",
+  "inicio": 16.179,
+  "fim": 16.405
+ },
+ {
+  "palavra": "está",
+  "inicio": 16.417,
+  "fim": 16.631
+ },
+ {
+  "palavra": "cheio",
+  "inicio": 16.643,
+  "fim": 16.964
+ },
+ {
+  "palavra": "de",
+  "inicio": 16.976,
+  "fim": 17.048
+ },
+ {
+  "palavra": "espuma,",
+  "inicio": 17.06,
+  "fim": 17.464
+ },
+ {
+  "palavra": "borbulhando.",
+  "inicio": 17.702,
+  "fim": 18.393
+ },
+ {
+  "palavra": "E",
+  "inicio": 18.8,
+  "fim": 18.887
+ },
+ {
+  "palavra": "a",
+  "inicio": 18.899,
+  "fim": 18.97
+ },
+ {
+  "palavra": "água",
+  "inicio": 18.982,
+  "fim": 19.28
+ },
+ {
+  "palavra": "não",
+  "inicio": 19.291,
+  "fim": 19.494
+ },
+ {
+  "palavra": "para",
+  "inicio": 19.506,
+  "fim": 19.72
+ },
+ {
+  "palavra": "de",
+  "inicio": 19.732,
+  "fim": 19.815
+ },
+ {
+  "palavra": "subir.",
+  "inicio": 19.827,
+  "fim": 20.22
+ },
+ {
+  "palavra": "Duas",
+  "inicio": 20.67,
+  "fim": 20.991
+ },
+ {
+  "palavra": "semanas",
+  "inicio": 21.003,
+  "fim": 21.348
+ },
+ {
+  "palavra": "antes,",
+  "inicio": 21.36,
+  "fim": 21.836
+ },
+ {
+  "palavra": "o",
+  "inicio": 22.098,
+  "fim": 22.158
+ },
+ {
+  "palavra": "professor",
+  "inicio": 22.17,
+  "fim": 22.717
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 22.729,
+  "fim": 22.919
+ },
+ {
+  "palavra": "mostrado",
+  "inicio": 22.931,
+  "fim": 23.384
+ },
+ {
+  "palavra": "aquilo",
+  "inicio": 23.396,
+  "fim": 23.705
+ },
+ {
+  "palavra": "num",
+  "inicio": 23.717,
+  "fim": 23.896
+ },
+ {
+  "palavra": "vídeo.",
+  "inicio": 23.908,
+  "fim": 24.265
+ },
+ {
+  "palavra": "Era",
+  "inicio": 24.65,
+  "fim": 24.856
+ },
+ {
+  "palavra": "sinal",
+  "inicio": 24.868,
+  "fim": 25.237
+ },
+ {
+  "palavra": "de",
+  "inicio": 25.249,
+  "fim": 25.332
+ },
+ {
+  "palavra": "tsunami.",
+  "inicio": 25.344,
+  "fim": 25.891
+ },
+ {
+  "palavra": "Ela",
+  "inicio": 26.26,
+  "fim": 26.501
+ },
+ {
+  "palavra": "grita.",
+  "inicio": 26.513,
+  "fim": 26.93
+ },
+ {
+  "palavra": "Os",
+  "inicio": 27.33,
+  "fim": 27.51
+ },
+ {
+  "palavra": "pais",
+  "inicio": 27.522,
+  "fim": 27.748
+ },
+ {
+  "palavra": "acham",
+  "inicio": 27.76,
+  "fim": 28.165
+ },
+ {
+  "palavra": "que",
+  "inicio": 28.177,
+  "fim": 28.296
+ },
+ {
+  "palavra": "é",
+  "inicio": 28.308,
+  "fim": 28.403
+ },
+ {
+  "palavra": "exagero.",
+  "inicio": 28.415,
+  "fim": 28.974
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 29.38,
+  "fim": 29.55
+ },
+ {
+  "palavra": "ela",
+  "inicio": 29.562,
+  "fim": 29.883
+ },
+ {
+  "palavra": "não",
+  "inicio": 29.895,
+  "fim": 30.121
+ },
+ {
+  "palavra": "para.",
+  "inicio": 30.133,
+  "fim": 30.455
+ },
+ {
+  "palavra": "O",
+  "inicio": 30.87,
+  "fim": 30.969
+ },
+ {
+  "palavra": "pai",
+  "inicio": 30.98,
+  "fim": 31.183
+ },
+ {
+  "palavra": "acredita,",
+  "inicio": 31.195,
+  "fim": 31.754
+ },
+ {
+  "palavra": "e",
+  "inicio": 31.98,
+  "fim": 32.088
+ },
+ {
+  "palavra": "avisa",
+  "inicio": 32.1,
+  "fim": 32.504
+ },
+ {
+  "palavra": "o",
+  "inicio": 32.516,
+  "fim": 32.546
+ },
+ {
+  "palavra": "segurança.",
+  "inicio": 32.552,
+  "fim": 33.183
+ },
+ {
+  "palavra": "Todo",
+  "inicio": 33.55,
+  "fim": 33.781
+ },
+ {
+  "palavra": "mundo",
+  "inicio": 33.793,
+  "fim": 34.139
+ },
+ {
+  "palavra": "corre",
+  "inicio": 34.15,
+  "fim": 34.496
+ },
+ {
+  "palavra": "pro",
+  "inicio": 34.508,
+  "fim": 34.662
+ },
+ {
+  "palavra": "hotel.",
+  "inicio": 34.674,
+  "fim": 35.079
+ },
+ {
+  "palavra": "Minutos",
+  "inicio": 35.45,
+  "fim": 35.892
+ },
+ {
+  "palavra": "depois,",
+  "inicio": 35.904,
+  "fim": 36.451
+ },
+ {
+  "palavra": "chega",
+  "inicio": 36.713,
+  "fim": 36.999
+ },
+ {
+  "palavra": "uma",
+  "inicio": 37.011,
+  "fim": 37.142
+ },
+ {
+  "palavra": "onda",
+  "inicio": 37.154,
+  "fim": 37.451
+ },
+ {
+  "palavra": "de",
+  "inicio": 37.463,
+  "fim": 37.559
+ },
+ {
+  "palavra": "nove",
+  "inicio": 37.57,
+  "fim": 37.88
+ },
+ {
+  "palavra": "metros.",
+  "inicio": 37.892,
+  "fim": 38.392
+ },
+ {
+  "palavra": "Naquela",
+  "inicio": 38.77,
+  "fim": 39.224
+ },
+ {
+  "palavra": "praia,",
+  "inicio": 39.236,
+  "fim": 39.617
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 39.807,
+  "fim": 40.2
+ },
+ {
+  "palavra": "morreu.",
+  "inicio": 40.212,
+  "fim": 40.617
+ },
+ {
+  "palavra": "Você",
+  "inicio": 40.99,
+  "fim": 41.267
+ },
+ {
+  "palavra": "prestava",
+  "inicio": 41.279,
+  "fim": 41.731
+ },
+ {
+  "palavra": "atenção",
+  "inicio": 41.743,
+  "fim": 42.172
+ },
+ {
+  "palavra": "na",
+  "inicio": 42.184,
+  "fim": 42.303
+ },
+ {
+  "palavra": "aula?",
+  "inicio": 42.315,
+  "fim": 42.66
+ },
+ {
+  "palavra": "Curte",
+  "inicio": 43.2,
+  "fim": 43.479
+ },
+ {
+  "palavra": "e",
+  "inicio": 43.491,
+  "fim": 43.527
+ },
+ {
+  "palavra": "segue,",
+  "inicio": 43.539,
+  "fim": 43.943
+ },
+ {
+  "palavra": "que",
+  "inicio": 44.134,
+  "fim": 44.205
+ },
+ {
+  "palavra": "a",
+  "inicio": 44.217,
+  "fim": 44.289
+ },
+ {
+  "palavra": "próxima",
+  "inicio": 44.3,
+  "fim": 44.705
+ },
+ {
+  "palavra": "também",
+  "inicio": 44.717,
+  "fim": 45.11
+ },
+ {
+  "palavra": "é",
+  "inicio": 45.122,
+  "fim": 45.152
+ },
+ {
+  "palavra": "real.",
+  "inicio": 45.158,
+  "fim": 45.515
+ }
+]
