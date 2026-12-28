@@ -40,13 +40,13 @@ def pausa_depois(frase, pausas):
     return pausas["ponto"]
 
 
-async def falar(frase, a, rate):
+async def falar(frase, a, rate, voz=None, tom=None):
     """Devolve (mp3, [(palavra, inicio, fim)]) de uma frase, com novas tentativas se a rede falhar."""
     erro = None
     for tentativa in range(a.tentativas):
         try:
             mp3, marcas = bytearray(), []
-            com = edge_tts.Communicate(frase, a.voz, rate=rate, pitch=a.tom, boundary="WordBoundary")
+            com = edge_tts.Communicate(frase, voz or a.voz, rate=rate, pitch=tom or a.tom, boundary="WordBoundary")
             async for c in com.stream():
                 if c["type"] == "audio":
                     mp3 += c["data"]
@@ -138,10 +138,21 @@ async def main():
     if not frases:
         raise RuntimeError("texto vazio")
 
+    # Diálogo (opcional): vozes.json ao lado do texto diz quem fala cada frase.
+    elenco = {}
+    arq = os.path.join(os.path.dirname(os.path.abspath(a.texto)), "vozes.json")
+    if os.path.exists(arq):
+        elenco = json.load(open(arq, encoding="utf-8"))
+        if len(elenco["frases"]) != len(frases):
+            raise RuntimeError(f"vozes.json tem {len(elenco['frases'])} falas, o texto tem {len(frases)}")
+        pausas.update(elenco.get("pausas", {}))
+
     inicio = time.time()
     audio, palavras, casadas = array.array("h"), [], 0
     for n, frase in enumerate(frases):
-        mp3, marcas = await falar(frase, a, rate)
+        v = elenco.get("vozes", {}).get(elenco["frases"][n], {}) if elenco else {}
+        r = f"{round((v['velocidade'] - 1) * 100):+d}%" if "velocidade" in v else rate
+        mp3, marcas = await falar(frase, a, r, v.get("voz"), v.get("tom"))
         pcm, corte = aparar(decodificar(mp3))
         t0, dur = len(audio) / SR, len(pcm) / SR
         tokens = frase.split()
