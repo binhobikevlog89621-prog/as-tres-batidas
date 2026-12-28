@@ -1,0 +1,46 @@
+{
+ "frases": [
+  "c",
+  "c",
+  "c",
+  "m",
+  "m",
+  "m",
+  "c",
+  "c",
+  "c",
+  "c",
+  "m",
+  "m",
+  "c",
+  "x",
+  "x",
+  "c",
+  "c",
+  "c",
+  "c"
+ ],
+ "vozes": {
+  "c": {
+   "voz": "pt-BR-AntonioNeural",
+   "tom": "+14Hz",
+   "velocidade": 1.14
+  },
+  "m": {
+   "voz": "pt-BR-FranciscaNeural",
+   "tom": "-6Hz",
+   "velocidade": 1.08
+  },
+  "x": {
+   "voz": "pt-BR-FranciscaNeural",
+   "tom": "-22Hz",
+   "velocidade": 0.95
+  }
+ },
+ "pausas": {
+  "ponto": 0.24,
+  "exclamacao": 0.24,
+  "pergunta": 0.28,
+  "reticencias": 0.35
+ }
+}
