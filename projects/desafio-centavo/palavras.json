@@ -1,0 +1,432 @@
+[
+ {
+  "palavra": "Um",
+  "inicio": 0.0,
+  "fim": 0.099
+ },
+ {
+  "palavra": "milhão",
+  "inicio": 0.11,
+  "fim": 0.44
+ },
+ {
+  "palavra": "agora,",
+  "inicio": 0.451,
+  "fim": 0.838
+ },
+ {
+  "palavra": "ou",
+  "inicio": 1.076,
+  "fim": 1.167
+ },
+ {
+  "palavra": "um",
+  "inicio": 1.179,
+  "fim": 1.27
+ },
+ {
+  "palavra": "centavo",
+  "inicio": 1.281,
+  "fim": 1.792
+ },
+ {
+  "palavra": "que",
+  "inicio": 1.804,
+  "fim": 1.906
+ },
+ {
+  "palavra": "dobra?",
+  "inicio": 1.917,
+  "fim": 2.258
+ },
+ {
+  "palavra": "O",
+  "inicio": 2.82,
+  "fim": 2.899
+ },
+ {
+  "palavra": "centavo",
+  "inicio": 2.91,
+  "fim": 3.41
+ },
+ {
+  "palavra": "dobra",
+  "inicio": 3.422,
+  "fim": 3.66
+ },
+ {
+  "palavra": "a",
+  "inicio": 3.672,
+  "fim": 3.706
+ },
+ {
+  "palavra": "cada",
+  "inicio": 3.717,
+  "fim": 3.933
+ },
+ {
+  "palavra": "segundo,",
+  "inicio": 3.945,
+  "fim": 4.376
+ },
+ {
+  "palavra": "por",
+  "inicio": 4.604,
+  "fim": 4.763
+ },
+ {
+  "palavra": "trinta",
+  "inicio": 4.774,
+  "fim": 5.115
+ },
+ {
+  "palavra": "segundos!",
+  "inicio": 5.126,
+  "fim": 5.706
+ },
+ {
+  "palavra": "Quer",
+  "inicio": 6.05,
+  "fim": 6.209
+ },
+ {
+  "palavra": "o",
+  "inicio": 6.22,
+  "fim": 6.254
+ },
+ {
+  "palavra": "milhão?",
+  "inicio": 6.265,
+  "fim": 6.686
+ },
+ {
+  "palavra": "Curte!",
+  "inicio": 7.21,
+  "fim": 7.654
+ },
+ {
+  "palavra": "Quer",
+  "inicio": 7.99,
+  "fim": 8.137
+ },
+ {
+  "palavra": "o",
+  "inicio": 8.149,
+  "fim": 8.183
+ },
+ {
+  "palavra": "centavo?",
+  "inicio": 8.194,
+  "fim": 8.728
+ },
+ {
+  "palavra": "Comenta!",
+  "inicio": 9.28,
+  "fim": 9.825
+ },
+ {
+  "palavra": "Escolheu?",
+  "inicio": 10.16,
+  "fim": 10.726
+ },
+ {
+  "palavra": "Valendo!",
+  "inicio": 11.26,
+  "fim": 11.883
+ },
+ {
+  "palavra": "Ih,",
+  "inicio": 12.21,
+  "fim": 12.401
+ },
+ {
+  "palavra": "só",
+  "inicio": 12.629,
+  "fim": 12.822
+ },
+ {
+  "palavra": "moedinha!",
+  "inicio": 12.833,
+  "fim": 13.435
+ },
+ {
+  "palavra": "Quem",
+  "inicio": 13.77,
+  "fim": 13.963
+ },
+ {
+  "palavra": "pegou",
+  "inicio": 13.974,
+  "fim": 14.315
+ },
+ {
+  "palavra": "o",
+  "inicio": 14.326,
+  "fim": 14.36
+ },
+ {
+  "palavra": "milhão",
+  "inicio": 14.372,
+  "fim": 14.679
+ },
+ {
+  "palavra": "tá",
+  "inicio": 14.69,
+  "fim": 14.815
+ },
+ {
+  "palavra": "rindo",
+  "inicio": 14.826,
+  "fim": 15.179
+ },
+ {
+  "palavra": "de",
+  "inicio": 15.19,
+  "fim": 15.281
+ },
+ {
+  "palavra": "você!",
+  "inicio": 15.292,
+  "fim": 15.747
+ },
+ {
+  "palavra": "Dez",
+  "inicio": 16.1,
+  "fim": 16.371
+ },
+ {
+  "palavra": "segundos,",
+  "inicio": 16.382,
+  "fim": 16.939
+ },
+ {
+  "palavra": "dez",
+  "inicio": 17.2,
+  "fim": 17.439
+ },
+ {
+  "palavra": "reais.",
+  "inicio": 17.45,
+  "fim": 17.962
+ },
+ {
+  "palavra": "Não",
+  "inicio": 18.34,
+  "fim": 18.567
+ },
+ {
+  "palavra": "dá",
+  "inicio": 18.578,
+  "fim": 18.715
+ },
+ {
+  "palavra": "nem",
+  "inicio": 18.726,
+  "fim": 18.965
+ },
+ {
+  "palavra": "uma",
+  "inicio": 18.976,
+  "fim": 19.158
+ },
+ {
+  "palavra": "pizza!",
+  "inicio": 19.169,
+  "fim": 19.658
+ },
+ {
+  "palavra": "Calma,",
+  "inicio": 20.0,
+  "fim": 20.295
+ },
+ {
+  "palavra": "que",
+  "inicio": 20.545,
+  "fim": 20.636
+ },
+ {
+  "palavra": "agora",
+  "inicio": 20.647,
+  "fim": 20.977
+ },
+ {
+  "palavra": "começa",
+  "inicio": 20.988,
+  "fim": 21.397
+ },
+ {
+  "palavra": "a",
+  "inicio": 21.409,
+  "fim": 21.439
+ },
+ {
+  "palavra": "ficar",
+  "inicio": 21.443,
+  "fim": 21.704
+ },
+ {
+  "palavra": "estranho.",
+  "inicio": 21.715,
+  "fim": 22.17
+ },
+ {
+  "palavra": "Vinte",
+  "inicio": 22.57,
+  "fim": 22.864
+ },
+ {
+  "palavra": "segundos,",
+  "inicio": 22.875,
+  "fim": 23.42
+ },
+ {
+  "palavra": "dez",
+  "inicio": 23.648,
+  "fim": 24.011
+ },
+ {
+  "palavra": "mil",
+  "inicio": 24.023,
+  "fim": 24.227
+ },
+ {
+  "palavra": "reais!",
+  "inicio": 24.239,
+  "fim": 24.773
+ },
+ {
+  "palavra": "Opa!",
+  "inicio": 25.11,
+  "fim": 25.496
+ },
+ {
+  "palavra": "Cento",
+  "inicio": 25.83,
+  "fim": 26.185
+ },
+ {
+  "palavra": "e",
+  "inicio": 26.196,
+  "fim": 26.23
+ },
+ {
+  "palavra": "sessenta",
+  "inicio": 26.241,
+  "fim": 26.685
+ },
+ {
+  "palavra": "mil!",
+  "inicio": 26.696,
+  "fim": 26.969
+ },
+ {
+  "palavra": "Tá",
+  "inicio": 27.3,
+  "fim": 27.39
+ },
+ {
+  "palavra": "chegando!",
+  "inicio": 27.402,
+  "fim": 28.027
+ },
+ {
+  "palavra": "Passou!",
+  "inicio": 28.38,
+  "fim": 28.881
+ },
+ {
+  "palavra": "Passou",
+  "inicio": 29.2,
+  "fim": 29.587
+ },
+ {
+  "palavra": "do",
+  "inicio": 29.599,
+  "fim": 29.792
+ },
+ {
+  "palavra": "milhão!",
+  "inicio": 29.803,
+  "fim": 30.224
+ },
+ {
+  "palavra": "Dez",
+  "inicio": 30.53,
+  "fim": 30.835
+ },
+ {
+  "palavra": "milhões",
+  "inicio": 30.846,
+  "fim": 31.267
+ },
+ {
+  "palavra": "de",
+  "inicio": 31.278,
+  "fim": 31.358
+ },
+ {
+  "palavra": "reais,",
+  "inicio": 31.369,
+  "fim": 31.801
+ },
+ {
+  "palavra": "em",
+  "inicio": 32.04,
+  "fim": 32.187
+ },
+ {
+  "palavra": "trinta",
+  "inicio": 32.199,
+  "fim": 32.528
+ },
+ {
+  "palavra": "segundos!",
+  "inicio": 32.54,
+  "fim": 33.153
+ },
+ {
+  "palavra": "E",
+  "inicio": 33.49,
+  "fim": 33.58
+ },
+ {
+  "palavra": "aí,",
+  "inicio": 33.592,
+  "fim": 33.83
+ },
+ {
+  "palavra": "você",
+  "inicio": 34.183,
+  "fim": 34.467
+ },
+ {
+  "palavra": "curtiu",
+  "inicio": 34.478,
+  "fim": 34.876
+ },
+ {
+  "palavra": "ou",
+  "inicio": 34.887,
+  "fim": 34.967
+ },
+ {
+  "palavra": "comentou?",
+  "inicio": 34.978,
+  "fim": 35.524
+ },
+ {
+  "palavra": "Sem",
+  "inicio": 36.05,
+  "fim": 36.324
+ },
+ {
+  "palavra": "trocar,",
+  "inicio": 36.335,
+  "fim": 36.767
+ },
+ {
+  "palavra": "hein!",
+  "inicio": 37.005,
+  "fim": 37.244
+ }
+]
