@@ -1,0 +1,727 @@
+[
+ {
+  "palavra": "Uma",
+  "inicio": 0.0,
+  "fim": 0.206
+ },
+ {
+  "palavra": "cidade",
+  "inicio": 0.218,
+  "fim": 0.658
+ },
+ {
+  "palavra": "inteira",
+  "inicio": 0.67,
+  "fim": 1.075
+ },
+ {
+  "palavra": "ia",
+  "inicio": 1.087,
+  "fim": 1.277
+ },
+ {
+  "palavra": "morrer!",
+  "inicio": 1.289,
+  "fim": 1.67
+ },
+ {
+  "palavra": "E",
+  "inicio": 2.06,
+  "fim": 2.147
+ },
+ {
+  "palavra": "a",
+  "inicio": 2.159,
+  "fim": 2.266
+ },
+ {
+  "palavra": "única",
+  "inicio": 2.278,
+  "fim": 2.563
+ },
+ {
+  "palavra": "esperança",
+  "inicio": 2.575,
+  "fim": 3.123
+ },
+ {
+  "palavra": "eram",
+  "inicio": 3.135,
+  "fim": 3.325
+ },
+ {
+  "palavra": "cachorros.",
+  "inicio": 3.337,
+  "fim": 3.992
+ },
+ {
+  "palavra": "Um",
+  "inicio": 4.38,
+  "fim": 4.524
+ },
+ {
+  "palavra": "deles",
+  "inicio": 4.536,
+  "fim": 4.941
+ },
+ {
+  "palavra": "fez",
+  "inicio": 4.953,
+  "fim": 5.143
+ },
+ {
+  "palavra": "o",
+  "inicio": 5.155,
+  "fim": 5.25
+ },
+ {
+  "palavra": "impossível.",
+  "inicio": 5.262,
+  "fim": 5.917
+ },
+ {
+  "palavra": "E",
+  "inicio": 6.29,
+  "fim": 6.375
+ },
+ {
+  "palavra": "quase",
+  "inicio": 6.387,
+  "fim": 6.732
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 6.744,
+  "fim": 7.077
+ },
+ {
+  "palavra": "sabe",
+  "inicio": 7.089,
+  "fim": 7.351
+ },
+ {
+  "palavra": "o",
+  "inicio": 7.363,
+  "fim": 7.393
+ },
+ {
+  "palavra": "nome",
+  "inicio": 7.399,
+  "fim": 7.613
+ },
+ {
+  "palavra": "dele.",
+  "inicio": 7.625,
+  "fim": 7.982
+ },
+ {
+  "palavra": "Alasca,",
+  "inicio": 8.36,
+  "fim": 8.885
+ },
+ {
+  "palavra": "mil",
+  "inicio": 9.111,
+  "fim": 9.242
+ },
+ {
+  "palavra": "novecentos",
+  "inicio": 9.254,
+  "fim": 9.814
+ },
+ {
+  "palavra": "e",
+  "inicio": 9.826,
+  "fim": 9.945
+ },
+ {
+  "palavra": "vinte",
+  "inicio": 9.957,
+  "fim": 10.159
+ },
+ {
+  "palavra": "e",
+  "inicio": 10.171,
+  "fim": 10.207
+ },
+ {
+  "palavra": "cinco.",
+  "inicio": 10.219,
+  "fim": 10.6
+ },
+ {
+  "palavra": "Uma",
+  "inicio": 10.97,
+  "fim": 11.164
+ },
+ {
+  "palavra": "doença",
+  "inicio": 11.176,
+  "fim": 11.604
+ },
+ {
+  "palavra": "mortal",
+  "inicio": 11.616,
+  "fim": 12.069
+ },
+ {
+  "palavra": "ataca",
+  "inicio": 12.08,
+  "fim": 12.378
+ },
+ {
+  "palavra": "as",
+  "inicio": 12.39,
+  "fim": 12.485
+ },
+ {
+  "palavra": "crianças",
+  "inicio": 12.497,
+  "fim": 12.985
+ },
+ {
+  "palavra": "de",
+  "inicio": 12.997,
+  "fim": 13.08
+ },
+ {
+  "palavra": "Nome.",
+  "inicio": 13.092,
+  "fim": 13.461
+ },
+ {
+  "palavra": "O",
+  "inicio": 13.83,
+  "fim": 13.893
+ },
+ {
+  "palavra": "remédio",
+  "inicio": 13.905,
+  "fim": 14.345
+ },
+ {
+  "palavra": "está",
+  "inicio": 14.357,
+  "fim": 14.536
+ },
+ {
+  "palavra": "a",
+  "inicio": 14.548,
+  "fim": 14.578
+ },
+ {
+  "palavra": "mais",
+  "inicio": 14.583,
+  "fim": 14.857
+ },
+ {
+  "palavra": "de",
+  "inicio": 14.869,
+  "fim": 14.964
+ },
+ {
+  "palavra": "mil",
+  "inicio": 14.976,
+  "fim": 15.19
+ },
+ {
+  "palavra": "quilômetros.",
+  "inicio": 15.202,
+  "fim": 15.917
+ },
+ {
+  "palavra": "E",
+  "inicio": 16.3,
+  "fim": 16.373
+ },
+ {
+  "palavra": "nenhum",
+  "inicio": 16.385,
+  "fim": 16.754
+ },
+ {
+  "palavra": "avião",
+  "inicio": 16.766,
+  "fim": 17.099
+ },
+ {
+  "palavra": "consegue",
+  "inicio": 17.111,
+  "fim": 17.599
+ },
+ {
+  "palavra": "voar.",
+  "inicio": 17.611,
+  "fim": 17.932
+ },
+ {
+  "palavra": "Então,",
+  "inicio": 18.38,
+  "fim": 18.812
+ },
+ {
+  "palavra": "vinte",
+  "inicio": 19.121,
+  "fim": 19.443
+ },
+ {
+  "palavra": "homens",
+  "inicio": 19.455,
+  "fim": 19.705
+ },
+ {
+  "palavra": "e",
+  "inicio": 19.717,
+  "fim": 19.836
+ },
+ {
+  "palavra": "cento",
+  "inicio": 19.848,
+  "fim": 20.133
+ },
+ {
+  "palavra": "e",
+  "inicio": 20.145,
+  "fim": 20.181
+ },
+ {
+  "palavra": "cinquenta",
+  "inicio": 20.193,
+  "fim": 20.598
+ },
+ {
+  "palavra": "cães",
+  "inicio": 20.61,
+  "fim": 20.907
+ },
+ {
+  "palavra": "fazem",
+  "inicio": 20.919,
+  "fim": 21.24
+ },
+ {
+  "palavra": "um",
+  "inicio": 21.252,
+  "fim": 21.324
+ },
+ {
+  "palavra": "revezamento",
+  "inicio": 21.336,
+  "fim": 21.967
+ },
+ {
+  "palavra": "na",
+  "inicio": 21.979,
+  "fim": 22.074
+ },
+ {
+  "palavra": "neve.",
+  "inicio": 22.086,
+  "fim": 22.467
+ },
+ {
+  "palavra": "Faz",
+  "inicio": 22.83,
+  "fim": 23.067
+ },
+ {
+  "palavra": "mais",
+  "inicio": 23.079,
+  "fim": 23.365
+ },
+ {
+  "palavra": "de",
+  "inicio": 23.377,
+  "fim": 23.472
+ },
+ {
+  "palavra": "cinquenta",
+  "inicio": 23.484,
+  "fim": 23.96
+ },
+ {
+  "palavra": "graus",
+  "inicio": 23.972,
+  "fim": 24.222
+ },
+ {
+  "palavra": "abaixo",
+  "inicio": 24.234,
+  "fim": 24.722
+ },
+ {
+  "palavra": "de",
+  "inicio": 24.734,
+  "fim": 24.841
+ },
+ {
+  "palavra": "zero.",
+  "inicio": 24.853,
+  "fim": 25.186
+ },
+ {
+  "palavra": "O",
+  "inicio": 25.59,
+  "fim": 25.677
+ },
+ {
+  "palavra": "trecho",
+  "inicio": 25.689,
+  "fim": 26.058
+ },
+ {
+  "palavra": "mais",
+  "inicio": 26.07,
+  "fim": 26.248
+ },
+ {
+  "palavra": "perigoso",
+  "inicio": 26.26,
+  "fim": 26.82
+ },
+ {
+  "palavra": "é",
+  "inicio": 26.831,
+  "fim": 26.903
+ },
+ {
+  "palavra": "de",
+  "inicio": 26.915,
+  "fim": 27.022
+ },
+ {
+  "palavra": "um",
+  "inicio": 27.034,
+  "fim": 27.129
+ },
+ {
+  "palavra": "cão",
+  "inicio": 27.141,
+  "fim": 27.32
+ },
+ {
+  "palavra": "de",
+  "inicio": 27.331,
+  "fim": 27.45
+ },
+ {
+  "palavra": "doze",
+  "inicio": 27.462,
+  "fim": 27.855
+ },
+ {
+  "palavra": "anos.",
+  "inicio": 27.867,
+  "fim": 28.272
+ },
+ {
+  "palavra": "O",
+  "inicio": 28.66,
+  "fim": 28.782
+ },
+ {
+  "palavra": "Togo.",
+  "inicio": 28.794,
+  "fim": 29.187
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 29.56,
+  "fim": 29.74
+ },
+ {
+  "palavra": "cruza",
+  "inicio": 29.752,
+  "fim": 30.061
+ },
+ {
+  "palavra": "o",
+  "inicio": 30.073,
+  "fim": 30.103
+ },
+ {
+  "palavra": "mar",
+  "inicio": 30.109,
+  "fim": 30.288
+ },
+ {
+  "palavra": "congelado,",
+  "inicio": 30.3,
+  "fim": 30.93
+ },
+ {
+  "palavra": "no",
+  "inicio": 31.145,
+  "fim": 31.24
+ },
+ {
+  "palavra": "meio",
+  "inicio": 31.252,
+  "fim": 31.49
+ },
+ {
+  "palavra": "da",
+  "inicio": 31.502,
+  "fim": 31.609
+ },
+ {
+  "palavra": "tempestade,",
+  "inicio": 31.621,
+  "fim": 32.3
+ },
+ {
+  "palavra": "com",
+  "inicio": 32.55,
+  "fim": 32.74
+ },
+ {
+  "palavra": "o",
+  "inicio": 32.752,
+  "fim": 32.788
+ },
+ {
+  "palavra": "gelo",
+  "inicio": 32.8,
+  "fim": 33.085
+ },
+ {
+  "palavra": "rachando.",
+  "inicio": 33.097,
+  "fim": 33.609
+ },
+ {
+  "palavra": "Balto",
+  "inicio": 34.0,
+  "fim": 34.337
+ },
+ {
+  "palavra": "corre",
+  "inicio": 34.349,
+  "fim": 34.658
+ },
+ {
+  "palavra": "o",
+  "inicio": 34.67,
+  "fim": 34.801
+ },
+ {
+  "palavra": "último",
+  "inicio": 34.813,
+  "fim": 35.17
+ },
+ {
+  "palavra": "trecho,",
+  "inicio": 35.182,
+  "fim": 35.587
+ },
+ {
+  "palavra": "e",
+  "inicio": 35.849,
+  "fim": 35.92
+ },
+ {
+  "palavra": "entrega",
+  "inicio": 35.932,
+  "fim": 36.337
+ },
+ {
+  "palavra": "o",
+  "inicio": 36.349,
+  "fim": 36.379
+ },
+ {
+  "palavra": "remédio.",
+  "inicio": 36.384,
+  "fim": 36.86
+ },
+ {
+  "palavra": "Mil",
+  "inicio": 37.23,
+  "fim": 37.47
+ },
+ {
+  "palavra": "quilômetros,",
+  "inicio": 37.481,
+  "fim": 38.148
+ },
+ {
+  "palavra": "em",
+  "inicio": 38.398,
+  "fim": 38.505
+ },
+ {
+  "palavra": "cinco",
+  "inicio": 38.517,
+  "fim": 38.934
+ },
+ {
+  "palavra": "dias",
+  "inicio": 38.946,
+  "fim": 39.196
+ },
+ {
+  "palavra": "e",
+  "inicio": 39.208,
+  "fim": 39.315
+ },
+ {
+  "palavra": "meio.",
+  "inicio": 39.327,
+  "fim": 39.696
+ },
+ {
+  "palavra": "A",
+  "inicio": 40.09,
+  "fim": 40.165
+ },
+ {
+  "palavra": "cidade",
+  "inicio": 40.177,
+  "fim": 40.641
+ },
+ {
+  "palavra": "está",
+  "inicio": 40.653,
+  "fim": 40.855
+ },
+ {
+  "palavra": "salva.",
+  "inicio": 40.867,
+  "fim": 41.367
+ },
+ {
+  "palavra": "Balto",
+  "inicio": 41.76,
+  "fim": 42.12
+ },
+ {
+  "palavra": "ganhou",
+  "inicio": 42.132,
+  "fim": 42.442
+ },
+ {
+  "palavra": "uma",
+  "inicio": 42.454,
+  "fim": 42.561
+ },
+ {
+  "palavra": "estátua.",
+  "inicio": 42.573,
+  "fim": 43.049
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 43.44,
+  "fim": 43.693
+ },
+ {
+  "palavra": "quem",
+  "inicio": 43.705,
+  "fim": 43.908
+ },
+ {
+  "palavra": "correu",
+  "inicio": 43.92,
+  "fim": 44.241
+ },
+ {
+  "palavra": "mais",
+  "inicio": 44.253,
+  "fim": 44.479
+ },
+ {
+  "palavra": "longe",
+  "inicio": 44.491,
+  "fim": 44.884
+ },
+ {
+  "palavra": "foi",
+  "inicio": 44.896,
+  "fim": 45.05
+ },
+ {
+  "palavra": "o",
+  "inicio": 45.062,
+  "fim": 45.134
+ },
+ {
+  "palavra": "Togo.",
+  "inicio": 45.146,
+  "fim": 45.491
+ },
+ {
+  "palavra": "Agora",
+  "inicio": 45.89,
+  "fim": 46.296
+ },
+ {
+  "palavra": "você",
+  "inicio": 46.308,
+  "fim": 46.558
+ },
+ {
+  "palavra": "sabe",
+  "inicio": 46.57,
+  "fim": 46.808
+ },
+ {
+  "palavra": "o",
+  "inicio": 46.82,
+  "fim": 46.85
+ },
+ {
+  "palavra": "nome",
+  "inicio": 46.856,
+  "fim": 47.106
+ },
+ {
+  "palavra": "dele.",
+  "inicio": 47.118,
+  "fim": 47.451
+ },
+ {
+  "palavra": "Curte",
+  "inicio": 47.83,
+  "fim": 48.109
+ },
+ {
+  "palavra": "e",
+  "inicio": 48.121,
+  "fim": 48.157
+ },
+ {
+  "palavra": "segue,",
+  "inicio": 48.169,
+  "fim": 48.573
+ },
+ {
+  "palavra": "que",
+  "inicio": 48.764,
+  "fim": 48.835
+ },
+ {
+  "palavra": "a",
+  "inicio": 48.847,
+  "fim": 48.919
+ },
+ {
+  "palavra": "próxima",
+  "inicio": 48.93,
+  "fim": 49.335
+ },
+ {
+  "palavra": "também",
+  "inicio": 49.347,
+  "fim": 49.74
+ },
+ {
+  "palavra": "é",
+  "inicio": 49.752,
+  "fim": 49.782
+ },
+ {
+  "palavra": "real.",
+  "inicio": 49.788,
+  "fim": 50.145
+ }
+]
