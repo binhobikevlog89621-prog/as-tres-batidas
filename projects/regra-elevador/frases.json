@@ -1,0 +1,134 @@
+[
+ {
+  "n": 1,
+  "texto": "O elevador parou no treze.",
+  "inicio": 0,
+  "fim": 1.301
+ },
+ {
+  "n": 2,
+  "texto": "Esse prédio só tem doze andares!",
+  "inicio": 1.57,
+  "fim": 3.44
+ },
+ {
+  "n": 3,
+  "texto": "Na parede tem uma regra: se parar no treze, não fale com quem entrar.",
+  "inicio": 3.72,
+  "fim": 7.365
+ },
+ {
+  "n": 4,
+  "texto": "A porta abriu.",
+  "inicio": 7.71,
+  "fim": 8.418
+ },
+ {
+  "n": 5,
+  "texto": "Um velho entrou, bem devagar.",
+  "inicio": 8.69,
+  "fim": 10.286
+ },
+ {
+  "n": 6,
+  "texto": "Ele não olhou pra mim.",
+  "inicio": 10.63,
+  "fim": 11.645
+ },
+ {
+  "n": 7,
+  "texto": "Só ficou parado, do meu lado.",
+  "inicio": 11.9,
+  "fim": 13.684
+ },
+ {
+  "n": 8,
+  "texto": "Aí eu vi.",
+  "inicio": 13.98,
+  "fim": 14.601
+ },
+ {
+  "n": 9,
+  "texto": "Ele tinha a mesma mecha vermelha no cabelo.",
+  "inicio": 14.88,
+  "fim": 16.751
+ },
+ {
+  "n": 10,
+  "texto": "E o mesmo casaco!",
+  "inicio": 17.05,
+  "fim": 18.12
+ },
+ {
+  "n": 11,
+  "texto": "Eu não aguentei.",
+  "inicio": 18.39,
+  "fim": 19.241
+ },
+ {
+  "n": 12,
+  "texto": "Quem é você?",
+  "inicio": 19.53,
+  "fim": 20.238
+ },
+ {
+  "n": 13,
+  "texto": "Obrigado, menino!",
+  "inicio": 20.56,
+  "fim": 22.172
+ },
+ {
+  "n": 14,
+  "texto": "Eu esperei sessenta anos alguém falar comigo!",
+  "inicio": 22.43,
+  "fim": 25.224
+ },
+ {
+  "n": 15,
+  "texto": "Ele saiu correndo.",
+  "inicio": 25.52,
+  "fim": 26.536
+ },
+ {
+  "n": 16,
+  "texto": "E a cada passo, ficava mais novo.",
+  "inicio": 26.82,
+  "fim": 28.756
+ },
+ {
+  "n": 17,
+  "texto": "A porta fechou.",
+  "inicio": 29.03,
+  "fim": 29.903
+ },
+ {
+  "n": 18,
+  "texto": "E eu olhei pra minha mão.",
+  "inicio": 30.17,
+  "fim": 31.339
+ },
+ {
+  "n": 19,
+  "texto": "Agora, quem espera sou eu.",
+  "inicio": 31.6,
+  "fim": 33.599
+ },
+ {
+  "n": 20,
+  "texto": "Um dia, alguém vai entrar aqui.",
+  "inicio": 33.86,
+  "fim": 35.814
+ },
+ {
+  "n": 21,
+  "texto": "E você…",
+  "inicio": 36.12,
+  "fim": 36.818
+ },
+ {
+  "n": 22,
+  "texto": "Falaria comigo?",
+  "inicio": 37.2,
+  "fim": 38.238
+ }
+]
