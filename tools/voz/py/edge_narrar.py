@@ -149,10 +149,17 @@ async def main():
 
     inicio = time.time()
     audio, palavras, casadas = array.array("h"), [], 0
-    for n, frase in enumerate(frases):
+    vagas = asyncio.Semaphore(6)  # várias frases ao mesmo tempo: o Edge demora alguns segundos por frase
+
+    async def uma(n, frase):
         v = elenco.get("vozes", {}).get(elenco["frases"][n], {}) if elenco else {}
         r = f"{round((v['velocidade'] - 1) * 100):+d}%" if "velocidade" in v else rate
-        mp3, marcas = await falar(frase, a, r, v.get("voz"), v.get("tom"))
+        async with vagas:
+            return await falar(frase, a, r, v.get("voz"), v.get("tom"))
+
+    faladas = await asyncio.gather(*(uma(n, f) for n, f in enumerate(frases)))
+    for n, frase in enumerate(frases):
+        mp3, marcas = faladas[n]
         pcm, corte = aparar(decodificar(mp3))
         t0, dur = len(audio) / SR, len(pcm) / SR
         tokens = frase.split()
