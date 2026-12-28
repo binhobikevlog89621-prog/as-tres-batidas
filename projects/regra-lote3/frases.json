@@ -1,0 +1,698 @@
+[
+ {
+  "n": 1,
+  "texto": "O meu gato falou comigo.",
+  "inicio": 0,
+  "fim": 1.255
+ },
+ {
+  "n": 2,
+  "texto": "E disse: não dorme hoje!",
+  "inicio": 1.49,
+  "fim": 3.079
+ },
+ {
+  "n": 3,
+  "texto": "Todo gato fala uma vez na vida.",
+  "inicio": 3.3,
+  "fim": 5.008
+ },
+ {
+  "n": 4,
+  "texto": "Essa é a regra.",
+  "inicio": 5.27,
+  "fim": 6.084
+ },
+ {
+  "n": 5,
+  "texto": "Uma vez só!",
+  "inicio": 6.32,
+  "fim": 7.155
+ },
+ {
+  "n": 6,
+  "texto": "Eu achei que tava ficando doido.",
+  "inicio": 7.4,
+  "fim": 8.882
+ },
+ {
+  "n": 7,
+  "texto": "Mas fiquei acordado.",
+  "inicio": 9.13,
+  "fim": 10.213
+ },
+ {
+  "n": 8,
+  "texto": "Duas da manhã.",
+  "inicio": 10.46,
+  "fim": 11.187
+ },
+ {
+  "n": 9,
+  "texto": "Ele pulou da cama, e ficou olhando pro armário.",
+  "inicio": 11.45,
+  "fim": 13.772
+ },
+ {
+  "n": 10,
+  "texto": "A porta abriu sozinha.",
+  "inicio": 14.03,
+  "fim": 15.232
+ },
+ {
+  "n": 11,
+  "texto": "Lá dentro, tinha dois olhos!",
+  "inicio": 15.47,
+  "fim": 17.2
+ },
+ {
+  "n": 12,
+  "texto": "O meu gato cresceu.",
+  "inicio": 17.44,
+  "fim": 18.448
+ },
+ {
+  "n": 13,
+  "texto": "Ficou do tamanho do quarto!",
+  "inicio": 18.68,
+  "fim": 20.101
+ },
+ {
+  "n": 14,
+  "texto": "Os olhos sumiram.",
+  "inicio": 20.34,
+  "fim": 21.218
+ },
+ {
+  "n": 15,
+  "texto": "E ele voltou a ser pequenininho.",
+  "inicio": 21.45,
+  "fim": 22.931
+ },
+ {
+  "n": 16,
+  "texto": "Aí eu entendi.",
+  "inicio": 23.17,
+  "fim": 24.016
+ },
+ {
+  "n": 17,
+  "texto": "Ele fazia isso toda noite.",
+  "inicio": 24.26,
+  "fim": 25.709
+ },
+ {
+  "n": 18,
+  "texto": "É por isso que gato dorme o dia inteiro!",
+  "inicio": 25.95,
+  "fim": 27.938
+ },
+ {
+  "n": 19,
+  "texto": "Fez carinho no seu hoje?",
+  "inicio": 28.18,
+  "fim": 29.438
+ },
+ {
+  "n": 20,
+  "texto": "Conta aqui o nome dele!",
+  "inicio": 29.73,
+  "fim": 30.911
+ },
+ {
+  "n": 21,
+  "texto": "Você tem três desejos.",
+  "inicio": 31.14,
+  "fim": 32.8
+ },
+ {
+  "n": 22,
+  "texto": "E já usou dois!",
+  "inicio": 33.03,
+  "fim": 34.374
+ },
+ {
+  "n": 23,
+  "texto": "Como assim?",
+  "inicio": 34.61,
+  "fim": 35.156
+ },
+ {
+  "n": 24,
+  "texto": "Eu acabei de achar essa lâmpada!",
+  "inicio": 35.45,
+  "fim": 36.985
+ },
+ {
+  "n": 25,
+  "texto": "No primeiro, você pediu pra ser o único no mundo.",
+  "inicio": 37.23,
+  "fim": 40.074
+ },
+ {
+  "n": 26,
+  "texto": "E o segundo?",
+  "inicio": 40.31,
+  "fim": 40.951
+ },
+ {
+  "n": 27,
+  "texto": "Pediu pra desfazer o primeiro.",
+  "inicio": 41.24,
+  "fim": 42.811
+ },
+ {
+  "n": 28,
+  "texto": "E pra esquecer de tudo.",
+  "inicio": 43.08,
+  "fim": 44.467
+ },
+ {
+  "n": 29,
+  "texto": "Não acredito!",
+  "inicio": 44.72,
+  "fim": 45.501
+ },
+ {
+  "n": 30,
+  "texto": "Então eu ainda tenho um?",
+  "inicio": 45.75,
+  "fim": 46.984
+ },
+ {
+  "n": 31,
+  "texto": "Ele sorriu.",
+  "inicio": 47.26,
+  "fim": 47.912
+ },
+ {
+  "n": 32,
+  "texto": "Eu peguei a lâmpada pra pensar.",
+  "inicio": 48.14,
+  "fim": 49.589
+ },
+ {
+  "n": 33,
+  "texto": "Embaixo dela, tinha uns riscos.",
+  "inicio": 49.89,
+  "fim": 51.63
+ },
+ {
+  "n": 34,
+  "texto": "Cinquenta riscos!",
+  "inicio": 51.87,
+  "fim": 52.965
+ },
+ {
+  "n": 35,
+  "texto": "E a minha letra.",
+  "inicio": 53.22,
+  "fim": 54.001
+ },
+ {
+  "n": 36,
+  "texto": "Tava escrito: não pede nada.",
+  "inicio": 54.25,
+  "fim": 55.948
+ },
+ {
+  "n": 37,
+  "texto": "Ele sempre volta pro começo!",
+  "inicio": 56.2,
+  "fim": 57.768
+ },
+ {
+  "n": 38,
+  "texto": "E então, menino?",
+  "inicio": 57.99,
+  "fim": 59.268
+ },
+ {
+  "n": 39,
+  "texto": "Qual é o seu desejo?",
+  "inicio": 59.57,
+  "fim": 60.815
+ },
+ {
+  "n": 40,
+  "texto": "Eu fiz mais um risco.",
+  "inicio": 61.1,
+  "fim": 62.248
+ },
+ {
+  "n": 41,
+  "texto": "E você, qual pedia?",
+  "inicio": 62.5,
+  "fim": 63.799
+ },
+ {
+  "n": 42,
+  "texto": "A escada da minha casa tem treze degraus.",
+  "inicio": 64.09,
+  "fim": 66.175
+ },
+ {
+  "n": 43,
+  "texto": "De noite, tem quatorze!",
+  "inicio": 66.4,
+  "fim": 67.86
+ },
+ {
+  "n": 44,
+  "texto": "Filho, conta sempre os degraus.",
+  "inicio": 68.08,
+  "fim": 69.796
+ },
+ {
+  "n": 45,
+  "texto": "Se tiver um a mais, não pisa!",
+  "inicio": 70.05,
+  "fim": 71.592
+ },
+ {
+  "n": 46,
+  "texto": "Eu sempre contei.",
+  "inicio": 71.84,
+  "fim": 72.804
+ },
+ {
+  "n": 47,
+  "texto": "Menos ontem.",
+  "inicio": 73.02,
+  "fim": 73.715
+ },
+ {
+  "n": 48,
+  "texto": "Tava sem luz.",
+  "inicio": 73.94,
+  "fim": 74.732
+ },
+ {
+  "n": 49,
+  "texto": "Eu desci correndo, com sede.",
+  "inicio": 74.96,
+  "fim": 76.582
+ },
+ {
+  "n": 50,
+  "texto": "Um.",
+  "inicio": 76.82,
+  "fim": 77.061
+ },
+ {
+  "n": 51,
+  "texto": "Dois.",
+  "inicio": 77.29,
+  "fim": 77.769
+ },
+ {
+  "n": 52,
+  "texto": "Três.",
+  "inicio": 77.99,
+  "fim": 78.394
+ },
+ {
+  "n": 53,
+  "texto": "Quatro.",
+  "inicio": 78.63,
+  "fim": 79.013
+ },
+ {
+  "n": 54,
+  "texto": "O quinto degrau era macio.",
+  "inicio": 79.26,
+  "fim": 80.645
+ },
+ {
+  "n": 55,
+  "texto": "E tava quente!",
+  "inicio": 80.89,
+  "fim": 81.725
+ },
+ {
+  "n": 56,
+  "texto": "Eu parei.",
+  "inicio": 81.98,
+  "fim": 82.46
+ },
+ {
+  "n": 57,
+  "texto": "E o degrau…",
+  "inicio": 82.68,
+  "fim": 83.278
+ },
+ {
+  "n": 58,
+  "texto": "Respirou.",
+  "inicio": 83.6,
+  "fim": 84.136
+ },
+ {
+  "n": 59,
+  "texto": "Eu pulei até o chão.",
+  "inicio": 84.36,
+  "fim": 85.454
+ },
+ {
+  "n": 60,
+  "texto": "Acendi a luz!",
+  "inicio": 85.69,
+  "fim": 86.708
+ },
+ {
+  "n": 61,
+  "texto": "Treze degraus.",
+  "inicio": 86.96,
+  "fim": 87.774
+ },
+ {
+  "n": 62,
+  "texto": "Normal.",
+  "inicio": 88.01,
+  "fim": 88.49
+ },
+ {
+  "n": 63,
+  "texto": "Fui dormir aliviado.",
+  "inicio": 88.73,
+  "fim": 89.792
+ },
+ {
+  "n": 64,
+  "texto": "Deitei na minha cama.",
+  "inicio": 90.05,
+  "fim": 91.058
+ },
+ {
+  "n": 65,
+  "texto": "Ela tava macia.",
+  "inicio": 91.31,
+  "fim": 92.296
+ },
+ {
+  "n": 66,
+  "texto": "E quente!",
+  "inicio": 92.55,
+  "fim": 93.105
+ },
+ {
+  "n": 67,
+  "texto": "Hoje, antes de deitar…",
+  "inicio": 93.35,
+  "fim": 94.616
+ },
+ {
+  "n": 68,
+  "texto": "Conta quantos travesseiros você tem.",
+  "inicio": 95.01,
+  "fim": 96.751
+ },
+ {
+  "n": 69,
+  "texto": "A professora chamou um nome que ninguém conhece.",
+  "inicio": 96.98,
+  "fim": 99.205
+ },
+ {
+  "n": 70,
+  "texto": "E eu respondi!",
+  "inicio": 99.43,
+  "fim": 100.264
+ },
+ {
+  "n": 71,
+  "texto": "Na minha escola tem uma cadeira vazia.",
+  "inicio": 100.51,
+  "fim": 102.239
+ },
+ {
+  "n": 72,
+  "texto": "E uma regra: ninguém responde pelo Davi.",
+  "inicio": 102.49,
+  "fim": 104.672
+ },
+ {
+  "n": 73,
+  "texto": "Davi?",
+  "inicio": 104.91,
+  "fim": 105.357
+ },
+ {
+  "n": 74,
+  "texto": "Todo dia, silêncio.",
+  "inicio": 105.66,
+  "fim": 106.894
+ },
+ {
+  "n": 75,
+  "texto": "Mas eu quis ser engraçado.",
+  "inicio": 107.14,
+  "fim": 108.449
+ },
+ {
+  "n": 76,
+  "texto": "Presente!",
+  "inicio": 108.7,
+  "fim": 109.31
+ },
+ {
+  "n": 77,
+  "texto": "A sala inteira parou.",
+  "inicio": 109.56,
+  "fim": 110.632
+ },
+ {
+  "n": 78,
+  "texto": "A professora sorriu.",
+  "inicio": 110.87,
+  "fim": 111.975
+ },
+ {
+  "n": 79,
+  "texto": "Até que enfim, Davi.",
+  "inicio": 112.22,
+  "fim": 113.326
+ },
+ {
+  "n": 80,
+  "texto": "Senta no seu lugar!",
+  "inicio": 113.58,
+  "fim": 114.701
+ },
+ {
+  "n": 81,
+  "texto": "Meu nome é Caio!",
+  "inicio": 114.99,
+  "fim": 115.997
+ },
+ {
+  "n": 82,
+  "texto": "Eu gritei.",
+  "inicio": 116.25,
+  "fim": 116.805
+ },
+ {
+  "n": 83,
+  "texto": "E ninguém ouviu.",
+  "inicio": 117.03,
+  "fim": 117.876
+ },
+ {
+  "n": 84,
+  "texto": "A minha mochila tava com outro nome.",
+  "inicio": 118.09,
+  "fim": 119.884
+ },
+ {
+  "n": 85,
+  "texto": "O caderno também!",
+  "inicio": 120.11,
+  "fim": 121.085
+ },
+ {
+  "n": 86,
+  "texto": "E na minha cadeira, tinha um menino.",
+  "inicio": 121.32,
+  "fim": 123.017
+ },
+ {
+  "n": 87,
+  "texto": "Com o meu casaco!",
+  "inicio": 123.23,
+  "fim": 124.152
+ },
+ {
+  "n": 88,
+  "texto": "Obrigado, Davi.",
+  "inicio": 124.4,
+  "fim": 125.876
+ },
+ {
+  "n": 89,
+  "texto": "Eu esperei tanto.",
+  "inicio": 126.11,
+  "fim": 127.168
+ },
+ {
+  "n": 90,
+  "texto": "Agora, todo dia ela chama.",
+  "inicio": 127.41,
+  "fim": 129.076
+ },
+ {
+  "n": 91,
+  "texto": "Caio?",
+  "inicio": 129.32,
+  "fim": 129.659
+ },
+ {
+  "n": 92,
+  "texto": "E eu não posso responder.",
+  "inicio": 129.95,
+  "fim": 131.152
+ },
+ {
+  "n": 93,
+  "texto": "E você, já respondeu por alguém?",
+  "inicio": 131.44,
+  "fim": 133.288
+ },
+ {
+  "n": 94,
+  "texto": "Hoje eu faço dez anos.",
+  "inicio": 133.58,
+  "fim": 134.932
+ },
+ {
+  "n": 95,
+  "texto": "Pela sétima vez!",
+  "inicio": 135.17,
+  "fim": 136.242
+ },
+ {
+  "n": 96,
+  "texto": "Toda vez que eu assopro a vela, o dia volta pro começo.",
+  "inicio": 136.48,
+  "fim": 139.222
+ },
+ {
+  "n": 97,
+  "texto": "O mesmo bolo.",
+  "inicio": 139.44,
+  "fim": 140.2
+ },
+ {
+  "n": 98,
+  "texto": "O mesmo balão estourando!",
+  "inicio": 140.46,
+  "fim": 141.877
+ },
+ {
+  "n": 99,
+  "texto": "Eu já tentei de tudo.",
+  "inicio": 142.13,
+  "fim": 143.181
+ },
+ {
+  "n": 100,
+  "texto": "Não assoprar.",
+  "inicio": 143.44,
+  "fim": 144.113
+ },
+ {
+  "n": 101,
+  "texto": "Fugir.",
+  "inicio": 144.41,
+  "fim": 144.806
+ },
+ {
+  "n": 102,
+  "texto": "Jogar o bolo no lixo!",
+  "inicio": 145.09,
+  "fim": 146.399
+ },
+ {
+  "n": 103,
+  "texto": "Aí eu vi.",
+  "inicio": 146.63,
+  "fim": 147.239
+ },
+ {
+  "n": 104,
+  "texto": "A minha mãe não olhou pro balão.",
+  "inicio": 147.48,
+  "fim": 148.897
+ },
+ {
+  "n": 105,
+  "texto": "Ela já sabia!",
+  "inicio": 149.13,
+  "fim": 150.041
+ },
+ {
+  "n": 106,
+  "texto": "Mãe…",
+  "inicio": 150.28,
+  "fim": 150.598
+ },
+ {
+  "n": 107,
+  "texto": "Você também lembra?",
+  "inicio": 150.93,
+  "fim": 151.904
+ },
+ {
+  "n": 108,
+  "texto": "Fui eu, filho.",
+  "inicio": 152.2,
+  "fim": 153.049
+ },
+ {
+  "n": 109,
+  "texto": "Eu pedi pra você nunca crescer.",
+  "inicio": 153.29,
+  "fim": 154.885
+ },
+ {
+  "n": 110,
+  "texto": "Mãe, eu vou crescer.",
+  "inicio": 155.18,
+  "fim": 156.371
+ },
+ {
+  "n": 111,
+  "texto": "Mas eu não vou embora!",
+  "inicio": 156.67,
+  "fim": 157.828
+ },
+ {
+  "n": 112,
+  "texto": "Ela chorou.",
+  "inicio": 158.08,
+  "fim": 158.71
+ },
+ {
+  "n": 113,
+  "texto": "E assoprou a vela comigo.",
+  "inicio": 158.93,
+  "fim": 160.207
+ },
+ {
+  "n": 114,
+  "texto": "No outro dia, eu acordei.",
+  "inicio": 160.44,
+  "fim": 161.997
+ },
+ {
+  "n": 115,
+  "texto": "E tinha onze velas no bolo!",
+  "inicio": 162.22,
+  "fim": 163.831
+ },
+ {
+  "n": 116,
+  "texto": "Se pudesse repetir um dia, qual seria?",
+  "inicio": 164.05,
+  "fim": 166.18
+ }
+]
