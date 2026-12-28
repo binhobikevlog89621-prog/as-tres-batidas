@@ -1,0 +1,620 @@
+[
+ {
+  "n": 1,
+  "texto": "A minha sombra chegou em casa antes de mim!",
+  "inicio": 0,
+  "fim": 2.085
+ },
+ {
+  "n": 2,
+  "texto": "Aqui na rua tem uma regra: nunca deixe a sua sombra sozinha.",
+  "inicio": 2.31,
+  "fim": 5.472
+ },
+ {
+  "n": 3,
+  "texto": "Eu vi ela passar pela janela.",
+  "inicio": 5.7,
+  "fim": 7.224
+ },
+ {
+  "n": 4,
+  "texto": "E eu ainda tava na calçada!",
+  "inicio": 7.48,
+  "fim": 8.94
+ },
+ {
+  "n": 5,
+  "texto": "Corri e abri a porta.",
+  "inicio": 9.2,
+  "fim": 10.348
+ },
+ {
+  "n": 6,
+  "texto": "Minha mãe tava servindo o jantar…",
+  "inicio": 10.59,
+  "fim": 12.211
+ },
+ {
+  "n": 7,
+  "texto": "pra ela.",
+  "inicio": 12.61,
+  "fim": 13.09
+ },
+ {
+  "n": 8,
+  "texto": "Mãe!",
+  "inicio": 13.33,
+  "fim": 13.669
+ },
+ {
+  "n": 9,
+  "texto": "Esse aí não sou eu!",
+  "inicio": 13.91,
+  "fim": 15.112
+ },
+ {
+  "n": 10,
+  "texto": "Ela nem piscou.",
+  "inicio": 15.33,
+  "fim": 16.252
+ },
+ {
+  "n": 11,
+  "texto": "Só olhou pro chão.",
+  "inicio": 16.48,
+  "fim": 17.478
+ },
+ {
+  "n": 12,
+  "texto": "Caio, a sua sombra tá esquisita hoje.",
+  "inicio": 17.7,
+  "fim": 19.773
+ },
+ {
+  "n": 13,
+  "texto": "Eu olhei pra minha mão.",
+  "inicio": 20.03,
+  "fim": 21.091
+ },
+ {
+  "n": 14,
+  "texto": "Ela tava preta.",
+  "inicio": 21.31,
+  "fim": 22.156
+ },
+ {
+  "n": 15,
+  "texto": "E lisa, igual ao chão!",
+  "inicio": 22.4,
+  "fim": 23.86
+ },
+ {
+  "n": 16,
+  "texto": "Relaxa.",
+  "inicio": 24.06,
+  "fim": 24.677
+ },
+ {
+  "n": 17,
+  "texto": "Agora é a sua vez de me seguir.",
+  "inicio": 24.92,
+  "fim": 26.725
+ },
+ {
+  "n": 18,
+  "texto": "Olha pra sua sombra agora.",
+  "inicio": 27.03,
+  "fim": 28.361
+ },
+ {
+  "n": 19,
+  "texto": "Ela se mexeu junto com você?",
+  "inicio": 28.62,
+  "fim": 30.048
+ },
+ {
+  "n": 20,
+  "texto": "Nessa foto tem quatro pessoas.",
+  "inicio": 30.36,
+  "fim": 32.068
+ },
+ {
+  "n": 21,
+  "texto": "Ontem, eram só três!",
+  "inicio": 32.29,
+  "fim": 33.675
+ },
+ {
+  "n": 22,
+  "texto": "Atrás dela, tava escrito: nunca conte quem tá na foto.",
+  "inicio": 33.91,
+  "fim": 37.03
+ },
+ {
+  "n": 23,
+  "texto": "Só que eu contei.",
+  "inicio": 37.26,
+  "fim": 38.054
+ },
+ {
+  "n": 24,
+  "texto": "Minha mãe, meu irmão, eu…",
+  "inicio": 38.3,
+  "fim": 39.954
+ },
+ {
+  "n": 25,
+  "texto": "E ele, lá no fundo.",
+  "inicio": 40.28,
+  "fim": 41.482
+ },
+ {
+  "n": 26,
+  "texto": "No outro dia, ele tava mais perto.",
+  "inicio": 41.7,
+  "fim": 43.591
+ },
+ {
+  "n": 27,
+  "texto": "No outro, tava com a mão no meu ombro!",
+  "inicio": 43.81,
+  "fim": 45.798
+ },
+ {
+  "n": 28,
+  "texto": "Eu rasguei a foto.",
+  "inicio": 46.05,
+  "fim": 47.09
+ },
+ {
+  "n": 29,
+  "texto": "Joguei tudo no lixo!",
+  "inicio": 47.31,
+  "fim": 48.5
+ },
+ {
+  "n": 30,
+  "texto": "Caio…",
+  "inicio": 48.75,
+  "fim": 49.105
+ },
+ {
+  "n": 31,
+  "texto": "Por que você tá com uma mão aí?",
+  "inicio": 49.46,
+  "fim": 50.941
+ },
+ {
+  "n": 32,
+  "texto": "Eu fiquei gelado.",
+  "inicio": 51.25,
+  "fim": 52.085
+ },
+ {
+  "n": 33,
+  "texto": "No meu ombro, tinha uma marca de dedos!",
+  "inicio": 52.36,
+  "fim": 54.488
+ },
+ {
+  "n": 34,
+  "texto": "Aí eu olhei a foto de novo.",
+  "inicio": 54.72,
+  "fim": 56.212
+ },
+ {
+  "n": 35,
+  "texto": "Agora só tinha três pessoas.",
+  "inicio": 56.43,
+  "fim": 58.116
+ },
+ {
+  "n": 36,
+  "texto": "Quem faltava…",
+  "inicio": 58.35,
+  "fim": 59.078
+ },
+ {
+  "n": 37,
+  "texto": "Era eu!",
+  "inicio": 59.43,
+  "fim": 59.931
+ },
+ {
+  "n": 38,
+  "texto": "Quantas pessoas você contou nesse vídeo?",
+  "inicio": 60.15,
+  "fim": 62.117
+ },
+ {
+  "n": 39,
+  "texto": "O meu celular tocou.",
+  "inicio": 62.41,
+  "fim": 63.504
+ },
+ {
+  "n": 40,
+  "texto": "E quem tava ligando…",
+  "inicio": 63.74,
+  "fim": 64.758
+ },
+ {
+  "n": 41,
+  "texto": "Era eu!",
+  "inicio": 65.11,
+  "fim": 65.611
+ },
+ {
+  "n": 42,
+  "texto": "Todo mundo aqui conhece a regra: se o seu número te ligar, atenda.",
+  "inicio": 65.83,
+  "fim": 69.177
+ },
+ {
+  "n": 43,
+  "texto": "Escuta bem.",
+  "inicio": 69.42,
+  "fim": 70.225
+ },
+ {
+  "n": 44,
+  "texto": "Não olha pra trás!",
+  "inicio": 70.45,
+  "fim": 71.886
+ },
+ {
+  "n": 45,
+  "texto": "Era a minha voz.",
+  "inicio": 72.12,
+  "fim": 72.977
+ },
+ {
+  "n": 46,
+  "texto": "Só que tremendo!",
+  "inicio": 73.23,
+  "fim": 74.098
+ },
+ {
+  "n": 47,
+  "texto": "Quem é você?",
+  "inicio": 74.34,
+  "fim": 75.025
+ },
+ {
+  "n": 48,
+  "texto": "Eu sou você, daqui a cinco minutos.",
+  "inicio": 75.32,
+  "fim": 77.845
+ },
+ {
+  "n": 49,
+  "texto": "Sai pela janela.",
+  "inicio": 78.07,
+  "fim": 79.197
+ },
+ {
+  "n": 50,
+  "texto": "Agora!",
+  "inicio": 79.45,
+  "fim": 80.054
+ },
+ {
+  "n": 51,
+  "texto": "Atrás de mim, a porta rangeu.",
+  "inicio": 80.29,
+  "fim": 81.966
+ },
+ {
+  "n": 52,
+  "texto": "Eu pulei!",
+  "inicio": 82.2,
+  "fim": 82.766
+ },
+ {
+  "n": 53,
+  "texto": "Corri até cansar.",
+  "inicio": 83,
+  "fim": 83.965
+ },
+ {
+  "n": 54,
+  "texto": "E olhei pra casa, lá de longe.",
+  "inicio": 84.26,
+  "fim": 85.967
+ },
+ {
+  "n": 55,
+  "texto": "Na janela, tinha alguém no meu lugar.",
+  "inicio": 86.19,
+  "fim": 87.93
+ },
+ {
+  "n": 56,
+  "texto": "Me dando tchau!",
+  "inicio": 88.23,
+  "fim": 89.097
+ },
+ {
+  "n": 57,
+  "texto": "Aí eu peguei o celular.",
+  "inicio": 89.33,
+  "fim": 90.51
+ },
+ {
+  "n": 58,
+  "texto": "Já tinham passado cinco minutos.",
+  "inicio": 90.79,
+  "fim": 92.519
+ },
+ {
+  "n": 59,
+  "texto": "Eu preciso ligar.",
+  "inicio": 92.75,
+  "fim": 93.627
+ },
+ {
+  "n": 60,
+  "texto": "Mas o que eu falo, pra mim mesmo?",
+  "inicio": 93.92,
+  "fim": 95.639
+ },
+ {
+  "n": 61,
+  "texto": "E você, o que falaria?",
+  "inicio": 95.93,
+  "fim": 97.432
+ },
+ {
+  "n": 62,
+  "texto": "Só uma pessoa no mundo consegue me ver.",
+  "inicio": 97.74,
+  "fim": 99.621
+ },
+ {
+  "n": 63,
+  "texto": "E ela tem cinco anos!",
+  "inicio": 99.91,
+  "fim": 101.186
+ },
+ {
+  "n": 64,
+  "texto": "O nome dela é Bia.",
+  "inicio": 101.43,
+  "fim": 102.416
+ },
+ {
+  "n": 65,
+  "texto": "A gente brinca todo dia.",
+  "inicio": 102.67,
+  "fim": 103.947
+ },
+ {
+  "n": 66,
+  "texto": "Mas a mãe dela nunca fala comigo.",
+  "inicio": 104.19,
+  "fim": 105.909
+ },
+ {
+  "n": 67,
+  "texto": "Nem olha!",
+  "inicio": 106.14,
+  "fim": 106.738
+ },
+ {
+  "n": 68,
+  "texto": "Mãe, põe um prato pro Caio também!",
+  "inicio": 106.98,
+  "fim": 108.729
+ },
+ {
+  "n": 69,
+  "texto": "Filha, você já tá grandinha pra ter amigo imaginário.",
+  "inicio": 108.99,
+  "fim": 111.853
+ },
+ {
+  "n": 70,
+  "texto": "Imaginário?",
+  "inicio": 112.1,
+  "fim": 112.73
+ },
+ {
+  "n": 71,
+  "texto": "Eu?",
+  "inicio": 113.04,
+  "fim": 113.292
+ },
+ {
+  "n": 72,
+  "texto": "Aí eu entendi a regra: quando ela crescer, eu desapareço.",
+  "inicio": 113.56,
+  "fim": 116.754
+ },
+ {
+  "n": 73,
+  "texto": "Os anos passaram.",
+  "inicio": 116.98,
+  "fim": 117.922
+ },
+ {
+  "n": 74,
+  "texto": "Ela parou de brincar.",
+  "inicio": 118.15,
+  "fim": 119.125
+ },
+ {
+  "n": 75,
+  "texto": "Parou de me ver.",
+  "inicio": 119.42,
+  "fim": 120.094
+ },
+ {
+  "n": 76,
+  "texto": "Um dia, ela voltou no quarto.",
+  "inicio": 120.38,
+  "fim": 121.98
+ },
+ {
+  "n": 77,
+  "texto": "Com uma menininha no colo.",
+  "inicio": 122.22,
+  "fim": 123.412
+ },
+ {
+  "n": 78,
+  "texto": "Mamãe, quem é aquele menino ali?",
+  "inicio": 123.67,
+  "fim": 125.375
+ },
+ {
+  "n": 79,
+  "texto": "Aquele?",
+  "inicio": 125.69,
+  "fim": 126.174
+ },
+ {
+  "n": 80,
+  "texto": "Aquele é o Caio.",
+  "inicio": 126.48,
+  "fim": 127.3
+ },
+ {
+  "n": 81,
+  "texto": "Ele cuida de você agora.",
+  "inicio": 127.56,
+  "fim": 128.796
+ },
+ {
+  "n": 82,
+  "texto": "E você, lembra o nome do seu?",
+  "inicio": 129.06,
+  "fim": 130.692
+ },
+ {
+  "n": 83,
+  "texto": "O relógio da escola parou.",
+  "inicio": 130.97,
+  "fim": 132.301
+ },
+ {
+  "n": 84,
+  "texto": "E todo mundo congelou, menos eu!",
+  "inicio": 132.53,
+  "fim": 134.454
+ },
+ {
+  "n": 85,
+  "texto": "Na parede tava a regra: quando o tempo parar, não se mexa.",
+  "inicio": 134.67,
+  "fim": 137.811
+ },
+ {
+  "n": 86,
+  "texto": "Aí eu ouvi passos.",
+  "inicio": 138.04,
+  "fim": 139.198
+ },
+ {
+  "n": 87,
+  "texto": "Alguém tava andando no corredor!",
+  "inicio": 139.45,
+  "fim": 141.018
+ },
+ {
+  "n": 88,
+  "texto": "Eu prendi a respiração.",
+  "inicio": 141.3,
+  "fim": 142.608
+ },
+ {
+  "n": 89,
+  "texto": "Ele entrou na sala, olhando um por um.",
+  "inicio": 142.84,
+  "fim": 144.699
+ },
+ {
+  "n": 90,
+  "texto": "Quem piscava…",
+  "inicio": 144.93,
+  "fim": 145.657
+ },
+ {
+  "n": 91,
+  "texto": "Sumia!",
+  "inicio": 146,
+  "fim": 146.556
+ },
+ {
+  "n": 92,
+  "texto": "Ele parou na minha frente.",
+  "inicio": 146.8,
+  "fim": 147.937
+ },
+ {
+  "n": 93,
+  "texto": "O meu olho começou a arder.",
+  "inicio": 148.16,
+  "fim": 149.469
+ },
+ {
+  "n": 94,
+  "texto": "Três.",
+  "inicio": 149.76,
+  "fim": 150.164
+ },
+ {
+  "n": 95,
+  "texto": "Dois.",
+  "inicio": 150.4,
+  "fim": 150.879
+ },
+ {
+  "n": 96,
+  "texto": "Um.",
+  "inicio": 151.1,
+  "fim": 151.341
+ },
+ {
+  "n": 97,
+  "texto": "O relógio voltou!",
+  "inicio": 151.57,
+  "fim": 152.61
+ },
+ {
+  "n": 98,
+  "texto": "Todo mundo voltou a falar.",
+  "inicio": 152.83,
+  "fim": 154.096
+ },
+ {
+  "n": 99,
+  "texto": "Só que tinha cinco cadeiras vazias.",
+  "inicio": 154.38,
+  "fim": 156.26
+ },
+ {
+  "n": 100,
+  "texto": "E ninguém lembrava de quem eram.",
+  "inicio": 156.49,
+  "fim": 157.972
+ },
+ {
+  "n": 101,
+  "texto": "Agora me fala a verdade.",
+  "inicio": 158.19,
+  "fim": 159.435
+ },
+ {
+  "n": 102,
+  "texto": "Você piscou nesse vídeo?",
+  "inicio": 159.68,
+  "fim": 160.924
+ },
+ {
+  "n": 103,
+  "texto": "Eu vi.",
+  "inicio": 161.21,
+  "fim": 161.683
+ }
+]
