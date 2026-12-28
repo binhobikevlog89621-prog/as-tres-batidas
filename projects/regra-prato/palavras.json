@@ -1,0 +1,692 @@
+[
+ {
+  "palavra": "Minha",
+  "inicio": 0.0,
+  "fim": 0.182
+ },
+ {
+  "palavra": "mãe",
+  "inicio": 0.193,
+  "fim": 0.456
+ },
+ {
+  "palavra": "sempre",
+  "inicio": 0.467,
+  "fim": 0.884
+ },
+ {
+  "palavra": "põe",
+  "inicio": 0.895,
+  "fim": 1.07
+ },
+ {
+  "palavra": "um",
+  "inicio": 1.081,
+  "fim": 1.191
+ },
+ {
+  "palavra": "prato",
+  "inicio": 1.202,
+  "fim": 1.487
+ },
+ {
+  "palavra": "a",
+  "inicio": 1.498,
+  "fim": 1.542
+ },
+ {
+  "palavra": "mais.",
+  "inicio": 1.553,
+  "fim": 1.969
+ },
+ {
+  "palavra": "E",
+  "inicio": 2.24,
+  "fim": 2.302
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 2.313,
+  "fim": 2.663
+ },
+ {
+  "palavra": "pode",
+  "inicio": 2.674,
+  "fim": 2.905
+ },
+ {
+  "palavra": "perguntar",
+  "inicio": 2.916,
+  "fim": 3.42
+ },
+ {
+  "palavra": "pra",
+  "inicio": 3.431,
+  "fim": 3.595
+ },
+ {
+  "palavra": "quem!",
+  "inicio": 3.606,
+  "fim": 3.891
+ },
+ {
+  "palavra": "Todo",
+  "inicio": 4.16,
+  "fim": 4.408
+ },
+ {
+  "palavra": "dia",
+  "inicio": 4.419,
+  "fim": 4.616
+ },
+ {
+  "palavra": "é",
+  "inicio": 4.627,
+  "fim": 4.693
+ },
+ {
+  "palavra": "igual:",
+  "inicio": 4.704,
+  "fim": 5.055
+ },
+ {
+  "palavra": "três",
+  "inicio": 5.23,
+  "fim": 5.504
+ },
+ {
+  "palavra": "pratos",
+  "inicio": 5.515,
+  "fim": 5.866
+ },
+ {
+  "palavra": "na",
+  "inicio": 5.877,
+  "fim": 5.965
+ },
+ {
+  "palavra": "mesa,",
+  "inicio": 5.976,
+  "fim": 6.294
+ },
+ {
+  "palavra": "e",
+  "inicio": 6.568,
+  "fim": 6.634
+ },
+ {
+  "palavra": "só",
+  "inicio": 6.645,
+  "fim": 6.82
+ },
+ {
+  "palavra": "dois",
+  "inicio": 6.831,
+  "fim": 7.127
+ },
+ {
+  "palavra": "pra",
+  "inicio": 7.138,
+  "fim": 7.27
+ },
+ {
+  "palavra": "comer.",
+  "inicio": 7.281,
+  "fim": 7.599
+ },
+ {
+  "palavra": "Mãe,",
+  "inicio": 7.93,
+  "fim": 8.184
+ },
+ {
+  "palavra": "pra",
+  "inicio": 8.206,
+  "fim": 8.362
+ },
+ {
+  "palavra": "quem",
+  "inicio": 8.373,
+  "fim": 8.597
+ },
+ {
+  "palavra": "é",
+  "inicio": 8.608,
+  "fim": 8.675
+ },
+ {
+  "palavra": "esse",
+  "inicio": 8.686,
+  "fim": 8.864
+ },
+ {
+  "palavra": "prato?",
+  "inicio": 8.876,
+  "fim": 9.311
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 9.66,
+  "fim": 9.739
+ },
+ {
+  "palavra": "não",
+  "inicio": 9.75,
+  "fim": 9.889
+ },
+ {
+  "palavra": "sei,",
+  "inicio": 9.901,
+  "fim": 10.144
+ },
+ {
+  "palavra": "filho.",
+  "inicio": 10.167,
+  "fim": 10.549
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 10.84,
+  "fim": 10.93
+ },
+ {
+  "palavra": "só",
+  "inicio": 10.942,
+  "fim": 11.116
+ },
+ {
+  "palavra": "sinto",
+  "inicio": 11.127,
+  "fim": 11.463
+ },
+ {
+  "palavra": "que",
+  "inicio": 11.474,
+  "fim": 11.567
+ },
+ {
+  "palavra": "falta",
+  "inicio": 11.579,
+  "fim": 11.845
+ },
+ {
+  "palavra": "alguém.",
+  "inicio": 11.856,
+  "fim": 12.227
+ },
+ {
+  "palavra": "Falta",
+  "inicio": 12.52,
+  "fim": 12.804
+ },
+ {
+  "palavra": "alguém?",
+  "inicio": 12.815,
+  "fim": 13.155
+ },
+ {
+  "palavra": "Mãe,",
+  "inicio": 13.47,
+  "fim": 13.751
+ },
+ {
+  "palavra": "eu",
+  "inicio": 13.893,
+  "fim": 14.036
+ },
+ {
+  "palavra": "tô",
+  "inicio": 14.047,
+  "fim": 14.233
+ },
+ {
+  "palavra": "aqui!",
+  "inicio": 14.244,
+  "fim": 14.573
+ },
+ {
+  "palavra": "Ela",
+  "inicio": 14.86,
+  "fim": 15.086
+ },
+ {
+  "palavra": "não",
+  "inicio": 15.097,
+  "fim": 15.261
+ },
+ {
+  "palavra": "olhou",
+  "inicio": 15.272,
+  "fim": 15.514
+ },
+ {
+  "palavra": "pra",
+  "inicio": 15.525,
+  "fim": 15.678
+ },
+ {
+  "palavra": "mim.",
+  "inicio": 15.689,
+  "fim": 15.941
+ },
+ {
+  "palavra": "Nem",
+  "inicio": 16.19,
+  "fim": 16.492
+ },
+ {
+  "palavra": "ele.",
+  "inicio": 16.503,
+  "fim": 16.788
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 17.06,
+  "fim": 17.209
+ },
+ {
+  "palavra": "corri",
+  "inicio": 17.22,
+  "fim": 17.538
+ },
+ {
+  "palavra": "pra",
+  "inicio": 17.549,
+  "fim": 17.725
+ },
+ {
+  "palavra": "ver",
+  "inicio": 17.736,
+  "fim": 17.911
+ },
+ {
+  "palavra": "as",
+  "inicio": 17.922,
+  "fim": 18.043
+ },
+ {
+  "palavra": "fotos.",
+  "inicio": 18.054,
+  "fim": 18.547
+ },
+ {
+  "palavra": "No",
+  "inicio": 18.84,
+  "fim": 18.967
+ },
+ {
+  "palavra": "meu",
+  "inicio": 18.978,
+  "fim": 19.154
+ },
+ {
+  "palavra": "lugar,",
+  "inicio": 19.165,
+  "fim": 19.516
+ },
+ {
+  "palavra": "só",
+  "inicio": 19.746,
+  "fim": 19.899
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 19.91,
+  "fim": 20.163
+ },
+ {
+  "palavra": "um",
+  "inicio": 20.174,
+  "fim": 20.217
+ },
+ {
+  "palavra": "buraco!",
+  "inicio": 20.228,
+  "fim": 20.689
+ },
+ {
+  "palavra": "Aí",
+  "inicio": 20.98,
+  "fim": 21.195
+ },
+ {
+  "palavra": "eu",
+  "inicio": 21.206,
+  "fim": 21.327
+ },
+ {
+  "palavra": "lembrei",
+  "inicio": 21.338,
+  "fim": 21.645
+ },
+ {
+  "palavra": "da",
+  "inicio": 21.656,
+  "fim": 21.776
+ },
+ {
+  "palavra": "regra:",
+  "inicio": 21.787,
+  "fim": 22.127
+ },
+ {
+  "palavra": "nesse",
+  "inicio": 22.368,
+  "fim": 22.653
+ },
+ {
+  "palavra": "mundo,",
+  "inicio": 22.664,
+  "fim": 22.971
+ },
+ {
+  "palavra": "cada",
+  "inicio": 23.18,
+  "fim": 23.399
+ },
+ {
+  "palavra": "mentira",
+  "inicio": 23.41,
+  "fim": 23.75
+ },
+ {
+  "palavra": "apaga",
+  "inicio": 23.761,
+  "fim": 24.002
+ },
+ {
+  "palavra": "alguém.",
+  "inicio": 24.013,
+  "fim": 24.331
+ },
+ {
+  "palavra": "E",
+  "inicio": 24.59,
+  "fim": 24.674
+ },
+ {
+  "palavra": "dessa",
+  "inicio": 24.684,
+  "fim": 25.013
+ },
+ {
+  "palavra": "vez,",
+  "inicio": 25.024,
+  "fim": 25.386
+ },
+ {
+  "palavra": "quem",
+  "inicio": 25.562,
+  "fim": 25.737
+ },
+ {
+  "palavra": "mentiu",
+  "inicio": 25.748,
+  "fim": 26.132
+ },
+ {
+  "palavra": "foi",
+  "inicio": 26.143,
+  "fim": 26.318
+ },
+ {
+  "palavra": "o",
+  "inicio": 26.329,
+  "fim": 26.362
+ },
+ {
+  "palavra": "meu",
+  "inicio": 26.373,
+  "fim": 26.581
+ },
+ {
+  "palavra": "irmão!",
+  "inicio": 26.592,
+  "fim": 26.943
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 27.21,
+  "fim": 27.336
+ },
+ {
+  "palavra": "gritei",
+  "inicio": 27.347,
+  "fim": 27.676
+ },
+ {
+  "palavra": "no",
+  "inicio": 27.687,
+  "fim": 27.742
+ },
+ {
+  "palavra": "ouvido",
+  "inicio": 27.753,
+  "fim": 28.093
+ },
+ {
+  "palavra": "dele:",
+  "inicio": 28.104,
+  "fim": 28.411
+ },
+ {
+  "palavra": "conta",
+  "inicio": 28.652,
+  "fim": 28.948
+ },
+ {
+  "palavra": "a",
+  "inicio": 28.959,
+  "fim": 28.989
+ },
+ {
+  "palavra": "verdade!",
+  "inicio": 28.992,
+  "fim": 29.518
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 29.8,
+  "fim": 29.982
+ },
+ {
+  "palavra": "parou.",
+  "inicio": 29.993,
+  "fim": 30.355
+ },
+ {
+  "palavra": "E",
+  "inicio": 30.61,
+  "fim": 30.704
+ },
+ {
+  "palavra": "olhou",
+  "inicio": 30.715,
+  "fim": 30.957
+ },
+ {
+  "palavra": "pro",
+  "inicio": 30.968,
+  "fim": 31.11
+ },
+ {
+  "palavra": "prato",
+  "inicio": 31.121,
+  "fim": 31.439
+ },
+ {
+  "palavra": "vazio.",
+  "inicio": 31.45,
+  "fim": 31.878
+ },
+ {
+  "palavra": "Mãe…",
+  "inicio": 32.16,
+  "fim": 32.515
+ },
+ {
+  "palavra": "Fui",
+  "inicio": 32.9,
+  "fim": 33.075
+ },
+ {
+  "palavra": "eu",
+  "inicio": 33.087,
+  "fim": 33.221
+ },
+ {
+  "palavra": "que",
+  "inicio": 33.232,
+  "fim": 33.31
+ },
+ {
+  "palavra": "perdi",
+  "inicio": 33.321,
+  "fim": 33.622
+ },
+ {
+  "palavra": "o",
+  "inicio": 33.634,
+  "fim": 33.689
+ },
+ {
+  "palavra": "seu",
+  "inicio": 33.701,
+  "fim": 33.901
+ },
+ {
+  "palavra": "anel.",
+  "inicio": 33.913,
+  "fim": 34.247
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 34.55,
+  "fim": 34.635
+ },
+ {
+  "palavra": "menti",
+  "inicio": 34.646,
+  "fim": 34.948
+ },
+ {
+  "palavra": "pra",
+  "inicio": 34.959,
+  "fim": 35.115
+ },
+ {
+  "palavra": "você.",
+  "inicio": 35.126,
+  "fim": 35.517
+ },
+ {
+  "palavra": "Caio?",
+  "inicio": 35.81,
+  "fim": 36.158
+ },
+ {
+  "palavra": "Senta,",
+  "inicio": 36.48,
+  "fim": 36.899
+ },
+ {
+  "palavra": "filho!",
+  "inicio": 36.922,
+  "fim": 37.327
+ },
+ {
+  "palavra": "A",
+  "inicio": 37.62,
+  "fim": 37.699
+ },
+ {
+  "palavra": "comida",
+  "inicio": 37.71,
+  "fim": 38.092
+ },
+ {
+  "palavra": "tá",
+  "inicio": 38.104,
+  "fim": 38.208
+ },
+ {
+  "palavra": "esfriando!",
+  "inicio": 38.22,
+  "fim": 38.856
+ },
+ {
+  "palavra": "O",
+  "inicio": 39.15,
+  "fim": 39.255
+ },
+ {
+  "palavra": "prato",
+  "inicio": 39.266,
+  "fim": 39.617
+ },
+ {
+  "palavra": "a",
+  "inicio": 39.628,
+  "fim": 39.661
+ },
+ {
+  "palavra": "mais…",
+  "inicio": 39.672,
+  "fim": 40.1
+ },
+ {
+  "palavra": "Sempre",
+  "inicio": 40.49,
+  "fim": 40.892
+ },
+ {
+  "palavra": "foi",
+  "inicio": 40.903,
+  "fim": 41.101
+ },
+ {
+  "palavra": "o",
+  "inicio": 41.112,
+  "fim": 41.145
+ },
+ {
+  "palavra": "meu.",
+  "inicio": 41.156,
+  "fim": 41.43
+ },
+ {
+  "palavra": "E",
+  "inicio": 41.71,
+  "fim": 41.772
+ },
+ {
+  "palavra": "na",
+  "inicio": 41.783,
+  "fim": 41.881
+ },
+ {
+  "palavra": "sua",
+  "inicio": 41.892,
+  "fim": 42.111
+ },
+ {
+  "palavra": "mesa,",
+  "inicio": 42.122,
+  "fim": 42.451
+ },
+ {
+  "palavra": "quem",
+  "inicio": 42.671,
+  "fim": 42.89
+ },
+ {
+  "palavra": "tá",
+  "inicio": 42.901,
+  "fim": 43.0
+ },
+ {
+  "palavra": "faltando?",
+  "inicio": 43.011,
+  "fim": 43.537
+ }
+]
