@@ -1,0 +1,657 @@
+[
+ {
+  "palavra": "A",
+  "inicio": 0.0,
+  "fim": 0.106
+ },
+ {
+  "palavra": "guerra",
+  "inicio": 0.117,
+  "fim": 0.405
+ },
+ {
+  "palavra": "acabou.",
+  "inicio": 0.416,
+  "fim": 0.847
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 1.12,
+  "fim": 1.371
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 1.382,
+  "fim": 1.769
+ },
+ {
+  "palavra": "convenceu",
+  "inicio": 1.78,
+  "fim": 2.333
+ },
+ {
+  "palavra": "esse",
+  "inicio": 2.344,
+  "fim": 2.51
+ },
+ {
+  "palavra": "soldado!",
+  "inicio": 2.521,
+  "fim": 3.03
+ },
+ {
+  "palavra": "Hiroo",
+  "inicio": 3.33,
+  "fim": 3.559
+ },
+ {
+  "palavra": "Onoda",
+  "inicio": 3.57,
+  "fim": 3.946
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 3.957,
+  "fim": 4.134
+ },
+ {
+  "palavra": "uma",
+  "inicio": 4.145,
+  "fim": 4.267
+ },
+ {
+  "palavra": "ordem:",
+  "inicio": 4.278,
+  "fim": 4.61
+ },
+ {
+  "palavra": "ficar",
+  "inicio": 4.875,
+  "fim": 5.196
+ },
+ {
+  "palavra": "nessa",
+  "inicio": 5.207,
+  "fim": 5.539
+ },
+ {
+  "palavra": "ilha,",
+  "inicio": 5.55,
+  "fim": 5.826
+ },
+ {
+  "palavra": "e",
+  "inicio": 5.981,
+  "fim": 6.059
+ },
+ {
+  "palavra": "nunca",
+  "inicio": 6.07,
+  "fim": 6.424
+ },
+ {
+  "palavra": "se",
+  "inicio": 6.435,
+  "fim": 6.545
+ },
+ {
+  "palavra": "render.",
+  "inicio": 6.556,
+  "fim": 6.91
+ },
+ {
+  "palavra": "Meses",
+  "inicio": 7.24,
+  "fim": 7.578
+ },
+ {
+  "palavra": "depois,",
+  "inicio": 7.589,
+  "fim": 8.098
+ },
+ {
+  "palavra": "a",
+  "inicio": 8.209,
+  "fim": 8.275
+ },
+ {
+  "palavra": "guerra",
+  "inicio": 8.286,
+  "fim": 8.574
+ },
+ {
+  "palavra": "termina.",
+  "inicio": 8.585,
+  "fim": 9.083
+ },
+ {
+  "palavra": "E",
+  "inicio": 9.37,
+  "fim": 9.455
+ },
+ {
+  "palavra": "caem",
+  "inicio": 9.466,
+  "fim": 9.754
+ },
+ {
+  "palavra": "avisos",
+  "inicio": 9.765,
+  "fim": 10.229
+ },
+ {
+  "palavra": "do",
+  "inicio": 10.24,
+  "fim": 10.351
+ },
+ {
+  "palavra": "céu.",
+  "inicio": 10.362,
+  "fim": 10.716
+ },
+ {
+  "palavra": "É",
+  "inicio": 10.98,
+  "fim": 11.079
+ },
+ {
+  "palavra": "mentira",
+  "inicio": 11.09,
+  "fim": 11.586
+ },
+ {
+  "palavra": "do",
+  "inicio": 11.598,
+  "fim": 11.715
+ },
+ {
+  "palavra": "inimigo!",
+  "inicio": 11.727,
+  "fim": 12.258
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 12.54,
+  "fim": 12.734
+ },
+ {
+  "palavra": "se",
+  "inicio": 12.745,
+  "fim": 12.845
+ },
+ {
+  "palavra": "esconde",
+  "inicio": 12.856,
+  "fim": 13.243
+ },
+ {
+  "palavra": "na",
+  "inicio": 13.254,
+  "fim": 13.343
+ },
+ {
+  "palavra": "mata.",
+  "inicio": 13.354,
+  "fim": 13.697
+ },
+ {
+  "palavra": "Come",
+  "inicio": 13.98,
+  "fim": 14.177
+ },
+ {
+  "palavra": "banana,",
+  "inicio": 14.188,
+  "fim": 14.63
+ },
+ {
+  "palavra": "coco,",
+  "inicio": 14.829,
+  "fim": 15.216
+ },
+ {
+  "palavra": "e",
+  "inicio": 15.515,
+  "fim": 15.592
+ },
+ {
+  "palavra": "dorme",
+  "inicio": 15.604,
+  "fim": 15.924
+ },
+ {
+  "palavra": "na",
+  "inicio": 15.935,
+  "fim": 16.035
+ },
+ {
+  "palavra": "chuva.",
+  "inicio": 16.046,
+  "fim": 16.444
+ },
+ {
+  "palavra": "Passam",
+  "inicio": 16.71,
+  "fim": 17.039
+ },
+ {
+  "palavra": "cinco",
+  "inicio": 17.05,
+  "fim": 17.449
+ },
+ {
+  "palavra": "anos.",
+  "inicio": 17.46,
+  "fim": 17.825
+ },
+ {
+  "palavra": "Dez.",
+  "inicio": 18.1,
+  "fim": 18.56
+ },
+ {
+  "palavra": "Vinte!",
+  "inicio": 18.83,
+  "fim": 19.279
+ },
+ {
+  "palavra": "No",
+  "inicio": 19.55,
+  "fim": 19.657
+ },
+ {
+  "palavra": "Japão,",
+  "inicio": 19.668,
+  "fim": 20.066
+ },
+ {
+  "palavra": "ele",
+  "inicio": 20.299,
+  "fim": 20.42
+ },
+ {
+  "palavra": "já",
+  "inicio": 20.431,
+  "fim": 20.564
+ },
+ {
+  "palavra": "foi",
+  "inicio": 20.575,
+  "fim": 20.719
+ },
+ {
+  "palavra": "declarado",
+  "inicio": 20.73,
+  "fim": 21.184
+ },
+ {
+  "palavra": "morto.",
+  "inicio": 21.195,
+  "fim": 21.582
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 21.85,
+  "fim": 22.001
+ },
+ {
+  "palavra": "ele",
+  "inicio": 22.012,
+  "fim": 22.289
+ },
+ {
+  "palavra": "continua",
+  "inicio": 22.3,
+  "fim": 22.709
+ },
+ {
+  "palavra": "lutando",
+  "inicio": 22.72,
+  "fim": 23.063
+ },
+ {
+  "palavra": "uma",
+  "inicio": 23.074,
+  "fim": 23.196
+ },
+ {
+  "palavra": "guerra",
+  "inicio": 23.207,
+  "fim": 23.495
+ },
+ {
+  "palavra": "que",
+  "inicio": 23.506,
+  "fim": 23.594
+ },
+ {
+  "palavra": "não",
+  "inicio": 23.605,
+  "fim": 23.771
+ },
+ {
+  "palavra": "existe",
+  "inicio": 23.782,
+  "fim": 24.169
+ },
+ {
+  "palavra": "mais.",
+  "inicio": 24.18,
+  "fim": 24.579
+ },
+ {
+  "palavra": "E",
+  "inicio": 24.84,
+  "fim": 24.881
+ },
+ {
+  "palavra": "gente",
+  "inicio": 24.892,
+  "fim": 25.179
+ },
+ {
+  "palavra": "inocente",
+  "inicio": 25.19,
+  "fim": 25.655
+ },
+ {
+  "palavra": "morre",
+  "inicio": 25.666,
+  "fim": 25.965
+ },
+ {
+  "palavra": "por",
+  "inicio": 25.976,
+  "fim": 26.12
+ },
+ {
+  "palavra": "isso.",
+  "inicio": 26.131,
+  "fim": 26.418
+ },
+ {
+  "palavra": "Até",
+  "inicio": 26.69,
+  "fim": 27.007
+ },
+ {
+  "palavra": "que",
+  "inicio": 27.018,
+  "fim": 27.107
+ },
+ {
+  "palavra": "um",
+  "inicio": 27.118,
+  "fim": 27.195
+ },
+ {
+  "palavra": "jovem",
+  "inicio": 27.206,
+  "fim": 27.571
+ },
+ {
+  "palavra": "viajante",
+  "inicio": 27.582,
+  "fim": 28.158
+ },
+ {
+  "palavra": "entra",
+  "inicio": 28.169,
+  "fim": 28.39
+ },
+ {
+  "palavra": "na",
+  "inicio": 28.401,
+  "fim": 28.512
+ },
+ {
+  "palavra": "floresta,",
+  "inicio": 28.523,
+  "fim": 29.065
+ },
+ {
+  "palavra": "e",
+  "inicio": 29.253,
+  "fim": 29.319
+ },
+ {
+  "palavra": "encontra",
+  "inicio": 29.33,
+  "fim": 29.817
+ },
+ {
+  "palavra": "ele!",
+  "inicio": 29.828,
+  "fim": 30.116
+ },
+ {
+  "palavra": "Senhor",
+  "inicio": 30.37,
+  "fim": 30.752
+ },
+ {
+  "palavra": "Onoda,",
+  "inicio": 30.763,
+  "fim": 31.147
+ },
+ {
+  "palavra": "a",
+  "inicio": 31.268,
+  "fim": 31.345
+ },
+ {
+  "palavra": "guerra",
+  "inicio": 31.356,
+  "fim": 31.641
+ },
+ {
+  "palavra": "acabou!",
+  "inicio": 31.652,
+  "fim": 32.068
+ },
+ {
+  "palavra": "Só",
+  "inicio": 32.35,
+  "fim": 32.519
+ },
+ {
+  "palavra": "saio",
+  "inicio": 32.531,
+  "fim": 32.885
+ },
+ {
+  "palavra": "daqui",
+  "inicio": 32.897,
+  "fim": 33.203
+ },
+ {
+  "palavra": "se",
+  "inicio": 33.215,
+  "fim": 33.321
+ },
+ {
+  "palavra": "o",
+  "inicio": 33.333,
+  "fim": 33.369
+ },
+ {
+  "palavra": "meu",
+  "inicio": 33.38,
+  "fim": 33.557
+ },
+ {
+  "palavra": "comandante",
+  "inicio": 33.569,
+  "fim": 34.159
+ },
+ {
+  "palavra": "mandar.",
+  "inicio": 34.17,
+  "fim": 34.548
+ },
+ {
+  "palavra": "Então",
+  "inicio": 34.89,
+  "fim": 35.24
+ },
+ {
+  "palavra": "vão",
+  "inicio": 35.251,
+  "fim": 35.384
+ },
+ {
+  "palavra": "buscar",
+  "inicio": 35.395,
+  "fim": 35.76
+ },
+ {
+  "palavra": "o",
+  "inicio": 35.771,
+  "fim": 35.804
+ },
+ {
+  "palavra": "comandante.",
+  "inicio": 35.816,
+  "fim": 36.446
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 36.71,
+  "fim": 36.904
+ },
+ {
+  "palavra": "já",
+  "inicio": 36.916,
+  "fim": 37.104
+ },
+ {
+  "palavra": "era",
+  "inicio": 37.115,
+  "fim": 37.247
+ },
+ {
+  "palavra": "um",
+  "inicio": 37.258,
+  "fim": 37.303
+ },
+ {
+  "palavra": "senhor,",
+  "inicio": 37.314,
+  "fim": 37.723
+ },
+ {
+  "palavra": "e",
+  "inicio": 37.977,
+  "fim": 38.033
+ },
+ {
+  "palavra": "vendia",
+  "inicio": 38.044,
+  "fim": 38.387
+ },
+ {
+  "palavra": "livros!",
+  "inicio": 38.398,
+  "fim": 38.929
+ },
+ {
+  "palavra": "Soldado,",
+  "inicio": 39.2,
+  "fim": 39.814
+ },
+ {
+  "palavra": "sua",
+  "inicio": 40.077,
+  "fim": 40.274
+ },
+ {
+  "palavra": "missão",
+  "inicio": 40.287,
+  "fim": 40.708
+ },
+ {
+  "palavra": "terminou.",
+  "inicio": 40.722,
+  "fim": 41.235
+ },
+ {
+  "palavra": "Vinte",
+  "inicio": 41.51,
+  "fim": 41.76
+ },
+ {
+  "palavra": "e",
+  "inicio": 41.771,
+  "fim": 41.793
+ },
+ {
+  "palavra": "nove",
+  "inicio": 41.793,
+  "fim": 42.025
+ },
+ {
+  "palavra": "anos",
+  "inicio": 42.036,
+  "fim": 42.246
+ },
+ {
+  "palavra": "depois,",
+  "inicio": 42.258,
+  "fim": 42.678
+ },
+ {
+  "palavra": "ele",
+  "inicio": 42.91,
+  "fim": 43.054
+ },
+ {
+  "palavra": "finalmente",
+  "inicio": 43.065,
+  "fim": 43.507
+ },
+ {
+  "palavra": "abaixa",
+  "inicio": 43.519,
+  "fim": 43.895
+ },
+ {
+  "palavra": "a",
+  "inicio": 43.906,
+  "fim": 43.936
+ },
+ {
+  "palavra": "arma.",
+  "inicio": 43.939,
+  "fim": 44.26
+ },
+ {
+  "palavra": "E",
+  "inicio": 44.56,
+  "fim": 44.644
+ },
+ {
+  "palavra": "você,",
+  "inicio": 44.655,
+  "fim": 45.042
+ },
+ {
+  "palavra": "teria",
+  "inicio": 45.296,
+  "fim": 45.529
+ },
+ {
+  "palavra": "acreditado",
+  "inicio": 45.54,
+  "fim": 46.104
+ },
+ {
+  "palavra": "nos",
+  "inicio": 46.115,
+  "fim": 46.192
+ },
+ {
+  "palavra": "avisos?",
+  "inicio": 46.204,
+  "fim": 46.79
+ }
+]
