@@ -1,0 +1,357 @@
+[
+ {
+  "palavra": "Ei!",
+  "inicio": 0.0,
+  "fim": 0.294
+ },
+ {
+  "palavra": "Para",
+  "inicio": 0.62,
+  "fim": 0.86
+ },
+ {
+  "palavra": "tudo!",
+  "inicio": 0.871,
+  "fim": 1.28
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 1.63,
+  "fim": 1.787
+ },
+ {
+  "palavra": "tenho",
+  "inicio": 1.799,
+  "fim": 1.969
+ },
+ {
+  "palavra": "um",
+  "inicio": 1.98,
+  "fim": 2.037
+ },
+ {
+  "palavra": "desafio",
+  "inicio": 2.049,
+  "fim": 2.492
+ },
+ {
+  "palavra": "quase",
+  "inicio": 2.503,
+  "fim": 2.787
+ },
+ {
+  "palavra": "impossível",
+  "inicio": 2.799,
+  "fim": 3.321
+ },
+ {
+  "palavra": "pra",
+  "inicio": 3.333,
+  "fim": 3.458
+ },
+ {
+  "palavra": "você.",
+  "inicio": 3.469,
+  "fim": 3.844
+ },
+ {
+  "palavra": "Esse",
+  "inicio": 4.24,
+  "fim": 4.465
+ },
+ {
+  "palavra": "vídeo",
+  "inicio": 4.477,
+  "fim": 4.772
+ },
+ {
+  "palavra": "tem",
+  "inicio": 4.784,
+  "fim": 4.897
+ },
+ {
+  "palavra": "que",
+  "inicio": 4.909,
+  "fim": 4.988
+ },
+ {
+  "palavra": "ficar",
+  "inicio": 5.0,
+  "fim": 5.306
+ },
+ {
+  "palavra": "com",
+  "inicio": 5.318,
+  "fim": 5.465
+ },
+ {
+  "palavra": "o",
+  "inicio": 5.477,
+  "fim": 5.511
+ },
+ {
+  "palavra": "mesmo",
+  "inicio": 5.522,
+  "fim": 5.852
+ },
+ {
+  "palavra": "número",
+  "inicio": 5.863,
+  "fim": 6.159
+ },
+ {
+  "palavra": "de",
+  "inicio": 6.17,
+  "fim": 6.261
+ },
+ {
+  "palavra": "likes",
+  "inicio": 6.272,
+  "fim": 6.613
+ },
+ {
+  "palavra": "e",
+  "inicio": 6.625,
+  "fim": 6.738
+ },
+ {
+  "palavra": "de",
+  "inicio": 6.75,
+  "fim": 6.84
+ },
+ {
+  "palavra": "comentários.",
+  "inicio": 6.852,
+  "fim": 7.647
+ },
+ {
+  "palavra": "Igualzinho!",
+  "inicio": 8.02,
+  "fim": 8.77
+ },
+ {
+  "palavra": "Tem",
+  "inicio": 9.1,
+  "fim": 9.202
+ },
+ {
+  "palavra": "mais",
+  "inicio": 9.213,
+  "fim": 9.429
+ },
+ {
+  "palavra": "like?",
+  "inicio": 9.44,
+  "fim": 9.827
+ },
+ {
+  "palavra": "Corre",
+  "inicio": 10.4,
+  "fim": 10.662
+ },
+ {
+  "palavra": "e",
+  "inicio": 10.674,
+  "fim": 10.719
+ },
+ {
+  "palavra": "comenta!",
+  "inicio": 10.73,
+  "fim": 11.287
+ },
+ {
+  "palavra": "Tem",
+  "inicio": 11.61,
+  "fim": 11.725
+ },
+ {
+  "palavra": "mais",
+  "inicio": 11.736,
+  "fim": 11.975
+ },
+ {
+  "palavra": "comentário?",
+  "inicio": 11.986,
+  "fim": 12.611
+ },
+ {
+  "palavra": "Corre",
+  "inicio": 13.17,
+  "fim": 13.454
+ },
+ {
+  "palavra": "e",
+  "inicio": 13.465,
+  "fim": 13.51
+ },
+ {
+  "palavra": "deixa",
+  "inicio": 13.522,
+  "fim": 13.885
+ },
+ {
+  "palavra": "o",
+  "inicio": 13.897,
+  "fim": 13.927
+ },
+ {
+  "palavra": "like!",
+  "inicio": 13.931,
+  "fim": 14.363
+ },
+ {
+  "palavra": "Parece",
+  "inicio": 14.7,
+  "fim": 15.076
+ },
+ {
+  "palavra": "fácil,",
+  "inicio": 15.087,
+  "fim": 15.53
+ },
+ {
+  "palavra": "né?",
+  "inicio": 15.724,
+  "fim": 16.042
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 16.56,
+  "fim": 16.81
+ },
+ {
+  "palavra": "sempre",
+  "inicio": 16.821,
+  "fim": 17.15
+ },
+ {
+  "palavra": "aparece",
+  "inicio": 17.162,
+  "fim": 17.56
+ },
+ {
+  "palavra": "um",
+  "inicio": 17.571,
+  "fim": 17.639
+ },
+ {
+  "palavra": "engraçadinho,",
+  "inicio": 17.65,
+  "fim": 18.355
+ },
+ {
+  "palavra": "e",
+  "inicio": 18.537,
+  "fim": 18.594
+ },
+ {
+  "palavra": "estraga",
+  "inicio": 18.605,
+  "fim": 19.048
+ },
+ {
+  "palavra": "tudo!",
+  "inicio": 19.06,
+  "fim": 19.4
+ },
+ {
+  "palavra": "Agora",
+  "inicio": 19.75,
+  "fim": 20.112
+ },
+ {
+  "palavra": "vai",
+  "inicio": 20.123,
+  "fim": 20.248
+ },
+ {
+  "palavra": "lá",
+  "inicio": 20.26,
+  "fim": 20.441
+ },
+ {
+  "palavra": "e",
+  "inicio": 20.453,
+  "fim": 20.544
+ },
+ {
+  "palavra": "olha",
+  "inicio": 20.555,
+  "fim": 20.76
+ },
+ {
+  "palavra": "os",
+  "inicio": 20.771,
+  "fim": 20.873
+ },
+ {
+  "palavra": "números.",
+  "inicio": 20.885,
+  "fim": 21.396
+ },
+ {
+  "palavra": "Tá",
+  "inicio": 21.79,
+  "fim": 21.858
+ },
+ {
+  "palavra": "empatado?",
+  "inicio": 21.869,
+  "fim": 22.46
+ },
+ {
+  "palavra": "Então",
+  "inicio": 23.0,
+  "fim": 23.396
+ },
+ {
+  "palavra": "não",
+  "inicio": 23.407,
+  "fim": 23.555
+ },
+ {
+  "palavra": "encosta",
+  "inicio": 23.566,
+  "fim": 23.998
+ },
+ {
+  "palavra": "em",
+  "inicio": 24.01,
+  "fim": 24.089
+ },
+ {
+  "palavra": "nada!",
+  "inicio": 24.1,
+  "fim": 24.453
+ },
+ {
+  "palavra": "Ah,",
+  "inicio": 24.79,
+  "fim": 25.038
+ },
+ {
+  "palavra": "não...",
+  "inicio": 25.22,
+  "fim": 25.58
+ },
+ {
+  "palavra": "Quem",
+  "inicio": 26.28,
+  "fim": 26.473
+ },
+ {
+  "palavra": "foi",
+  "inicio": 26.484,
+  "fim": 26.734
+ },
+ {
+  "palavra": "que",
+  "inicio": 26.745,
+  "fim": 26.814
+ },
+ {
+  "palavra": "encostou?",
+  "inicio": 26.825,
+  "fim": 27.382
+ }
+]
