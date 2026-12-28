@@ -1,0 +1,80 @@
+[
+ {
+  "n": 1,
+  "texto": "Dia sete.",
+  "inicio": 0,
+  "fim": 0.748
+ },
+ {
+  "n": 2,
+  "texto": "Casei com um coco!",
+  "inicio": 1.12,
+  "fim": 2.2
+ },
+ {
+  "n": 3,
+  "texto": "Dia oito.",
+  "inicio": 2.56,
+  "fim": 3.172
+ },
+ {
+  "n": 4,
+  "texto": "A gente já brigou.",
+  "inicio": 3.57,
+  "fim": 4.523
+ },
+ {
+  "n": 5,
+  "texto": "Dia quinze.",
+  "inicio": 4.91,
+  "fim": 5.635
+ },
+ {
+  "n": 6,
+  "texto": "Ei!",
+  "inicio": 6.03,
+  "fim": 6.324
+ },
+ {
+  "n": 7,
+  "texto": "O caranguejo fugiu com a minha esposa!",
+  "inicio": 6.65,
+  "fim": 8.671
+ },
+ {
+  "n": 8,
+  "texto": "E com o meu capacete!",
+  "inicio": 9.02,
+  "fim": 10.235
+ },
+ {
+  "n": 9,
+  "texto": "Dia vinte e nove.",
+  "inicio": 10.59,
+  "fim": 11.543
+ },
+ {
+  "n": 10,
+  "texto": "Um barco!",
+  "inicio": 11.93,
+  "fim": 12.576
+ },
+ {
+  "n": 11,
+  "texto": "Não!",
+  "inicio": 12.92,
+  "fim": 13.282
+ },
+ {
+  "n": 12,
+  "texto": "Meu milhão!",
+  "inicio": 13.6,
+  "fim": 14.291
+ },
+ {
+  "n": 13,
+  "texto": "Vai embora!",
+  "inicio": 14.61,
+  "fim": 15.313
+ }
+]
