@@ -1,4 +1,4 @@
-document.head.insertAdjacentHTML('beforeend',`<style>@font-face{font-family:M;src:url(m.ttf);font-weight:100 900}*{margin:0}body{background:#000;overflow:hidden}canvas{display:block}</style>`);
+document.head.insertAdjacentHTML('beforeend',`<style>@font-face{font-family:M;src:url(m.ttf);font-weight:100 900}*{margin:0}body{background:#000;overflow:hidden}canvas{display:block}@font-face{font-family:C;src:url(c.woff2);font-weight:700}</style>`);
 export const W=+(window.LW||1080),H=+(window.LH||1920);const cv=document.createElement('canvas');cv.width=W;cv.height=H;document.body.append(cv);export const c=cv.getContext('2d');
 export const LN='#1b0f2e';let AL=1;export const alfa=a=>AL=a;export const L=(a,b,t)=>a+(b-a)*t,cl=x=>Math.min(1,Math.max(0,x)),ss=(x,a,b)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)},pop=x=>{x=cl(x);return x<=0?0:1+2.3*(x-1)**3+1.3*(x-1)**2};
 export const seed=i=>()=>{i=(i*16807)%2147483647;return i/2147483647};

@@ -1,0 +1,25 @@
+def moto(a,b,f=55,g=.12):q=T(b-a);put(x,(np.sign(S(f,q))*.4+S(f*2.02,q)*.5+ns(b-a,30)*.3)*(1+.25*S(17,q))*np.minimum(1,q*5)*np.minimum(1,(q[-1]-q)*4),a,g)
+def ritmo(a,b,ac=((57,64,69,72),(53,60,65,69),(55,62,67,71),(52,59,64,68)),st=.21,g=.11):
+    i=0
+    while a+i*st<b:
+        pluck(ac[(i//8)%4][i%4]+(12 if i%8>3 else 0),a+i*st,g,.6)
+        if i%4==0:z=T(.2);put(m,np.sin(6.2832*(52*z+4*(1-np.exp(-z*35))))*np.exp(-z*15),a+i*st,.28)
+        i+=1
+ding(.05,84,.25);whoosh(.0,.3,.3);ritmo(.1,B(4)-.1);boom(B(2)-.05,.7);stab(B(2)+.45,.2);whoosh(B(3)-.2)
+for k in range(17):tick(B(3)+.35+k*.105,.12,1500+k%3*400)
+q=T(B(6)-B(4));put(x,S(220+60*np.sin(q*2),q)*.0+ns(q[-1]+1/SR,30)[:len(q)]*np.sin(np.pi*q/q[-1]),B(4),.1)
+for k in range(12):tick(B(4)+k*.24,.22,1900 if k%2 else 1400)
+pad([57,64,69,76],B(4)-.1,B(6)-B(4)+.3,.07);boom(B(5)+.05,.8);ding(B(5)+.1,88,.3)
+moto(B(6)-.1,B(7)+1.2,48,.16);put(x,ns(.7,3)*np.exp(-T(.7)*4),B(6)+.65,.12);ritmo(B(6),B(8)-.1,g=.07);pop(B(8)+.02,300,.25)
+for k in range(3):tick(B(8)+.35+k*.4,.14,3400)
+pad([57,60,64],B(9)-.1,B(11)-B(9),.1,2);whoosh(B(10)+.35,.25,.3)
+for a in(.35,1.2):pop(B(11)+a*.7,260,.35)
+horror(B(12),B(16)-.2)
+for a in np.arange(B(12),B(16),.24):z=T(.2);put(m,np.sin(6.2832*(58*z+4*(1-np.exp(-z*35))))*np.exp(-z*16),a,.4)
+moto(B(12)+.4,B(15)+.6,62,.2);q=T(1.1);put(x,sum(np.sign(S(f,q)) for f in(311,370,440))*np.minimum(1,q*40)*np.minimum(1,(1.1-q)*8),B(13),.075);stab(B(13)-.03,.25);boom(B(13)-.05,.9)
+whoosh(B(14)-.05,.6,.6);whoosh(B(15)-.2,.9,.9);boom(B(15)-.05,.8)
+ouro=((60,64,67,72),(57,60,64,69),(65,69,72,77),(67,71,74,79));pad([60,64,67],B(16)-.1,3.2,.09,2);ritmo(B(17)-.1,B(23),ouro,.23,.12);ding(B(17),84,.25);boom(B(18)-.05,.6);ding(B(18)+.1,88,.25)
+whoosh(B(19)+.3,.7,.45);ding(B(20)+.1,91,.25)
+for k in range(18):tick(B(21)-.1+k*.1,.1,1500+k%3*400)
+for k,nn in enumerate((72,76,79,84,88)):ding(B(22)+.5+k*.08,nn,.2)
+ritmo(B(23),DUR-.3,ouro,.21,.12);boom(B(23)-.05,.6);ding(B(23)+.3,88,.25)
