@@ -1,0 +1,657 @@
+[
+ {
+  "palavra": "Riram",
+  "inicio": 0.0,
+  "fim": 0.331
+ },
+ {
+  "palavra": "dele",
+  "inicio": 0.342,
+  "fim": 0.664
+ },
+ {
+  "palavra": "na",
+  "inicio": 0.676,
+  "fim": 0.771
+ },
+ {
+  "palavra": "largada!",
+  "inicio": 0.783,
+  "fim": 1.354
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 1.7,
+  "fim": 1.916
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 1.928,
+  "fim": 2.166
+ },
+ {
+  "palavra": "sessenta",
+  "inicio": 2.178,
+  "fim": 2.582
+ },
+ {
+  "palavra": "e",
+  "inicio": 2.594,
+  "fim": 2.624
+ },
+ {
+  "palavra": "um",
+  "inicio": 2.63,
+  "fim": 2.785
+ },
+ {
+  "palavra": "anos,",
+  "inicio": 2.797,
+  "fim": 3.094
+ },
+ {
+  "palavra": "e",
+  "inicio": 3.356,
+  "fim": 3.428
+ },
+ {
+  "palavra": "apareceu",
+  "inicio": 3.44,
+  "fim": 3.963
+ },
+ {
+  "palavra": "de",
+  "inicio": 3.975,
+  "fim": 4.071
+ },
+ {
+  "palavra": "botas.",
+  "inicio": 4.082,
+  "fim": 4.606
+ },
+ {
+  "palavra": "Cinco",
+  "inicio": 4.99,
+  "fim": 5.354
+ },
+ {
+  "palavra": "dias",
+  "inicio": 5.366,
+  "fim": 5.64
+ },
+ {
+  "palavra": "depois,",
+  "inicio": 5.652,
+  "fim": 6.152
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 6.342,
+  "fim": 6.783
+ },
+ {
+  "palavra": "mais",
+  "inicio": 6.795,
+  "fim": 7.021
+ },
+ {
+  "palavra": "ria.",
+  "inicio": 7.033,
+  "fim": 7.366
+ },
+ {
+  "palavra": "Austrália,",
+  "inicio": 7.76,
+  "fim": 8.382
+ },
+ {
+  "palavra": "mil",
+  "inicio": 8.656,
+  "fim": 8.799
+ },
+ {
+  "palavra": "novecentos",
+  "inicio": 8.811,
+  "fim": 9.394
+ },
+ {
+  "palavra": "e",
+  "inicio": 9.406,
+  "fim": 9.49
+ },
+ {
+  "palavra": "oitenta",
+  "inicio": 9.501,
+  "fim": 9.799
+ },
+ {
+  "palavra": "e",
+  "inicio": 9.811,
+  "fim": 9.87
+ },
+ {
+  "palavra": "três.",
+  "inicio": 9.882,
+  "fim": 10.275
+ },
+ {
+  "palavra": "Uma",
+  "inicio": 10.65,
+  "fim": 10.842
+ },
+ {
+  "palavra": "corrida",
+  "inicio": 10.854,
+  "fim": 11.259
+ },
+ {
+  "palavra": "de",
+  "inicio": 11.27,
+  "fim": 11.342
+ },
+ {
+  "palavra": "oitocentos",
+  "inicio": 11.354,
+  "fim": 11.937
+ },
+ {
+  "palavra": "e",
+  "inicio": 11.949,
+  "fim": 12.044
+ },
+ {
+  "palavra": "setenta",
+  "inicio": 12.056,
+  "fim": 12.401
+ },
+ {
+  "palavra": "e",
+  "inicio": 12.413,
+  "fim": 12.443
+ },
+ {
+  "palavra": "cinco",
+  "inicio": 12.449,
+  "fim": 12.723
+ },
+ {
+  "palavra": "quilômetros.",
+  "inicio": 12.735,
+  "fim": 13.401
+ },
+ {
+  "palavra": "Grandes",
+  "inicio": 13.79,
+  "fim": 14.218
+ },
+ {
+  "palavra": "corredores",
+  "inicio": 14.23,
+  "fim": 14.813
+ },
+ {
+  "palavra": "estão",
+  "inicio": 14.825,
+  "fim": 15.182
+ },
+ {
+  "palavra": "lá.",
+  "inicio": 15.194,
+  "fim": 15.432
+ },
+ {
+  "palavra": "E",
+  "inicio": 15.81,
+  "fim": 15.897
+ },
+ {
+  "palavra": "aparece",
+  "inicio": 15.909,
+  "fim": 16.373
+ },
+ {
+  "palavra": "Clif",
+  "inicio": 16.385,
+  "fim": 16.706
+ },
+ {
+  "palavra": "Iang,",
+  "inicio": 16.718,
+  "fim": 17.028
+ },
+ {
+  "palavra": "um",
+  "inicio": 17.254,
+  "fim": 17.385
+ },
+ {
+  "palavra": "fazendeiro.",
+  "inicio": 17.397,
+  "fim": 18.004
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 18.4,
+  "fim": 18.58
+ },
+ {
+  "palavra": "diz",
+  "inicio": 18.592,
+  "fim": 18.83
+ },
+ {
+  "palavra": "que",
+  "inicio": 18.842,
+  "fim": 18.949
+ },
+ {
+  "palavra": "treinou",
+  "inicio": 18.961,
+  "fim": 19.27
+ },
+ {
+  "palavra": "correndo",
+  "inicio": 19.282,
+  "fim": 19.628
+ },
+ {
+  "palavra": "atrás",
+  "inicio": 19.64,
+  "fim": 19.997
+ },
+ {
+  "palavra": "de",
+  "inicio": 20.009,
+  "fim": 20.104
+ },
+ {
+  "palavra": "ovelha.",
+  "inicio": 20.116,
+  "fim": 20.52
+ },
+ {
+  "palavra": "Na",
+  "inicio": 20.93,
+  "fim": 21.05
+ },
+ {
+  "palavra": "largada,",
+  "inicio": 21.062,
+  "fim": 21.622
+ },
+ {
+  "palavra": "todo",
+  "inicio": 21.872,
+  "fim": 22.158
+ },
+ {
+  "palavra": "mundo",
+  "inicio": 22.17,
+  "fim": 22.491
+ },
+ {
+  "palavra": "some",
+  "inicio": 22.503,
+  "fim": 22.836
+ },
+ {
+  "palavra": "na",
+  "inicio": 22.848,
+  "fim": 22.967
+ },
+ {
+  "palavra": "frente.",
+  "inicio": 22.979,
+  "fim": 23.443
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 23.81,
+  "fim": 23.99
+ },
+ {
+  "palavra": "vai",
+  "inicio": 24.002,
+  "fim": 24.157
+ },
+ {
+  "palavra": "arrastando",
+  "inicio": 24.169,
+  "fim": 24.657
+ },
+ {
+  "palavra": "os",
+  "inicio": 24.669,
+  "fim": 24.788
+ },
+ {
+  "palavra": "pés.",
+  "inicio": 24.8,
+  "fim": 25.24
+ },
+ {
+  "palavra": "De",
+  "inicio": 25.61,
+  "fim": 25.78
+ },
+ {
+  "palavra": "noite,",
+  "inicio": 25.792,
+  "fim": 26.185
+ },
+ {
+  "palavra": "os",
+  "inicio": 26.459,
+  "fim": 26.518
+ },
+ {
+  "palavra": "atletas",
+  "inicio": 26.53,
+  "fim": 27.09
+ },
+ {
+  "palavra": "param",
+  "inicio": 27.101,
+  "fim": 27.292
+ },
+ {
+  "palavra": "pra",
+  "inicio": 27.304,
+  "fim": 27.447
+ },
+ {
+  "palavra": "dormir",
+  "inicio": 27.459,
+  "fim": 27.816
+ },
+ {
+  "palavra": "seis",
+  "inicio": 27.828,
+  "fim": 28.09
+ },
+ {
+  "palavra": "horas.",
+  "inicio": 28.101,
+  "fim": 28.578
+ },
+ {
+  "palavra": "Clif",
+  "inicio": 28.97,
+  "fim": 29.211
+ },
+ {
+  "palavra": "acorda",
+  "inicio": 29.223,
+  "fim": 29.676
+ },
+ {
+  "palavra": "no",
+  "inicio": 29.688,
+  "fim": 29.783
+ },
+ {
+  "palavra": "meio",
+  "inicio": 29.795,
+  "fim": 30.045
+ },
+ {
+  "palavra": "da",
+  "inicio": 30.057,
+  "fim": 30.128
+ },
+ {
+  "palavra": "madrugada,",
+  "inicio": 30.14,
+  "fim": 30.723
+ },
+ {
+  "palavra": "e",
+  "inicio": 30.973,
+  "fim": 31.057
+ },
+ {
+  "palavra": "sai",
+  "inicio": 31.069,
+  "fim": 31.366
+ },
+ {
+  "palavra": "correndo.",
+  "inicio": 31.378,
+  "fim": 31.89
+ },
+ {
+  "palavra": "E",
+  "inicio": 32.28,
+  "fim": 32.331
+ },
+ {
+  "palavra": "decide",
+  "inicio": 32.343,
+  "fim": 32.843
+ },
+ {
+  "palavra": "não",
+  "inicio": 32.855,
+  "fim": 33.033
+ },
+ {
+  "palavra": "dormir",
+  "inicio": 33.045,
+  "fim": 33.462
+ },
+ {
+  "palavra": "mais.",
+  "inicio": 33.474,
+  "fim": 33.926
+ },
+ {
+  "palavra": "Quando",
+  "inicio": 34.31,
+  "fim": 34.528
+ },
+ {
+  "palavra": "os",
+  "inicio": 34.54,
+  "fim": 34.575
+ },
+ {
+  "palavra": "outros",
+  "inicio": 34.587,
+  "fim": 34.909
+ },
+ {
+  "palavra": "acordam,",
+  "inicio": 34.92,
+  "fim": 35.504
+ },
+ {
+  "palavra": "ele",
+  "inicio": 35.801,
+  "fim": 35.909
+ },
+ {
+  "palavra": "está",
+  "inicio": 35.92,
+  "fim": 36.147
+ },
+ {
+  "palavra": "em",
+  "inicio": 36.159,
+  "fim": 36.242
+ },
+ {
+  "palavra": "primeiro.",
+  "inicio": 36.254,
+  "fim": 36.67
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 37.08,
+  "fim": 37.274
+ },
+ {
+  "palavra": "vence,",
+  "inicio": 37.286,
+  "fim": 37.69
+ },
+ {
+  "palavra": "com",
+  "inicio": 37.905,
+  "fim": 38.095
+ },
+ {
+  "palavra": "dez",
+  "inicio": 38.107,
+  "fim": 38.369
+ },
+ {
+  "palavra": "horas",
+  "inicio": 38.381,
+  "fim": 38.774
+ },
+ {
+  "palavra": "de",
+  "inicio": 38.786,
+  "fim": 38.857
+ },
+ {
+  "palavra": "vantagem.",
+  "inicio": 38.869,
+  "fim": 39.452
+ },
+ {
+  "palavra": "E",
+  "inicio": 39.85,
+  "fim": 39.925
+ },
+ {
+  "palavra": "bate",
+  "inicio": 39.937,
+  "fim": 40.294
+ },
+ {
+  "palavra": "o",
+  "inicio": 40.306,
+  "fim": 40.336
+ },
+ {
+  "palavra": "recorde",
+  "inicio": 40.341,
+  "fim": 40.877
+ },
+ {
+  "palavra": "por",
+  "inicio": 40.889,
+  "fim": 41.032
+ },
+ {
+  "palavra": "quase",
+  "inicio": 41.044,
+  "fim": 41.425
+ },
+ {
+  "palavra": "dois",
+  "inicio": 41.437,
+  "fim": 41.794
+ },
+ {
+  "palavra": "dias.",
+  "inicio": 41.806,
+  "fim": 42.246
+ },
+ {
+  "palavra": "Ganhou",
+  "inicio": 42.63,
+  "fim": 42.999
+ },
+ {
+  "palavra": "dez",
+  "inicio": 43.01,
+  "fim": 43.32
+ },
+ {
+  "palavra": "mil",
+  "inicio": 43.332,
+  "fim": 43.522
+ },
+ {
+  "palavra": "dólares.",
+  "inicio": 43.534,
+  "fim": 44.07
+ },
+ {
+  "palavra": "E",
+  "inicio": 44.46,
+  "fim": 44.523
+ },
+ {
+  "palavra": "dividiu",
+  "inicio": 44.535,
+  "fim": 44.999
+ },
+ {
+  "palavra": "com",
+  "inicio": 45.011,
+  "fim": 45.178
+ },
+ {
+  "palavra": "os",
+  "inicio": 45.19,
+  "fim": 45.237
+ },
+ {
+  "palavra": "outros",
+  "inicio": 45.249,
+  "fim": 45.63
+ },
+ {
+  "palavra": "corredores.",
+  "inicio": 45.642,
+  "fim": 46.38
+ },
+ {
+  "palavra": "Curte",
+  "inicio": 46.75,
+  "fim": 47.029
+ },
+ {
+  "palavra": "e",
+  "inicio": 47.041,
+  "fim": 47.077
+ },
+ {
+  "palavra": "segue,",
+  "inicio": 47.089,
+  "fim": 47.493
+ },
+ {
+  "palavra": "que",
+  "inicio": 47.684,
+  "fim": 47.755
+ },
+ {
+  "palavra": "a",
+  "inicio": 47.767,
+  "fim": 47.839
+ },
+ {
+  "palavra": "próxima",
+  "inicio": 47.85,
+  "fim": 48.255
+ },
+ {
+  "palavra": "também",
+  "inicio": 48.267,
+  "fim": 48.66
+ },
+ {
+  "palavra": "é",
+  "inicio": 48.672,
+  "fim": 48.702
+ },
+ {
+  "palavra": "real.",
+  "inicio": 48.708,
+  "fim": 49.065
+ }
+]
