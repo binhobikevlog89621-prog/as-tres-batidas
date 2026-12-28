@@ -1,0 +1,116 @@
+[
+ {
+  "n": 1,
+  "texto": "São três da manhã, e a minha mãe tá batendo na porta!",
+  "inicio": 0,
+  "fim": 2.849
+ },
+ {
+  "n": 2,
+  "texto": "Só que a minha mãe tá dormindo, no quarto do lado.",
+  "inicio": 3.15,
+  "fim": 5.67
+ },
+ {
+  "n": 3,
+  "texto": "Nesse prédio só tem uma regra: depois das três, ninguém abre a porta.",
+  "inicio": 5.96,
+  "fim": 9.848
+ },
+ {
+  "n": 4,
+  "texto": "Filho?",
+  "inicio": 10.12,
+  "fim": 10.541
+ },
+ {
+  "n": 5,
+  "texto": "Esqueci a chave.",
+  "inicio": 10.87,
+  "fim": 11.875
+ },
+ {
+  "n": 6,
+  "texto": "Abre pra mim!",
+  "inicio": 12.16,
+  "fim": 12.91
+ },
+ {
+  "n": 7,
+  "texto": "A voz era igual.",
+  "inicio": 13.2,
+  "fim": 14.128
+ },
+ {
+  "n": 8,
+  "texto": "Eu olhei pelo olho mágico, e o rosto também.",
+  "inicio": 14.39,
+  "fim": 16.742
+ },
+ {
+  "n": 9,
+  "texto": "Aí o meu celular toca.",
+  "inicio": 17.02,
+  "fim": 18.332
+ },
+ {
+  "n": 10,
+  "texto": "Era ela!",
+  "inicio": 18.62,
+  "fim": 19.23
+ },
+ {
+  "n": 11,
+  "texto": "Caio, sou eu aqui fora!",
+  "inicio": 19.51,
+  "fim": 20.725
+ },
+ {
+  "n": 12,
+  "texto": "Quem é que tá aí dentro com você?",
+  "inicio": 21.02,
+  "fim": 22.524
+ },
+ {
+  "n": 13,
+  "texto": "Atrás de mim, a porta do quarto abriu bem devagar.",
+  "inicio": 22.86,
+  "fim": 25.596
+ },
+ {
+  "n": 14,
+  "texto": "Filho…",
+  "inicio": 25.94,
+  "fim": 26.409
+ },
+ {
+  "n": 15,
+  "texto": "Com quem você tá falando?",
+  "inicio": 26.8,
+  "fim": 28.134
+ },
+ {
+  "n": 16,
+  "texto": "Aí eu entendi.",
+  "inicio": 28.47,
+  "fim": 29.342
+ },
+ {
+  "n": 17,
+  "texto": "A regra nunca foi pra impedir alguém de entrar.",
+  "inicio": 29.62,
+  "fim": 31.699
+ },
+ {
+  "n": 18,
+  "texto": "Era pra impedir ela de sair!",
+  "inicio": 32.04,
+  "fim": 33.483
+ },
+ {
+  "n": 19,
+  "texto": "E você, abria ou não abria?",
+  "inicio": 33.82,
+  "fim": 35.603
+ }
+]
