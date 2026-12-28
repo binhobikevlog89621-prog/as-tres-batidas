@@ -1,0 +1,680 @@
+[
+ {
+  "n": 1,
+  "texto": "Todo mundo tem um número na cabeça.",
+  "inicio": 0,
+  "fim": 1.6
+ },
+ {
+  "n": 2,
+  "texto": "E o da minha mãe caiu pra um!",
+  "inicio": 1.84,
+  "fim": 3.279
+ },
+ {
+  "n": 3,
+  "texto": "Ninguém sabe o que o número significa.",
+  "inicio": 3.5,
+  "fim": 5.326
+ },
+ {
+  "n": 4,
+  "texto": "A única regra é: não conte pra pessoa.",
+  "inicio": 5.58,
+  "fim": 8.063
+ },
+ {
+  "n": 5,
+  "texto": "O do meu irmão é nove mil.",
+  "inicio": 8.3,
+  "fim": 9.674
+ },
+ {
+  "n": 6,
+  "texto": "O do vizinho, trezentos.",
+  "inicio": 9.91,
+  "fim": 11.327
+ },
+ {
+  "n": 7,
+  "texto": "E o da minha mãe era um.",
+  "inicio": 11.57,
+  "fim": 12.664
+ },
+ {
+  "n": 8,
+  "texto": "Só um!",
+  "inicio": 12.89,
+  "fim": 13.413
+ },
+ {
+  "n": 9,
+  "texto": "Eu achei que era o último dia dela.",
+  "inicio": 13.63,
+  "fim": 15.273
+ },
+ {
+  "n": 10,
+  "texto": "Filho, por que você tá chorando?",
+  "inicio": 15.52,
+  "fim": 17.351
+ },
+ {
+  "n": 11,
+  "texto": "Eu não falei nada.",
+  "inicio": 17.65,
+  "fim": 18.539
+ },
+ {
+  "n": 12,
+  "texto": "Só abracei ela, bem forte!",
+  "inicio": 18.8,
+  "fim": 20.552
+ },
+ {
+  "n": 13,
+  "texto": "E o número mudou.",
+  "inicio": 20.8,
+  "fim": 21.678
+ },
+ {
+  "n": 14,
+  "texto": "Foi pra cem.",
+  "inicio": 21.91,
+  "fim": 22.52
+ },
+ {
+  "n": 15,
+  "texto": "Pra mil.",
+  "inicio": 22.75,
+  "fim": 23.156
+ },
+ {
+  "n": 16,
+  "texto": "Pra dez mil!",
+  "inicio": 23.38,
+  "fim": 24.184
+ },
+ {
+  "n": 17,
+  "texto": "Não era quanto tempo ela tinha.",
+  "inicio": 24.42,
+  "fim": 25.977
+ },
+ {
+  "n": 18,
+  "texto": "Era quantos abraços ainda faltavam.",
+  "inicio": 26.21,
+  "fim": 27.994
+ },
+ {
+  "n": 19,
+  "texto": "E eu…",
+  "inicio": 28.22,
+  "fim": 28.57
+ },
+ {
+  "n": 20,
+  "texto": "Quase deixei acabar.",
+  "inicio": 28.91,
+  "fim": 29.864
+ },
+ {
+  "n": 21,
+  "texto": "Quem você precisa abraçar hoje?",
+  "inicio": 30.17,
+  "fim": 31.62
+ },
+ {
+  "n": 22,
+  "texto": "Aqui, cada pessoa só pode falar cem palavras por dia.",
+  "inicio": 31.9,
+  "fim": 34.911
+ },
+ {
+  "n": 23,
+  "texto": "E eu já gastei noventa e nove!",
+  "inicio": 35.16,
+  "fim": 36.652
+ },
+ {
+  "n": 24,
+  "texto": "Se passar de cem, a sua voz some.",
+  "inicio": 36.87,
+  "fim": 38.977
+ },
+ {
+  "n": 25,
+  "texto": "Pra sempre!",
+  "inicio": 39.19,
+  "fim": 39.843
+ },
+ {
+  "n": 26,
+  "texto": "Por isso, ninguém conversa.",
+  "inicio": 40.07,
+  "fim": 41.52
+ },
+ {
+  "n": 27,
+  "texto": "Ninguém dá bom dia.",
+  "inicio": 41.76,
+  "fim": 42.768
+ },
+ {
+  "n": 28,
+  "texto": "O meu irmão nunca fala nada.",
+  "inicio": 43.01,
+  "fim": 44.405
+ },
+ {
+  "n": 29,
+  "texto": "Eu achava que ele não gostava de mim.",
+  "inicio": 44.66,
+  "fim": 46.313
+ },
+ {
+  "n": 30,
+  "texto": "Aí eu vi.",
+  "inicio": 46.55,
+  "fim": 47.159
+ },
+ {
+  "n": 31,
+  "texto": "O armário tava caindo em cima dele!",
+  "inicio": 47.4,
+  "fim": 49.151
+ },
+ {
+  "n": 32,
+  "texto": "Eu só tinha uma palavra.",
+  "inicio": 49.38,
+  "fim": 50.485
+ },
+ {
+  "n": 33,
+  "texto": "Sai!",
+  "inicio": 50.74,
+  "fim": 51.134
+ },
+ {
+  "n": 34,
+  "texto": "Ele pulou.",
+  "inicio": 51.34,
+  "fim": 51.917
+ },
+ {
+  "n": 35,
+  "texto": "Foi por pouco!",
+  "inicio": 52.14,
+  "fim": 52.871
+ },
+ {
+  "n": 36,
+  "texto": "Aí ele olhou pra mim.",
+  "inicio": 53.1,
+  "fim": 54.14
+ },
+ {
+  "n": 37,
+  "texto": "E, pela primeira vez, falou.",
+  "inicio": 54.35,
+  "fim": 56.414
+ },
+ {
+  "n": 38,
+  "texto": "Eu guardei cem palavras pra você.",
+  "inicio": 56.63,
+  "fim": 58.356
+ },
+ {
+  "n": 39,
+  "texto": "Eu te amo, Caio.",
+  "inicio": 58.62,
+  "fim": 59.497
+ },
+ {
+  "n": 40,
+  "texto": "Você é o meu herói!",
+  "inicio": 59.76,
+  "fim": 60.626
+ },
+ {
+  "n": 41,
+  "texto": "Ele gastou todas comigo.",
+  "inicio": 60.88,
+  "fim": 62.189
+ },
+ {
+  "n": 42,
+  "texto": "Se você só tivesse uma palavra, qual seria?",
+  "inicio": 62.43,
+  "fim": 64.688
+ },
+ {
+  "n": 43,
+  "texto": "Nessa cidade, quem dorme acorda no corpo de outra pessoa!",
+  "inicio": 64.98,
+  "fim": 68.121
+ },
+ {
+  "n": 44,
+  "texto": "Por isso, a regra é simples: nunca durma perto de ninguém.",
+  "inicio": 68.34,
+  "fim": 71.472
+ },
+ {
+  "n": 45,
+  "texto": "Mas eu tava com tanto sono…",
+  "inicio": 71.69,
+  "fim": 73.129
+ },
+ {
+  "n": 46,
+  "texto": "Eu fechei o olho por um segundo.",
+  "inicio": 73.46,
+  "fim": 74.931
+ },
+ {
+  "n": 47,
+  "texto": "Acordei na cozinha.",
+  "inicio": 75.17,
+  "fim": 76.231
+ },
+ {
+  "n": 48,
+  "texto": "De avental.",
+  "inicio": 76.47,
+  "fim": 77.164
+ },
+ {
+  "n": 49,
+  "texto": "E com a voz da minha mãe!",
+  "inicio": 77.39,
+  "fim": 78.592
+ },
+ {
+  "n": 50,
+  "texto": "Socorro!",
+  "inicio": 78.82,
+  "fim": 79.401
+ },
+ {
+  "n": 51,
+  "texto": "Eu virei a minha mãe!",
+  "inicio": 79.66,
+  "fim": 80.607
+ },
+ {
+  "n": 52,
+  "texto": "No bolso, tinha uma lista.",
+  "inicio": 80.86,
+  "fim": 82.288
+ },
+ {
+  "n": 53,
+  "texto": "Trabalhar, cozinhar, pagar conta, sorrir pro Caio.",
+  "inicio": 82.53,
+  "fim": 85.704
+ },
+ {
+  "n": 54,
+  "texto": "No fim, tava escrito: descansar.",
+  "inicio": 85.94,
+  "fim": 88.003
+ },
+ {
+  "n": 55,
+  "texto": "Com um risco em cima.",
+  "inicio": 88.3,
+  "fim": 89.265
+ },
+ {
+  "n": 56,
+  "texto": "Eu lavei a louça.",
+  "inicio": 89.51,
+  "fim": 90.496
+ },
+ {
+  "n": 57,
+  "texto": "Arrumei a casa.",
+  "inicio": 90.73,
+  "fim": 91.618
+ },
+ {
+  "n": 58,
+  "texto": "E dormi de novo.",
+  "inicio": 91.88,
+  "fim": 92.737
+ },
+ {
+  "n": 59,
+  "texto": "Acordei no meu corpo.",
+  "inicio": 92.96,
+  "fim": 94.043
+ },
+ {
+  "n": 60,
+  "texto": "E ela tava me olhando.",
+  "inicio": 94.29,
+  "fim": 95.361
+ },
+ {
+  "n": 61,
+  "texto": "Filho…",
+  "inicio": 95.62,
+  "fim": 96.029
+ },
+ {
+  "n": 62,
+  "texto": "Obrigada.",
+  "inicio": 96.37,
+  "fim": 96.984
+ },
+ {
+  "n": 63,
+  "texto": "Eu não dormia assim há dez anos.",
+  "inicio": 97.23,
+  "fim": 98.941
+ },
+ {
+  "n": 64,
+  "texto": "Se você acordasse como a sua mãe, o que fazia primeiro?",
+  "inicio": 99.19,
+  "fim": 101.977
+ },
+ {
+  "n": 65,
+  "texto": "Eu vendi uma lembrança por um videogame!",
+  "inicio": 102.29,
+  "fim": 104.16
+ },
+ {
+  "n": 66,
+  "texto": "Nessa loja, tudo se paga com memória.",
+  "inicio": 104.38,
+  "fim": 106.454
+ },
+ {
+  "n": 67,
+  "texto": "E só tem uma regra: não pode escolher qual.",
+  "inicio": 106.71,
+  "fim": 109.118
+ },
+ {
+  "n": 68,
+  "texto": "Prontinho, menino.",
+  "inicio": 109.34,
+  "fim": 110.773
+ },
+ {
+  "n": 69,
+  "texto": "Você nem vai sentir falta.",
+  "inicio": 111.02,
+  "fim": 112.721
+ },
+ {
+  "n": 70,
+  "texto": "E eu não senti mesmo!",
+  "inicio": 112.96,
+  "fim": 114.172
+ },
+ {
+  "n": 71,
+  "texto": "Joguei o dia inteiro.",
+  "inicio": 114.42,
+  "fim": 115.438
+ },
+ {
+  "n": 72,
+  "texto": "Aí uma mulher entrou no meu quarto.",
+  "inicio": 115.69,
+  "fim": 117.301
+ },
+ {
+  "n": 73,
+  "texto": "Chorando!",
+  "inicio": 117.53,
+  "fim": 118.14
+ },
+ {
+  "n": 74,
+  "texto": "Filho, vem jantar.",
+  "inicio": 118.38,
+  "fim": 119.413
+ },
+ {
+  "n": 75,
+  "texto": "Moça…",
+  "inicio": 119.7,
+  "fim": 120.147
+ },
+ {
+  "n": 76,
+  "texto": "Quem é você?",
+  "inicio": 120.48,
+  "fim": 121.165
+ },
+ {
+  "n": 77,
+  "texto": "Na parede, tinha um monte de foto.",
+  "inicio": 121.46,
+  "fim": 123.21
+ },
+ {
+  "n": 78,
+  "texto": "Eu e ela.",
+  "inicio": 123.45,
+  "fim": 124.005
+ },
+ {
+  "n": 79,
+  "texto": "Ela e eu!",
+  "inicio": 124.25,
+  "fim": 124.858
+ },
+ {
+  "n": 80,
+  "texto": "Eu corri de volta.",
+  "inicio": 125.09,
+  "fim": 126.043
+ },
+ {
+  "n": 81,
+  "texto": "Bati na porta da loja, desesperado!",
+  "inicio": 126.28,
+  "fim": 128.473
+ },
+ {
+  "n": 82,
+  "texto": "Pega o videogame!",
+  "inicio": 128.72,
+  "fim": 129.588
+ },
+ {
+  "n": 83,
+  "texto": "Pega tudo!",
+  "inicio": 129.8,
+  "fim": 130.453
+ },
+ {
+  "n": 84,
+  "texto": "Eu quero a minha mãe!",
+  "inicio": 130.69,
+  "fim": 131.687
+ },
+ {
+  "n": 85,
+  "texto": "Ela já veio aqui, menino.",
+  "inicio": 131.9,
+  "fim": 133.841
+ },
+ {
+  "n": 86,
+  "texto": "E pagou com todas as lembranças dela.",
+  "inicio": 134.09,
+  "fim": 136.344
+ },
+ {
+  "n": 87,
+  "texto": "Só pra devolver a sua.",
+  "inicio": 136.6,
+  "fim": 137.987
+ },
+ {
+  "n": 88,
+  "texto": "Agora eu lembro de tudo.",
+  "inicio": 138.23,
+  "fim": 139.399
+ },
+ {
+  "n": 89,
+  "texto": "E ela…",
+  "inicio": 139.66,
+  "fim": 140.128
+ },
+ {
+  "n": 90,
+  "texto": "Tá aprendendo o meu nome.",
+  "inicio": 140.46,
+  "fim": 141.663
+ },
+ {
+  "n": 91,
+  "texto": "Você trocaria uma lembrança por quê?",
+  "inicio": 141.89,
+  "fim": 143.5
+ },
+ {
+  "n": 92,
+  "texto": "Tudo que eu desenho vira de verdade!",
+  "inicio": 143.82,
+  "fim": 145.55
+ },
+ {
+  "n": 93,
+  "texto": "Desenhei uma bola.",
+  "inicio": 145.8,
+  "fim": 146.786
+ },
+ {
+  "n": 94,
+  "texto": "Ela pulou do papel!",
+  "inicio": 147.04,
+  "fim": 148.232
+ },
+ {
+  "n": 95,
+  "texto": "Desenhei um bolo.",
+  "inicio": 148.45,
+  "fim": 149.361
+ },
+ {
+  "n": 96,
+  "texto": "E tava uma delícia!",
+  "inicio": 149.62,
+  "fim": 150.638
+ },
+ {
+  "n": 97,
+  "texto": "Mas esse lápis vem com uma regra: nunca desenhe uma pessoa.",
+  "inicio": 150.89,
+  "fim": 153.956
+ },
+ {
+  "n": 98,
+  "texto": "Por quê?",
+  "inicio": 154.2,
+  "fim": 154.55
+ },
+ {
+  "n": 99,
+  "texto": "Eu perguntei pra minha mãe.",
+  "inicio": 154.86,
+  "fim": 156.094
+ },
+ {
+  "n": 100,
+  "texto": "E ela ficou branca!",
+  "inicio": 156.31,
+  "fim": 157.361
+ },
+ {
+  "n": 101,
+  "texto": "Guarda isso, Caio.",
+  "inicio": 157.61,
+  "fim": 158.683
+ },
+ {
+  "n": 102,
+  "texto": "Agora!",
+  "inicio": 158.94,
+  "fim": 159.401
+ },
+ {
+  "n": 103,
+  "texto": "De noite, eu fui procurar no armário dela.",
+  "inicio": 159.66,
+  "fim": 161.777
+ },
+ {
+  "n": 104,
+  "texto": "Achei um caderno velho.",
+  "inicio": 162.03,
+  "fim": 163.178
+ },
+ {
+  "n": 105,
+  "texto": "A primeira página tava rasgada.",
+  "inicio": 163.43,
+  "fim": 164.976
+ },
+ {
+  "n": 106,
+  "texto": "Na segunda, tinha um menino.",
+  "inicio": 165.24,
+  "fim": 166.699
+ },
+ {
+  "n": 107,
+  "texto": "Moletom amarelo.",
+  "inicio": 166.94,
+  "fim": 167.894
+ },
+ {
+  "n": 108,
+  "texto": "Mecha vermelha.",
+  "inicio": 168.15,
+  "fim": 168.974
+ },
+ {
+  "n": 109,
+  "texto": "E uma data: o dia que eu nasci!",
+  "inicio": 169.23,
+  "fim": 171.11
+ },
+ {
+  "n": 110,
+  "texto": "Embaixo, a letra da minha mãe.",
+  "inicio": 171.35,
+  "fim": 173.09
+ },
+ {
+  "n": 111,
+  "texto": "Eu queria tanto um filho.",
+  "inicio": 173.31,
+  "fim": 174.488
+ },
+ {
+  "n": 112,
+  "texto": "E se alguém…",
+  "inicio": 174.74,
+  "fim": 175.295
+ },
+ {
+  "n": 113,
+  "texto": "Também desenhou você?",
+  "inicio": 175.62,
+  "fim": 176.671
+ }
+]
