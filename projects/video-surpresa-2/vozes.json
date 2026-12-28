@@ -1,0 +1,37 @@
+{
+ "frases": [
+  "n",
+  "p",
+  "p",
+  "n",
+  "p",
+  "n",
+  "p",
+  "n",
+  "n",
+  "p",
+  "p",
+  "n",
+  "n",
+  "p",
+  "p",
+  "n",
+  "p",
+  "n",
+  "n",
+  "p"
+ ],
+ "vozes": {
+  "p": {
+   "voz": "pt-BR-FranciscaNeural",
+   "tom": "+45Hz",
+   "velocidade": 1.12
+  }
+ },
+ "pausas": {
+  "ponto": 0.24,
+  "exclamacao": 0.22,
+  "pergunta": 0.26,
+  "reticencias": 0.25
+ }
+}
