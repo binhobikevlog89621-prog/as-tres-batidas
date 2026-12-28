@@ -1,0 +1,12 @@
+{
+  "provedor": "edge",
+  "audio": "narracao.mp3",
+  "duracao": 50.86,
+  "palavras": 131,
+  "frases": 24,
+  "voz": "pt-BR-AntonioNeural",
+  "velocidade": 1.05,
+  "coberturaTempos": 1,
+  "tempoSintese": 113.04,
+  "geradoEm": "2026-12-28T00:57:30.761Z"
+}
