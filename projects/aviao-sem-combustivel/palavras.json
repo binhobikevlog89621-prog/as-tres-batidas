@@ -1,0 +1,662 @@
+[
+ {
+  "palavra": "Este",
+  "inicio": 0.0,
+  "fim": 0.251
+ },
+ {
+  "palavra": "avião",
+  "inicio": 0.263,
+  "fim": 0.656
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 0.668,
+  "fim": 1.025
+ },
+ {
+  "palavra": "sem",
+  "inicio": 1.037,
+  "fim": 1.347
+ },
+ {
+  "palavra": "combustível!",
+  "inicio": 1.359,
+  "fim": 2.168
+ },
+ {
+  "palavra": "Lotado,",
+  "inicio": 2.49,
+  "fim": 3.063
+ },
+ {
+  "palavra": "a",
+  "inicio": 3.253,
+  "fim": 3.36
+ },
+ {
+  "palavra": "doze",
+  "inicio": 3.372,
+  "fim": 3.741
+ },
+ {
+  "palavra": "mil",
+  "inicio": 3.753,
+  "fim": 3.932
+ },
+ {
+  "palavra": "metros",
+  "inicio": 3.944,
+  "fim": 4.337
+ },
+ {
+  "palavra": "de",
+  "inicio": 4.349,
+  "fim": 4.408
+ },
+ {
+  "palavra": "altura.",
+  "inicio": 4.42,
+  "fim": 4.86
+ },
+ {
+  "palavra": "E",
+  "inicio": 5.26,
+  "fim": 5.357
+ },
+ {
+  "palavra": "o",
+  "inicio": 5.369,
+  "fim": 5.416
+ },
+ {
+  "palavra": "que",
+  "inicio": 5.428,
+  "fim": 5.511
+ },
+ {
+  "palavra": "o",
+  "inicio": 5.523,
+  "fim": 5.571
+ },
+ {
+  "palavra": "piloto",
+  "inicio": 5.583,
+  "fim": 6.035
+ },
+ {
+  "palavra": "fez",
+  "inicio": 6.047,
+  "fim": 6.261
+ },
+ {
+  "palavra": "parece",
+  "inicio": 6.273,
+  "fim": 6.619
+ },
+ {
+  "palavra": "mentira.",
+  "inicio": 6.63,
+  "fim": 7.119
+ },
+ {
+  "palavra": "Mil",
+  "inicio": 7.52,
+  "fim": 7.712
+ },
+ {
+  "palavra": "novecentos",
+  "inicio": 7.724,
+  "fim": 8.331
+ },
+ {
+  "palavra": "e",
+  "inicio": 8.343,
+  "fim": 8.426
+ },
+ {
+  "palavra": "oitenta",
+  "inicio": 8.438,
+  "fim": 8.748
+ },
+ {
+  "palavra": "e",
+  "inicio": 8.76,
+  "fim": 8.819
+ },
+ {
+  "palavra": "três.",
+  "inicio": 8.831,
+  "fim": 9.212
+ },
+ {
+  "palavra": "Um",
+  "inicio": 9.59,
+  "fim": 9.71
+ },
+ {
+  "palavra": "avião",
+  "inicio": 9.722,
+  "fim": 10.068
+ },
+ {
+  "palavra": "canadense",
+  "inicio": 10.08,
+  "fim": 10.639
+ },
+ {
+  "palavra": "voa",
+  "inicio": 10.651,
+  "fim": 10.937
+ },
+ {
+  "palavra": "com",
+  "inicio": 10.949,
+  "fim": 11.139
+ },
+ {
+  "palavra": "sessenta",
+  "inicio": 11.151,
+  "fim": 11.591
+ },
+ {
+  "palavra": "e",
+  "inicio": 11.603,
+  "fim": 11.633
+ },
+ {
+  "palavra": "nove",
+  "inicio": 11.639,
+  "fim": 11.865
+ },
+ {
+  "palavra": "pessoas.",
+  "inicio": 11.877,
+  "fim": 12.496
+ },
+ {
+  "palavra": "De",
+  "inicio": 12.88,
+  "fim": 13.014
+ },
+ {
+  "palavra": "repente,",
+  "inicio": 13.026,
+  "fim": 13.586
+ },
+ {
+  "palavra": "um",
+  "inicio": 13.693,
+  "fim": 13.848
+ },
+ {
+  "palavra": "alarme.",
+  "inicio": 13.86,
+  "fim": 14.324
+ },
+ {
+  "palavra": "Depois",
+  "inicio": 14.69,
+  "fim": 15.086
+ },
+ {
+  "palavra": "outro.",
+  "inicio": 15.098,
+  "fim": 15.503
+ },
+ {
+  "palavra": "E",
+  "inicio": 15.9,
+  "fim": 15.987
+ },
+ {
+  "palavra": "os",
+  "inicio": 15.999,
+  "fim": 16.118
+ },
+ {
+  "palavra": "dois",
+  "inicio": 16.13,
+  "fim": 16.403
+ },
+ {
+  "palavra": "motores",
+  "inicio": 16.415,
+  "fim": 16.82
+ },
+ {
+  "palavra": "apagam.",
+  "inicio": 16.832,
+  "fim": 17.356
+ },
+ {
+  "palavra": "O",
+  "inicio": 17.74,
+  "fim": 17.791
+ },
+ {
+  "palavra": "motivo?",
+  "inicio": 17.803,
+  "fim": 18.327
+ },
+ {
+  "palavra": "Na",
+  "inicio": 18.89,
+  "fim": 19.046
+ },
+ {
+  "palavra": "hora",
+  "inicio": 19.058,
+  "fim": 19.296
+ },
+ {
+  "palavra": "de",
+  "inicio": 19.308,
+  "fim": 19.379
+ },
+ {
+  "palavra": "abastecer,",
+  "inicio": 19.391,
+  "fim": 20.01
+ },
+ {
+  "palavra": "confundiram",
+  "inicio": 20.296,
+  "fim": 20.915
+ },
+ {
+  "palavra": "libras",
+  "inicio": 20.927,
+  "fim": 21.296
+ },
+ {
+  "palavra": "com",
+  "inicio": 21.308,
+  "fim": 21.499
+ },
+ {
+  "palavra": "quilos.",
+  "inicio": 21.51,
+  "fim": 21.951
+ },
+ {
+  "palavra": "O",
+  "inicio": 22.35,
+  "fim": 22.46
+ },
+ {
+  "palavra": "tanque",
+  "inicio": 22.472,
+  "fim": 22.841
+ },
+ {
+  "palavra": "saiu",
+  "inicio": 22.853,
+  "fim": 23.21
+ },
+ {
+  "palavra": "com",
+  "inicio": 23.222,
+  "fim": 23.365
+ },
+ {
+  "palavra": "menos",
+  "inicio": 23.377,
+  "fim": 23.687
+ },
+ {
+  "palavra": "da",
+  "inicio": 23.699,
+  "fim": 23.794
+ },
+ {
+  "palavra": "metade.",
+  "inicio": 23.806,
+  "fim": 24.318
+ },
+ {
+  "palavra": "Agora,",
+  "inicio": 24.71,
+  "fim": 25.188
+ },
+ {
+  "palavra": "o",
+  "inicio": 25.414,
+  "fim": 25.497
+ },
+ {
+  "palavra": "avião",
+  "inicio": 25.509,
+  "fim": 25.878
+ },
+ {
+  "palavra": "virou",
+  "inicio": 25.89,
+  "fim": 26.092
+ },
+ {
+  "palavra": "um",
+  "inicio": 26.104,
+  "fim": 26.176
+ },
+ {
+  "palavra": "planador",
+  "inicio": 26.188,
+  "fim": 26.616
+ },
+ {
+  "palavra": "gigante.",
+  "inicio": 26.628,
+  "fim": 27.164
+ },
+ {
+  "palavra": "A",
+  "inicio": 27.55,
+  "fim": 27.649
+ },
+ {
+  "palavra": "sorte?",
+  "inicio": 27.66,
+  "fim": 28.172
+ },
+ {
+  "palavra": "O",
+  "inicio": 28.72,
+  "fim": 28.783
+ },
+ {
+  "palavra": "comandante",
+  "inicio": 28.795,
+  "fim": 29.402
+ },
+ {
+  "palavra": "Bob",
+  "inicio": 29.414,
+  "fim": 29.759
+ },
+ {
+  "palavra": "Pírson",
+  "inicio": 29.771,
+  "fim": 30.14
+ },
+ {
+  "palavra": "pilotava",
+  "inicio": 30.152,
+  "fim": 30.652
+ },
+ {
+  "palavra": "planador,",
+  "inicio": 30.664,
+  "fim": 31.152
+ },
+ {
+  "palavra": "por",
+  "inicio": 31.39,
+  "fim": 31.521
+ },
+ {
+  "palavra": "esporte.",
+  "inicio": 31.533,
+  "fim": 32.081
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 32.47,
+  "fim": 32.65
+ },
+ {
+  "palavra": "mira",
+  "inicio": 32.662,
+  "fim": 32.924
+ },
+ {
+  "palavra": "numa",
+  "inicio": 32.936,
+  "fim": 33.126
+ },
+ {
+  "palavra": "base",
+  "inicio": 33.138,
+  "fim": 33.459
+ },
+ {
+  "palavra": "aérea",
+  "inicio": 33.471,
+  "fim": 33.781
+ },
+ {
+  "palavra": "abandonada.",
+  "inicio": 33.793,
+  "fim": 34.388
+ },
+ {
+  "palavra": "Só",
+  "inicio": 34.8,
+  "fim": 35.045
+ },
+ {
+  "palavra": "que",
+  "inicio": 35.057,
+  "fim": 35.152
+ },
+ {
+  "palavra": "ela",
+  "inicio": 35.164,
+  "fim": 35.307
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 35.319,
+  "fim": 35.545
+ },
+ {
+  "palavra": "virado",
+  "inicio": 35.557,
+  "fim": 35.95
+ },
+ {
+  "palavra": "pista",
+  "inicio": 35.962,
+  "fim": 36.307
+ },
+ {
+  "palavra": "de",
+  "inicio": 36.319,
+  "fim": 36.402
+ },
+ {
+  "palavra": "corrida.",
+  "inicio": 36.414,
+  "fim": 36.879
+ },
+ {
+  "palavra": "E",
+  "inicio": 37.28,
+  "fim": 37.377
+ },
+ {
+  "palavra": "estava",
+  "inicio": 37.389,
+  "fim": 37.746
+ },
+ {
+  "palavra": "cheia",
+  "inicio": 37.758,
+  "fim": 38.103
+ },
+ {
+  "palavra": "de",
+  "inicio": 38.115,
+  "fim": 38.198
+ },
+ {
+  "palavra": "gente.",
+  "inicio": 38.21,
+  "fim": 38.615
+ },
+ {
+  "palavra": "Sem",
+  "inicio": 39.01,
+  "fim": 39.22
+ },
+ {
+  "palavra": "barulho",
+  "inicio": 39.231,
+  "fim": 39.6
+ },
+ {
+  "palavra": "nenhum,",
+  "inicio": 39.612,
+  "fim": 39.969
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 40.172,
+  "fim": 40.589
+ },
+ {
+  "palavra": "ouve",
+  "inicio": 40.6,
+  "fim": 40.862
+ },
+ {
+  "palavra": "o",
+  "inicio": 40.874,
+  "fim": 40.934
+ },
+ {
+  "palavra": "avião.",
+  "inicio": 40.946,
+  "fim": 41.362
+ },
+ {
+  "palavra": "Dois",
+  "inicio": 41.73,
+  "fim": 42.041
+ },
+ {
+  "palavra": "meninos",
+  "inicio": 42.053,
+  "fim": 42.481
+ },
+ {
+  "palavra": "fogem",
+  "inicio": 42.493,
+  "fim": 42.862
+ },
+ {
+  "palavra": "de",
+  "inicio": 42.874,
+  "fim": 42.97
+ },
+ {
+  "palavra": "bicicleta.",
+  "inicio": 42.981,
+  "fim": 43.636
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 44.03,
+  "fim": 44.2
+ },
+ {
+  "palavra": "pousa,",
+  "inicio": 44.212,
+  "fim": 44.593
+ },
+ {
+  "palavra": "arrasta",
+  "inicio": 44.795,
+  "fim": 45.212
+ },
+ {
+  "palavra": "o",
+  "inicio": 45.224,
+  "fim": 45.254
+ },
+ {
+  "palavra": "nariz",
+  "inicio": 45.26,
+  "fim": 45.605
+ },
+ {
+  "palavra": "no",
+  "inicio": 45.617,
+  "fim": 45.724
+ },
+ {
+  "palavra": "chão,",
+  "inicio": 45.736,
+  "fim": 46.057
+ },
+ {
+  "palavra": "e",
+  "inicio": 46.319,
+  "fim": 46.402
+ },
+ {
+  "palavra": "para.",
+  "inicio": 46.414,
+  "fim": 46.748
+ },
+ {
+  "palavra": "Todo",
+  "inicio": 47.17,
+  "fim": 47.413
+ },
+ {
+  "palavra": "mundo",
+  "inicio": 47.425,
+  "fim": 47.759
+ },
+ {
+  "palavra": "vivo.",
+  "inicio": 47.77,
+  "fim": 48.128
+ },
+ {
+  "palavra": "Curte",
+  "inicio": 48.51,
+  "fim": 48.789
+ },
+ {
+  "palavra": "e",
+  "inicio": 48.801,
+  "fim": 48.837
+ },
+ {
+  "palavra": "segue,",
+  "inicio": 48.849,
+  "fim": 49.253
+ },
+ {
+  "palavra": "que",
+  "inicio": 49.444,
+  "fim": 49.515
+ },
+ {
+  "palavra": "a",
+  "inicio": 49.527,
+  "fim": 49.599
+ },
+ {
+  "palavra": "próxima",
+  "inicio": 49.61,
+  "fim": 50.015
+ },
+ {
+  "palavra": "também",
+  "inicio": 50.027,
+  "fim": 50.42
+ },
+ {
+  "palavra": "é",
+  "inicio": 50.432,
+  "fim": 50.462
+ },
+ {
+  "palavra": "real.",
+  "inicio": 50.468,
+  "fim": 50.825
+ }
+]
