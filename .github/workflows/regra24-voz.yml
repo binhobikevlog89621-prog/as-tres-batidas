@@ -1,0 +1,41 @@
+name: Regra24 voz
+on:
+  push:
+    branches: [claude/vinte-quatro-videos]
+    paths: ['projects/regra24/roteiros.txt']
+permissions: {contents: write}
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs: {ids: "${{ steps.i.outputs.ids }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: i
+        run: echo "ids=$(python3 -c "import json,os;print(json.dumps([k for k in json.load(open('projects/regra24/ids.json')) if not os.path.exists(f'projects/r24-{k}/palavras.json')]))")" >> $GITHUB_OUTPUT
+  voz:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy: {fail-fast: false, matrix: {id: "${{ fromJson(needs.lista.outputs.ids) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && npm install --no-audit --no-fund
+      - run: node tools/voz.mjs gerar projects/r24-${{ matrix.id }} --provedor edge && cat projects/r24-${{ matrix.id }}/voz.json
+      - uses: actions/upload-artifact@v4
+        with: {name: "voz-${{ matrix.id }}", path: "projects/r24-${{ matrix.id }}/"}
+  junta:
+    needs: voz
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "voz-*", path: tmp}
+      - run: |
+          for d in tmp/voz-*; do cp -r $d/* projects/r24-${d#tmp/voz-}/; done; rm -rf tmp
+          git config user.name render-bot; git config user.email render-bot@users.noreply.github.com
+          git add -f projects/r24-*; git commit -qm "Vozes do regra24"; for i in 1 2 3 4; do git pull -q --rebase && git push && break; sleep 5; done

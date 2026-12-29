@@ -1,0 +1,472 @@
+## chuva
+c Quando chove aqui, a água apaga a memória das pessoas!
+c Por isso, a regra é simples: nunca saia sem guarda-chuva.
+c Um pingo apaga o almoço.
+c Uma poça apaga uma semana inteira!
+c Ontem caiu a maior chuva do ano.
+c E a minha mãe foi lá pra fora.
+c De braços abertos!
+c Mãe, volta aqui!
+c Eu corri com o guarda-chuva, e cobri ela.
+c Por que você fez isso?
+m Eu queria esquecer um dia só, filho.
+m O dia que o seu pai foi embora.
+c Eu segurei a mão dela.
+c Mãe, mas foi nesse dia que você me ensinou a andar de bicicleta.
+c Ela me olhou, e começou a chorar.
+m Então esse dia, eu quero guardar.
+c E você, tem algum dia que apagaria?
+## espantalho
+c O espantalho do sítio tá usando a minha roupa!
+c Ontem, ele não tava com essa blusa.
+c O meu avô só tem uma regra: nunca dê boa noite pra ele.
+c Mas eu esqueci.
+c Boa noite!
+c E uma voz respondeu.
+s Boa noite, Caio.
+c Eu corri pra dentro, e tranquei a porta!
+c De madrugada, eu olhei pela janela.
+c O pau no meio do milho tava vazio!
+c Aí eu ouvi um barulho, bem atrás da casa.
+c Tinha alguma coisa enorme saindo do milho!
+c E o espantalho tava na frente dela, de braços abertos.
+s Aqui, você não entra!
+c De manhã, ele tava no lugar de sempre.
+c Todo rasgado.
+c Eu costurei a blusa, e coloquei o meu boné nele.
+c Boa noite, amigo.
+c E você, dava boa noite pra ele?
+## chorar
+c Nessa cidade, é proibido chorar!
+c Quem chora perde o sorriso pra sempre.
+c Pelo menos, é o que tá escrito na placa.
+c Por isso, todo mundo sorri o dia inteiro.
+c Na fila, no hospital, até no enterro!
+c Só que hoje, o meu cachorro foi embora.
+c E eu não aguentei.
+c Caiu uma lágrima, bem no meio da praça!
+c Todo mundo parou, e olhou pra mim.
+p Menino, engole isso!
+c Eu não consegui.
+c Aí uma senhora sentou do meu lado, e começou a chorar também.
+c Depois, o padeiro.
+c Depois, a cidade inteira!
+c Eu achei que tinha estragado tudo.
+c Mas quando acabou, eles sorriram.
+c E pela primeira vez, era de verdade.
+c E você, quando foi a última vez que chorou?
+## fila
+c Tem uma fila na minha rua, e ninguém sabe pra que ela serve!
+c Só existe uma regra: quem sair, perde o lugar.
+c Eu entrei com seis anos.
+c Hoje, eu tenho dez.
+c Moço, o que tem lá na frente?
+v Eu não sei, menino, mas deve ser muito bom!
+c Teve gente que perdeu aniversário.
+c Teve gente que perdeu Natal!
+c Ontem, finalmente, chegou a minha vez.
+c Na frente, só tinha uma porta.
+c E na porta, um espelho.
+c Embaixo, tava escrito: era só isso que você perdeu.
+c O seu tempo!
+c Eu saí correndo pela rua, gritando.
+c Gente, sai da fila!
+c Só uma velhinha me escutou.
+c Ela largou a bolsa, e foi dançar!
+c E você, tá esperando o quê?
+## metro
+c O último vagão desse metrô não para em nenhuma estação!
+c Todo mundo sabe a regra: nunca entre nele.
+c Só que eu tava com pressa.
+c A porta fechou, e ficou tudo em silêncio.
+c Lá dentro, as pessoas nem piscavam.
+c Moça, pra onde vai esse trem?
+p Eu esqueci.
+c Ninguém lembrava pra onde tava indo!
+c E eu também comecei a esquecer.
+c O meu bairro.
+c A minha escola.
+c O meu nome!
+c Aí um velhinho segurou a minha mão.
+v Caio, a sua mãe tá te esperando pro jantar.
+c Ele puxou a alavanca, e o trem parou!
+v Desce, menino, corre!
+c Eu pulei, e a porta fechou.
+c Em casa, eu vi uma foto antiga na parede.
+c Era ele.
+c Era o meu avô, que eu nunca conheci!
+c E você, ia entrar nesse vagão?
+## esconde
+c Faz trinta anos que esse menino tá brincando de esconde-esconde!
+c Eu achei ele dentro do meu armário.
+i Shhh, ele ainda não me achou!
+c Ele tinha uns seis anos, e uma roupa bem antiga.
+c A regra da brincadeira é clara: só sai quando te acharem.
+c Quem tá te procurando?
+i O meu irmão, ele conta devagar!
+c Eu fui perguntar pros vizinhos.
+c E um senhor da rua ficou branco!
+v Esse era o meu irmão.
+v A gente se mudou, e eu nunca terminei a brincadeira.
+c Eu trouxe ele até o meu quarto.
+c Ele ficou parado na frente do armário, tremendo.
+c Aí ele abriu a porta, bem devagar.
+v Um, dois, três, achei você!
+i Demorou, hein!
+c O menino riu, e virou luz.
+c E você, tá devendo uma brincadeira pra quem?
+## sonhos
+c Nessa feira, eles vendem os sonhos que as pessoas largaram!
+c Cada sonho fica num pote de vidro.
+c E só tem uma regra: não pode abrir o pote dos outros.
+c Tinha um astronauta.
+c Tinha um jogador de futebol!
+c E no fundo, tinha um pote todo empoeirado.
+c Dentro dele, uma voz cantava bem baixinho.
+c Eu conhecia aquela voz!
+c Na etiqueta, tava o nome da minha mãe.
+c Quanto custa esse aqui?
+v Tudo que você tem, menino!
+c Eu dei o meu cofrinho, o meu tênis, e a minha bola.
+c Cheguei em casa descalço, e entreguei o pote.
+m Filho, onde você achou isso?
+c Ela abriu, e a cozinha inteira se iluminou!
+c E a minha mãe cantou.
+c Pela primeira vez em dez anos!
+c E você, qual sonho deixou pra trás?
+## tv
+c A minha televisão tá passando o jornal de amanhã!
+p Boa noite, essas são as notícias de amanhã.
+c Eu achei demais!
+c Eu sabia o placar do jogo, a chuva, tudo!
+c Atrás dela, tinha um aviso: nunca assista até o final.
+c Só que ontem, eu fiquei curioso.
+p E agora, a última notícia.
+p Um menino sumiu dentro da própria casa.
+c Apareceu uma foto na tela.
+c Era eu!
+c Eu peguei o controle, e apertei desligar.
+c Não desligava!
+p Ele foi visto pela última vez assistindo televisão.
+c Eu puxei o fio da tomada.
+c A tela ficou preta.
+c Ufa!
+c Aí eu vi o meu reflexo nela.
+c Ele tava sentado, segurando um microfone.
+s Boa noite, Caio.
+c E você, tá assistindo isso onde?
+## parede
+c Toda noite, o meu cachorro abana o rabo pra parede!
+c Não tem nada ali.
+c Só uma parede branca!
+c A dona da casa avisou: não mexa nela.
+c Mas ele deitava ali, e dormia feliz.
+c Um dia, eu encostei o ouvido.
+c E ouvi um latido, bem fraquinho!
+c Eu peguei o martelo, e abri um buraco.
+c Lá dentro, tinha uma caixa.
+c Dentro da caixa, uma coleira antiga, e uma cartinha.
+g Esse foi o melhor cachorro do mundo!
+g Quem achar, por favor, brinca com ele.
+c Eu olhei pra trás.
+c O meu cachorro tava correndo em círculos.
+c E tinha outra bolinha rolando sozinha!
+c Agora, todo dia eu jogo duas bolinhas.
+c E as duas voltam!
+c E o seu bicho, já olhou pro nada hoje?
+## irmao
+c Hoje chegou um irmão pra mim, pelo correio!
+c Numa caixa, com um laço vermelho.
+i Oi, eu sou o seu irmão!
+c Ele já sabia o meu nome, e a minha comida preferida.
+c Na caixa, tava escrito: não leia a etiqueta dele.
+c Só que ele dormiu de bruços.
+c E tinha uma etiqueta na nuca!
+c Eu li, bem baixinho.
+c Modelo dois, feito pra fazer companhia.
+c Coitado, ele nem sabe!
+c Eu cobri ele, e fui escovar os dentes.
+c Aí a gola da minha blusa coçou.
+c Eu passei a mão na minha nuca.
+c Tinha uma etiqueta!
+c Eu corri pro espelho, e li ao contrário.
+c Modelo um!
+m Vocês dois, já pra cama!
+c Já olhou a sua nuca hoje?
+## neblina
+c Quando a neblina chega, todo mundo tem que dar as mãos!
+c É a regra daqui: não solte até a sirene tocar.
+c Ontem, ela veio muito rápido.
+c Eu tava no quintal, com a minha mãe e o meu irmão.
+c Eu não via nem o meu próprio pé!
+c Segurei uma mão de cada lado.
+c Mãe, você tá aí?
+c Ela apertou a minha mão.
+c Mano, você tá aí?
+c Ele apertou também!
+c A gente esperou, e esperou.
+c Aí eu ouvi a voz dela, lá longe.
+m Caio, cadê você?
+m A gente já tá dentro de casa!
+c Eu gelei.
+c As duas mãos apertaram mais forte!
+c E a sirene tocou.
+c A neblina sumiu, e não tinha ninguém.
+c Só duas marcas de lama, na minha mão.
+c E você, soltava ou segurava?
+## borracha
+c Essa borracha apaga qualquer coisa!
+c Apaguei a lição de casa.
+c Apaguei o brócolis do prato!
+c Na embalagem, tinha uma regra: não apague quem tem nome.
+c Mas o Davi riu de mim na frente da sala inteira.
+c E eu apaguei ele!
+c Sobrou só uma cadeira vazia.
+c No outro dia, tinha uma mulher no portão da escola.
+c Ela ficou lá até de noite.
+m Eu tô esperando alguém, mas não lembro quem.
+c Era a mãe dele!
+c Eu corri pra casa, e peguei um lápis.
+c Desenhei o cabelo, o casaco, o sorriso torto.
+c E escrevi o nome bem grande!
+c Bateram na minha porta.
+s Oi, posso brincar aí?
+c E o melhor, é que ele é o meu melhor amigo agora.
+c E você, já quis apagar alguém?
+## lua
+c A lua piscou pra mim!
+c Eu juro, ela fechou e abriu!
+c Aqui, em noite de lua cheia, ninguém pode olhar pra cima.
+c A minha mãe fecha todas as janelas.
+m Se ela perceber que você viu, ela procura você.
+c Só que eu já tinha visto.
+c Na outra noite, a luz entrou pelo buraco da cortina.
+c E foi andando pelo meu quarto!
+c Passou pela cama.
+c Passou pelo armário.
+c E parou em mim!
+c Eu abri a janela, tremendo.
+c O que você quer?
+s Faz mil anos que ninguém olha nos meus olhos.
+c Ela só tava sozinha!
+c Agora, toda noite eu dou tchau pra ela.
+c E ela pisca de volta!
+c Só tem um problema.
+c Se a lua é um olho, cadê o outro?
+## poco
+c Esse poço devolve tudo que você já perdeu!
+c Joguei uma moeda, e voltou a minha bola antiga!
+c Só que no balde, tinha uma regra: ele sempre leva alguma coisa em troca.
+c Joguei outra moeda, e voltou o meu primeiro ursinho!
+c Aí eu quis mais.
+c Eu pedi o meu cachorro, que sumiu faz dois anos.
+c E ele pulou de dentro do balde!
+c Eu fiquei tão feliz que gritei.
+c Só que não saiu nenhum som!
+c O poço levou a minha voz.
+c Eu olhei pro meu cachorro, e ele olhou pra mim.
+c Ele lambeu o meu rosto.
+c E pulou de volta!
+c Não!
+c A minha voz voltou, na mesma hora.
+c Ele devolveu ela pra mim.
+c Lá do fundo, eu ouvi um latido feliz.
+c E você, o que pediria pro poço?
+## dente
+c A fada do dente me deixou um bilhete!
+c Tava escrito: esse dente não é seu.
+c Como assim?
+c Eu achei ele debaixo da minha cama!
+c Aqui em casa, a regra é clara: dente achado, a gente devolve.
+c Mas eu queria a moeda.
+c Na segunda noite, veio outro bilhete.
+c Ele quer de volta.
+c Ele quem?
+c Eu ouvi um barulho embaixo da cama.
+c Olhei bem devagar.
+c Tinha dois olhos enormes, e um sorriso com um buraquinho no meio!
+s Você viu o meu dente?
+c Eu devolvi, tremendo.
+c Ele encaixou, e sorriu.
+s Obrigado, eu não conseguia assustar ninguém assim!
+c E deixou uma moeda no meu travesseiro.
+c E você, tem coragem de olhar embaixo da sua cama?
+## jaqueta
+c No bolso dessa jaqueta, sempre aparece o que eu vou precisar!
+c Um dia, apareceu um guarda-chuva pequenininho.
+c E choveu!
+c No outro, um curativo.
+c E eu caí da bicicleta!
+c Mas tem uma regra: nunca ignore o que tá no bolso.
+c Hoje, apareceu um apito.
+c Pra que eu quero um apito?
+c Eu joguei na gaveta.
+c Aí o meu irmão se perdeu na floresta!
+c Já tava escurecendo, e ele não ouvia a gente gritar.
+c O apito!
+c Eu corri, peguei, e soprei com toda a força.
+c Longe, bem longe, alguém gritou.
+i Caio, eu tô aqui!
+c Eu abracei ele tão forte!
+c E de noite, eu olhei o bolso de novo.
+c Tava vazio.
+c Porque eu já tinha tudo.
+c E no seu bolso, o que ia aparecer?
+## robo
+c A minha mãe foi trocada por um robô!
+c Eu descobri pelo bolo.
+c Ele tava perfeito demais!
+c Aqui tem uma regra estranha: nunca pergunte se alguém é de verdade.
+c Eu comecei a reparar.
+c Ela não piscava.
+c Ela não dormia.
+c E à noite, ela ficava ligada na tomada!
+c Eu criei coragem.
+c Mãe, você é um robô?
+m Senta aqui, filho.
+m Quando foi a última vez que você sentiu fome?
+c Eu tentei lembrar.
+m E sono?
+c Nada!
+c Aí eu olhei pro meu cotovelo, onde eu caí de bicicleta.
+c Tinha um parafuso.
+m Eu queria que você tivesse uma infância.
+c Ela me abraçou.
+c E os dois corações fizeram o mesmo barulho.
+c E você, já piscou hoje?
+## vidas
+c Todo mundo nasce com três vidas, e eu já gastei duas!
+c Elas ficam marcadas no braço, três corações.
+c A primeira, foi na piscina.
+c A segunda, foi na bicicleta!
+c Quando sobra uma só, a regra é ficar em casa.
+c Mas eu subi na árvore pra pegar a minha pipa.
+c E o galho quebrou!
+c Eu fechei os olhos.
+c E acordei no colo da minha mãe.
+c No meu braço, ainda tinha um coração!
+c Como assim?
+c Eu devia ter gastado a última!
+c Aí eu puxei a manga dela.
+c Ela tinha três corações riscados, e só um inteiro.
+m A gente pode dar pra quem a gente ama, filho.
+c Não foram duas vidas que eu gastei.
+c Foram cinco!
+c Desce da árvore, e abraça a sua mãe hoje.
+## segredo
+c Na minha escola, cada segredo vira um bicho dentro da mochila!
+c O do meu amigo parece um hamster.
+c O da professora é um passarinho!
+c E a regra é: nunca mostre o seu pra ninguém.
+c O meu começou pequenininho.
+c Mas todo dia, ele crescia.
+c Já não cabia na mochila!
+c Já não cabia no quarto!
+c Ele não me deixava dormir.
+c Uma noite, a minha mãe abriu a porta.
+m Caio, o que é isso?
+c Eu respirei fundo, e contei.
+c Eu tirei zero na prova, e escondi de você!
+c O bicho parou.
+c E foi diminuindo, diminuindo.
+c Até caber na palma da minha mão!
+m Só isso, filho?
+c Agora, ele dorme no meu bolso.
+c E o seu segredo, tá de que tamanho?
+## contrario
+c Aqui, todo mundo nasce velho, e vai ficando novo!
+c Quando eu nasci, a minha mãe já tinha trinta anos.
+c Agora, ela tem seis!
+c Ela me ensinou a amarrar o sapato.
+c E hoje, sou eu que amarro o dela.
+c A regra é triste, mas é simples: um dia, eles esquecem.
+g Moço, você conhece a minha mãe?
+c Eu engoli o choro.
+c Conheço, e ela te ama muito!
+g Conta uma história?
+c Eu contei a mesma que ela me contava.
+c Do menino da mecha vermelha, que tinha medo do escuro.
+c Ela segurou o meu dedo, bem forte.
+g E ele ainda tem medo?
+c Não, porque alguém segurou a mão dele.
+c Ela dormiu no meu colo.
+c Igual eu dormia no dela.
+c E você, já cuidou de quem cuidou de você?
+## fio
+c Só eu consigo ver os fios vermelhos nos dedos das pessoas!
+c Eles ligam quem se ama.
+c O do meu irmão vai até o nosso cachorro.
+c O da professora sai pela janela, e atravessa a cidade!
+c E tem uma regra: nunca siga o fio de ninguém.
+c Só que o da minha mãe era estranho.
+c Ele subia pro céu.
+c Eu nunca perguntei por quê.
+c Um dia, eu vi ela na janela, chorando.
+c E eu vi o fio balançar!
+c Alguém tava puxando, bem de leve, lá de cima.
+c Mãe, levanta a mão!
+m Por quê, filho?
+c Só levanta!
+c Ela levantou, e o fio esticou.
+c E ela sorriu, sem saber por quê.
+m Que engraçado, eu lembrei do seu pai agora.
+c E você, quem tá do outro lado do seu fio?
+## mapa
+c O xis desse mapa tá se mexendo!
+c Eu achei ele no sótão, dentro de um baú.
+c Na borda, tinha um aviso: não deixe o xis te achar.
+c Segunda-feira, ele tava do outro lado da cidade.
+c Terça, tava na minha rua!
+c Quarta, tava no meu portão.
+c Eu tranquei tudo!
+c Ele entrou na sala.
+c Subiu a escada.
+c E parou bem na frente do meu quarto!
+c Eu abri a porta, com o abajur na mão.
+c Não tinha ninguém!
+c Aí eu olhei o mapa de novo.
+c O xis tava em cima de mim.
+c Eu dei um passo, e ele andou.
+c O xis, sou eu!
+c Então quem tava procurando?
+c Embaixo do mapa, apareceu um segundo xis.
+c E ele tá vindo de onde você tá!
+## livro
+c Eu achei um livro com a minha vida inteira escrita!
+c Página um: Caio nasceu, e chorou três horas.
+c Página cinquenta: Caio quebrou o vaso, e botou a culpa no gato.
+c Tava tudo ali!
+c A moça da biblioteca tem uma regra: nunca leia a última página.
+c Eu li, claro.
+c Ela tava em branco!
+c Moça, cadê o final?
+p Ninguém escreveu ainda.
+c Eu olhei do lado.
+c Tinha o livro da minha mãe, bem grosso.
+c Eu abri numa página qualquer.
+c Tava escrito: hoje o Caio sorriu pra mim.
+c Virei a página.
+c Hoje, o Caio aprendeu a andar.
+c O livro dela era quase todo sobre mim!
+c Eu peguei uma caneta, e abri o meu.
+c E escrevi: hoje, o Caio disse obrigado.
+c E você, o que escreveria na próxima página?
+## nome
+c Aqui, se você falar três vezes o nome de quem partiu, a pessoa volta!
+c Mas só por um minuto.
+c E a regra é: só pode usar uma vez na vida.
+c Tem gente que guarda até ficar bem velhinha.
+c Eu tenho dez anos, e já sei quem eu quero.
+c Vô Tonico, Vô Tonico, Vô Tonico!
+c A cadeira de balanço rangeu.
+v Ô, menino, como você cresceu!
+c Cinquenta segundos.
+c Eu queria falar tanta coisa!
+c Trinta segundos.
+c Vô, desculpa, eu não fui te visitar naquele domingo.
+v Eu sei, mas você foi em todos os outros!
+c Dez segundos.
+c Ele abriu os braços, e eu corri.
+c O abraço durou até o fim.
+c E a cadeira ficou balançando sozinha.
+c E você, quem ia chamar?
