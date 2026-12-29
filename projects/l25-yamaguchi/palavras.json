@@ -1,0 +1,702 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.285
+ },
+ {
+  "palavra": "homem",
+  "inicio": 0.298,
+  "fim": 0.6
+ },
+ {
+  "palavra": "sobreviveu",
+  "inicio": 0.614,
+  "fim": 1.311
+ },
+ {
+  "palavra": "a",
+  "inicio": 1.324,
+  "fim": 1.403
+ },
+ {
+  "palavra": "duas",
+  "inicio": 1.416,
+  "fim": 1.851
+ },
+ {
+  "palavra": "bombas",
+  "inicio": 1.864,
+  "fim": 2.258
+ },
+ {
+  "palavra": "atômicas!",
+  "inicio": 2.272,
+  "fim": 3.114
+ },
+ {
+  "palavra": "Japão,",
+  "inicio": 3.37,
+  "fim": 3.869
+ },
+ {
+  "palavra": "agosto",
+  "inicio": 4.145,
+  "fim": 4.672
+ },
+ {
+  "palavra": "de",
+  "inicio": 4.685,
+  "fim": 4.79
+ },
+ {
+  "palavra": "mil",
+  "inicio": 4.803,
+  "fim": 4.961
+ },
+ {
+  "palavra": "novecentos",
+  "inicio": 4.974,
+  "fim": 5.579
+ },
+ {
+  "palavra": "e",
+  "inicio": 5.593,
+  "fim": 5.698
+ },
+ {
+  "palavra": "quarenta",
+  "inicio": 5.711,
+  "fim": 6.04
+ },
+ {
+  "palavra": "e",
+  "inicio": 6.053,
+  "fim": 6.093
+ },
+ {
+  "palavra": "cinco.",
+  "inicio": 6.106,
+  "fim": 6.54
+ },
+ {
+  "palavra": "Tsutomu",
+  "inicio": 6.8,
+  "fim": 7.292
+ },
+ {
+  "palavra": "Yamaguchi",
+  "inicio": 7.305,
+  "fim": 7.884
+ },
+ {
+  "palavra": "tava",
+  "inicio": 7.897,
+  "fim": 8.147
+ },
+ {
+  "palavra": "em",
+  "inicio": 8.161,
+  "fim": 8.253
+ },
+ {
+  "palavra": "Hiroshima,",
+  "inicio": 8.266,
+  "fim": 8.845
+ },
+ {
+  "palavra": "a",
+  "inicio": 9.042,
+  "fim": 9.121
+ },
+ {
+  "palavra": "trabalho.",
+  "inicio": 9.134,
+  "fim": 9.674
+ },
+ {
+  "palavra": "Era",
+  "inicio": 9.94,
+  "fim": 10.116
+ },
+ {
+  "palavra": "o",
+  "inicio": 10.129,
+  "fim": 10.182
+ },
+ {
+  "palavra": "último",
+  "inicio": 10.195,
+  "fim": 10.616
+ },
+ {
+  "palavra": "dia",
+  "inicio": 10.629,
+  "fim": 10.893
+ },
+ {
+  "palavra": "da",
+  "inicio": 10.906,
+  "fim": 11.024
+ },
+ {
+  "palavra": "viagem.",
+  "inicio": 11.037,
+  "fim": 11.59
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 11.81,
+  "fim": 12.039
+ },
+ {
+  "palavra": "viu",
+  "inicio": 12.052,
+  "fim": 12.25
+ },
+ {
+  "palavra": "um",
+  "inicio": 12.263,
+  "fim": 12.381
+ },
+ {
+  "palavra": "avião,",
+  "inicio": 12.394,
+  "fim": 12.802
+ },
+ {
+  "palavra": "e",
+  "inicio": 13.105,
+  "fim": 13.171
+ },
+ {
+  "palavra": "depois,",
+  "inicio": 13.184,
+  "fim": 13.763
+ },
+ {
+  "palavra": "um",
+  "inicio": 14.092,
+  "fim": 14.263
+ },
+ {
+  "palavra": "clarão",
+  "inicio": 14.276,
+  "fim": 14.671
+ },
+ {
+  "palavra": "no",
+  "inicio": 14.684,
+  "fim": 14.802
+ },
+ {
+  "palavra": "céu.",
+  "inicio": 14.815,
+  "fim": 15.236
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 15.46,
+  "fim": 15.692
+ },
+ {
+  "palavra": "se",
+  "inicio": 15.705,
+  "fim": 15.824
+ },
+ {
+  "palavra": "jogou",
+  "inicio": 15.837,
+  "fim": 16.258
+ },
+ {
+  "palavra": "no",
+  "inicio": 16.271,
+  "fim": 16.403
+ },
+ {
+  "palavra": "chão!",
+  "inicio": 16.416,
+  "fim": 16.837
+ },
+ {
+  "palavra": "Tava",
+  "inicio": 17.05,
+  "fim": 17.279
+ },
+ {
+  "palavra": "a",
+  "inicio": 17.292,
+  "fim": 17.322
+ },
+ {
+  "palavra": "uns",
+  "inicio": 17.332,
+  "fim": 17.555
+ },
+ {
+  "palavra": "três",
+  "inicio": 17.568,
+  "fim": 17.858
+ },
+ {
+  "palavra": "quilômetros",
+  "inicio": 17.871,
+  "fim": 18.437
+ },
+ {
+  "palavra": "da",
+  "inicio": 18.45,
+  "fim": 18.542
+ },
+ {
+  "palavra": "explosão,",
+  "inicio": 18.555,
+  "fim": 19.187
+ },
+ {
+  "palavra": "e",
+  "inicio": 19.542,
+  "fim": 19.608
+ },
+ {
+  "palavra": "saiu",
+  "inicio": 19.621,
+  "fim": 19.95
+ },
+ {
+  "palavra": "ferido,",
+  "inicio": 19.963,
+  "fim": 20.45
+ },
+ {
+  "palavra": "mas",
+  "inicio": 20.739,
+  "fim": 21.029
+ },
+ {
+  "palavra": "vivo.",
+  "inicio": 21.042,
+  "fim": 21.424
+ },
+ {
+  "palavra": "No",
+  "inicio": 21.68,
+  "fim": 21.84
+ },
+ {
+  "palavra": "outro",
+  "inicio": 21.853,
+  "fim": 22.195
+ },
+ {
+  "palavra": "dia,",
+  "inicio": 22.208,
+  "fim": 22.524
+ },
+ {
+  "palavra": "conseguiu",
+  "inicio": 22.787,
+  "fim": 23.314
+ },
+ {
+  "palavra": "pegar",
+  "inicio": 23.327,
+  "fim": 23.656
+ },
+ {
+  "palavra": "um",
+  "inicio": 23.669,
+  "fim": 23.814
+ },
+ {
+  "palavra": "trem",
+  "inicio": 23.827,
+  "fim": 23.985
+ },
+ {
+  "palavra": "de",
+  "inicio": 23.998,
+  "fim": 24.116
+ },
+ {
+  "palavra": "volta",
+  "inicio": 24.129,
+  "fim": 24.511
+ },
+ {
+  "palavra": "pra",
+  "inicio": 24.524,
+  "fim": 24.695
+ },
+ {
+  "palavra": "casa.",
+  "inicio": 24.708,
+  "fim": 25.129
+ },
+ {
+  "palavra": "Só",
+  "inicio": 25.39,
+  "fim": 25.638
+ },
+ {
+  "palavra": "que",
+  "inicio": 25.652,
+  "fim": 25.744
+ },
+ {
+  "palavra": "a",
+  "inicio": 25.757,
+  "fim": 25.823
+ },
+ {
+  "palavra": "casa",
+  "inicio": 25.836,
+  "fim": 26.204
+ },
+ {
+  "palavra": "dele",
+  "inicio": 26.217,
+  "fim": 26.481
+ },
+ {
+  "palavra": "ficava",
+  "inicio": 26.494,
+  "fim": 26.915
+ },
+ {
+  "palavra": "em",
+  "inicio": 26.928,
+  "fim": 26.98
+ },
+ {
+  "palavra": "Nagasaki.",
+  "inicio": 26.994,
+  "fim": 27.717
+ },
+ {
+  "palavra": "Três",
+  "inicio": 27.97,
+  "fim": 28.252
+ },
+ {
+  "palavra": "dias",
+  "inicio": 28.265,
+  "fim": 28.567
+ },
+ {
+  "palavra": "depois",
+  "inicio": 28.581,
+  "fim": 28.936
+ },
+ {
+  "palavra": "da",
+  "inicio": 28.949,
+  "fim": 29.054
+ },
+ {
+  "palavra": "primeira",
+  "inicio": 29.067,
+  "fim": 29.396
+ },
+ {
+  "palavra": "bomba,",
+  "inicio": 29.409,
+  "fim": 29.83
+ },
+ {
+  "palavra": "ele",
+  "inicio": 30.041,
+  "fim": 30.199
+ },
+ {
+  "palavra": "foi",
+  "inicio": 30.212,
+  "fim": 30.409
+ },
+ {
+  "palavra": "trabalhar.",
+  "inicio": 30.423,
+  "fim": 30.949
+ },
+ {
+  "palavra": "Chefe,",
+  "inicio": 31.28,
+  "fim": 31.72
+ },
+ {
+  "palavra": "uma",
+  "inicio": 31.927,
+  "fim": 32.111
+ },
+ {
+  "palavra": "bomba",
+  "inicio": 32.122,
+  "fim": 32.481
+ },
+ {
+  "palavra": "só",
+  "inicio": 32.492,
+  "fim": 32.687
+ },
+ {
+  "palavra": "destruiu",
+  "inicio": 32.698,
+  "fim": 33.166
+ },
+ {
+  "palavra": "a",
+  "inicio": 33.177,
+  "fim": 33.22
+ },
+ {
+  "palavra": "cidade!",
+  "inicio": 33.231,
+  "fim": 33.72
+ },
+ {
+  "palavra": "Uma",
+  "inicio": 33.94,
+  "fim": 34.171
+ },
+ {
+  "palavra": "bomba",
+  "inicio": 34.182,
+  "fim": 34.576
+ },
+ {
+  "palavra": "só,",
+  "inicio": 34.588,
+  "fim": 34.923
+ },
+ {
+  "palavra": "impossível!",
+  "inicio": 35.12,
+  "fim": 35.872
+ },
+ {
+  "palavra": "E",
+  "inicio": 36.09,
+  "fim": 36.148
+ },
+ {
+  "palavra": "nessa",
+  "inicio": 36.161,
+  "fim": 36.529
+ },
+ {
+  "palavra": "hora,",
+  "inicio": 36.543,
+  "fim": 36.872
+ },
+ {
+  "palavra": "a",
+  "inicio": 37.056,
+  "fim": 37.108
+ },
+ {
+  "palavra": "sala",
+  "inicio": 37.122,
+  "fim": 37.503
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 37.516,
+  "fim": 37.872
+ },
+ {
+  "palavra": "toda",
+  "inicio": 37.885,
+  "fim": 38.201
+ },
+ {
+  "palavra": "branca.",
+  "inicio": 38.214,
+  "fim": 38.648
+ },
+ {
+  "palavra": "De",
+  "inicio": 38.91,
+  "fim": 39.057
+ },
+ {
+  "palavra": "novo,",
+  "inicio": 39.068,
+  "fim": 39.449
+ },
+ {
+  "palavra": "não!",
+  "inicio": 39.655,
+  "fim": 40.025
+ },
+ {
+  "palavra": "Era",
+  "inicio": 40.24,
+  "fim": 40.429
+ },
+ {
+  "palavra": "a",
+  "inicio": 40.443,
+  "fim": 40.473
+ },
+ {
+  "palavra": "segunda",
+  "inicio": 40.482,
+  "fim": 41.035
+ },
+ {
+  "palavra": "bomba.",
+  "inicio": 41.048,
+  "fim": 41.508
+ },
+ {
+  "palavra": "E",
+  "inicio": 41.75,
+  "fim": 41.861
+ },
+ {
+  "palavra": "ele",
+  "inicio": 41.874,
+  "fim": 42.097
+ },
+ {
+  "palavra": "sobreviveu",
+  "inicio": 42.111,
+  "fim": 42.755
+ },
+ {
+  "palavra": "outra",
+  "inicio": 42.768,
+  "fim": 43.111
+ },
+ {
+  "palavra": "vez!",
+  "inicio": 43.124,
+  "fim": 43.61
+ },
+ {
+  "palavra": "Viveu",
+  "inicio": 43.85,
+  "fim": 44.313
+ },
+ {
+  "palavra": "até",
+  "inicio": 44.326,
+  "fim": 44.589
+ },
+ {
+  "palavra": "os",
+  "inicio": 44.602,
+  "fim": 44.721
+ },
+ {
+  "palavra": "noventa",
+  "inicio": 44.734,
+  "fim": 45.115
+ },
+ {
+  "palavra": "e",
+  "inicio": 45.128,
+  "fim": 45.168
+ },
+ {
+  "palavra": "três",
+  "inicio": 45.181,
+  "fim": 45.392
+ },
+ {
+  "palavra": "anos,",
+  "inicio": 45.405,
+  "fim": 45.865
+ },
+ {
+  "palavra": "pedindo",
+  "inicio": 46.155,
+  "fim": 46.628
+ },
+ {
+  "palavra": "paz.",
+  "inicio": 46.642,
+  "fim": 47.102
+ },
+ {
+  "palavra": "Que",
+  "inicio": 47.35,
+  "fim": 47.444
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 47.455,
+  "fim": 47.824
+ },
+ {
+  "palavra": "passe",
+  "inicio": 47.835,
+  "fim": 48.161
+ },
+ {
+  "palavra": "por",
+  "inicio": 48.172,
+  "fim": 48.324
+ },
+ {
+  "palavra": "isso",
+  "inicio": 48.335,
+  "fim": 48.585
+ },
+ {
+  "palavra": "de",
+  "inicio": 48.596,
+  "fim": 48.683
+ },
+ {
+  "palavra": "novo!",
+  "inicio": 48.694,
+  "fim": 49.031
+ },
+ {
+  "palavra": "E",
+  "inicio": 49.27,
+  "fim": 49.331
+ },
+ {
+  "palavra": "você,",
+  "inicio": 49.344,
+  "fim": 49.765
+ },
+ {
+  "palavra": "chama",
+  "inicio": 50.055,
+  "fim": 50.436
+ },
+ {
+  "palavra": "isso",
+  "inicio": 50.449,
+  "fim": 50.726
+ },
+ {
+  "palavra": "de",
+  "inicio": 50.739,
+  "fim": 50.818
+ },
+ {
+  "palavra": "azar",
+  "inicio": 50.831,
+  "fim": 51.186
+ },
+ {
+  "palavra": "ou",
+  "inicio": 51.199,
+  "fim": 51.305
+ },
+ {
+  "palavra": "de",
+  "inicio": 51.318,
+  "fim": 51.423
+ },
+ {
+  "palavra": "sorte?",
+  "inicio": 51.436,
+  "fim": 51.923
+ }
+]

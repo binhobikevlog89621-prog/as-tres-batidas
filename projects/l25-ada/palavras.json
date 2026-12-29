@@ -1,0 +1,702 @@
+[
+ {
+  "palavra": "Ela",
+  "inicio": 0.0,
+  "fim": 0.242
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 0.255,
+  "fim": 0.584
+ },
+ {
+  "palavra": "sozinha",
+  "inicio": 0.597,
+  "fim": 1.163
+ },
+ {
+  "palavra": "numa",
+  "inicio": 1.176,
+  "fim": 1.426
+ },
+ {
+  "palavra": "ilha",
+  "inicio": 1.439,
+  "fim": 1.65
+ },
+ {
+  "palavra": "gelada,",
+  "inicio": 1.663,
+  "fim": 2.189
+ },
+ {
+  "palavra": "só",
+  "inicio": 2.453,
+  "fim": 2.703
+ },
+ {
+  "palavra": "com",
+  "inicio": 2.716,
+  "fim": 2.9
+ },
+ {
+  "palavra": "uma",
+  "inicio": 2.913,
+  "fim": 3.097
+ },
+ {
+  "palavra": "gata!",
+  "inicio": 3.111,
+  "fim": 3.532
+ },
+ {
+  "palavra": "Agora",
+  "inicio": 3.79,
+  "fim": 4.103
+ },
+ {
+  "palavra": "somos",
+  "inicio": 4.114,
+  "fim": 4.421
+ },
+ {
+  "palavra": "só",
+  "inicio": 4.432,
+  "fim": 4.552
+ },
+ {
+  "palavra": "nós",
+  "inicio": 4.563,
+  "fim": 4.761
+ },
+ {
+  "palavra": "duas,",
+  "inicio": 4.772,
+  "fim": 5.079
+ },
+ {
+  "palavra": "Vic!",
+  "inicio": 5.101,
+  "fim": 5.397
+ },
+ {
+  "palavra": "Mil",
+  "inicio": 5.69,
+  "fim": 5.866
+ },
+ {
+  "palavra": "novecentos",
+  "inicio": 5.879,
+  "fim": 6.564
+ },
+ {
+  "palavra": "e",
+  "inicio": 6.577,
+  "fim": 6.722
+ },
+ {
+  "palavra": "vinte",
+  "inicio": 6.735,
+  "fim": 7.037
+ },
+ {
+  "palavra": "e",
+  "inicio": 7.051,
+  "fim": 7.081
+ },
+ {
+  "palavra": "um.",
+  "inicio": 7.09,
+  "fim": 7.287
+ },
+ {
+  "palavra": "Ada",
+  "inicio": 7.54,
+  "fim": 7.766
+ },
+ {
+  "palavra": "Blackjack",
+  "inicio": 7.779,
+  "fim": 8.332
+ },
+ {
+  "palavra": "era",
+  "inicio": 8.345,
+  "fim": 8.476
+ },
+ {
+  "palavra": "costureira,",
+  "inicio": 8.489,
+  "fim": 9.121
+ },
+ {
+  "palavra": "e",
+  "inicio": 9.45,
+  "fim": 9.516
+ },
+ {
+  "palavra": "precisava",
+  "inicio": 9.529,
+  "fim": 10.161
+ },
+ {
+  "palavra": "de",
+  "inicio": 10.174,
+  "fim": 10.279
+ },
+ {
+  "palavra": "dinheiro",
+  "inicio": 10.292,
+  "fim": 10.7
+ },
+ {
+  "palavra": "pra",
+  "inicio": 10.713,
+  "fim": 10.884
+ },
+ {
+  "palavra": "tratar",
+  "inicio": 10.897,
+  "fim": 11.332
+ },
+ {
+  "palavra": "o",
+  "inicio": 11.345,
+  "fim": 11.397
+ },
+ {
+  "palavra": "filho",
+  "inicio": 11.411,
+  "fim": 11.766
+ },
+ {
+  "palavra": "doente.",
+  "inicio": 11.779,
+  "fim": 12.292
+ },
+ {
+  "palavra": "Então",
+  "inicio": 12.52,
+  "fim": 12.986
+ },
+ {
+  "palavra": "ela",
+  "inicio": 12.999,
+  "fim": 13.131
+ },
+ {
+  "palavra": "aceitou",
+  "inicio": 13.144,
+  "fim": 13.604
+ },
+ {
+  "palavra": "ir",
+  "inicio": 13.617,
+  "fim": 13.736
+ },
+ {
+  "palavra": "com",
+  "inicio": 13.749,
+  "fim": 13.986
+ },
+ {
+  "palavra": "quatro",
+  "inicio": 13.999,
+  "fim": 14.407
+ },
+ {
+  "palavra": "homens",
+  "inicio": 14.42,
+  "fim": 14.815
+ },
+ {
+  "palavra": "pra",
+  "inicio": 14.828,
+  "fim": 14.999
+ },
+ {
+  "palavra": "uma",
+  "inicio": 15.012,
+  "fim": 15.223
+ },
+ {
+  "palavra": "ilha",
+  "inicio": 15.236,
+  "fim": 15.486
+ },
+ {
+  "palavra": "no",
+  "inicio": 15.499,
+  "fim": 15.67
+ },
+ {
+  "palavra": "Ártico.",
+  "inicio": 15.683,
+  "fim": 16.157
+ },
+ {
+  "palavra": "O",
+  "inicio": 16.4,
+  "fim": 16.484
+ },
+ {
+  "palavra": "barco",
+  "inicio": 16.497,
+  "fim": 16.945
+ },
+ {
+  "palavra": "com",
+  "inicio": 16.958,
+  "fim": 17.129
+ },
+ {
+  "palavra": "comida",
+  "inicio": 17.142,
+  "fim": 17.55
+ },
+ {
+  "palavra": "nunca",
+  "inicio": 17.563,
+  "fim": 17.984
+ },
+ {
+  "palavra": "chegou.",
+  "inicio": 17.997,
+  "fim": 18.458
+ },
+ {
+  "palavra": "Três",
+  "inicio": 18.69,
+  "fim": 18.988
+ },
+ {
+  "palavra": "deles",
+  "inicio": 19.001,
+  "fim": 19.383
+ },
+ {
+  "palavra": "saíram",
+  "inicio": 19.396,
+  "fim": 19.764
+ },
+ {
+  "palavra": "pelo",
+  "inicio": 19.777,
+  "fim": 20.001
+ },
+ {
+  "palavra": "gelo,",
+  "inicio": 20.014,
+  "fim": 20.396
+ },
+ {
+  "palavra": "pra",
+  "inicio": 20.646,
+  "fim": 20.83
+ },
+ {
+  "palavra": "buscar",
+  "inicio": 20.843,
+  "fim": 21.277
+ },
+ {
+  "palavra": "ajuda.",
+  "inicio": 21.291,
+  "fim": 21.764
+ },
+ {
+  "palavra": "A",
+  "inicio": 22.04,
+  "fim": 22.145
+ },
+ {
+  "palavra": "gente",
+  "inicio": 22.157,
+  "fim": 22.492
+ },
+ {
+  "palavra": "volta",
+  "inicio": 22.504,
+  "fim": 22.851
+ },
+ {
+  "palavra": "logo!",
+  "inicio": 22.863,
+  "fim": 23.279
+ },
+ {
+  "palavra": "E",
+  "inicio": 23.52,
+  "fim": 23.591
+ },
+ {
+  "palavra": "sumiram",
+  "inicio": 23.604,
+  "fim": 24.17
+ },
+ {
+  "palavra": "pra",
+  "inicio": 24.183,
+  "fim": 24.354
+ },
+ {
+  "palavra": "sempre.",
+  "inicio": 24.367,
+  "fim": 24.946
+ },
+ {
+  "palavra": "O",
+  "inicio": 25.18,
+  "fim": 25.264
+ },
+ {
+  "palavra": "quarto",
+  "inicio": 25.277,
+  "fim": 25.698
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 25.712,
+  "fim": 25.988
+ },
+ {
+  "palavra": "doente,",
+  "inicio": 26.001,
+  "fim": 26.488
+ },
+ {
+  "palavra": "e",
+  "inicio": 26.725,
+  "fim": 26.791
+ },
+ {
+  "palavra": "ela",
+  "inicio": 26.804,
+  "fim": 27.001
+ },
+ {
+  "palavra": "cuidou",
+  "inicio": 27.014,
+  "fim": 27.369
+ },
+ {
+  "palavra": "dele",
+  "inicio": 27.383,
+  "fim": 27.685
+ },
+ {
+  "palavra": "por",
+  "inicio": 27.698,
+  "fim": 27.883
+ },
+ {
+  "palavra": "meses,",
+  "inicio": 27.896,
+  "fim": 28.396
+ },
+ {
+  "palavra": "até",
+  "inicio": 28.593,
+  "fim": 28.856
+ },
+ {
+  "palavra": "o",
+  "inicio": 28.869,
+  "fim": 28.922
+ },
+ {
+  "palavra": "fim.",
+  "inicio": 28.935,
+  "fim": 29.238
+ },
+ {
+  "palavra": "Aí",
+  "inicio": 29.5,
+  "fim": 29.808
+ },
+ {
+  "palavra": "ela",
+  "inicio": 29.821,
+  "fim": 30.071
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 30.084,
+  "fim": 30.426
+ },
+ {
+  "palavra": "sozinha.",
+  "inicio": 30.439,
+  "fim": 31.097
+ },
+ {
+  "palavra": "Ela",
+  "inicio": 31.35,
+  "fim": 31.566
+ },
+ {
+  "palavra": "nunca",
+  "inicio": 31.579,
+  "fim": 31.987
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 32.0,
+  "fim": 32.263
+ },
+ {
+  "palavra": "caçado",
+  "inicio": 32.276,
+  "fim": 32.816
+ },
+ {
+  "palavra": "na",
+  "inicio": 32.829,
+  "fim": 32.974
+ },
+ {
+  "palavra": "vida.",
+  "inicio": 32.987,
+  "fim": 33.355
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 33.62,
+  "fim": 33.783
+ },
+ {
+  "palavra": "aprendeu",
+  "inicio": 33.796,
+  "fim": 34.362
+ },
+ {
+  "palavra": "a",
+  "inicio": 34.375,
+  "fim": 34.405
+ },
+ {
+  "palavra": "atirar,",
+  "inicio": 34.415,
+  "fim": 34.849
+ },
+ {
+  "palavra": "a",
+  "inicio": 35.152,
+  "fim": 35.204
+ },
+ {
+  "palavra": "fazer",
+  "inicio": 35.217,
+  "fim": 35.52
+ },
+ {
+  "palavra": "armadilha,",
+  "inicio": 35.533,
+  "fim": 36.178
+ },
+ {
+  "palavra": "e",
+  "inicio": 36.494,
+  "fim": 36.586
+ },
+ {
+  "palavra": "a",
+  "inicio": 36.599,
+  "fim": 36.678
+ },
+ {
+  "palavra": "ficar",
+  "inicio": 36.691,
+  "fim": 37.073
+ },
+ {
+  "palavra": "de",
+  "inicio": 37.086,
+  "fim": 37.231
+ },
+ {
+  "palavra": "olho",
+  "inicio": 37.244,
+  "fim": 37.533
+ },
+ {
+  "palavra": "nos",
+  "inicio": 37.546,
+  "fim": 37.665
+ },
+ {
+  "palavra": "ursos.",
+  "inicio": 37.678,
+  "fim": 38.283
+ },
+ {
+  "palavra": "Hoje",
+  "inicio": 38.53,
+  "fim": 38.768
+ },
+ {
+  "palavra": "não,",
+  "inicio": 38.779,
+  "fim": 38.987
+ },
+ {
+  "palavra": "seu",
+  "inicio": 39.009,
+  "fim": 39.218
+ },
+ {
+  "palavra": "urso!",
+  "inicio": 39.229,
+  "fim": 39.579
+ },
+ {
+  "palavra": "Quase",
+  "inicio": 39.85,
+  "fim": 40.214
+ },
+ {
+  "palavra": "dois",
+  "inicio": 40.227,
+  "fim": 40.45
+ },
+ {
+  "palavra": "anos",
+  "inicio": 40.464,
+  "fim": 40.832
+ },
+ {
+  "palavra": "depois",
+  "inicio": 40.845,
+  "fim": 41.187
+ },
+ {
+  "palavra": "da",
+  "inicio": 41.201,
+  "fim": 41.279
+ },
+ {
+  "palavra": "chegada,",
+  "inicio": 41.293,
+  "fim": 41.819
+ },
+ {
+  "palavra": "ela",
+  "inicio": 41.977,
+  "fim": 42.214
+ },
+ {
+  "palavra": "viu",
+  "inicio": 42.227,
+  "fim": 42.411
+ },
+ {
+  "palavra": "um",
+  "inicio": 42.424,
+  "fim": 42.516
+ },
+ {
+  "palavra": "navio.",
+  "inicio": 42.529,
+  "fim": 43.069
+ },
+ {
+  "palavra": "Aqui,",
+  "inicio": 43.31,
+  "fim": 43.634
+ },
+ {
+  "palavra": "aqui!",
+  "inicio": 43.656,
+  "fim": 43.996
+ },
+ {
+  "palavra": "Ela",
+  "inicio": 44.25,
+  "fim": 44.479
+ },
+ {
+  "palavra": "voltou",
+  "inicio": 44.492,
+  "fim": 44.874
+ },
+ {
+  "palavra": "pra",
+  "inicio": 44.887,
+  "fim": 45.071
+ },
+ {
+  "palavra": "casa,",
+  "inicio": 45.084,
+  "fim": 45.505
+ },
+ {
+  "palavra": "abraçou",
+  "inicio": 45.729,
+  "fim": 46.216
+ },
+ {
+  "palavra": "o",
+  "inicio": 46.229,
+  "fim": 46.268
+ },
+ {
+  "palavra": "filho,",
+  "inicio": 46.282,
+  "fim": 46.703
+ },
+ {
+  "palavra": "e",
+  "inicio": 46.992,
+  "fim": 47.058
+ },
+ {
+  "palavra": "levou",
+  "inicio": 47.071,
+  "fim": 47.453
+ },
+ {
+  "palavra": "ele",
+  "inicio": 47.466,
+  "fim": 47.611
+ },
+ {
+  "palavra": "pro",
+  "inicio": 47.624,
+  "fim": 47.808
+ },
+ {
+  "palavra": "tratamento.",
+  "inicio": 47.821,
+  "fim": 48.505
+ },
+ {
+  "palavra": "Mamãe!",
+  "inicio": 48.74,
+  "fim": 49.181
+ },
+ {
+  "palavra": "E",
+  "inicio": 49.42,
+  "fim": 49.478
+ },
+ {
+  "palavra": "você,",
+  "inicio": 49.491,
+  "fim": 50.004
+ },
+ {
+  "palavra": "aguentava",
+  "inicio": 50.254,
+  "fim": 50.938
+ },
+ {
+  "palavra": "quanto",
+  "inicio": 50.952,
+  "fim": 51.32
+ },
+ {
+  "palavra": "tempo?",
+  "inicio": 51.333,
+  "fim": 51.728
+ }
+]

@@ -1,0 +1,647 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.255
+ },
+ {
+  "palavra": "aluno",
+  "inicio": 0.268,
+  "fim": 0.624
+ },
+ {
+  "palavra": "chegou",
+  "inicio": 0.637,
+  "fim": 1.005
+ },
+ {
+  "palavra": "atrasado,",
+  "inicio": 1.018,
+  "fim": 1.703
+ },
+ {
+  "palavra": "e",
+  "inicio": 1.926,
+  "fim": 1.979
+ },
+ {
+  "palavra": "resolveu",
+  "inicio": 1.992,
+  "fim": 2.518
+ },
+ {
+  "palavra": "o",
+  "inicio": 2.532,
+  "fim": 2.584
+ },
+ {
+  "palavra": "impossível!",
+  "inicio": 2.597,
+  "fim": 3.4
+ },
+ {
+  "palavra": "Desculpa,",
+  "inicio": 3.6,
+  "fim": 4.193
+ },
+ {
+  "palavra": "professor!",
+  "inicio": 4.454,
+  "fim": 5.03
+ },
+ {
+  "palavra": "Estados",
+  "inicio": 5.32,
+  "fim": 5.733
+ },
+ {
+  "palavra": "Unidos,",
+  "inicio": 5.746,
+  "fim": 6.312
+ },
+ {
+  "palavra": "mil",
+  "inicio": 6.549,
+  "fim": 6.72
+ },
+ {
+  "palavra": "novecentos",
+  "inicio": 6.733,
+  "fim": 7.325
+ },
+ {
+  "palavra": "e",
+  "inicio": 7.338,
+  "fim": 7.496
+ },
+ {
+  "palavra": "trinta",
+  "inicio": 7.509,
+  "fim": 7.746
+ },
+ {
+  "palavra": "e",
+  "inicio": 7.759,
+  "fim": 7.799
+ },
+ {
+  "palavra": "nove.",
+  "inicio": 7.812,
+  "fim": 8.207
+ },
+ {
+  "palavra": "George",
+  "inicio": 8.43,
+  "fim": 9.037
+ },
+ {
+  "palavra": "Dantzig",
+  "inicio": 9.051,
+  "fim": 9.432
+ },
+ {
+  "palavra": "entrou",
+  "inicio": 9.445,
+  "fim": 9.708
+ },
+ {
+  "palavra": "na",
+  "inicio": 9.722,
+  "fim": 9.84
+ },
+ {
+  "palavra": "aula,",
+  "inicio": 9.853,
+  "fim": 10.208
+ },
+ {
+  "palavra": "e",
+  "inicio": 10.511,
+  "fim": 10.616
+ },
+ {
+  "palavra": "viu",
+  "inicio": 10.629,
+  "fim": 10.853
+ },
+ {
+  "palavra": "dois",
+  "inicio": 10.866,
+  "fim": 11.169
+ },
+ {
+  "palavra": "problemas",
+  "inicio": 11.182,
+  "fim": 11.761
+ },
+ {
+  "palavra": "no",
+  "inicio": 11.774,
+  "fim": 11.893
+ },
+ {
+  "palavra": "quadro.",
+  "inicio": 11.906,
+  "fim": 12.379
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 12.64,
+  "fim": 12.761
+ },
+ {
+  "palavra": "achou",
+  "inicio": 12.774,
+  "fim": 13.168
+ },
+ {
+  "palavra": "que",
+  "inicio": 13.182,
+  "fim": 13.287
+ },
+ {
+  "palavra": "era",
+  "inicio": 13.3,
+  "fim": 13.418
+ },
+ {
+  "palavra": "lição",
+  "inicio": 13.432,
+  "fim": 13.826
+ },
+ {
+  "palavra": "de",
+  "inicio": 13.839,
+  "fim": 13.971
+ },
+ {
+  "palavra": "casa.",
+  "inicio": 13.984,
+  "fim": 14.418
+ },
+ {
+  "palavra": "Copiou,",
+  "inicio": 14.69,
+  "fim": 15.225
+ },
+ {
+  "palavra": "e",
+  "inicio": 15.488,
+  "fim": 15.606
+ },
+ {
+  "palavra": "foi",
+  "inicio": 15.619,
+  "fim": 15.869
+ },
+ {
+  "palavra": "embora.",
+  "inicio": 15.883,
+  "fim": 16.343
+ },
+ {
+  "palavra": "Nossa,",
+  "inicio": 16.61,
+  "fim": 16.986
+ },
+ {
+  "palavra": "essa",
+  "inicio": 17.214,
+  "fim": 17.41
+ },
+ {
+  "palavra": "lição",
+  "inicio": 17.42,
+  "fim": 17.746
+ },
+ {
+  "palavra": "tá",
+  "inicio": 17.757,
+  "fim": 17.855
+ },
+ {
+  "palavra": "mais",
+  "inicio": 17.866,
+  "fim": 18.083
+ },
+ {
+  "palavra": "difícil",
+  "inicio": 18.094,
+  "fim": 18.54
+ },
+ {
+  "palavra": "que",
+  "inicio": 18.551,
+  "fim": 18.649
+ },
+ {
+  "palavra": "o",
+  "inicio": 18.66,
+  "fim": 18.692
+ },
+ {
+  "palavra": "normal!",
+  "inicio": 18.703,
+  "fim": 19.192
+ },
+ {
+  "palavra": "Alguns",
+  "inicio": 19.41,
+  "fim": 19.8
+ },
+ {
+  "palavra": "dias",
+  "inicio": 19.813,
+  "fim": 20.129
+ },
+ {
+  "palavra": "depois,",
+  "inicio": 20.142,
+  "fim": 20.655
+ },
+ {
+  "palavra": "ele",
+  "inicio": 20.918,
+  "fim": 21.063
+ },
+ {
+  "palavra": "entregou",
+  "inicio": 21.076,
+  "fim": 21.55
+ },
+ {
+  "palavra": "tudo.",
+  "inicio": 21.563,
+  "fim": 21.958
+ },
+ {
+  "palavra": "Desculpa",
+  "inicio": 22.21,
+  "fim": 22.749
+ },
+ {
+  "palavra": "a",
+  "inicio": 22.76,
+  "fim": 22.79
+ },
+ {
+  "palavra": "demora!",
+  "inicio": 22.792,
+  "fim": 23.227
+ },
+ {
+  "palavra": "Deixa",
+  "inicio": 23.48,
+  "fim": 23.873
+ },
+ {
+  "palavra": "aí",
+  "inicio": 23.885,
+  "fim": 24.047
+ },
+ {
+  "palavra": "na",
+  "inicio": 24.058,
+  "fim": 24.162
+ },
+ {
+  "palavra": "mesa!",
+  "inicio": 24.174,
+  "fim": 24.567
+ },
+ {
+  "palavra": "Semanas",
+  "inicio": 24.82,
+  "fim": 25.358
+ },
+ {
+  "palavra": "depois,",
+  "inicio": 25.371,
+  "fim": 25.937
+ },
+ {
+  "palavra": "num",
+  "inicio": 26.174,
+  "fim": 26.332
+ },
+ {
+  "palavra": "domingo",
+  "inicio": 26.345,
+  "fim": 26.779
+ },
+ {
+  "palavra": "de",
+  "inicio": 26.792,
+  "fim": 26.871
+ },
+ {
+  "palavra": "manhã,",
+  "inicio": 26.884,
+  "fim": 27.226
+ },
+ {
+  "palavra": "bateram",
+  "inicio": 27.503,
+  "fim": 27.937
+ },
+ {
+  "palavra": "na",
+  "inicio": 27.95,
+  "fim": 28.068
+ },
+ {
+  "palavra": "porta",
+  "inicio": 28.082,
+  "fim": 28.424
+ },
+ {
+  "palavra": "dele.",
+  "inicio": 28.437,
+  "fim": 28.766
+ },
+ {
+  "palavra": "Era",
+  "inicio": 29.02,
+  "fim": 29.209
+ },
+ {
+  "palavra": "o",
+  "inicio": 29.223,
+  "fim": 29.253
+ },
+ {
+  "palavra": "professor,",
+  "inicio": 29.262,
+  "fim": 29.907
+ },
+ {
+  "palavra": "todo",
+  "inicio": 30.144,
+  "fim": 30.433
+ },
+ {
+  "palavra": "empolgado!",
+  "inicio": 30.446,
+  "fim": 31.117
+ },
+ {
+  "palavra": "Você",
+  "inicio": 31.39,
+  "fim": 31.632
+ },
+ {
+  "palavra": "sabe",
+  "inicio": 31.644,
+  "fim": 31.922
+ },
+ {
+  "palavra": "o",
+  "inicio": 31.933,
+  "fim": 31.968
+ },
+ {
+  "palavra": "que",
+  "inicio": 31.98,
+  "fim": 32.061
+ },
+ {
+  "palavra": "você",
+  "inicio": 32.072,
+  "fim": 32.327
+ },
+ {
+  "palavra": "fez?",
+  "inicio": 32.339,
+  "fim": 32.767
+ },
+ {
+  "palavra": "Aquilo",
+  "inicio": 33.05,
+  "fim": 33.499
+ },
+ {
+  "palavra": "não",
+  "inicio": 33.513,
+  "fim": 33.776
+ },
+ {
+  "palavra": "era",
+  "inicio": 33.789,
+  "fim": 33.973
+ },
+ {
+  "palavra": "lição.",
+  "inicio": 33.986,
+  "fim": 34.473
+ },
+ {
+  "palavra": "Eram",
+  "inicio": 34.72,
+  "fim": 34.988
+ },
+ {
+  "palavra": "dois",
+  "inicio": 35.002,
+  "fim": 35.304
+ },
+ {
+  "palavra": "problemas",
+  "inicio": 35.317,
+  "fim": 35.923
+ },
+ {
+  "palavra": "que",
+  "inicio": 35.936,
+  "fim": 36.041
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 36.054,
+  "fim": 36.475
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 36.488,
+  "fim": 36.752
+ },
+ {
+  "palavra": "conseguido",
+  "inicio": 36.765,
+  "fim": 37.396
+ },
+ {
+  "palavra": "resolver!",
+  "inicio": 37.409,
+  "fim": 38.002
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 38.31,
+  "fim": 38.467
+ },
+ {
+  "palavra": "achei",
+  "inicio": 38.478,
+  "fim": 38.783
+ },
+ {
+  "palavra": "que",
+  "inicio": 38.793,
+  "fim": 38.87
+ },
+ {
+  "palavra": "era",
+  "inicio": 38.88,
+  "fim": 39.033
+ },
+ {
+  "palavra": "pra",
+  "inicio": 39.043,
+  "fim": 39.174
+ },
+ {
+  "palavra": "segunda!",
+  "inicio": 39.185,
+  "fim": 39.696
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 39.94,
+  "fim": 40.09
+ },
+ {
+  "palavra": "virou",
+  "inicio": 40.103,
+  "fim": 40.366
+ },
+ {
+  "palavra": "um",
+  "inicio": 40.379,
+  "fim": 40.485
+ },
+ {
+  "palavra": "dos",
+  "inicio": 40.498,
+  "fim": 40.695
+ },
+ {
+  "palavra": "grandes",
+  "inicio": 40.708,
+  "fim": 41.143
+ },
+ {
+  "palavra": "matemáticos",
+  "inicio": 41.156,
+  "fim": 41.919
+ },
+ {
+  "palavra": "do",
+  "inicio": 41.932,
+  "fim": 42.051
+ },
+ {
+  "palavra": "século.",
+  "inicio": 42.064,
+  "fim": 42.59
+ },
+ {
+  "palavra": "Será",
+  "inicio": 42.83,
+  "fim": 43.2
+ },
+ {
+  "palavra": "que",
+  "inicio": 43.213,
+  "fim": 43.345
+ },
+ {
+  "palavra": "ele",
+  "inicio": 43.358,
+  "fim": 43.542
+ },
+ {
+  "palavra": "ia",
+  "inicio": 43.555,
+  "fim": 43.753
+ },
+ {
+  "palavra": "conseguir,",
+  "inicio": 43.766,
+  "fim": 44.318
+ },
+ {
+  "palavra": "se",
+  "inicio": 44.634,
+  "fim": 44.766
+ },
+ {
+  "palavra": "soubesse",
+  "inicio": 44.779,
+  "fim": 45.397
+ },
+ {
+  "palavra": "que",
+  "inicio": 45.411,
+  "fim": 45.529
+ },
+ {
+  "palavra": "era",
+  "inicio": 45.542,
+  "fim": 45.647
+ },
+ {
+  "palavra": "impossível?",
+  "inicio": 45.661,
+  "fim": 46.345
+ },
+ {
+  "palavra": "E",
+  "inicio": 46.62,
+  "fim": 46.691
+ },
+ {
+  "palavra": "você,",
+  "inicio": 46.704,
+  "fim": 47.125
+ },
+ {
+  "palavra": "já",
+  "inicio": 47.454,
+  "fim": 47.599
+ },
+ {
+  "palavra": "fez",
+  "inicio": 47.612,
+  "fim": 47.809
+ },
+ {
+  "palavra": "algo",
+  "inicio": 47.823,
+  "fim": 48.178
+ },
+ {
+  "palavra": "que",
+  "inicio": 48.191,
+  "fim": 48.296
+ },
+ {
+  "palavra": "diziam",
+  "inicio": 48.309,
+  "fim": 48.757
+ },
+ {
+  "palavra": "que",
+  "inicio": 48.77,
+  "fim": 48.875
+ },
+ {
+  "palavra": "não",
+  "inicio": 48.888,
+  "fim": 49.046
+ },
+ {
+  "palavra": "dava?",
+  "inicio": 49.059,
+  "fim": 49.507
+ }
+]

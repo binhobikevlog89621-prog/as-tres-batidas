@@ -1,0 +1,110 @@
+[
+ {
+  "n": 1,
+  "texto": "Esse homem ganhou a maratona das Olimpíadas, de carro!",
+  "inicio": 0,
+  "fim": 3.515
+ },
+ {
+  "n": 2,
+  "texto": "Muito obrigado, muito obrigado!",
+  "inicio": 3.75,
+  "fim": 5.571
+ },
+ {
+  "n": 3,
+  "texto": "Saint Louis, mil novecentos e quatro.",
+  "inicio": 5.83,
+  "fim": 8.259
+ },
+ {
+  "n": 4,
+  "texto": "Foi a maratona mais maluca da história.",
+  "inicio": 8.49,
+  "fim": 10.659
+ },
+ {
+  "n": 5,
+  "texto": "Fazia mais de trinta graus, a estrada era de terra, e quase não tinha água.",
+  "inicio": 10.92,
+  "fim": 15.662
+ },
+ {
+  "n": 6,
+  "texto": "Fred Lorz cansou, e pegou carona no carro do treinador.",
+  "inicio": 15.92,
+  "fim": 19.553
+ },
+ {
+  "n": 7,
+  "texto": "Só que o carro quebrou perto do fim.",
+  "inicio": 19.87,
+  "fim": 21.868
+ },
+ {
+  "n": 8,
+  "texto": "Ele desceu, e voltou correndo pro estádio.",
+  "inicio": 22.12,
+  "fim": 24.875
+ },
+ {
+  "n": 9,
+  "texto": "Cheguei!",
+  "inicio": 25.12,
+  "fim": 25.626
+ },
+ {
+  "n": 10,
+  "texto": "Todo mundo aplaudiu, até alguém contar a verdade.",
+  "inicio": 25.86,
+  "fim": 28.855
+ },
+ {
+  "n": 11,
+  "texto": "Ele veio de carro!",
+  "inicio": 29.09,
+  "fim": 30.101
+ },
+ {
+  "n": 12,
+  "texto": "O vencedor de verdade tomou veneno de rato no caminho, porque achavam que dava força!",
+  "inicio": 30.36,
+  "fim": 35.681
+ },
+ {
+  "n": 13,
+  "texto": "O cubano Félix Carvajal correu de sapato e calça cortada.",
+  "inicio": 35.94,
+  "fim": 39.643
+ },
+ {
+  "n": 14,
+  "texto": "Ele parou pra comer umas maçãs, passou mal, e tirou uma soneca.",
+  "inicio": 39.92,
+  "fim": 44.162
+ },
+ {
+  "n": 15,
+  "texto": "Só cinco minutinhos!",
+  "inicio": 44.42,
+  "fim": 45.73
+ },
+ {
+  "n": 16,
+  "texto": "E ainda chegou em quarto lugar!",
+  "inicio": 45.97,
+  "fim": 47.791
+ },
+ {
+  "n": 17,
+  "texto": "E um corredor saiu da estrada, fugindo de um cachorro.",
+  "inicio": 48.1,
+  "fim": 51.342
+ },
+ {
+  "n": 18,
+  "texto": "E você, ia pegar essa carona?",
+  "inicio": 51.6,
+  "fim": 53.658
+ }
+]

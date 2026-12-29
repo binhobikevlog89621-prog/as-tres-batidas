@@ -1,0 +1,116 @@
+[
+ {
+  "n": 1,
+  "texto": "Esse aluno chegou atrasado, e resolveu o impossível!",
+  "inicio": 0,
+  "fim": 3.4
+ },
+ {
+  "n": 2,
+  "texto": "Desculpa, professor!",
+  "inicio": 3.6,
+  "fim": 5.03
+ },
+ {
+  "n": 3,
+  "texto": "Estados Unidos, mil novecentos e trinta e nove.",
+  "inicio": 5.32,
+  "fim": 8.207
+ },
+ {
+  "n": 4,
+  "texto": "George Dantzig entrou na aula, e viu dois problemas no quadro.",
+  "inicio": 8.43,
+  "fim": 12.379
+ },
+ {
+  "n": 5,
+  "texto": "Ele achou que era lição de casa.",
+  "inicio": 12.64,
+  "fim": 14.418
+ },
+ {
+  "n": 6,
+  "texto": "Copiou, e foi embora.",
+  "inicio": 14.69,
+  "fim": 16.343
+ },
+ {
+  "n": 7,
+  "texto": "Nossa, essa lição tá mais difícil que o normal!",
+  "inicio": 16.61,
+  "fim": 19.192
+ },
+ {
+  "n": 8,
+  "texto": "Alguns dias depois, ele entregou tudo.",
+  "inicio": 19.41,
+  "fim": 21.958
+ },
+ {
+  "n": 9,
+  "texto": "Desculpa a demora!",
+  "inicio": 22.21,
+  "fim": 23.227
+ },
+ {
+  "n": 10,
+  "texto": "Deixa aí na mesa!",
+  "inicio": 23.48,
+  "fim": 24.567
+ },
+ {
+  "n": 11,
+  "texto": "Semanas depois, num domingo de manhã, bateram na porta dele.",
+  "inicio": 24.82,
+  "fim": 28.766
+ },
+ {
+  "n": 12,
+  "texto": "Era o professor, todo empolgado!",
+  "inicio": 29.02,
+  "fim": 31.117
+ },
+ {
+  "n": 13,
+  "texto": "Você sabe o que você fez?",
+  "inicio": 31.39,
+  "fim": 32.767
+ },
+ {
+  "n": 14,
+  "texto": "Aquilo não era lição.",
+  "inicio": 33.05,
+  "fim": 34.473
+ },
+ {
+  "n": 15,
+  "texto": "Eram dois problemas que ninguém tinha conseguido resolver!",
+  "inicio": 34.72,
+  "fim": 38.002
+ },
+ {
+  "n": 16,
+  "texto": "Eu achei que era pra segunda!",
+  "inicio": 38.31,
+  "fim": 39.696
+ },
+ {
+  "n": 17,
+  "texto": "Ele virou um dos grandes matemáticos do século.",
+  "inicio": 39.94,
+  "fim": 42.59
+ },
+ {
+  "n": 18,
+  "texto": "Será que ele ia conseguir, se soubesse que era impossível?",
+  "inicio": 42.83,
+  "fim": 46.345
+ },
+ {
+  "n": 19,
+  "texto": "E você, já fez algo que diziam que não dava?",
+  "inicio": 46.62,
+  "fim": 49.507
+ }
+]

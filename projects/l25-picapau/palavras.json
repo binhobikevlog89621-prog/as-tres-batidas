@@ -1,0 +1,577 @@
+[
+ {
+  "palavra": "A",
+  "inicio": 0.0,
+  "fim": 0.12
+ },
+ {
+  "palavra": "língua",
+  "inicio": 0.12,
+  "fim": 0.48
+ },
+ {
+  "palavra": "desse",
+  "inicio": 0.48,
+  "fim": 0.78
+ },
+ {
+  "palavra": "bicho",
+  "inicio": 0.78,
+  "fim": 1.18
+ },
+ {
+  "palavra": "dá",
+  "inicio": 1.18,
+  "fim": 1.44
+ },
+ {
+  "palavra": "a",
+  "inicio": 1.44,
+  "fim": 1.62
+ },
+ {
+  "palavra": "volta",
+  "inicio": 1.62,
+  "fim": 1.84
+ },
+ {
+  "palavra": "na",
+  "inicio": 1.84,
+  "fim": 2.08
+ },
+ {
+  "palavra": "cabeça",
+  "inicio": 2.08,
+  "fim": 2.46
+ },
+ {
+  "palavra": "dele!",
+  "inicio": 2.46,
+  "fim": 2.92
+ },
+ {
+  "palavra": "É",
+  "inicio": 3.38,
+  "fim": 3.44
+ },
+ {
+  "palavra": "grande",
+  "inicio": 3.44,
+  "fim": 3.84
+ },
+ {
+  "palavra": "mesmo,",
+  "inicio": 3.84,
+  "fim": 4.3
+ },
+ {
+  "palavra": "e",
+  "inicio": 4.3,
+  "fim": 4.56
+ },
+ {
+  "palavra": "daí?",
+  "inicio": 4.56,
+  "fim": 4.84
+ },
+ {
+  "palavra": "É",
+  "inicio": 5.4,
+  "fim": 5.5
+ },
+ {
+  "palavra": "o",
+  "inicio": 5.5,
+  "fim": 5.62
+ },
+ {
+  "palavra": "pica-pau.",
+  "inicio": 5.62,
+  "fim": 6.82
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 6.82,
+  "fim": 6.96
+ },
+ {
+  "palavra": "bate",
+  "inicio": 6.96,
+  "fim": 7.32
+ },
+ {
+  "palavra": "com",
+  "inicio": 7.32,
+  "fim": 7.56
+ },
+ {
+  "palavra": "o",
+  "inicio": 7.56,
+  "fim": 7.74
+ },
+ {
+  "palavra": "bico",
+  "inicio": 7.74,
+  "fim": 8.04
+ },
+ {
+  "palavra": "até",
+  "inicio": 8.04,
+  "fim": 8.38
+ },
+ {
+  "palavra": "vinte",
+  "inicio": 8.38,
+  "fim": 8.76
+ },
+ {
+  "palavra": "vezes",
+  "inicio": 8.76,
+  "fim": 9.14
+ },
+ {
+  "palavra": "por",
+  "inicio": 9.14,
+  "fim": 9.42
+ },
+ {
+  "palavra": "segundo!",
+  "inicio": 9.42,
+  "fim": 9.94
+ },
+ {
+  "palavra": "Vizinho,",
+  "inicio": 10.44,
+  "fim": 10.88
+ },
+ {
+  "palavra": "são",
+  "inicio": 10.88,
+  "fim": 11.1
+ },
+ {
+  "palavra": "seis",
+  "inicio": 11.1,
+  "fim": 11.46
+ },
+ {
+  "palavra": "da",
+  "inicio": 11.46,
+  "fim": 11.66
+ },
+ {
+  "palavra": "manhã!",
+  "inicio": 11.66,
+  "fim": 12.08
+ },
+ {
+  "palavra": "E",
+  "inicio": 12.64,
+  "fim": 12.72
+ },
+ {
+  "palavra": "como",
+  "inicio": 12.72,
+  "fim": 12.98
+ },
+ {
+  "palavra": "ele",
+  "inicio": 12.98,
+  "fim": 13.14
+ },
+ {
+  "palavra": "não",
+  "inicio": 13.14,
+  "fim": 13.32
+ },
+ {
+  "palavra": "fica",
+  "inicio": 13.32,
+  "fim": 13.74
+ },
+ {
+  "palavra": "com",
+  "inicio": 13.74,
+  "fim": 14.02
+ },
+ {
+  "palavra": "dor",
+  "inicio": 14.02,
+  "fim": 14.26
+ },
+ {
+  "palavra": "de",
+  "inicio": 14.26,
+  "fim": 14.4
+ },
+ {
+  "palavra": "cabeça?",
+  "inicio": 14.4,
+  "fim": 14.9
+ },
+ {
+  "palavra": "O",
+  "inicio": 15.46,
+  "fim": 15.54
+ },
+ {
+  "palavra": "cérebro",
+  "inicio": 15.54,
+  "fim": 15.98
+ },
+ {
+  "palavra": "dele",
+  "inicio": 15.98,
+  "fim": 16.24
+ },
+ {
+  "palavra": "é",
+  "inicio": 16.24,
+  "fim": 16.32
+ },
+ {
+  "palavra": "pequenininho,",
+  "inicio": 16.32,
+  "fim": 17.02
+ },
+ {
+  "palavra": "e",
+  "inicio": 17.02,
+  "fim": 17.36
+ },
+ {
+  "palavra": "fica",
+  "inicio": 17.36,
+  "fim": 17.72
+ },
+ {
+  "palavra": "bem",
+  "inicio": 17.72,
+  "fim": 18.0
+ },
+ {
+  "palavra": "apertado",
+  "inicio": 18.0,
+  "fim": 18.58
+ },
+ {
+  "palavra": "lá",
+  "inicio": 18.58,
+  "fim": 18.74
+ },
+ {
+  "palavra": "dentro.",
+  "inicio": 18.74,
+  "fim": 19.18
+ },
+ {
+  "palavra": "Então",
+  "inicio": 19.6,
+  "fim": 19.92
+ },
+ {
+  "palavra": "quase",
+  "inicio": 19.92,
+  "fim": 20.48
+ },
+ {
+  "palavra": "não",
+  "inicio": 20.48,
+  "fim": 20.74
+ },
+ {
+  "palavra": "balança.",
+  "inicio": 20.74,
+  "fim": 21.4
+ },
+ {
+  "palavra": "É",
+  "inicio": 21.84,
+  "fim": 21.94
+ },
+ {
+  "palavra": "pequeno,",
+  "inicio": 21.94,
+  "fim": 22.48
+ },
+ {
+  "palavra": "mas",
+  "inicio": 22.64,
+  "fim": 22.72
+ },
+ {
+  "palavra": "funciona!",
+  "inicio": 22.72,
+  "fim": 23.26
+ },
+ {
+  "palavra": "Já",
+  "inicio": 23.9,
+  "fim": 24.04
+ },
+ {
+  "palavra": "a",
+  "inicio": 24.04,
+  "fim": 24.2
+ },
+ {
+  "palavra": "língua",
+  "inicio": 24.2,
+  "fim": 24.44
+ },
+ {
+  "palavra": "enrola",
+  "inicio": 24.44,
+  "fim": 24.86
+ },
+ {
+  "palavra": "por",
+  "inicio": 24.86,
+  "fim": 25.04
+ },
+ {
+  "palavra": "trás",
+  "inicio": 25.04,
+  "fim": 25.32
+ },
+ {
+  "palavra": "do",
+  "inicio": 25.32,
+  "fim": 25.52
+ },
+ {
+  "palavra": "crânio,",
+  "inicio": 25.52,
+  "fim": 25.98
+ },
+ {
+  "palavra": "quando",
+  "inicio": 25.98,
+  "fim": 26.28
+ },
+ {
+  "palavra": "tá",
+  "inicio": 26.28,
+  "fim": 26.48
+ },
+ {
+  "palavra": "guardada.",
+  "inicio": 26.48,
+  "fim": 26.96
+ },
+ {
+  "palavra": "Ela",
+  "inicio": 26.96,
+  "fim": 27.66
+ },
+ {
+  "palavra": "sai",
+  "inicio": 27.66,
+  "fim": 27.92
+ },
+ {
+  "palavra": "fina",
+  "inicio": 27.92,
+  "fim": 28.3
+ },
+ {
+  "palavra": "e",
+  "inicio": 28.3,
+  "fim": 28.42
+ },
+ {
+  "palavra": "grudenta,",
+  "inicio": 28.42,
+  "fim": 28.94
+ },
+ {
+  "palavra": "e",
+  "inicio": 28.94,
+  "fim": 29.24
+ },
+ {
+  "palavra": "pesca",
+  "inicio": 29.24,
+  "fim": 29.62
+ },
+ {
+  "palavra": "bichinhos",
+  "inicio": 29.62,
+  "fim": 30.1
+ },
+ {
+  "palavra": "dentro",
+  "inicio": 30.1,
+  "fim": 30.46
+ },
+ {
+  "palavra": "do",
+  "inicio": 30.46,
+  "fim": 30.66
+ },
+ {
+  "palavra": "buraco.",
+  "inicio": 30.66,
+  "fim": 31.14
+ },
+ {
+  "palavra": "Vem",
+  "inicio": 31.66,
+  "fim": 31.76
+ },
+ {
+  "palavra": "cá,",
+  "inicio": 31.76,
+  "fim": 32.1
+ },
+ {
+  "palavra": "lanchinho!",
+  "inicio": 32.1,
+  "fim": 32.76
+ },
+ {
+  "palavra": "E",
+  "inicio": 32.76,
+  "fim": 33.32
+ },
+ {
+  "palavra": "ele",
+  "inicio": 33.32,
+  "fim": 33.5
+ },
+ {
+  "palavra": "não",
+  "inicio": 33.5,
+  "fim": 33.7
+ },
+ {
+  "palavra": "bate",
+  "inicio": 33.7,
+  "fim": 34.1
+ },
+ {
+  "palavra": "só",
+  "inicio": 34.34,
+  "fim": 34.48
+ },
+ {
+  "palavra": "pra",
+  "inicio": 34.48,
+  "fim": 34.66
+ },
+ {
+  "palavra": "comer.",
+  "inicio": 34.66,
+  "fim": 35.02
+ },
+ {
+  "palavra": "Também",
+  "inicio": 35.6,
+  "fim": 36.0
+ },
+ {
+  "palavra": "é",
+  "inicio": 36.0,
+  "fim": 36.3
+ },
+ {
+  "palavra": "o",
+  "inicio": 36.3,
+  "fim": 36.4
+ },
+ {
+  "palavra": "jeito",
+  "inicio": 36.4,
+  "fim": 36.66
+ },
+ {
+  "palavra": "dele",
+  "inicio": 36.66,
+  "fim": 37.02
+ },
+ {
+  "palavra": "de",
+  "inicio": 37.02,
+  "fim": 37.22
+ },
+ {
+  "palavra": "dizer",
+  "inicio": 37.22,
+  "fim": 37.58
+ },
+ {
+  "palavra": "que",
+  "inicio": 37.58,
+  "fim": 37.84
+ },
+ {
+  "palavra": "o",
+  "inicio": 37.84,
+  "fim": 37.96
+ },
+ {
+  "palavra": "pedaço",
+  "inicio": 37.96,
+  "fim": 38.46
+ },
+ {
+  "palavra": "é",
+  "inicio": 38.46,
+  "fim": 38.56
+ },
+ {
+  "palavra": "dele.",
+  "inicio": 38.56,
+  "fim": 38.88
+ },
+ {
+  "palavra": "E",
+  "inicio": 38.88,
+  "fim": 39.42
+ },
+ {
+  "palavra": "eu",
+  "inicio": 39.42,
+  "fim": 39.52
+ },
+ {
+  "palavra": "só",
+  "inicio": 39.52,
+  "fim": 39.86
+ },
+ {
+  "palavra": "queria",
+  "inicio": 39.86,
+  "fim": 40.2
+ },
+ {
+  "palavra": "dormir!",
+  "inicio": 40.2,
+  "fim": 40.66
+ },
+ {
+  "palavra": "E",
+  "inicio": 40.66,
+  "fim": 41.32
+ },
+ {
+  "palavra": "você,",
+  "inicio": 41.32,
+  "fim": 41.72
+ },
+ {
+  "palavra": "aguentava",
+  "inicio": 41.72,
+  "fim": 42.54
+ },
+ {
+  "palavra": "esse",
+  "inicio": 42.54,
+  "fim": 42.76
+ },
+ {
+  "palavra": "vizinho?",
+  "inicio": 42.76,
+  "fim": 43.32
+ }
+]

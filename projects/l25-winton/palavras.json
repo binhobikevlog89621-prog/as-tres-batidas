@@ -1,0 +1,737 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.334
+ },
+ {
+  "palavra": "homem",
+  "inicio": 0.347,
+  "fim": 0.637
+ },
+ {
+  "palavra": "salvou",
+  "inicio": 0.65,
+  "fim": 1.084
+ },
+ {
+  "palavra": "seiscentas",
+  "inicio": 1.097,
+  "fim": 1.716
+ },
+ {
+  "palavra": "e",
+  "inicio": 1.729,
+  "fim": 1.847
+ },
+ {
+  "palavra": "sessenta",
+  "inicio": 1.861,
+  "fim": 2.242
+ },
+ {
+  "palavra": "e",
+  "inicio": 2.255,
+  "fim": 2.285
+ },
+ {
+  "palavra": "nove",
+  "inicio": 2.295,
+  "fim": 2.545
+ },
+ {
+  "palavra": "crianças,",
+  "inicio": 2.558,
+  "fim": 3.203
+ },
+ {
+  "palavra": "e",
+  "inicio": 3.413,
+  "fim": 3.492
+ },
+ {
+  "palavra": "não",
+  "inicio": 3.505,
+  "fim": 3.782
+ },
+ {
+  "palavra": "contou",
+  "inicio": 3.795,
+  "fim": 4.203
+ },
+ {
+  "palavra": "pra",
+  "inicio": 4.216,
+  "fim": 4.374
+ },
+ {
+  "palavra": "ninguém!",
+  "inicio": 4.387,
+  "fim": 4.9
+ },
+ {
+  "palavra": "Praga,",
+  "inicio": 5.13,
+  "fim": 5.507
+ },
+ {
+  "palavra": "mil",
+  "inicio": 5.77,
+  "fim": 5.941
+ },
+ {
+  "palavra": "novecentos",
+  "inicio": 5.954,
+  "fim": 6.559
+ },
+ {
+  "palavra": "e",
+  "inicio": 6.573,
+  "fim": 6.731
+ },
+ {
+  "palavra": "trinta",
+  "inicio": 6.744,
+  "fim": 6.994
+ },
+ {
+  "palavra": "e",
+  "inicio": 7.007,
+  "fim": 7.037
+ },
+ {
+  "palavra": "nove.",
+  "inicio": 7.046,
+  "fim": 7.441
+ },
+ {
+  "palavra": "A",
+  "inicio": 7.66,
+  "fim": 7.757
+ },
+ {
+  "palavra": "guerra",
+  "inicio": 7.771,
+  "fim": 8.139
+ },
+ {
+  "palavra": "tava",
+  "inicio": 8.152,
+  "fim": 8.376
+ },
+ {
+  "palavra": "chegando,",
+  "inicio": 8.389,
+  "fim": 8.942
+ },
+ {
+  "palavra": "e",
+  "inicio": 9.231,
+  "fim": 9.31
+ },
+ {
+  "palavra": "muitas",
+  "inicio": 9.323,
+  "fim": 9.771
+ },
+ {
+  "palavra": "famílias",
+  "inicio": 9.784,
+  "fim": 10.297
+ },
+ {
+  "palavra": "corriam",
+  "inicio": 10.31,
+  "fim": 10.665
+ },
+ {
+  "palavra": "perigo.",
+  "inicio": 10.678,
+  "fim": 11.113
+ },
+ {
+  "palavra": "Nicholas",
+  "inicio": 11.37,
+  "fim": 11.961
+ },
+ {
+  "palavra": "Winton",
+  "inicio": 11.974,
+  "fim": 12.382
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 12.395,
+  "fim": 12.698
+ },
+ {
+  "palavra": "vinte",
+  "inicio": 12.711,
+  "fim": 13.0
+ },
+ {
+  "palavra": "e",
+  "inicio": 13.014,
+  "fim": 13.04
+ },
+ {
+  "palavra": "nove",
+  "inicio": 13.04,
+  "fim": 13.369
+ },
+ {
+  "palavra": "anos.",
+  "inicio": 13.382,
+  "fim": 13.803
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 14.05,
+  "fim": 14.2
+ },
+ {
+  "palavra": "organizou",
+  "inicio": 14.213,
+  "fim": 14.766
+ },
+ {
+  "palavra": "trens,",
+  "inicio": 14.779,
+  "fim": 15.213
+ },
+ {
+  "palavra": "documentos,",
+  "inicio": 15.397,
+  "fim": 16.147
+ },
+ {
+  "palavra": "e",
+  "inicio": 16.437,
+  "fim": 16.516
+ },
+ {
+  "palavra": "uma",
+  "inicio": 16.529,
+  "fim": 16.7
+ },
+ {
+  "palavra": "família",
+  "inicio": 16.713,
+  "fim": 17.174
+ },
+ {
+  "palavra": "pra",
+  "inicio": 17.187,
+  "fim": 17.371
+ },
+ {
+  "palavra": "cada",
+  "inicio": 17.384,
+  "fim": 17.647
+ },
+ {
+  "palavra": "criança.",
+  "inicio": 17.661,
+  "fim": 18.213
+ },
+ {
+  "palavra": "Mais",
+  "inicio": 18.46,
+  "fim": 18.692
+ },
+ {
+  "palavra": "uma,",
+  "inicio": 18.704,
+  "fim": 19.063
+ },
+ {
+  "palavra": "dá",
+  "inicio": 19.26,
+  "fim": 19.41
+ },
+ {
+  "palavra": "tempo!",
+  "inicio": 19.422,
+  "fim": 19.896
+ },
+ {
+  "palavra": "Oito",
+  "inicio": 20.15,
+  "fim": 20.484
+ },
+ {
+  "palavra": "trens",
+  "inicio": 20.497,
+  "fim": 20.839
+ },
+ {
+  "palavra": "saíram.",
+  "inicio": 20.853,
+  "fim": 21.379
+ },
+ {
+  "palavra": "O",
+  "inicio": 21.61,
+  "fim": 21.734
+ },
+ {
+  "palavra": "último",
+  "inicio": 21.747,
+  "fim": 22.155
+ },
+ {
+  "palavra": "nunca",
+  "inicio": 22.168,
+  "fim": 22.549
+ },
+ {
+  "palavra": "partiu,",
+  "inicio": 22.563,
+  "fim": 23.036
+ },
+ {
+  "palavra": "porque",
+  "inicio": 23.313,
+  "fim": 23.615
+ },
+ {
+  "palavra": "a",
+  "inicio": 23.628,
+  "fim": 23.721
+ },
+ {
+  "palavra": "guerra",
+  "inicio": 23.734,
+  "fim": 24.049
+ },
+ {
+  "palavra": "começou.",
+  "inicio": 24.063,
+  "fim": 24.642
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 24.88,
+  "fim": 25.027
+ },
+ {
+  "palavra": "voltou",
+  "inicio": 25.04,
+  "fim": 25.408
+ },
+ {
+  "palavra": "pra",
+  "inicio": 25.422,
+  "fim": 25.593
+ },
+ {
+  "palavra": "casa,",
+  "inicio": 25.606,
+  "fim": 26.014
+ },
+ {
+  "palavra": "e",
+  "inicio": 26.329,
+  "fim": 26.395
+ },
+ {
+  "palavra": "guardou",
+  "inicio": 26.408,
+  "fim": 26.829
+ },
+ {
+  "palavra": "aquilo",
+  "inicio": 26.843,
+  "fim": 27.237
+ },
+ {
+  "palavra": "por",
+  "inicio": 27.251,
+  "fim": 27.408
+ },
+ {
+  "palavra": "quase",
+  "inicio": 27.422,
+  "fim": 27.803
+ },
+ {
+  "palavra": "cinquenta",
+  "inicio": 27.816,
+  "fim": 28.369
+ },
+ {
+  "palavra": "anos.",
+  "inicio": 28.382,
+  "fim": 28.869
+ },
+ {
+  "palavra": "Até",
+  "inicio": 29.12,
+  "fim": 29.464
+ },
+ {
+  "palavra": "que",
+  "inicio": 29.477,
+  "fim": 29.543
+ },
+ {
+  "palavra": "a",
+  "inicio": 29.556,
+  "fim": 29.586
+ },
+ {
+  "palavra": "esposa",
+  "inicio": 29.596,
+  "fim": 30.03
+ },
+ {
+  "palavra": "achou",
+  "inicio": 30.043,
+  "fim": 30.293
+ },
+ {
+  "palavra": "um",
+  "inicio": 30.306,
+  "fim": 30.385
+ },
+ {
+  "palavra": "caderno",
+  "inicio": 30.398,
+  "fim": 30.885
+ },
+ {
+  "palavra": "velho,",
+  "inicio": 30.898,
+  "fim": 31.293
+ },
+ {
+  "palavra": "no",
+  "inicio": 31.477,
+  "fim": 31.583
+ },
+ {
+  "palavra": "sótão.",
+  "inicio": 31.596,
+  "fim": 32.096
+ },
+ {
+  "palavra": "Nicholas,",
+  "inicio": 32.31,
+  "fim": 32.809
+ },
+ {
+  "palavra": "quem",
+  "inicio": 32.843,
+  "fim": 33.01
+ },
+ {
+  "palavra": "são",
+  "inicio": 33.021,
+  "fim": 33.2
+ },
+ {
+  "palavra": "essas",
+  "inicio": 33.211,
+  "fim": 33.423
+ },
+ {
+  "palavra": "crianças?",
+  "inicio": 33.434,
+  "fim": 34.059
+ },
+ {
+  "palavra": "Em",
+  "inicio": 34.35,
+  "fim": 34.471
+ },
+ {
+  "palavra": "mil",
+  "inicio": 34.484,
+  "fim": 34.628
+ },
+ {
+  "palavra": "novecentos",
+  "inicio": 34.642,
+  "fim": 35.234
+ },
+ {
+  "palavra": "e",
+  "inicio": 35.247,
+  "fim": 35.339
+ },
+ {
+  "palavra": "oitenta",
+  "inicio": 35.352,
+  "fim": 35.668
+ },
+ {
+  "palavra": "e",
+  "inicio": 35.681,
+  "fim": 35.711
+ },
+ {
+  "palavra": "oito,",
+  "inicio": 35.721,
+  "fim": 36.076
+ },
+ {
+  "palavra": "ele",
+  "inicio": 36.221,
+  "fim": 36.352
+ },
+ {
+  "palavra": "foi",
+  "inicio": 36.365,
+  "fim": 36.523
+ },
+ {
+  "palavra": "num",
+  "inicio": 36.536,
+  "fim": 36.668
+ },
+ {
+  "palavra": "programa",
+  "inicio": 36.681,
+  "fim": 37.168
+ },
+ {
+  "palavra": "de",
+  "inicio": 37.181,
+  "fim": 37.286
+ },
+ {
+  "palavra": "TV.",
+  "inicio": 37.299,
+  "fim": 37.707
+ },
+ {
+  "palavra": "E",
+  "inicio": 37.97,
+  "fim": 38.031
+ },
+ {
+  "palavra": "a",
+  "inicio": 38.044,
+  "fim": 38.084
+ },
+ {
+  "palavra": "apresentadora",
+  "inicio": 38.097,
+  "fim": 38.886
+ },
+ {
+  "palavra": "fez",
+  "inicio": 38.899,
+  "fim": 39.084
+ },
+ {
+  "palavra": "uma",
+  "inicio": 39.097,
+  "fim": 39.334
+ },
+ {
+  "palavra": "pergunta.",
+  "inicio": 39.347,
+  "fim": 39.965
+ },
+ {
+  "palavra": "Tem",
+  "inicio": 40.23,
+  "fim": 40.316
+ },
+ {
+  "palavra": "alguém",
+  "inicio": 40.327,
+  "fim": 40.584
+ },
+ {
+  "palavra": "aqui",
+  "inicio": 40.595,
+  "fim": 40.863
+ },
+ {
+  "palavra": "que",
+  "inicio": 40.874,
+  "fim": 40.975
+ },
+ {
+  "palavra": "deve",
+  "inicio": 40.986,
+  "fim": 41.22
+ },
+ {
+  "palavra": "a",
+  "inicio": 41.231,
+  "fim": 41.287
+ },
+ {
+  "palavra": "vida",
+  "inicio": 41.298,
+  "fim": 41.533
+ },
+ {
+  "palavra": "a",
+  "inicio": 41.544,
+  "fim": 41.611
+ },
+ {
+  "palavra": "esse",
+  "inicio": 41.622,
+  "fim": 41.845
+ },
+ {
+  "palavra": "homem?",
+  "inicio": 41.856,
+  "fim": 42.202
+ },
+ {
+  "palavra": "E",
+  "inicio": 42.51,
+  "fim": 42.581
+ },
+ {
+  "palavra": "a",
+  "inicio": 42.594,
+  "fim": 42.686
+ },
+ {
+  "palavra": "plateia",
+  "inicio": 42.699,
+  "fim": 43.239
+ },
+ {
+  "palavra": "em",
+  "inicio": 43.252,
+  "fim": 43.318
+ },
+ {
+  "palavra": "volta",
+  "inicio": 43.331,
+  "fim": 43.726
+ },
+ {
+  "palavra": "dele",
+  "inicio": 43.739,
+  "fim": 44.042
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 44.055,
+  "fim": 44.41
+ },
+ {
+  "palavra": "de",
+  "inicio": 44.423,
+  "fim": 44.542
+ },
+ {
+  "palavra": "pé!",
+  "inicio": 44.555,
+  "fim": 44.857
+ },
+ {
+  "palavra": "Eram",
+  "inicio": 45.11,
+  "fim": 45.365
+ },
+ {
+  "palavra": "as",
+  "inicio": 45.378,
+  "fim": 45.497
+ },
+ {
+  "palavra": "crianças",
+  "inicio": 45.51,
+  "fim": 46.142
+ },
+ {
+  "palavra": "que",
+  "inicio": 46.155,
+  "fim": 46.3
+ },
+ {
+  "palavra": "ele",
+  "inicio": 46.313,
+  "fim": 46.471
+ },
+ {
+  "palavra": "salvou.",
+  "inicio": 46.484,
+  "fim": 46.997
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 47.25,
+  "fim": 47.397
+ },
+ {
+  "palavra": "viveu",
+  "inicio": 47.41,
+  "fim": 47.805
+ },
+ {
+  "palavra": "até",
+  "inicio": 47.818,
+  "fim": 48.094
+ },
+ {
+  "palavra": "os",
+  "inicio": 48.107,
+  "fim": 48.239
+ },
+ {
+  "palavra": "cento",
+  "inicio": 48.252,
+  "fim": 48.568
+ },
+ {
+  "palavra": "e",
+  "inicio": 48.581,
+  "fim": 48.62
+ },
+ {
+  "palavra": "seis",
+  "inicio": 48.634,
+  "fim": 48.831
+ },
+ {
+  "palavra": "anos.",
+  "inicio": 48.844,
+  "fim": 49.371
+ },
+ {
+  "palavra": "E",
+  "inicio": 49.61,
+  "fim": 49.668
+ },
+ {
+  "palavra": "você,",
+  "inicio": 49.681,
+  "fim": 50.142
+ },
+ {
+  "palavra": "o",
+  "inicio": 50.457,
+  "fim": 50.563
+ },
+ {
+  "palavra": "que",
+  "inicio": 50.576,
+  "fim": 50.747
+ },
+ {
+  "palavra": "diria",
+  "inicio": 50.76,
+  "fim": 51.102
+ },
+ {
+  "palavra": "pra",
+  "inicio": 51.115,
+  "fim": 51.326
+ },
+ {
+  "palavra": "ele?",
+  "inicio": 51.339,
+  "fim": 51.655
+ }
+]
