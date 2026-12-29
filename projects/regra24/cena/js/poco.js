@@ -4,7 +4,7 @@ S(1,'dia','v',{z:[1.0,1.15],T:['DEVOLVE TUDO!','#ffe27a',{d:.7}],g:'d'},()=>{cam
 S(2,'dia','v',{z:[1.0,1.15],g:'d',y:1000},f=>{campoL();pocoP(540,1680,1.3,{luz:'#7ff0ff'});const u=cl(f/1);if(u<1)moeda(L(200,540,u),L(1100,1240,u)-Math.sin(u*3.14)*500);else bola(540+(f-1)*60,L(1240,700,Math.sin(cl((f-1)/1.2)*3.14)),84,t*5)});
 regra(3,[['ELE SEMPRE'],['LEVA ALGO',1],['EM TROCA!',1]]);
 S(4,'dia','v',{z:[1.0,1.15],g:'d'},()=>{campoL();pocoP(700,1660,1.05,{luz:'#7ff0ff'});C(300,1890,1.3,'amor','abraca');urso(480,1230,.7)});
-S(5,'medo','v',{z:[1.1,1.3],g:'m'},()=>{NT();C(540,1890,1.52,'esp'&&'feliz','n',{f:{sorri:1.6,arreg:.3}})});
+S(5,'medo','v',{z:[1.1,1.3],g:'m'},()=>{NT();C(540,1890,1.52,'feliz','n',{f:{sorri:1.6,arreg:.3}})});
 S(6,'cel','focoA',{z:[1.0,1.15],T:['MEU CACHORRO!','#8fe4ff',{d:.4}]},()=>foto(540,860,1.1,-.04,()=>{lz('dia');cao(-120,250,.85,{});C(180,600,.8,'feliz','n',{mudo:1})}));
 S(7,'dia','v',{z:[1.0,1.15],g:'d',sh:2},f=>{campoL();pocoP(540,1700,1.25,{luz:'#7ff0ff'});cao(540,1290-Math.sin(cl(f/1.6)*3.14)*350,.8,{pula:0})});
 S(8,'dia','v',{z:[1.05,1.2],g:'d'},()=>{campoL();cao(760,1720,.95,{pula:1,px:-1});C(300,1890,1.35,'feliz','alto',{f:{boca:.8}})});

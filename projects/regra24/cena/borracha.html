@@ -4,7 +4,7 @@ const bor=(x,y,k,r=0)=>{c.save();c.translate(x,y);c.rotate(r);c.scale(k,k);F(B(-
 const po2=(x,y,f)=>{for(let i=0;i<14;i++){const u=(f*.8+i/14)%1;F(E(x+Math.cos(i*2.4)*u*220,y+u*300-80,12*(1-u)+4),'#ffb0c8',{k:0,w:4})}};
 S(1,'dia','focoA',{z:[1.0,1.2],T:['APAGA TUDO!','#ff4a5a',{d:.8,ln:'#fff'}]},()=>{brilho(540,950,600,'#fff',.4);bor(540,950+Math.sin(t*2)*20,1.7,Math.sin(t*3)*.1)});
 S(2,'dia','esc',{z:[1.05,1.15],g:'d'},f=>{const u=cl(f/1.4);papel(560,980,1.0,-.05,['2+2=5','7x8=49','9-3=2'],{});c.save();c.beginPath();c.rect(240,560,640*u,860);c.clip();papel(560,980,1.0,-.05,[]);c.restore();bor(L(300,860,u),1000+Math.sin(t*20)*30,.8,-.3);po2(L(300,860,u),1060,f)});
-S(3,'dia','coz',{z:[1.05,1.2]},f=>{mesa(1330);prato(540,1400,1.6,{comida:0});const u=ss(f,.5,1.2);if(u<1)fant(1-u,()=>{for(const[x,q]of[[440,1],[540,1.25],[650,1]]){F(B(x-20*q,1310,40*q,90),'#8fd06a',{k:5,w:9});for(const[a,b]of[[-50,0],[50,0],[0,-46],[-26,-26],[28,-24]])F(E(x+a*q,1300+b*q,44*q),'#3fae5a',{k:8,w:10})}});bor(L(850,540,u),1240,.75,-.5);C(540,1000,.75,'feliz','n')});
+S(3,'dia','coz',{z:[1.05,1.2]},f=>{C(540,1330,.95,'feliz','n');mesa(1330);prato(540,1400,1.6,{comida:0});const u=ss(f,.5,1.2);if(u<1)fant(1-u,()=>{for(const[x,q]of[[440,1],[540,1.25],[650,1]]){F(B(x-20*q,1310,40*q,90),'#8fd06a',{k:5,w:9});for(const[a,b]of[[-50,0],[50,0],[0,-46],[-26,-26],[28,-24]])F(E(x+a*q,1300+b*q,44*q),'#3fae5a',{k:8,w:10})}});bor(L(850,540,u),1240,.75,-.5)});
 regra(4,[['NÃO APAGUE'],['QUEM TEM',1],['NOME!',1]]);
 S(5,'dia','esc',{z:[1.03,1.14],g:'d'},()=>{pe(DAVI2,740,1820,1.32,'feliz','ap',{mudo:1,flip:1,f:{boca:.4+.4*Math.abs(Math.sin(t*9)),olho:.05,feliz:1}});C(300,1890,1.35,'bravo','n',{f:{px:.7}})});
 S(6,'medo','esc',{z:[1.05,1.25],sh:3,g:'m',T:['APAGUEI ELE!','#ff4a5a',{d:.4,ln:'#fff'}]},f=>{const u=cl((f-.2)/1.3);c.save();c.beginPath();c.rect(-900,L(700,1950,u),3000,2000);c.clip();pe(DAVI2,540,1850,1.5,'susto','n',{mudo:1});c.restore();bor(540+Math.sin(t*22)*240,L(720,1800,u),1.1,-.3);po2(540,L(720,1800,u),f)});
@@ -14,10 +14,10 @@ S(10,'noite','noite',{z:[1.15,1.35],T:['NÃO LEMBRAVA...','#8fe4ff',{d:.7}]},()=
 S(11,'noite','noite',{z:[1.1,1.3],sh:2},()=>C(540,1890,1.52,'medo','ombro',{f:{choro:.5}}));
 S(12,'noite','dorm',{z:[1.0,1.08],sh:1},f=>corre(CAIO,L(60,700,f/1.8),1780,1.35));
 S(13,'ouro','v',{z:[1.0,1.15],y:900},f=>{fund([[0,'#3a7ae0'],[1,'#0c1a5a']]);papel(540,860,1.35,-.02,[]);const u=cl(f/2.8);c.save();c.beginPath();c.rect(100,350,900,L(0,1000,u));c.clip();pe(DAVI2,540,1230,.92,'feliz','n',{mudo:1});c.restore();c.save();c.translate(540+Math.sin(t*14)*200,L(360,1300,u));c.rotate(.6);F(B(-16,-260,32,230,6),'#ffc21f',{k:6,w:10});F(P('M-16 -30L16 -30L0 20Z'),'#fff4dc',{k:0,w:9});c.restore()});
-S(14,'ouro','v',{z:[1.1,1.25],y:1080,T:['DAVI!','#ffe27a',{d:.8}]},f=>{fund([[0,'#3a7ae0'],[1,'#0c1a5a']]);papel(540,860,1.35,-.02,[]);pe(DAVI2,540,1060,.75,'feliz','n',{mudo:1});txt('DAVI'.slice(0,Math.floor(f*5)),540,1230,170,'#d3203f',{w:0})});
+S(14,'ouro','v',{z:[1.1,1.25],y:1080,T:['DAVI!','#ffe27a',{d:.8}]},f=>{fund([[0,'#3a7ae0'],[1,'#0c1a5a']]);papel(540,860,1.35,-.02,[]);c.save();c.beginPath();c.rect(0,0,1080,1090);c.clip();pe(DAVI2,540,1160,.82,'feliz','n',{mudo:1});c.restore();txt('DAVI'.slice(0,Math.floor(f*5)),540,1230,170,'#d3203f',{w:0})});
 S(15,'noite','sala',{z:[1.0,1.2],y:950,sh:1},()=>batida(540,900,t,[I(15)+.1,I(15)+.5,I(15)+.9]));
 S(16,'dia','salaD',{z:[1.1,1.25],g:'d'},()=>{pe(DAVI2,540,1860,1.5,'feliz','oi')});
-S(17,'ouro','ruaO',{z:[1.03,1.12],g:'o'},()=>{pe(DAVI2,740,1840,1.35,'feliz','abraca',{flip:1,mudo:1});C(340,1890,1.38,'amor','abraca')});
+S(17,'ouro','ruaO',{z:[1.03,1.12],g:'o'},()=>{pe(DAVI2,790,1720,1.35,'feliz','n',{mudo:1});C(340,1890,1.38,'amor','abraca')});
 S(18,'dia','esc',{z:[1.05,1.15],g:'d',T:['JÁ QUIS?','#ffe27a',{ln:'#c4102f'}]},()=>{C(480,1890,1.5,'n','n');bor(850,1150,.8,-.2)});
 fim({l:'medo',bg:'esc',o:{g:'m'},a:'EU APAGUEI',b:'O MEU COLEGA!',fn(){c.save();c.beginPath();c.rect(400,980,900,1200);c.clip();pe(DAVI2,760,1700,1.4,'susto','n');c.restore();bor(760,960,.85,-.3);po2(760,900,1.3);lz('dia');C(250,1890,1.3,'medo','n',{f:{px:.8}})}});
 

@@ -13,7 +13,7 @@ S(11,'cel','focoA',{z:[1.0,1.15]},()=>foto(540,860,1.05,-.04,()=>{lz('dia');pe(A
 S(12,'noite','cor',{z:[1.0,1.1]},f=>{inteiro(CAIO,L(380,560,cl(f/3)),1640,1.1,{anda:1});inteiro(VO,L(620,860,cl(f/3)),1640,1.25,{anda:1,vel:7})});
 S(13,'noite','dormS',{z:[1.0,1.15]},()=>{AR(0);AVO(820,1900,1.25,'medo','n',{f:{px:-.8,v:-.4}})});
 S(14,'noite','dormS',{z:[1.1,1.35],y:900},()=>{AR(ss(t,I(14)+.2,I(14)+1.8)*.85,()=>{pe(ANT,0,-40,.95,'susto','n',{mudo:1});brilho(0,-300,500,'#ffe8a0',.6)})});
-S(15,'ouro','dormS',{z:[1.05,1.18],T:['ACHEI VOCÊ!','#ffe27a',{d:1.4}]},()=>{pe(ANT,310,1760,1.15,'feliz','n',{f:{px:.5}});AVO(720,1880,1.42,'emo','ap',{flip:1})});
+S(15,'ouro','dormS',{z:[1.05,1.18],T:['ACHEI VOCÊ!','#ffe27a',{d:1.4}]},()=>{pe(ANT,310,1760,1.15,'feliz','n',{f:{px:.5}});AVO(740,1880,1.4,'emo','oi')});
 S(16,'ouro','dormS',{z:[1.2,1.35],T:['DEMOROU, HEIN?','#9fe88a',{d:.4}]},()=>pe(ANT,540,1860,1.6,'feliz','ombro'));
 S(17,'ouro','dormS',{z:[1.0,1.2],y:1000},f=>{const u=ss(f,.6,2);if(u<1)fant(1-u,()=>pe(ANT,540,1700,1.4,'amor','alto'));for(let i=0;i<16;i++){const a=i*.4,r=u*620;brilho(540+Math.cos(a)*r*.7,1200-u*500+Math.sin(a)*r,90,'#ffe27a',.9*(1-u*.6))}brilho(540,1100,800*(.3+u),'#fff0a0',.7);AVO(870,1900,1.05,'choro','n',{f:{px:-.6}})});
 S(18,'noite','dorm',{z:[1.05,1.15],T:['DEVE PRA QUEM?','#ffe27a',{ln:'#c4102f'}]},()=>C(540,1890,1.52,'n','ap'));

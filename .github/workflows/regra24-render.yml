@@ -1,0 +1,41 @@
+name: Regra24 render
+on:
+  push:
+    branches: [claude/vinte-quatro-videos]
+    paths: ['projects/regra24/render.txt']
+permissions: {contents: write}
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs: {ids: "${{ steps.i.outputs.ids }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: i
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          echo "ids=$(python3 -c "import json;print(json.dumps(open('projects/regra24/render.txt').read().split()))")" >> $GITHUB_OUTPUT
+          gh release view regra24 >/dev/null 2>&1 || gh release create regra24 --prerelease --target "$GITHUB_SHA" --title "A Regra Proibida 24" --notes "Vídeos do canal A Regra Proibida"
+  video:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: {fail-fast: false, matrix: {id: "${{ fromJson(needs.lista.outputs.ids) }}"}}
+    defaults: {run: {working-directory: projects/regra24/cena}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-numpy) >/dev/null
+          (cd ../../.. && npm install --no-audit --no-fund); ln -sfn ../../../node_modules node_modules; /usr/bin/python3 gera.py
+          K=${{ matrix.id }}; export P=$K; mkdir -p out
+          D=$(python3 -c "import json;d=json.load(open('$K/voz.json'))['duracao']+.55;print(round(d*30)/30)")
+          T=($(python3 -c "n=round($D*30);print(*[round(n*i/4)/30 for i in range(5)])"))
+          PIDS=(); for i in 0 1 2 3; do node go.mjs v out/$i.mp4 ${T[$i]} ${T[$((i+1))]} & PIDS+=($!); done; for p in ${PIDS[@]}; do wait $p; done
+          /usr/bin/python3 som.py $K $D
+          for i in 0 1 2 3; do echo "file $i.mp4"; done > out/l.txt
+          ffmpeg -y -loglevel error -f concat -i out/l.txt -i $K/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -t $D -movflags +faststart out/$K.mp4
+          C=$(python3 -c "print($D-1/30)"); node go.mjs q $C; mv $K$C.jpg out/$K.jpg
+          ffprobe -v error -show_entries stream=codec_name,width,height,duration,nb_frames -of csv=p=0 out/$K.mp4; ls -la out
+          gh release upload regra24 out/$K.mp4 out/$K.jpg --clobber

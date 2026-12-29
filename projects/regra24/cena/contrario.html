@@ -1,0 +1,26 @@
+<!doctype html><meta charset=utf8><body><script type=module>
+import{roda,B,C,CAIO,E,F,LN,M,MAE,P,S,c,cabeca,dorm,lz,mao,memb,pe,po,regra,t}from'./kit.js';import{MKID,VELHA,inteiro,livroA}from'./ext.js';let CP;const fim=o=>CP=o;
+const MN=(x,y,k,fa='n',po='n',e={})=>pe(MKID,x,y,k,fa,po,e);
+S(1,'noite','focoA',{z:[1.0,1.12],T:['NASCE VELHO!','#8fe4ff',{d:.6}]},()=>{const i=Math.floor((t%4)/1);inteiro(VELHA,180,1500,.95,{});inteiro(MAE,450,1500,.95,{});inteiro({...MKID},720,1500,1.0,{});inteiro({...MKID,cab:MAE.cab},930,1500,.62,{});c.lineCap='round';for(const[w,q]of[[38,LN],[20,'#ffd23c']]){c.lineWidth=w;c.strokeStyle=q;c.beginPath();c.moveTo(160,1660);c.lineTo(900,1660);c.moveTo(820,1600);c.lineTo(900,1660);c.lineTo(820,1720);c.stroke()}});
+S(2,'ouro','dormD',{z:[1.03,1.12],g:'o'},()=>{M(540,1880,1.45,'amor','segura');c.save();c.translate(540,1450);c.rotate(-.15);F(E(0,60,190,130),'#8fd8ff',{k:16,w:13});c.scale(.52,.52);cabeca({...CAIO,kid:1},{olho:.05,sorri:.6});c.restore()});
+S(3,'dia','dormD',{z:[1.1,1.3],g:'d',T:['ELA TEM 6!','#ffb0dc',{d:.5}]},()=>MN(540,1860,1.7,'feliz','oi',{mudo:1}));
+S(4,'ouro','salaD',{z:[1.0,1.1],g:'o'},()=>{M(720,1850,1.35,'feliz','segura',{mudo:1,f:{py:.7,px:-.5}});pe({...CAIO,kid:1},330,1890,1.3,'feliz','n',{f:{px:.6}})});
+const TEN=(x,y,k,cr)=>{c.save();c.translate(x,y);c.scale(k,k);F(P('M-240 60C-250 -60 -160 -90 -60 -80L40 -150C100 -120 90 -40 160 -20C260 0 280 60 260 90L-230 90Z'),cr,{k:18,w:14});F(B(-250,74,520,50,20),'#fff',{k:6,w:13});for(let i=0;i<3;i++){c.lineWidth=14;c.strokeStyle='#fff';c.beginPath();c.moveTo(-10+i*42,-90+i*26);c.lineTo(50+i*42,-130+i*30);c.stroke()}c.lineWidth=12;c.strokeStyle='#fff';c.stroke(E(-20,-120,50,24,-.5));c.stroke(E(60,-130,50,24,.4));c.restore()};
+S(5,'dia','salaD',{z:[1.1,1.25],y:1250,g:'d'},()=>{TEN(540,1400,1.5,'#ffb0dc');mao(360,1230+Math.sin(t*4)*14,.8,CAIO.pele,'aberta',2.6);mao(760,1230-Math.sin(t*4)*14,-.8,CAIO.pele,'aberta',2.6)});
+regra(6,[['UM DIA'],['ELES',1],['ESQUECEM!',1]]);
+S(7,'cel','salaD',{z:[1.1,1.3],T:['CADÊ MINHA MÃE?','#ffb0dc',{d:.6}]},()=>MN(540,1860,1.72,'triste','n'));
+S(8,'cel','focoA',{z:[1.1,1.3]},()=>C(540,1890,1.55,'choro','peito',{f:{olho:.6}}));
+S(9,'ouro','salaD',{z:[1.03,1.14],g:'o'},()=>{MN(770,1690,1.28,'n','n',{f:{px:-.7}});C(330,1890,1.38,'emo','n',{f:{px:.6}})});
+S(10,'ouro','dorm',{z:[1.1,1.25]},()=>MN(540,1860,1.7,'feliz','frente'));
+S(11,'noite','dorm',{z:[1.03,1.14]},()=>{livroA(560,1330,.42);C(350,1890,1.35,'feliz','abraca');MN(790,1830,1.2,'feliz','n',{f:{px:-.6}})});
+S(12,'noite','focoA',{z:[1.0,1.15]},()=>{livroA(540,880,.95,[],[],{r:-.03});c.save();c.translate(290,850);c.scale(.78,.78);cabeca({...CAIO,kid:1},{arreg:.4,sob:-.5});c.restore();c.fillStyle='#1a1450';c.fill(B(600,640,360,460,14));for(const s of[-1,1]){c.fillStyle='#fff';c.fill(E(780+s*56,840,34,40))}});
+S(13,'noite','dorm',{z:[1.2,1.45],y:1250},()=>{memb([[60,1900],[260,1600],[430,1330]],170,140,'#ffc21f');mao(460,1290,.8,CAIO.pele,'aponta',2.8);memb([[1050,1900],[860,1600],[700,1400]],110,90,'#2fa5a0');mao(670,1360,-.9,MKID.pele,'punho',1.9)});
+S(14,'noite','dorm',{z:[1.2,1.35]},()=>MN(540,1860,1.7,'triste','n',{f:{brilha:1}}));
+S(15,'ouro','dorm',{z:[1.15,1.3]},()=>C(540,1890,1.52,'emo','n'));
+const COL=(a,b)=>{pe(a,540,1870,1.45,'amor','n',{mudo:1,sem:3,f:{olho:.45,py:.8,feliz:0,sorri:.9}});c.save();c.translate(560,1470);F(E(150,170,300,170,.1),b.roupa,{k:18,w:14});c.rotate(-.35);c.scale(.85,.85);cabeca(b,{olho:.05,sorri:.7});c.restore();memb([[250,1260],[300,1640],[640,1720]],150,130,a.roupa);mao(660,1720,1.5,a.pele,'aberta',1.9)};
+S(16,'noite','dorm',{z:[1.0,1.12],y:1150},()=>COL(CAIO,MKID));
+S(17,'ouro','dormD',{z:[1.0,1.12],y:1150,g:'o',T:['IGUAL EU!','#ffe27a',{d:.3}]},()=>COL(MAE,{...CAIO,kid:1}));
+S(18,'noite','dorm',{z:[1.05,1.15],T:['JÁ CUIDOU?','#ffe27a',{ln:'#c4102f'}]},()=>{MN(790,1840,1.2,'feliz','n');C(380,1890,1.42,'n','peito',{f:{px:0}})});
+fim({l:'ouro',bg:'dorm',a:'MINHA MÃE',b:'TEM 6 ANOS!',fn(){lz('dia');MN(750,1780,1.5,'feliz','oi');C(300,1890,1.38,'emo','n',{f:{px:.7}})}});
+
+roda('contrario',CP).catch(e=>console.error(String(e.stack||e)))</script>

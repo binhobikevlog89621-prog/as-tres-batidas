@@ -1,6 +1,6 @@
 const BI='#7a5aff';
 const EMB=(o={})=>{fund([[0,'#0c0a30'],[1,'#07041c']]);F(B(-100,200,1300,330,20),'#a8643c',{k:18,w:14});F(B(-100,60,1300,180,40),'#ff7a5a',{k:18,w:14});c.fillStyle='#2a2060';c.fillRect(-900,1420,2900,900);for(let i=0;i<5;i++)F(P('M0 0Q40 -30 80 0Q60 30 0 0Z',),'#8a8ab0',{k:0,w:0})};
-S(1,'noite','dormS',{z:[1.0,1.15],T:['UM BILHETE!','#ffe27a',{d:.8}]},()=>{F(B(150,1260,780,340,120),'#fff',{k:20,w:14});papel(540,1200,.62,-.06,['Oi, Caio'],{});for(let i=0;i<8;i++)brilho(300+i*70,1050+Math.sin(t*2+i)*80,50,'#ffe27a',.7);C(540,980,.7,'feliz','n')});
+S(1,'noite','dormS',{z:[1.0,1.15],T:['UM BILHETE!','#ffe27a',{d:.8}]},()=>{C(540,1480,1.05,'feliz','n',{f:{py:.6}});F(B(150,1260,780,900,120),'#fff',{k:20,w:14});papel(540,1330,.62,-.06,['Oi, Caio'],{});for(let i=0;i<8;i++)brilho(300+i*70,1050+Math.sin(t*2+i)*80,50,'#ffe27a',.7);});
 S(2,'noite','foco',{z:[1,1.12]},f=>papel(540,850,1.35,-.03,['Esse dente','não é','seu!'],{n:Math.floor(f*14)}));
 S(3,'noite','dorm',{z:[1.1,1.25]},()=>{C(480,1890,1.5,'susto','n');denteP(860,1180,.9)});
 regra(5,[['DENTE ACHADO:'],['A GENTE',0],['DEVOLVE!',1]]);

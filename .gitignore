@@ -8,3 +8,7 @@ projects/_teste-voz/
 *.log
 projects/l24-*/meta.json
 projects/l24-*/*.wav
+projects/r24-*/*.wav
+projects/l25-*/*.wav
+projects/l25-*/meta.json
+projects/regra24/cena/st/
