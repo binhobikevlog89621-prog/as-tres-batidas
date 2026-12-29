@@ -348,10 +348,10 @@ c No meu braço, ainda tinha um coração!
 c Como assim?
 c Eu devia ter gastado a última!
 c Aí eu puxei a manga dela.
-c Ela tinha três corações riscados, e só um inteiro.
+c Ela tinha dois corações riscados, e só um inteiro.
 m A gente pode dar pra quem a gente ama, filho.
 c Não foram duas vidas que eu gastei.
-c Foram cinco!
+c Foram quatro!
 c Desce da árvore, e abraça a sua mãe hoje.
 ## segredo
 c Na minha escola, cada segredo vira um bicho dentro da mochila!
