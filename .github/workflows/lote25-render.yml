@@ -34,7 +34,7 @@ jobs:
           D=$(python3 -c "import json;print(round(json.load(open('d/${{ matrix.id }}/meta.json'))['fim']*30)/30)")
           A=$(python3 -c "print(round($D*30*${{ matrix.p }}/4*2)/30)"); 
           B1=$(python3 -c "d=round($D*30);p=${{ matrix.p }};print(round(d*(2*p)/4)/30)"); B2=$(python3 -c "d=round($D*30);p=${{ matrix.p }};print(round(d*(2*p+1)/4)/30)"); B3=$(python3 -c "d=round($D*30);p=${{ matrix.p }};print(round(d*(2*p+2)/4)/30)")
-          node go.mjs ${{ matrix.id }} v a.mp4 $B1 $B2 & X=$!; node go.mjs ${{ matrix.id }} v b.mp4 $B2 $B3; wait $X
+          r(){ for n in 1 2 3; do timeout 660 node go.mjs $1 v $2 $3 $4 && return 0; echo DENOVO $n; done; return 1; }; r ${{ matrix.id }} a.mp4 $B1 $B2 & X=$!; r ${{ matrix.id }} b.mp4 $B2 $B3; wait $X
           mkdir -p out; mv a.mp4 out/${{ matrix.id }}-$((2*${{ matrix.p }})).mp4; mv b.mp4 out/${{ matrix.id }}-$((2*${{ matrix.p }}+1)).mp4
       - uses: actions/upload-artifact@v4
         with: {name: "p-${{ matrix.id }}-${{ matrix.p }}", path: projects/lote25/cena/out/, retention-days: 2}
