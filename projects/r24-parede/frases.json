@@ -1,0 +1,110 @@
+[
+ {
+  "n": 1,
+  "texto": "Toda noite, o meu cachorro abana o rabo pra parede!",
+  "inicio": 0,
+  "fim": 3.14
+ },
+ {
+  "n": 2,
+  "texto": "Não tem nada ali.",
+  "inicio": 3.56,
+  "fim": 5.4
+ },
+ {
+  "n": 3,
+  "texto": "Só uma parede branca!",
+  "inicio": 5.4,
+  "fim": 6.78
+ },
+ {
+  "n": 4,
+  "texto": "A dona da casa avisou: não mexa nela.",
+  "inicio": 7.2,
+  "fim": 9.42
+ },
+ {
+  "n": 5,
+  "texto": "Mas ele deitava ali, e dormia feliz.",
+  "inicio": 9.9,
+  "fim": 11.96
+ },
+ {
+  "n": 6,
+  "texto": "Um dia, eu encostei o ouvido.",
+  "inicio": 12.62,
+  "fim": 14.56
+ },
+ {
+  "n": 7,
+  "texto": "E ouvi um latido, bem fraquinho!",
+  "inicio": 15,
+  "fim": 17.5
+ },
+ {
+  "n": 8,
+  "texto": "Eu peguei o martelo, e abri um buraco.",
+  "inicio": 17.5,
+  "fim": 19.66
+ },
+ {
+  "n": 9,
+  "texto": "Lá dentro, tinha uma caixa.",
+  "inicio": 20.08,
+  "fim": 21.76
+ },
+ {
+  "n": 10,
+  "texto": "Dentro da caixa, uma coleira antiga, e uma cartinha.",
+  "inicio": 22.14,
+  "fim": 25.44
+ },
+ {
+  "n": 11,
+  "texto": "Esse foi o melhor cachorro do mundo!",
+  "inicio": 25.92,
+  "fim": 27.9
+ },
+ {
+  "n": 12,
+  "texto": "Quem achar, por favor, brinca com ele.",
+  "inicio": 27.9,
+  "fim": 30.64
+ },
+ {
+  "n": 13,
+  "texto": "Eu olhei pra trás.",
+  "inicio": 31.12,
+  "fim": 32.42
+ },
+ {
+  "n": 14,
+  "texto": "O meu cachorro tava correndo em círculos.",
+  "inicio": 32.82,
+  "fim": 35.24
+ },
+ {
+  "n": 15,
+  "texto": "E tinha outra bolinha rolando sozinha!",
+  "inicio": 35.24,
+  "fim": 38.16
+ },
+ {
+  "n": 16,
+  "texto": "Agora, todo dia eu jogo duas bolinhas.",
+  "inicio": 38.62,
+  "fim": 41.04
+ },
+ {
+  "n": 17,
+  "texto": "E as duas voltam!",
+  "inicio": 41.54,
+  "fim": 43.08
+ },
+ {
+  "n": 18,
+  "texto": "E o seu bicho, já olhou pro nada hoje?",
+  "inicio": 43.34,
+  "fim": 45.9
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "n": 1,
+  "texto": "A fada do dente me deixou um bilhete!",
+  "inicio": 0,
+  "fim": 2.5
+ },
+ {
+  "n": 2,
+  "texto": "Tava escrito: esse dente não é seu.",
+  "inicio": 2.98,
+  "fim": 5.62
+ },
+ {
+  "n": 3,
+  "texto": "Como assim?",
+  "inicio": 5.62,
+  "fim": 6.16
+ },
+ {
+  "n": 4,
+  "texto": "Eu achei ele debaixo da minha cama!",
+  "inicio": 6.78,
+  "fim": 8.96
+ },
+ {
+  "n": 5,
+  "texto": "Aqui em casa, a regra é clara: dente achado, a gente devolve.",
+  "inicio": 9.48,
+  "fim": 13.38
+ },
+ {
+  "n": 6,
+  "texto": "Mas eu queria a moeda.",
+  "inicio": 13.82,
+  "fim": 15.2
+ },
+ {
+  "n": 7,
+  "texto": "Na segunda noite, veio outro bilhete.",
+  "inicio": 15.72,
+  "fim": 18.18
+ },
+ {
+  "n": 8,
+  "texto": "Ele quer de volta.",
+  "inicio": 18.68,
+  "fim": 19.84
+ },
+ {
+  "n": 9,
+  "texto": "Ele quem?",
+  "inicio": 20.42,
+  "fim": 20.86
+ },
+ {
+  "n": 10,
+  "texto": "Eu ouvi um barulho embaixo da cama.",
+  "inicio": 21.32,
+  "fim": 23.72
+ },
+ {
+  "n": 11,
+  "texto": "Olhei bem devagar.",
+  "inicio": 24.24,
+  "fim": 25.36
+ },
+ {
+  "n": 12,
+  "texto": "Tinha dois olhos enormes, e um sorriso com um buraquinho no meio!",
+  "inicio": 25.36,
+  "fim": 29.56
+ },
+ {
+  "n": 13,
+  "texto": "Você viu o meu dente?",
+  "inicio": 30.06,
+  "fim": 31.3
+ },
+ {
+  "n": 14,
+  "texto": "Eu devolvi, tremendo.",
+  "inicio": 31.84,
+  "fim": 33.74
+ },
+ {
+  "n": 15,
+  "texto": "Ele encaixou, e sorriu.",
+  "inicio": 33.74,
+  "fim": 35.4
+ },
+ {
+  "n": 16,
+  "texto": "Obrigado, eu não conseguia assustar ninguém assim!",
+  "inicio": 35.82,
+  "fim": 38.64
+ },
+ {
+  "n": 17,
+  "texto": "E deixou uma moeda no meu travesseiro.",
+  "inicio": 38.64,
+  "fim": 41.46
+ },
+ {
+  "n": 18,
+  "texto": "E você, tem coragem de olhar embaixo da sua cama?",
+  "inicio": 41.46,
+  "fim": 44.94
+ }
+]

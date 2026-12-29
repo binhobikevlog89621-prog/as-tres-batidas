@@ -1,0 +1,13 @@
+{
+  "provedor": "kokoro",
+  "audio": "narracao.wav",
+  "duracao": 48.37,
+  "palavras": 124,
+  "frases": 18,
+  "reservaDe": "edge",
+  "motivoReserva": "Edge TTS falhou depois de 4 tentativas: ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md",
+  "voz": "pm_alex",
+  "coberturaTempos": 0.935,
+  "tempoSintese": 9.55,
+  "geradoEm": "2026-12-29T18:21:05.897Z"
+}

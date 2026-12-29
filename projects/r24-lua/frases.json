@@ -1,0 +1,116 @@
+[
+ {
+  "n": 1,
+  "texto": "A lua piscou pra mim!",
+  "inicio": 0,
+  "fim": 1.4
+ },
+ {
+  "n": 2,
+  "texto": "Eu juro, ela fechou e abriu!",
+  "inicio": 1.78,
+  "fim": 3.7
+ },
+ {
+  "n": 3,
+  "texto": "Aqui, em noite de lua cheia, ninguém pode olhar pra cima.",
+  "inicio": 4.06,
+  "fim": 7.5
+ },
+ {
+  "n": 4,
+  "texto": "A minha mãe fecha todas as janelas.",
+  "inicio": 7.96,
+  "fim": 10.26
+ },
+ {
+  "n": 5,
+  "texto": "Se ela perceber que você viu, ela procura você.",
+  "inicio": 10.8,
+  "fim": 13.62
+ },
+ {
+  "n": 6,
+  "texto": "Só que eu já tinha visto.",
+  "inicio": 14.16,
+  "fim": 15.64
+ },
+ {
+  "n": 7,
+  "texto": "Na outra noite, a luz entrou pelo buraco da cortina.",
+  "inicio": 16.18,
+  "fim": 19.44
+ },
+ {
+  "n": 8,
+  "texto": "E foi andando pelo meu quarto!",
+  "inicio": 19.9,
+  "fim": 21.76
+ },
+ {
+  "n": 9,
+  "texto": "Passou pela cama.",
+  "inicio": 22.28,
+  "fim": 23.3
+ },
+ {
+  "n": 10,
+  "texto": "Passou pelo armário.",
+  "inicio": 23.92,
+  "fim": 25.12
+ },
+ {
+  "n": 11,
+  "texto": "E parou em mim!",
+  "inicio": 25.58,
+  "fim": 26.52
+ },
+ {
+  "n": 12,
+  "texto": "Eu abri a janela, tremendo.",
+  "inicio": 26.9,
+  "fim": 28.92
+ },
+ {
+  "n": 13,
+  "texto": "O que você quer?",
+  "inicio": 28.92,
+  "fim": 30.34
+ },
+ {
+  "n": 14,
+  "texto": "Faz mil anos que ninguém olha nos meus olhos.",
+  "inicio": 30.92,
+  "fim": 33.44
+ },
+ {
+  "n": 15,
+  "texto": "Ela só tava sozinha!",
+  "inicio": 34.02,
+  "fim": 35.52
+ },
+ {
+  "n": 16,
+  "texto": "Agora, toda noite eu dou tchau pra ela.",
+  "inicio": 36.02,
+  "fim": 38.48
+ },
+ {
+  "n": 17,
+  "texto": "E ela pisca de volta!",
+  "inicio": 38.94,
+  "fim": 40.36
+ },
+ {
+  "n": 18,
+  "texto": "Só tem um problema.",
+  "inicio": 40.98,
+  "fim": 42.14
+ },
+ {
+  "n": 19,
+  "texto": "Se a lua é um olho, cadê o outro?",
+  "inicio": 42.82,
+  "fim": 44.58
+ }
+]

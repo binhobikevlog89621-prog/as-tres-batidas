@@ -1,0 +1,128 @@
+[
+ {
+  "n": 1,
+  "texto": "O último vagão desse metrô não para em nenhuma estação!",
+  "inicio": 0,
+  "fim": 3.4
+ },
+ {
+  "n": 2,
+  "texto": "Todo mundo sabe a regra: nunca entre nele.",
+  "inicio": 3.76,
+  "fim": 6.18
+ },
+ {
+  "n": 3,
+  "texto": "Só que eu tava com pressa.",
+  "inicio": 6.58,
+  "fim": 8.24
+ },
+ {
+  "n": 4,
+  "texto": "A porta fechou, e ficou tudo em silêncio.",
+  "inicio": 8.66,
+  "fim": 11.08
+ },
+ {
+  "n": 5,
+  "texto": "Lá dentro, as pessoas nem piscavam.",
+  "inicio": 11.52,
+  "fim": 13.74
+ },
+ {
+  "n": 6,
+  "texto": "Moça, pra onde vai esse trem?",
+  "inicio": 14.28,
+  "fim": 15.92
+ },
+ {
+  "n": 7,
+  "texto": "Eu esqueci.",
+  "inicio": 15.92,
+  "fim": 17.32
+ },
+ {
+  "n": 8,
+  "texto": "Ninguém lembrava pra onde tava indo!",
+  "inicio": 17.8,
+  "fim": 20.24
+ },
+ {
+  "n": 9,
+  "texto": "E eu também comecei a esquecer.",
+  "inicio": 20.7,
+  "fim": 22.8
+ },
+ {
+  "n": 10,
+  "texto": "O meu bairro.",
+  "inicio": 23.26,
+  "fim": 24.5
+ },
+ {
+  "n": 11,
+  "texto": "A minha escola.",
+  "inicio": 24.5,
+  "fim": 25.32
+ },
+ {
+  "n": 12,
+  "texto": "O meu nome!",
+  "inicio": 25.98,
+  "fim": 26.62
+ },
+ {
+  "n": 13,
+  "texto": "Aí um velhinho segurou a minha mão.",
+  "inicio": 27.02,
+  "fim": 29.14
+ },
+ {
+  "n": 14,
+  "texto": "Caio, a sua mãe tá te esperando pro jantar.",
+  "inicio": 29.14,
+  "fim": 32.42
+ },
+ {
+  "n": 15,
+  "texto": "Ele puxou a alavanca, e o trem parou!",
+  "inicio": 32.84,
+  "fim": 34.94
+ },
+ {
+  "n": 16,
+  "texto": "Desce, menino, corre!",
+  "inicio": 34.94,
+  "fim": 36.68
+ },
+ {
+  "n": 17,
+  "texto": "Eu pulei, e a porta fechou.",
+  "inicio": 37.32,
+  "fim": 38.88
+ },
+ {
+  "n": 18,
+  "texto": "Em casa, eu vi uma foto antiga na parede.",
+  "inicio": 39.34,
+  "fim": 42.12
+ },
+ {
+  "n": 19,
+  "texto": "Era ele.",
+  "inicio": 42.6,
+  "fim": 43.76
+ },
+ {
+  "n": 20,
+  "texto": "Era o meu avô, que eu nunca conheci!",
+  "inicio": 43.76,
+  "fim": 45.76
+ },
+ {
+  "n": 21,
+  "texto": "E você, ia entrar nesse vagão?",
+  "inicio": 46.14,
+  "fim": 48.14
+ }
+]

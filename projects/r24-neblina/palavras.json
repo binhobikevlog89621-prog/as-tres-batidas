@@ -1,0 +1,617 @@
+[
+ {
+  "palavra": "Quando",
+  "inicio": 0.0,
+  "fim": 0.179
+ },
+ {
+  "palavra": "a",
+  "inicio": 0.189,
+  "fim": 0.232
+ },
+ {
+  "palavra": "neblina",
+  "inicio": 0.243,
+  "fim": 0.653
+ },
+ {
+  "palavra": "chega,",
+  "inicio": 0.664,
+  "fim": 1.051
+ },
+ {
+  "palavra": "todo",
+  "inicio": 1.192,
+  "fim": 1.472
+ },
+ {
+  "palavra": "mundo",
+  "inicio": 1.482,
+  "fim": 1.827
+ },
+ {
+  "palavra": "tem",
+  "inicio": 1.838,
+  "fim": 1.967
+ },
+ {
+  "palavra": "que",
+  "inicio": 1.978,
+  "fim": 2.064
+ },
+ {
+  "palavra": "dar",
+  "inicio": 2.075,
+  "fim": 2.215
+ },
+ {
+  "palavra": "as",
+  "inicio": 2.226,
+  "fim": 2.345
+ },
+ {
+  "palavra": "mãos!",
+  "inicio": 2.355,
+  "fim": 2.786
+ },
+ {
+  "palavra": "É",
+  "inicio": 3.02,
+  "fim": 3.122
+ },
+ {
+  "palavra": "a",
+  "inicio": 3.133,
+  "fim": 3.176
+ },
+ {
+  "palavra": "regra",
+  "inicio": 3.187,
+  "fim": 3.478
+ },
+ {
+  "palavra": "daqui:",
+  "inicio": 3.489,
+  "fim": 3.769
+ },
+ {
+  "palavra": "não",
+  "inicio": 4.006,
+  "fim": 4.222
+ },
+ {
+  "palavra": "solte",
+  "inicio": 4.232,
+  "fim": 4.577
+ },
+ {
+  "palavra": "até",
+  "inicio": 4.588,
+  "fim": 4.782
+ },
+ {
+  "palavra": "a",
+  "inicio": 4.793,
+  "fim": 4.825
+ },
+ {
+  "palavra": "sirene",
+  "inicio": 4.836,
+  "fim": 5.17
+ },
+ {
+  "palavra": "tocar.",
+  "inicio": 5.181,
+  "fim": 5.515
+ },
+ {
+  "palavra": "Ontem,",
+  "inicio": 5.8,
+  "fim": 6.128
+ },
+ {
+  "palavra": "ela",
+  "inicio": 6.354,
+  "fim": 6.537
+ },
+ {
+  "palavra": "veio",
+  "inicio": 6.548,
+  "fim": 6.774
+ },
+ {
+  "palavra": "muito",
+  "inicio": 6.785,
+  "fim": 7.184
+ },
+ {
+  "palavra": "rápido.",
+  "inicio": 7.195,
+  "fim": 7.593
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 7.84,
+  "fim": 7.975
+ },
+ {
+  "palavra": "tava",
+  "inicio": 7.986,
+  "fim": 8.233
+ },
+ {
+  "palavra": "no",
+  "inicio": 8.244,
+  "fim": 8.33
+ },
+ {
+  "palavra": "quintal,",
+  "inicio": 8.341,
+  "fim": 8.74
+ },
+ {
+  "palavra": "com",
+  "inicio": 9.009,
+  "fim": 9.16
+ },
+ {
+  "palavra": "a",
+  "inicio": 9.171,
+  "fim": 9.201
+ },
+ {
+  "palavra": "minha",
+  "inicio": 9.203,
+  "fim": 9.397
+ },
+ {
+  "palavra": "mãe",
+  "inicio": 9.408,
+  "fim": 9.667
+ },
+ {
+  "palavra": "e",
+  "inicio": 9.677,
+  "fim": 9.71
+ },
+ {
+  "palavra": "o",
+  "inicio": 9.72,
+  "fim": 9.753
+ },
+ {
+  "palavra": "meu",
+  "inicio": 9.764,
+  "fim": 9.914
+ },
+ {
+  "palavra": "irmão.",
+  "inicio": 9.925,
+  "fim": 10.227
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 10.47,
+  "fim": 10.594
+ },
+ {
+  "palavra": "não",
+  "inicio": 10.605,
+  "fim": 10.788
+ },
+ {
+  "palavra": "via",
+  "inicio": 10.799,
+  "fim": 11.003
+ },
+ {
+  "palavra": "nem",
+  "inicio": 11.014,
+  "fim": 11.208
+ },
+ {
+  "palavra": "o",
+  "inicio": 11.219,
+  "fim": 11.262
+ },
+ {
+  "palavra": "meu",
+  "inicio": 11.273,
+  "fim": 11.424
+ },
+ {
+  "palavra": "próprio",
+  "inicio": 11.434,
+  "fim": 11.801
+ },
+ {
+  "palavra": "pé!",
+  "inicio": 11.812,
+  "fim": 12.049
+ },
+ {
+  "palavra": "Segurei",
+  "inicio": 12.29,
+  "fim": 12.716
+ },
+ {
+  "palavra": "uma",
+  "inicio": 12.726,
+  "fim": 12.856
+ },
+ {
+  "palavra": "mão",
+  "inicio": 12.867,
+  "fim": 13.05
+ },
+ {
+  "palavra": "de",
+  "inicio": 13.06,
+  "fim": 13.157
+ },
+ {
+  "palavra": "cada",
+  "inicio": 13.168,
+  "fim": 13.405
+ },
+ {
+  "palavra": "lado.",
+  "inicio": 13.416,
+  "fim": 13.75
+ },
+ {
+  "palavra": "Mãe,",
+  "inicio": 14.0,
+  "fim": 14.253
+ },
+ {
+  "palavra": "você",
+  "inicio": 14.512,
+  "fim": 14.76
+ },
+ {
+  "palavra": "tá",
+  "inicio": 14.771,
+  "fim": 14.921
+ },
+ {
+  "palavra": "aí?",
+  "inicio": 14.932,
+  "fim": 15.158
+ },
+ {
+  "palavra": "Ela",
+  "inicio": 15.43,
+  "fim": 15.608
+ },
+ {
+  "palavra": "apertou",
+  "inicio": 15.619,
+  "fim": 16.028
+ },
+ {
+  "palavra": "a",
+  "inicio": 16.039,
+  "fim": 16.071
+ },
+ {
+  "palavra": "minha",
+  "inicio": 16.082,
+  "fim": 16.287
+ },
+ {
+  "palavra": "mão.",
+  "inicio": 16.297,
+  "fim": 16.545
+ },
+ {
+  "palavra": "Mano,",
+  "inicio": 16.77,
+  "fim": 17.077
+ },
+ {
+  "palavra": "você",
+  "inicio": 17.39,
+  "fim": 17.648
+ },
+ {
+  "palavra": "tá",
+  "inicio": 17.659,
+  "fim": 17.788
+ },
+ {
+  "palavra": "aí?",
+  "inicio": 17.799,
+  "fim": 18.047
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 18.31,
+  "fim": 18.477
+ },
+ {
+  "palavra": "apertou",
+  "inicio": 18.488,
+  "fim": 18.94
+ },
+ {
+  "palavra": "também!",
+  "inicio": 18.951,
+  "fim": 19.361
+ },
+ {
+  "palavra": "A",
+  "inicio": 19.58,
+  "fim": 19.66
+ },
+ {
+  "palavra": "gente",
+  "inicio": 19.671,
+  "fim": 19.951
+ },
+ {
+  "palavra": "esperou,",
+  "inicio": 19.962,
+  "fim": 20.425
+ },
+ {
+  "palavra": "e",
+  "inicio": 20.619,
+  "fim": 20.695
+ },
+ {
+  "palavra": "esperou.",
+  "inicio": 20.705,
+  "fim": 21.126
+ },
+ {
+  "palavra": "Aí",
+  "inicio": 21.37,
+  "fim": 21.612
+ },
+ {
+  "palavra": "eu",
+  "inicio": 21.623,
+  "fim": 21.72
+ },
+ {
+  "palavra": "ouvi",
+  "inicio": 21.731,
+  "fim": 22.0
+ },
+ {
+  "palavra": "a",
+  "inicio": 22.011,
+  "fim": 22.108
+ },
+ {
+  "palavra": "voz",
+  "inicio": 22.119,
+  "fim": 22.378
+ },
+ {
+  "palavra": "dela,",
+  "inicio": 22.388,
+  "fim": 22.701
+ },
+ {
+  "palavra": "lá",
+  "inicio": 22.906,
+  "fim": 23.024
+ },
+ {
+  "palavra": "longe.",
+  "inicio": 23.035,
+  "fim": 23.423
+ },
+ {
+  "palavra": "Caio,",
+  "inicio": 23.64,
+  "fim": 23.919
+ },
+ {
+  "palavra": "cadê",
+  "inicio": 23.942,
+  "fim": 24.208
+ },
+ {
+  "palavra": "você?",
+  "inicio": 24.22,
+  "fim": 24.625
+ },
+ {
+  "palavra": "A",
+  "inicio": 24.95,
+  "fim": 25.029
+ },
+ {
+  "palavra": "gente",
+  "inicio": 25.04,
+  "fim": 25.283
+ },
+ {
+  "palavra": "já",
+  "inicio": 25.295,
+  "fim": 25.411
+ },
+ {
+  "palavra": "tá",
+  "inicio": 25.434,
+  "fim": 25.561
+ },
+ {
+  "palavra": "dentro",
+  "inicio": 25.573,
+  "fim": 25.955
+ },
+ {
+  "palavra": "de",
+  "inicio": 25.966,
+  "fim": 26.059
+ },
+ {
+  "palavra": "casa!",
+  "inicio": 26.071,
+  "fim": 26.499
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 26.75,
+  "fim": 26.874
+ },
+ {
+  "palavra": "gelei.",
+  "inicio": 26.885,
+  "fim": 27.305
+ },
+ {
+  "palavra": "As",
+  "inicio": 27.52,
+  "fim": 27.687
+ },
+ {
+  "palavra": "duas",
+  "inicio": 27.698,
+  "fim": 28.021
+ },
+ {
+  "palavra": "mãos",
+  "inicio": 28.032,
+  "fim": 28.237
+ },
+ {
+  "palavra": "apertaram",
+  "inicio": 28.247,
+  "fim": 28.775
+ },
+ {
+  "palavra": "mais",
+  "inicio": 28.786,
+  "fim": 28.991
+ },
+ {
+  "palavra": "forte!",
+  "inicio": 29.002,
+  "fim": 29.422
+ },
+ {
+  "palavra": "E",
+  "inicio": 29.67,
+  "fim": 29.751
+ },
+ {
+  "palavra": "a",
+  "inicio": 29.762,
+  "fim": 29.816
+ },
+ {
+  "palavra": "sirene",
+  "inicio": 29.826,
+  "fim": 30.236
+ },
+ {
+  "palavra": "tocou.",
+  "inicio": 30.247,
+  "fim": 30.602
+ },
+ {
+  "palavra": "A",
+  "inicio": 30.84,
+  "fim": 30.898
+ },
+ {
+  "palavra": "neblina",
+  "inicio": 30.909,
+  "fim": 31.276
+ },
+ {
+  "palavra": "sumiu,",
+  "inicio": 31.286,
+  "fim": 31.653
+ },
+ {
+  "palavra": "e",
+  "inicio": 31.847,
+  "fim": 31.922
+ },
+ {
+  "palavra": "não",
+  "inicio": 31.933,
+  "fim": 32.095
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 32.105,
+  "fim": 32.364
+ },
+ {
+  "palavra": "ninguém.",
+  "inicio": 32.375,
+  "fim": 32.741
+ },
+ {
+  "palavra": "Só",
+  "inicio": 32.97,
+  "fim": 33.159
+ },
+ {
+  "palavra": "duas",
+  "inicio": 33.17,
+  "fim": 33.515
+ },
+ {
+  "palavra": "marcas",
+  "inicio": 33.526,
+  "fim": 33.871
+ },
+ {
+  "palavra": "de",
+  "inicio": 33.881,
+  "fim": 33.957
+ },
+ {
+  "palavra": "lama,",
+  "inicio": 33.968,
+  "fim": 34.269
+ },
+ {
+  "palavra": "na",
+  "inicio": 34.485,
+  "fim": 34.56
+ },
+ {
+  "palavra": "minha",
+  "inicio": 34.571,
+  "fim": 34.776
+ },
+ {
+  "palavra": "mão.",
+  "inicio": 34.787,
+  "fim": 35.045
+ },
+ {
+  "palavra": "E",
+  "inicio": 35.26,
+  "fim": 35.33
+ },
+ {
+  "palavra": "você,",
+  "inicio": 35.341,
+  "fim": 35.686
+ },
+ {
+  "palavra": "soltava",
+  "inicio": 35.89,
+  "fim": 36.375
+ },
+ {
+  "palavra": "ou",
+  "inicio": 36.386,
+  "fim": 36.472
+ },
+ {
+  "palavra": "segurava?",
+  "inicio": 36.483,
+  "fim": 37.011
+ }
+]

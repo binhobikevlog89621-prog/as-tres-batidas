@@ -1,0 +1,622 @@
+[
+ {
+  "palavra": "Eu",
+  "inicio": 0.0,
+  "fim": 0.135
+ },
+ {
+  "palavra": "achei",
+  "inicio": 0.146,
+  "fim": 0.393
+ },
+ {
+  "palavra": "um",
+  "inicio": 0.404,
+  "fim": 0.49
+ },
+ {
+  "palavra": "livro",
+  "inicio": 0.501,
+  "fim": 0.814
+ },
+ {
+  "palavra": "com",
+  "inicio": 0.824,
+  "fim": 0.943
+ },
+ {
+  "palavra": "a",
+  "inicio": 0.954,
+  "fim": 0.986
+ },
+ {
+  "palavra": "minha",
+  "inicio": 0.997,
+  "fim": 1.202
+ },
+ {
+  "palavra": "vida",
+  "inicio": 1.212,
+  "fim": 1.428
+ },
+ {
+  "palavra": "inteira",
+  "inicio": 1.439,
+  "fim": 1.73
+ },
+ {
+  "palavra": "escrita!",
+  "inicio": 1.74,
+  "fim": 2.204
+ },
+ {
+  "palavra": "Página",
+  "inicio": 2.44,
+  "fim": 2.759
+ },
+ {
+  "palavra": "um:",
+  "inicio": 2.769,
+  "fim": 2.942
+ },
+ {
+  "palavra": "Caio",
+  "inicio": 3.125,
+  "fim": 3.362
+ },
+ {
+  "palavra": "nasceu,",
+  "inicio": 3.373,
+  "fim": 3.793
+ },
+ {
+  "palavra": "e",
+  "inicio": 4.009,
+  "fim": 4.052
+ },
+ {
+  "palavra": "chorou",
+  "inicio": 4.063,
+  "fim": 4.364
+ },
+ {
+  "palavra": "três",
+  "inicio": 4.375,
+  "fim": 4.601
+ },
+ {
+  "palavra": "horas.",
+  "inicio": 4.612,
+  "fim": 5.054
+ },
+ {
+  "palavra": "Página",
+  "inicio": 5.29,
+  "fim": 5.619
+ },
+ {
+  "palavra": "cinquenta:",
+  "inicio": 5.63,
+  "fim": 6.158
+ },
+ {
+  "palavra": "Caio",
+  "inicio": 6.309,
+  "fim": 6.525
+ },
+ {
+  "palavra": "quebrou",
+  "inicio": 6.535,
+  "fim": 6.816
+ },
+ {
+  "palavra": "o",
+  "inicio": 6.826,
+  "fim": 6.859
+ },
+ {
+  "palavra": "vaso,",
+  "inicio": 6.87,
+  "fim": 7.236
+ },
+ {
+  "palavra": "e",
+  "inicio": 7.451,
+  "fim": 7.505
+ },
+ {
+  "palavra": "botou",
+  "inicio": 7.516,
+  "fim": 7.829
+ },
+ {
+  "palavra": "a",
+  "inicio": 7.839,
+  "fim": 7.893
+ },
+ {
+  "palavra": "culpa",
+  "inicio": 7.904,
+  "fim": 8.184
+ },
+ {
+  "palavra": "no",
+  "inicio": 8.195,
+  "fim": 8.27
+ },
+ {
+  "palavra": "gato.",
+  "inicio": 8.281,
+  "fim": 8.615
+ },
+ {
+  "palavra": "Tava",
+  "inicio": 8.86,
+  "fim": 9.125
+ },
+ {
+  "palavra": "tudo",
+  "inicio": 9.136,
+  "fim": 9.437
+ },
+ {
+  "palavra": "ali!",
+  "inicio": 9.448,
+  "fim": 9.75
+ },
+ {
+  "palavra": "A",
+  "inicio": 9.99,
+  "fim": 10.059
+ },
+ {
+  "palavra": "moça",
+  "inicio": 10.07,
+  "fim": 10.404
+ },
+ {
+  "palavra": "da",
+  "inicio": 10.415,
+  "fim": 10.49
+ },
+ {
+  "palavra": "biblioteca",
+  "inicio": 10.501,
+  "fim": 11.029
+ },
+ {
+  "palavra": "tem",
+  "inicio": 11.04,
+  "fim": 11.158
+ },
+ {
+  "palavra": "uma",
+  "inicio": 11.169,
+  "fim": 11.298
+ },
+ {
+  "palavra": "regra:",
+  "inicio": 11.309,
+  "fim": 11.622
+ },
+ {
+  "palavra": "nunca",
+  "inicio": 11.859,
+  "fim": 12.171
+ },
+ {
+  "palavra": "leia",
+  "inicio": 12.182,
+  "fim": 12.419
+ },
+ {
+  "palavra": "a",
+  "inicio": 12.43,
+  "fim": 12.538
+ },
+ {
+  "palavra": "última",
+  "inicio": 12.549,
+  "fim": 12.883
+ },
+ {
+  "palavra": "página.",
+  "inicio": 12.893,
+  "fim": 13.335
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 13.57,
+  "fim": 13.715
+ },
+ {
+  "palavra": "li,",
+  "inicio": 13.726,
+  "fim": 13.974
+ },
+ {
+  "palavra": "claro.",
+  "inicio": 14.168,
+  "fim": 14.534
+ },
+ {
+  "palavra": "Ela",
+  "inicio": 14.77,
+  "fim": 15.012
+ },
+ {
+  "palavra": "tava",
+  "inicio": 15.023,
+  "fim": 15.282
+ },
+ {
+  "palavra": "em",
+  "inicio": 15.293,
+  "fim": 15.379
+ },
+ {
+  "palavra": "branco!",
+  "inicio": 15.39,
+  "fim": 15.778
+ },
+ {
+  "palavra": "Moça,",
+  "inicio": 16.01,
+  "fim": 16.403
+ },
+ {
+  "palavra": "cadê",
+  "inicio": 16.575,
+  "fim": 16.834
+ },
+ {
+  "palavra": "o",
+  "inicio": 16.844,
+  "fim": 16.887
+ },
+ {
+  "palavra": "final?",
+  "inicio": 16.898,
+  "fim": 17.275
+ },
+ {
+  "palavra": "Ninguém",
+  "inicio": 17.55,
+  "fim": 17.907
+ },
+ {
+  "palavra": "escreveu",
+  "inicio": 17.919,
+  "fim": 18.397
+ },
+ {
+  "palavra": "ainda.",
+  "inicio": 18.409,
+  "fim": 18.863
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 19.11,
+  "fim": 19.255
+ },
+ {
+  "palavra": "olhei",
+  "inicio": 19.265,
+  "fim": 19.503
+ },
+ {
+  "palavra": "do",
+  "inicio": 19.513,
+  "fim": 19.6
+ },
+ {
+  "palavra": "lado.",
+  "inicio": 19.61,
+  "fim": 19.955
+ },
+ {
+  "palavra": "Tinha",
+  "inicio": 20.22,
+  "fim": 20.42
+ },
+ {
+  "palavra": "o",
+  "inicio": 20.431,
+  "fim": 20.461
+ },
+ {
+  "palavra": "livro",
+  "inicio": 20.463,
+  "fim": 20.754
+ },
+ {
+  "palavra": "da",
+  "inicio": 20.765,
+  "fim": 20.83
+ },
+ {
+  "palavra": "minha",
+  "inicio": 20.84,
+  "fim": 21.002
+ },
+ {
+  "palavra": "mãe,",
+  "inicio": 21.013,
+  "fim": 21.282
+ },
+ {
+  "palavra": "bem",
+  "inicio": 21.422,
+  "fim": 21.638
+ },
+ {
+  "palavra": "grosso.",
+  "inicio": 21.649,
+  "fim": 22.047
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 22.27,
+  "fim": 22.405
+ },
+ {
+  "palavra": "abri",
+  "inicio": 22.415,
+  "fim": 22.706
+ },
+ {
+  "palavra": "numa",
+  "inicio": 22.717,
+  "fim": 22.922
+ },
+ {
+  "palavra": "página",
+  "inicio": 22.933,
+  "fim": 23.331
+ },
+ {
+  "palavra": "qualquer.",
+  "inicio": 23.342,
+  "fim": 23.719
+ },
+ {
+  "palavra": "Tava",
+  "inicio": 24.01,
+  "fim": 24.178
+ },
+ {
+  "palavra": "escrito:",
+  "inicio": 24.189,
+  "fim": 24.587
+ },
+ {
+  "palavra": "hoje",
+  "inicio": 24.9,
+  "fim": 25.126
+ },
+ {
+  "palavra": "o",
+  "inicio": 25.137,
+  "fim": 25.18
+ },
+ {
+  "palavra": "Caio",
+  "inicio": 25.191,
+  "fim": 25.492
+ },
+ {
+  "palavra": "sorriu",
+  "inicio": 25.503,
+  "fim": 25.848
+ },
+ {
+  "palavra": "pra",
+  "inicio": 25.859,
+  "fim": 25.988
+ },
+ {
+  "palavra": "mim.",
+  "inicio": 25.999,
+  "fim": 26.214
+ },
+ {
+  "palavra": "Virei",
+  "inicio": 26.44,
+  "fim": 26.747
+ },
+ {
+  "palavra": "a",
+  "inicio": 26.758,
+  "fim": 26.844
+ },
+ {
+  "palavra": "página.",
+  "inicio": 26.855,
+  "fim": 27.318
+ },
+ {
+  "palavra": "Hoje,",
+  "inicio": 27.56,
+  "fim": 27.899
+ },
+ {
+  "palavra": "o",
+  "inicio": 28.072,
+  "fim": 28.169
+ },
+ {
+  "palavra": "Caio",
+  "inicio": 28.18,
+  "fim": 28.449
+ },
+ {
+  "palavra": "aprendeu",
+  "inicio": 28.46,
+  "fim": 28.869
+ },
+ {
+  "palavra": "a",
+  "inicio": 28.88,
+  "fim": 28.923
+ },
+ {
+  "palavra": "andar.",
+  "inicio": 28.934,
+  "fim": 29.257
+ },
+ {
+  "palavra": "O",
+  "inicio": 29.56,
+  "fim": 29.63
+ },
+ {
+  "palavra": "livro",
+  "inicio": 29.641,
+  "fim": 29.964
+ },
+ {
+  "palavra": "dela",
+  "inicio": 29.975,
+  "fim": 30.234
+ },
+ {
+  "palavra": "era",
+  "inicio": 30.244,
+  "fim": 30.438
+ },
+ {
+  "palavra": "quase",
+  "inicio": 30.449,
+  "fim": 30.815
+ },
+ {
+  "palavra": "todo",
+  "inicio": 30.826,
+  "fim": 31.096
+ },
+ {
+  "palavra": "sobre",
+  "inicio": 31.106,
+  "fim": 31.387
+ },
+ {
+  "palavra": "mim!",
+  "inicio": 31.397,
+  "fim": 31.602
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 31.83,
+  "fim": 31.954
+ },
+ {
+  "palavra": "peguei",
+  "inicio": 31.965,
+  "fim": 32.256
+ },
+ {
+  "palavra": "uma",
+  "inicio": 32.266,
+  "fim": 32.407
+ },
+ {
+  "palavra": "caneta,",
+  "inicio": 32.417,
+  "fim": 32.859
+ },
+ {
+  "palavra": "e",
+  "inicio": 33.064,
+  "fim": 33.15
+ },
+ {
+  "palavra": "abri",
+  "inicio": 33.161,
+  "fim": 33.43
+ },
+ {
+  "palavra": "o",
+  "inicio": 33.441,
+  "fim": 33.484
+ },
+ {
+  "palavra": "meu.",
+  "inicio": 33.495,
+  "fim": 33.743
+ },
+ {
+  "palavra": "E",
+  "inicio": 33.97,
+  "fim": 34.028
+ },
+ {
+  "palavra": "escrevi:",
+  "inicio": 34.039,
+  "fim": 34.503
+ },
+ {
+  "palavra": "hoje,",
+  "inicio": 34.794,
+  "fim": 35.138
+ },
+ {
+  "palavra": "o",
+  "inicio": 35.343,
+  "fim": 35.44
+ },
+ {
+  "palavra": "Caio",
+  "inicio": 35.451,
+  "fim": 35.71
+ },
+ {
+  "palavra": "disse",
+  "inicio": 35.72,
+  "fim": 35.99
+ },
+ {
+  "palavra": "obrigado.",
+  "inicio": 36.001,
+  "fim": 36.475
+ },
+ {
+  "palavra": "E",
+  "inicio": 36.74,
+  "fim": 36.82
+ },
+ {
+  "palavra": "você,",
+  "inicio": 36.831,
+  "fim": 37.197
+ },
+ {
+  "palavra": "o",
+  "inicio": 37.467,
+  "fim": 37.553
+ },
+ {
+  "palavra": "que",
+  "inicio": 37.564,
+  "fim": 37.682
+ },
+ {
+  "palavra": "escreveria",
+  "inicio": 37.693,
+  "fim": 38.156
+ },
+ {
+  "palavra": "na",
+  "inicio": 38.167,
+  "fim": 38.275
+ },
+ {
+  "palavra": "próxima",
+  "inicio": 38.286,
+  "fim": 38.695
+ },
+ {
+  "palavra": "página?",
+  "inicio": 38.706,
+  "fim": 39.158
+ }
+]

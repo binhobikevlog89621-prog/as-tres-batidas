@@ -1,0 +1,122 @@
+[
+ {
+  "n": 1,
+  "texto": "A minha televisão tá passando o jornal de amanhã!",
+  "inicio": 0,
+  "fim": 2.82
+ },
+ {
+  "n": 2,
+  "texto": "Boa noite, essas são as notícias de amanhã.",
+  "inicio": 3.34,
+  "fim": 5.96
+ },
+ {
+  "n": 3,
+  "texto": "Eu achei demais!",
+  "inicio": 6.44,
+  "fim": 7.32
+ },
+ {
+  "n": 4,
+  "texto": "Eu sabia o placar do jogo, a chuva, tudo!",
+  "inicio": 8.06,
+  "fim": 10.42
+ },
+ {
+  "n": 5,
+  "texto": "Atrás dela, tinha um aviso: nunca assista até o final.",
+  "inicio": 10.94,
+  "fim": 13.94
+ },
+ {
+  "n": 6,
+  "texto": "Só que ontem, eu fiquei curioso.",
+  "inicio": 14.46,
+  "fim": 16.52
+ },
+ {
+  "n": 7,
+  "texto": "E agora, a última notícia.",
+  "inicio": 16.86,
+  "fim": 18.72
+ },
+ {
+  "n": 8,
+  "texto": "Um menino sumiu dentro da própria casa.",
+  "inicio": 19.22,
+  "fim": 21.58
+ },
+ {
+  "n": 9,
+  "texto": "Apareceu uma foto na tela.",
+  "inicio": 22.04,
+  "fim": 23.74
+ },
+ {
+  "n": 10,
+  "texto": "Era eu!",
+  "inicio": 24.24,
+  "fim": 25.26
+ },
+ {
+  "n": 11,
+  "texto": "Eu peguei o controle, e apertei desligar.",
+  "inicio": 25.26,
+  "fim": 27.82
+ },
+ {
+  "n": 12,
+  "texto": "Não desligava!",
+  "inicio": 28.22,
+  "fim": 29.22
+ },
+ {
+  "n": 13,
+  "texto": "Ele foi visto pela última vez assistindo televisão.",
+  "inicio": 29.22,
+  "fim": 33.28
+ },
+ {
+  "n": 14,
+  "texto": "Eu puxei o fio da tomada.",
+  "inicio": 33.56,
+  "fim": 35.38
+ },
+ {
+  "n": 15,
+  "texto": "A tela ficou preta.",
+  "inicio": 35.82,
+  "fim": 37.24
+ },
+ {
+  "n": 16,
+  "texto": "Ufa!",
+  "inicio": 37.24,
+  "fim": 38.66
+ },
+ {
+  "n": 17,
+  "texto": "Aí eu vi o meu reflexo nela.",
+  "inicio": 38.66,
+  "fim": 40.38
+ },
+ {
+  "n": 18,
+  "texto": "Ele tava sentado, segurando um microfone.",
+  "inicio": 40.84,
+  "fim": 43.34
+ },
+ {
+  "n": 19,
+  "texto": "Boa noite, Caio.",
+  "inicio": 43.9,
+  "fim": 45.08
+ },
+ {
+  "n": 20,
+  "texto": "E você, tá assistindo isso onde?",
+  "inicio": 45.08,
+  "fim": 47.4
+ }
+]

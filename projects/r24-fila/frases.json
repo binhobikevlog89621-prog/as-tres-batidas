@@ -1,0 +1,110 @@
+[
+ {
+  "n": 1,
+  "texto": "Tem uma fila na minha rua, e ninguém sabe pra que ela serve!",
+  "inicio": 0,
+  "fim": 3.48
+ },
+ {
+  "n": 2,
+  "texto": "Só existe uma regra: quem sair, perde o lugar.",
+  "inicio": 3.96,
+  "fim": 6.7
+ },
+ {
+  "n": 3,
+  "texto": "Eu entrei com seis anos.",
+  "inicio": 7.3,
+  "fim": 8.94
+ },
+ {
+  "n": 4,
+  "texto": "Hoje, eu tenho dez.",
+  "inicio": 9.54,
+  "fim": 10.84
+ },
+ {
+  "n": 5,
+  "texto": "Moço, o que tem lá na frente?",
+  "inicio": 10.84,
+  "fim": 12.86
+ },
+ {
+  "n": 6,
+  "texto": "Eu não sei, menino, mas deve ser muito bom!",
+  "inicio": 13.58,
+  "fim": 16.04
+ },
+ {
+  "n": 7,
+  "texto": "Teve gente que perdeu aniversário.",
+  "inicio": 16.6,
+  "fim": 18.68
+ },
+ {
+  "n": 8,
+  "texto": "Teve gente que perdeu Natal!",
+  "inicio": 19.16,
+  "fim": 21.48
+ },
+ {
+  "n": 9,
+  "texto": "Ontem, finalmente, chegou a minha vez.",
+  "inicio": 21.48,
+  "fim": 23.94
+ },
+ {
+  "n": 10,
+  "texto": "Na frente, só tinha uma porta.",
+  "inicio": 24.4,
+  "fim": 26.24
+ },
+ {
+  "n": 11,
+  "texto": "E na porta, um espelho.",
+  "inicio": 26.78,
+  "fim": 28.26
+ },
+ {
+  "n": 12,
+  "texto": "Embaixo, tava escrito: era só isso que você perdeu.",
+  "inicio": 28.26,
+  "fim": 31.98
+ },
+ {
+  "n": 13,
+  "texto": "O seu tempo!",
+  "inicio": 32.38,
+  "fim": 33.26
+ },
+ {
+  "n": 14,
+  "texto": "Eu saí correndo pela rua, gritando.",
+  "inicio": 33.62,
+  "fim": 36
+ },
+ {
+  "n": 15,
+  "texto": "Gente, sai da fila!",
+  "inicio": 36.46,
+  "fim": 37.76
+ },
+ {
+  "n": 16,
+  "texto": "Só uma velhinha me escutou.",
+  "inicio": 38.14,
+  "fim": 39.74
+ },
+ {
+  "n": 17,
+  "texto": "Ela largou a bolsa, e foi dançar!",
+  "inicio": 40.24,
+  "fim": 42.26
+ },
+ {
+  "n": 18,
+  "texto": "E você, tá esperando o quê?",
+  "inicio": 42.82,
+  "fim": 44.36
+ }
+]
