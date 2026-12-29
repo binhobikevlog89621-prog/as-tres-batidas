@@ -1,0 +1,17 @@
+const CH=(a)=>chuvaF(a);
+S(1,'noite','noite',{z:[1.02,1.12],T:['APAGA A MEMÓRIA!','#8fe4ff',{d:1}]},()=>{C(540,1890,1.45,'susto','oi');CH(.6)});
+regra(2,[['NUNCA SAIA'],['SEM GUARDA-CHUVA',1]]);
+S(3,'cel','noite',{z:[1.1,1.3],y:850},()=>{gente(1,540,1880,1.5,'desc','n',{f:{olho:.7}});CH(.35);const u=(t*1.1)%1;tela();F(E(540,L(200,760,u),20,34),'#8fdcff',{k:6,w:8})});
+S(4,'cel','noite',{z:[1.0,1.15],y:1250,sh:-1,T:['UMA SEMANA!','#ff4a5a',{d:.5,ln:'#fff'}]},f=>{F(E(540,1560,480,110),'#4a8ad8',{k:14,w:13});for(let i=0;i<3;i++){const u=(t*.8+i/3)%1;c.lineWidth=8*(1-u);c.strokeStyle='#dff4ff';c.stroke(E(540,1560,460*u,105*u))}inteiro(GENTE[3],540,1560-Math.abs(Math.sin(t*4))*90,.95,{f:{arreg:.5}});CH(.4)});
+S(5,'noite','v',{z:[1.0,1.08],sh:1.5},()=>{janelao();C(540,1910,1.35,'medo','n',{f:{px:0}});});
+S(6,'noite','noite',{z:[1.05,1.3],y:1100,T:['MÃE?!','#ffe27a',{d:.7}]},()=>{inteiro(MAE,540,1560,1.05,{be:[-190,-10],bd:[190,-10],t1:'aberta',t2:'aberta',a1:-1.2,a2:1.2,f:{olho:.05,feliz:1,sorri:1}});CH(.9)});
+S(8,'noite','noite',{z:[1.1,1.25],sh:3},()=>{C(540,1890,1.52,'medo','alto',{f:{boca:.3+bo.c}});CH(.5)});
+S(9,'noite','noite',{z:[1.03,1.12]},f=>{CH(.6);tela();cam(L(1.03,1.12,cl(f/3)),540,930);guarda(560,L(240,560,pop(f/.4)),1.35,'#ff3d50',.05);M(700,1880,1.32,'triste','n');C(350,1890,1.36,'choro','abraca',{f:{px:.6,v:.3}})});
+S(11,'noite','noite',{z:[1.2,1.35]},()=>{CH(.4);tela();cam(1.25,540,930);guarda(540,460,1.5);M(540,1880,1.5,'choro','peito')});
+S(12,'cel','focoA',{z:[1.0,1.15]},()=>foto(540,880,1.05,-.04,()=>{lz('dia');M(-160,520,.78,'triste','n',{mudo:1});C(60,560,.66,'triste','n',{mudo:1});K_pai(250,520,.8)}));
+S(13,'noite','noite',{z:[1.2,1.4],y:1300},()=>{CH(.3);tela();cam(1.35,540,1200);guarda(540,460,1.5);memb([[60,1750],[250,1500],[470,1290]],150,120,'#ffc21f');memb([[1020,1750],[830,1500],[610,1290]],150,120,'#2fa5a0');mao(490,1290,1.1,CAIO.pele,'aberta',2);mao(590,1290,-1.1,MAE.pele,'punho',2)});
+S(14,'ouro','ruaO',{z:[1.0,1.12],g:'o',T:['O MESMO DIA!','#ffe27a',{d:.6}]},f=>{const w=t*6;bici(540+Math.sin(t)*30,1640,1.15,w);M(850,1830,1.15,'feliz','abraca',{flip:1,mudo:1})});
+S(15,'noite','noite',{z:[1.15,1.35]},()=>{CH(.3);tela();cam(1.25,540,930);guarda(540,440,1.5);M(540,1880,1.55,'emo','n')});
+S(16,'ouro','noite',{z:[1.05,1.18],g:'n'},()=>{CH(.3);tela();cam(1.1,540,930);guarda(540,500,1.6);M(680,1880,1.38,'amor','abraca',{flip:1});C(380,1890,1.36,'amor','abraca');brilho(540,1100,700,'#ffd36a',.4)});
+S(17,'noite','noite',{z:[1.05,1.15],T:['QUAL DIA?','#ffe27a',{ln:'#c4102f'}]},()=>{CH(.35);tela();cam(1.08,540,930);guarda(560,430,1.35);C(540,1890,1.52,'n','ap')});
+fim({l:'noite',bg:'noite',a:'ELA QUIS',b:'ESQUECER!',fn(){CH(.8);tela();M(720,1760,1.38,'choro','n');C(300,1890,1.4,'medo','ap',{f:{px:.7}})}});
