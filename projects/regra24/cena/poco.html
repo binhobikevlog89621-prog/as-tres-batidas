@@ -1,0 +1,23 @@
+<!doctype html><meta charset=utf8><body><script type=module>
+import{roda,C,E,F,L,S,SOM,bola,brilho,c,cl,foto,luz,lz,regra,t,txt}from'./kit.js';import{campoL,cao,pocoP,urso}from'./ext.js';let CP;const fim=o=>CP=o;
+const NT=(o={})=>{campoL();c.fillStyle='#14104acc';if(!o.dia)c.fillRect(-900,-900,2900,3800)};
+const moeda=(x,y,r=44)=>{const q=Math.abs(Math.cos(t*9));F(E(x,y,r*Math.max(.15,q),r),'#ffd23c',{k:6,w:9})};
+S(1,'dia','v',{z:[1.0,1.15],T:['DEVOLVE TUDO!','#ffe27a',{d:.7}],g:'d'},()=>{campoL();pocoP(620,1640,1.15,{luz:'#7ff0ff'});C(200,1900,1.15,'susto','ap',{f:{px:.8}})});
+S(2,'dia','v',{z:[1.0,1.15],g:'d',y:1000},f=>{campoL();pocoP(540,1680,1.3,{luz:'#7ff0ff'});const u=cl(f/1);if(u<1)moeda(L(200,540,u),L(1100,1240,u)-Math.sin(u*3.14)*500);else bola(540+(f-1)*60,L(1240,700,Math.sin(cl((f-1)/1.2)*3.14)),84,t*5)});
+regra(3,[['ELE SEMPRE'],['LEVA ALGO',1],['EM TROCA!',1]]);
+S(4,'dia','v',{z:[1.0,1.15],g:'d'},()=>{campoL();pocoP(700,1660,1.05,{luz:'#7ff0ff'});C(300,1890,1.3,'amor','abraca');urso(480,1230,.7)});
+S(5,'medo','v',{z:[1.1,1.3],g:'m'},()=>{NT();C(540,1890,1.52,'esp'&&'feliz','n',{f:{sorri:1.6,arreg:.3}})});
+S(6,'cel','focoA',{z:[1.0,1.15],T:['MEU CACHORRO!','#8fe4ff',{d:.4}]},()=>foto(540,860,1.1,-.04,()=>{lz('dia');cao(-120,250,.85,{});C(180,600,.8,'feliz','n',{mudo:1})}));
+S(7,'dia','v',{z:[1.0,1.15],g:'d',sh:2},f=>{campoL();pocoP(540,1700,1.25,{luz:'#7ff0ff'});cao(540,1290-Math.sin(cl(f/1.6)*3.14)*350,.8,{pula:0})});
+S(8,'dia','v',{z:[1.05,1.2],g:'d'},()=>{campoL();cao(760,1720,.95,{pula:1,px:-1});C(300,1890,1.35,'feliz','alto',{f:{boca:.8}})});
+S(9,'medo','v',{z:[1.15,1.4],g:'m',T:['SEM SOM?!','#ff4a5a',{d:.5,ln:'#fff'}]},()=>{NT();C(540,1890,1.55,'medo','peito',{mudo:1,f:{boca:.5+.5*Math.abs(Math.sin(t*6))}})});
+S(10,'medo','v',{z:[1.0,1.3],y:1100,g:'m'},()=>{NT();pocoP(540,1680,1.35,{luz:'#ff4a8a'});for(let i=0;i<4;i++){const u=(t*.6+i/4)%1;txt('AAA',540+Math.sin(i+t*2)*120,1200-u*0+u*60,70*(1-u)+10,'#fff',{w:0})}});
+S(11,'noite','v',{z:[1.05,1.18]},()=>{NT();cao(740,1720,1.05,{px:-1,lingua:0,rb:3});C(290,1890,1.35,'choro','n',{mudo:1,f:{px:.8}})});
+S(12,'noite','v',{z:[1.15,1.3]},()=>{NT();C(420,1890,1.42,'choro','n',{mudo:1,f:{olho:.1}});cao(790,1750,1.1,{px:-1,r:-.25,rb:4})});
+S(13,'noite','v',{z:[1.0,1.15],sh:3,T:['NÃÃÃO!','#ff4a5a',{d:1,ln:'#fff'}]},f=>{NT();const u=cl(f/1.1);if(u<.95)cao(L(250,540,u),L(1640,1250,u)-Math.sin(u*3.14)*420,.75,{});pocoP(540,1700,1.25,{luz:'#7ff0ff'})});
+S(15,'cel','v',{z:[1.1,1.3]},()=>{NT();brilho(540,1150,500,'#7ff0ff',.7);C(540,1890,1.52,'choro','peito')});
+S(17,'ouro','v',{z:[1.0,1.3],y:1150},()=>{NT();pocoP(540,1700,1.3,{luz:'#ffd36a'});for(let i=0;i<6;i++){const u=(t*.45+i/6)%1;brilho(540+Math.sin(i*2+t)*160,1250-u*600,70,'#ffd36a',1-u)}});
+S(18,'dia','v',{z:[1.05,1.15],g:'d',T:['VOCÊ PEDIRIA?','#ffe27a',{ln:'#c4102f'}]},()=>{campoL();pocoP(780,1640,.9,{luz:'#7ff0ff'});C(360,1890,1.42,'n','ap')});
+fim({l:'medo',bg(){NT()},o:{g:'m'},a:'O POÇO LEVOU',b:'A MINHA VOZ!',fn(){pocoP(690,1500,1.1,{luz:'#7ff0ff'});cao(690,1140,.62,{});C(240,1890,1.25,'medo','peito',{f:{px:.7}})}});
+
+roda('poco',CP).catch(e=>console.error(String(e.stack||e)))</script>

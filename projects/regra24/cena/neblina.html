@@ -1,0 +1,27 @@
+<!doctype html><meta charset=utf8><body><script type=module>
+import{roda,B,C,CAIO,F,G,IR,L,M,P,S,brilho,c,cam,cl,fant,fogo,linhas,mancha,mao,memb,porta,regra,t,tela,vulto}from'./kit.js';import{fund,nev}from'./ext.js';let CP;const fim=o=>CP=o;
+const QT=(o={})=>{c.fillStyle=G(0,-200,0,1400,[0,'#5a6ab0'],[1,'#b0b8e0']);c.fillRect(-900,-900,2900,2400);F(B(180,560,720,860),'#c8785a',{k:26,w:14});F(P('M110 580L540 250L970 580Z'),'#8a3a4a',{k:22,w:14});porta(440,960,200,440,{cor:'#6a4a9a',...(o.porta||{})});for(const x of[250,700]){F(B(x,720,130,150,8),'#ffe59a',{k:6,w:11});brilho(x+65,795,160,'#ffd36a',.5)}c.fillStyle='#4a8a6a';c.fillRect(-900,1400,2900,1300);for(let i=-3;i<9;i++)F(B(i*170,1180,60,260,20),'#fff4dc',{k:7,w:10})};
+const NV=(a=.55)=>nev(a);
+S(1,'noite','v',{z:[1.0,1.15],T:['DEEM AS MÃOS!','#ffe27a',{d:.9}]},()=>{QT();M(200,1890,1.25,'medo','abraca');IR(900,1880,1.25,'medo','n');C(560,1900,1.3,'medo','n');NV(.45)});
+regra(2,[['NÃO SOLTE'],['ATÉ A SIRENE',1],['TOCAR!',1]]);
+S(3,'noite','v',{z:[1.0,1.12]},f=>{QT();NV(L(.1,.8,cl(f/1.8)))});
+S(4,'noite','v',{z:[1.03,1.1]},()=>{QT();M(230,1880,1.25,'n','n',{mudo:1});C(560,1890,1.3,'n','n');IR(870,1880,1.25,'n','n',{mudo:1});NV(.3)});
+S(5,'noite','v',{z:[1.1,1.2]},()=>{QT();C(540,1890,1.5,'medo','frente',{f:{py:.9}});NV(.8)});
+const MAOS=(ap=0,co='#c89a88')=>{fund([[0,'#8a94c8'],[1,'#5a64a0']]);const s=ap?Math.sin(t*22)*5:0;memb([[540,1990],[340,1560],[240,1190]],150,120,'#ffc21f');memb([[-160,1750],[40,1430],[190,1180]],150,120,'#3a3f6a');memb([[560,1990],[760,1560],[850,1190]],150,120,'#ffc21f');memb([[1260,1750],[1040,1430],[895,1180]],150,120,'#3a3f6a');for(const[x,q]of[[215,1],[870,-1]]){mao(x+q*20+s,1170,.4*q,CAIO.pele,'aberta',2.2);mao(x-q*16-s,1180,-.9*q,co,'punho',2.3)}NV(.6)};
+S(6,'noite','v',{z:[1.0,1.15]},()=>MAOS());
+S(7,'noite','v',{z:[1.1,1.25]},()=>{QT();NV(.75);tela();cam(1.15,540,930);C(540,1890,1.52,'medo','n',{f:{px:-.8,v:-.4}})});
+S(8,'noite','v',{z:[1.25,1.45],x:300,y:1150},()=>MAOS(1));
+S(9,'noite','v',{z:[1.1,1.25]},()=>{QT();NV(.75);tela();cam(1.15,540,930);C(540,1890,1.52,'n','n',{f:{px:.8,v:.4}})});
+S(10,'noite','v',{z:[1.25,1.45],x:780,y:1150},()=>MAOS(1));
+S(11,'noite','v',{z:[1.0,1.2],y:900},()=>{QT();NV(1);tela();cam(1.0,540,930);fant(.6,()=>C(540,1890,1.1,'medo','n'));NV(.5)});
+S(12,'cel','v',{z:[1.1,1.3]},()=>{QT();NV(.8);tela();cam(1.2,540,930);C(540,1890,1.5,'susto','n',{f:{px:.9}})});
+S(13,'ouro','v',{z:[1.05,1.2],T:['DENTRO DE CASA?!','#ff4a5a',{d:1.2,ln:'#fff'}]},()=>{fund([[0,'#ffb070'],[1,'#8a3a5a']]);porta(260,420,560,1050,{cor:'#6a4a9a',abre:.85,dentro:'#ffd890'});M(560,1760,1.2,'medo','oi');IR(300,1830,.95,'medo','n')});
+S(15,'medo','v',{z:[1.1,1.3],g:'m',T:['ENTÃO QUEM É?','#ff4a5a',{d:.4,ln:'#fff'}]},()=>{QT();NV(.8);tela();cam(1.2,540,930);C(540,1890,1.52,'medo','n',{f:{px:0}})});
+S(16,'medo','v',{z:[1.1,1.4],y:1050,g:'m',sh:4},()=>{MAOS(1,'#5a4a8a');tela();cam(1.1,540,930);vulto(110,1150,1.2,t,{co:'#ff4a5a'});vulto(980,1150,1.2,t,{co:'#ff4a5a'})});
+S(17,'fogo','focoM',{z:[1.0,1.15],sh:3,T:['UÓÓÓÓ!','#ffe27a',{d:.1}]},()=>{const g=t*7;brilho(540+Math.cos(g)*200,820,700,'#ff3d50',.8);F(B(470,1040,140,600,20),'#8fa0c8',{k:12,w:14});F(P('M340 1060C340 700 740 700 740 1060Z'),'#ff3d50',{k:24,w:15});F(B(310,1040,460,70,20),'#3a3458',{k:8,w:13});linhas(540,900,'#ffe27a',.35,t)});
+S(18,'dia','v',{z:[1.0,1.12]},f=>{QT();C(540,1900,1.2,'susto','n',{f:{px:Math.sin(t*4)}});NV(L(.6,0,cl(f/1.2)))});
+S(19,'medo','v',{z:[1.1,1.4],y:900,g:'m'},()=>{fund([[0,'#40106a'],[1,'#12063a']]);for(const s of[-1,1]){memb([[540+s*330,2000],[540+s*290,1500],[540+s*250,1080]],210,180,'#ffc21f');mao(540+s*250,1050,0,CAIO.pele,'aberta',3.4);}for(const s of[-1,1])mancha(540+s*250,1020,1.05,'#6a4a2a')});
+S(20,'noite','v',{z:[1.05,1.15],T:['SOLTAVA?','#ffe27a',{ln:'#c4102f'}]},()=>{QT();C(540,1890,1.5,'medo','ap');NV(.35)});
+fim({l:'medo',bg(){QT();NV(.6)},o:{g:'m'},a:'QUEM SEGUROU',b:'A MINHA MÃO?',fn(){vulto(140,1500,1.35,t,{co:'#ff4a5a'});vulto(950,1500,1.35,t,{co:'#ff4a5a'});C(540,1880,1.3,'medo','n');nev(.25)}});
+
+roda('neblina',CP).catch(e=>console.error(String(e.stack||e)))</script>

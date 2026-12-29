@@ -1,0 +1,24 @@
+<!doctype html><meta charset=utf8><body><script type=module>
+import{roda,B,C,E,F,G,I,L,M,P,S,armario,brilho,c,cama,quarto,regra,sala,seed,ss,t}from'./kit.js';import{janelao,luaO}from'./ext.js';let CP;const fim=o=>CP=o;
+const CEU=(o={})=>{c.fillStyle=G(0,-300,0,2000,[0,'#050620'],[.7,'#2a2470'],[1,'#4a3aa8']);c.fillRect(-900,-900,2900,3800);const r=seed(21);c.fillStyle='#fff';for(let i=0;i<70;i++){c.globalAlpha=.25+.7*Math.abs(Math.sin(t*1.2+i));c.fill(E(-300+r()*1700,-300+r()*1900,2+r()*5))}c.globalAlpha=1;if(o.casas!==0)for(let i=-2;i<7;i++)F(B(i*210,1560+(i*37%90),200,900),'#120c3a',{k:0,w:9})};
+const pisca=a=>{const u=(t-a);return u>0&&u<.5?Math.abs(1-u*4)>1?1:Math.abs(u-.25)*4:1};
+S(1,'noite','v',{z:[1.0,1.15],T:['ELA PISCOU!','#ffe27a',{d:.9}]},()=>{CEU();luaO(540,760,330,pisca(I(1)+.7));C(540,2010,1.05,'susto','n',{f:{py:-.7}})});
+S(2,'noite','v',{z:[1.3,1.6],y:760},()=>{CEU();luaO(540,760,360,pisca(I(2)+.9))});
+regra(3,[['LUA CHEIA:'],['NÃO OLHE',1],['PRA CIMA!',1]]);
+S(4,'noite','v',{z:[1.0,1.1]},f=>{janelao();const u=ss(f,.2,1.4);for(const s of[-1,1])F(B(s<0?160:L(920,540,u),320,s<0?L(20,380,u):L(20,380,u),920,0),'#8a3a6a',{k:14,w:12});M(540,1920,1.25,'medo','alto')});
+S(5,'medo','sala',{z:[1.1,1.25],g:'m',T:['ELA PROCURA VOCÊ','#ff4a5a',{d:1.6,ln:'#fff'}]},()=>M(540,1880,1.55,'medo','ap'));
+S(6,'noite','dormE',{z:[1.1,1.25]},()=>C(540,1890,1.52,'medo','n'));
+const Q=(x,y,r=200)=>{quarto(t,{par:['#141a50','#0c0f34']});armario(850,1330,.95);cama(330,1420,'#ff7a5a',{k:1.1});F(P(`M1080 200L1080 330L${x+r} ${y}L${x-r} ${y}Z`),'#dfe8ff18',{k:0,w:0});brilho(x,y,r*2.4,'#dfe8ff',.75);c.fillStyle='#f0f4ffaa';c.fill(E(x,y,r,r*.5))};
+S(7,'noite','v',{z:[1.0,1.08]},f=>Q(L(1000,760,f/2.4),1650));
+S(8,'medo','v',{z:[1.05,1.15],g:'m',T:['ANDANDO?!','#ff4a5a',{d:.6,ln:'#fff'}]},f=>Q(L(760,560,f/1.8),1640));
+S(9,'medo','v',{z:[1.05,1.12],g:'m'},()=>{const a=t<I(10)?[330,1330]:[850,1000];Q(...a,190)});
+S(11,'medo','v',{z:[1.1,1.35],g:'m',sh:2,T:['EM MIM!','#ff4a5a',{d:.5,ln:'#fff'}]},()=>{quarto(t,{par:['#141a50','#0c0f34']});F(P('M330 -300L750 -300L1100 2100L-20 2100Z'),'#eaf0ff2c',{k:0,w:0});C(540,1890,1.5,'medo','ombro',{f:{py:-.6}});brilho(540,1000,700,'#dfe8ff',.45)});
+S(12,'noite','v',{z:[1.0,1.12]},()=>{CEU({casas:0});luaO(620,560,300,1,-.4,.8);F(B(-300,1330,1700,90,10),'#7a5cc8',{k:12,w:13});C(400,1990,1.25,'medo','n',{f:{py:-.7,px:.4}})});
+S(14,'noite','v',{z:[1.25,1.5],y:780},()=>{CEU();luaO(540,780,370,.6,0,.7,{choro:1});brilho(540,1010,120,'#8fdcff',.7);F(E(540+Math.sin(t)*4,L(960,1500,(t*.45)%1),22,34),'#8fdcff',{k:5,w:8})});
+S(15,'noite','v',{z:[1.0,1.12],T:['ELA TAVA SOZINHA','#8fe4ff',{d:.3}]},()=>{CEU({casas:0});luaO(640,560,290,.7,-.4,.8,{choro:1});C(380,1920,1.35,'triste','n',{f:{py:-.6,px:.4}})});
+S(16,'ouro','v',{z:[1.0,1.12]},()=>{CEU({casas:0});luaO(660,560,290,pisca(I(17)+.3),-.4,.8);C(380,1920,1.35,'feliz','oi',{f:{py:-.6,px:.4}})});
+S(18,'medo','focoM',{z:[1.1,1.3],g:'m'},()=>C(540,1890,1.52,'desc','ap'));
+S(19,'medo','v',{z:[1.0,1.15],y:900,g:'m',T:['CADÊ O OUTRO?!','#ffe27a',{d:.8,ln:'#c4102f'}]},f=>{CEU();luaO(250,620,200,1,.5,.6);const u=ss(f,1.1,1.6);luaO(830,620,200,u,-.5,.6);if(u>0){c.lineWidth=26;c.lineCap='round';c.strokeStyle='#ffffff';c.globalAlpha=u;c.beginPath();c.moveTo(280,1130);c.quadraticCurveTo(540,1330,800,1130);c.stroke();c.globalAlpha=1}});
+fim({l:'medo',bg(){CEU()},o:{g:'m'},a:'A LUA',b:'ME VIU!',fn(){luaO(540,620,350,1,0,.8);C(540,1940,1.2,'medo','alto',{f:{py:-.6}})}});
+
+roda('lua',CP).catch(e=>console.error(String(e.stack||e)))</script>
