@@ -1,0 +1,28 @@
+const A=bicho({cor:'#ffb4d0',bar:'#ffe0ec',mem:'#ff9cc0',sp:.5,fk:.86,my:-.3,sc:[1.12,.98,.95],extra:(g,C,k)=>{g.gl=[];for(const q of[-1,1])for(let i=0;i<3;i++){const a=new T.Group();a.position.set(q*.92,.35+(i-1)*.28,-.15);a.rotation.z=q*(-(i-1)*-.42);C.add(a);garg([[0,0,0],[q*.45,.08,0],[q*.85,.2,0]],.1,.05,mat('#ff5a8a'),a,.025,8);for(let j=0;j<5;j++)for(const w of[-1,1]){const e=add(CP(.05,.2),mat('#ff7aa0'),[q*(.25+j*.14),.05+j*.035+w*.14,0],.018,a);e.rotation.z=w*q*-.5}g.gl.push([a,q,i])}
+ const t=add(SP(.8).scale(.14,.9,1.1),k.mm,[0,-.2,-1.2],.04,C);g.rt=t;g.A=(tt)=>{g.gl.forEach(([a,q,i])=>a.rotation.z=q*((i-1)*.42+sin(tt*3+i)*.1));t.rotation.y=sin(tt*4)*.4}}});
+const B_=bicho({cor:'#7ad0a0',bar:'#d8f4d0',mem:'#5ab888',or:null,sp:.5,fk:.95,extra:(g,C)=>{for(let i=0;i<6;i++)add(SP(.12),mat('#4a9a70'),[cos(i)*.6,.75+sin(i*2)*.15,sin(i)*.3],0,C)}});
+const br=k=>{A.br[0].scale.setScalar(max(.001,k));A.br[1].scale.setScalar(1);A.rt.scale.setScalar(1)};
+const MA=feito(g=>{const m=mat('#ff9cc0');garg([[0,-1.6,0],[0,-.6,0],[.1,.3,0]],.55,.45,m,g,.05,14);add(SP(.62).scale(1.1,.8,.6),m,[.1,.6,0],.05,g);for(let i=0;i<4;i++){const e=add(CP(.17,.7),m,[-.5+i*.4,1.35-abs(i-1.5)*.12,0],.045,g);e.rotation.z=(1.5-i)*.22}});
+const OS=feito(g=>{const m=bas('#fffbe8');garg([[0,-1.5,.6],[.05,.4,.6]],.13,.13,m,g,.02,6);for(let i=0;i<4;i++)garg([[.0,.45,.62],[-.5+i*.4,.95,.5],[-.6+i*.46,1.6,.3]],.07,.06,m,g,.015,6)});
+const CR=feito(g=>{for(const q of[-1,1])for(let i=0;i<7;i++)add(SP(.42).scale(.9,.75,.9),mat('#ff9ab8'),[q*(.35+(i%3)*.18),sin(i*1.4)*.45+.1,cos(i*1.7)*.35],.035,g)});
+const Y=.1;filme({id:'axolote',cores:{a:'#ffb8dc',b:'#8af0a0'},capa:{e:'mar',m:'dia',t:['NASCEU','OUTRO BRAÇO!'],c:[0,.5,10,0,-.35,0],d:t=>{br(1);at(A,t,{k:1.6,y:.1,x:.1},fac('ri',.6),{be:2.1,bd:.5});brilha(-2,1.4,1.4,.5,.7)}},cenas:[
+{a:1,e:'mar',s:'pop@1 sw@1.2 ding@1.9',tx:'BRAÇO NOVO?!|b@1.4',c:'p',d:(f,u,t)=>{br(ss(u,.4,.7));at(A,t,{k:1.35,y:Y},fac(u>.6?'ri':'normal',.1,{px:-.8,py:-.4}),{be:1.2,bd:.4});brilha(-1.6,.3,1,(u-.6)*2.2,.6)}},
+{a:2,e:'mar',c:'c',s:'stab@.1',d:(f,u,t,b)=>at(B_,t,{k:1.3,y:Y},fac('pavor',b('b')),{b:.9})},
+{a:3,e:'mar',c:'c',s:'pop@.4 pop@.9',d:(f,u,t,b)=>{br(.2+u*.4);at(A,t,{k:1.35,y:Y},fac('esperto',b('a')),{be:1.3,bd:.3})}},
+{a:4,e:'mar',tx:'AXOLOTE|p/MÉXICO',c:'l',s:'whoosh@.1',d:(f,u,t)=>{br(1);at(A,t,{x:L(-2.4,.2,u),k:1.25,y:.4+sin(t*3)*.12,r:.7*(1-u)},fac('feliz'),{an:8})}},
+{a:5,e:'mar',m:'por',tx:'SEMANA 1|w@1.6',s:'whoosh@.6 pop@1.8 pop@2.6 pop@3.4 ding@3.8',d:(f,u,t)=>{const w=Math.min(3,Math.floor(max(0,u-.4)/.17));br(u<.18?1:u<.4?.001:[.25,.55,.8,1][w]);at(A,t,{k:1.35,y:Y},fac(u<.18?'normal':u<.4?'susto':'feliz',0,{px:-.7,py:-.4}),{be:1.2,bd:.3});return{tx:u>.4?`SEMANA ${w+1}|b@0`:'OPA...|r@.7'}}},
+{a:6,e:'mar',m:'por',c:'p',tx:'OSSO! MÚSCULO!|w/DEDINHOS!|b@.8',s:'pop@.3 pop@.9 pop@1.5',d:(f,u,t)=>{pov(MA,0,-.1,0,1.1,sin(t*2)*.3,sin(t*3)*.06);MA.children.forEach(c=>{c.material.transparent=true;c.material.opacity=u<.45?.55:1});if(u<.45)pov(OS,0,-.1,.1,1.1,sin(t*2)*.3,sin(t*3)*.06)}},
+{a:7,e:'mar',m:'som',c:'c',tx:'TEM MAIS!|r@.3',s:'boom@.3',d:(f,u,t)=>{br(1);at(A,t,{k:1.35,y:Y},fac('esperto'),{fr:1,b:-.1})}},
+{a:8,e:'mar',m:'ver',s:'heart@1.2 heart@1.8 pop@2.6',tx:'CORAÇÃO|r/E CÉREBRO!|p@2.2',d:(f,u,t)=>{const v=u<.4?0:u<.68?1:2;br(1);if(v===0){at(A,t,{k:1.25,y:Y,r:2.4},fac('normal'));A.rt.scale.setScalar(.2+ss(u,.05,.35)*1.2)}if(v===1)pov(cors[0],0,.1,.5,2.6*(1+.12*max(0,sin(t*9))),sin(t*2)*.3);if(v===2)pov(CR,0,.1,.6,1.7*pop((u-.68)*8),t*1.2);return{tx:v===0?'O RABO!|b@0':v===1?'O CORAÇÃO!|r@0':'O CÉREBRO!|p@0'}}},
+{a:9,e:'mar',c:'c',s:'ding@.2',d:(f,u,t,b)=>{br(1);at(A,t,{k:1.35,y:Y,rz:sin(t*4)*.1},fac('ri',b('a')),{b:1.4});pov(LA,0,2.0,.5,.8,0,sin(t*5)*.1)}},
+{a:10,e:'mar',tx:'SEM CICATRIZ|g@.7',s:'ding@.8',d:(f,u,t)=>{br(1);at(A,t,{k:1.35,y:Y},fac('feliz',0,{px:-1}),{be:1.5+sin(t*5)*.15,bd:.3});brilha(-1.6,.6,1,(f-.7)/1.2,.6)}},
+{a:11,e:'mar',m:'por',tx:'BEBÊ PRA SEMPRE|p@.8',s:'pop@.5',d:(f,u,t)=>{br(1);at(A,t,{k:1.35,y:Y},fac({olho:1.25,sobY:.8},0),{fr:.9,b:-.2});pov(CH,0,-.38,1.75,.8,0,sin(t*6)*.1)}},
+{a:12,e:'mar',c:'c',s:'ding@.1',d:(f,u,t,b)=>{br(1);at(A,t,{k:1.35,y:Y},fac('ri',b('a')),{b:.4+.5*sin(t*5)**2});amor(0,.8,1,t,.7)}},
+{a:13,e:'sala',tx:'CIÊNCIA!|c@.7',s:'pop@.4 ding@1',d:(f,u,t)=>{br(1);at(A,t,{x:-.8,k:1.15,r:.4},fac('susto',0,{px:1}));G.visible=true;G.position.set(1.4,GR,-.4);G.rotation.y=-.5;G.scale.setScalar(1.05);G.P({bd:[1.3,.1,.8],be:[1.1,.1,1],c:[.2,0,0]});G.F({olho:1.1,sobY:.6,boca:.1,px:-1,py:-.6});}},
+{a:14,e:'mar',m:'noi',tx:'QUASE SUMINDO|r@.8',s:'boom@.6',c:'l',d:(f,u,t)=>{br(1);at(A,t,{k:1.0,y:Y},fac('triste'),{b:.05})}},
+{a:15,e:'rio',m:'por',tx:'XOCHIMILCO|b@.8',s:'pluck@.2 pluck@.8 pluck@1.4',d:(f,u,t)=>{br(1);at(A,t,{k:1.2,x:-.3,y:-.7+sin(t*2)*.08,r:.2},fac('normal',0));pov(BC,2.1,GR+.75+sin(t*1.6)*.06,-2.6,1.1,.3)}},
+{a:16,e:'mar',tx:'O QUE VOCÊ/IA QUERER?|b',s:'pop@.1',d:(f,u,t)=>{br(1);at(A,t,{k:1.35,y:Y},fac('feliz',.1),{be:.4,bd:1.6+sin(t*8)*.3})}}]});
+const LA=feito(g=>{add(SP(.4),mat('#ffe97a'),null,.04,g);cil(.18,.18,.25,'#b0b4c0',[0,-.48,0],g,.03);const l=luz('#fff2a0',2.6,g,true,.8)});
+const CH=feito(g=>{add(SP(.26).scale(1.3,.9,.5),mat('#4ac0ff'),null,.03,g);add(new T.TorusGeometry(.17,.05,8,20),mat('#ffe14a'),[0,-.05,.2],.02,g)});
+const G=gente({pele:'#c88a5e',camisa:'#ffffff',calca:'#3a5a8a',cabelo:'#2a1a14',oculos:1,estilo:'curto'});TD.push(G);G.visible=false;
+const BC=feito(g=>{const o=add(SP(1).scale(2,.5,.75),mat('#ff5a7a'),[0,.05,0],.05,g);caixa(2.4,.12,1.2,'#ffe14a',[0,1.5,0],g,.04);for(const x of[-1,1])cil(.05,.05,1.2,'#3a9ad0',[x,.9,.4],g,.02);for(let i=0;i<7;i++)add(SP(.16,10,8),mat(['#ff9ad0','#fff','#ffb03a'][i%3]),[-1.1+i*.37,1.65,.5],.02,g)});

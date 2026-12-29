@@ -1,0 +1,63 @@
+name: Lote24 render
+on:
+  push:
+    branches: [claude/vinte-quatro-videos]
+    paths: ['projects/lote24/render.txt']
+permissions: {contents: write}
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs: {ids: "${{ steps.i.outputs.ids }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: i
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          echo "ids=$(python3 -c "import json;print(json.dumps(open('projects/lote24/render.txt').read().split()))")" >> $GITHUB_OUTPUT
+          gh release view lote24 >/dev/null 2>&1 || gh release create lote24 --prerelease --target "$GITHUB_SHA" --title "Lote 24 vídeos" --notes "Vídeos prontos para subir"
+  parte:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy: {fail-fast: false, matrix: {id: "${{ fromJson(needs.lista.outputs.ids) }}", p: [0, 1]}}
+    defaults: {run: {working-directory: projects/lote24/cena}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: |
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) >/dev/null
+          (cd ../../.. && npm install --no-audit --no-fund); ln -sfn ../../../node_modules node_modules; python3 monta.py
+      - run: |
+          export CHROME_PATH=$(which google-chrome)
+          node go.mjs ${{ matrix.id }} meta d/${{ matrix.id }}/meta.json
+          D=$(python3 -c "import json;print(round(json.load(open('d/${{ matrix.id }}/meta.json'))['fim']*30)/30)")
+          A=$(python3 -c "print(round($D*30*${{ matrix.p }}/4*2)/30)"); 
+          B1=$(python3 -c "d=round($D*30);p=${{ matrix.p }};print(round(d*(2*p)/4)/30)"); B2=$(python3 -c "d=round($D*30);p=${{ matrix.p }};print(round(d*(2*p+1)/4)/30)"); B3=$(python3 -c "d=round($D*30);p=${{ matrix.p }};print(round(d*(2*p+2)/4)/30)")
+          node go.mjs ${{ matrix.id }} v a.mp4 $B1 $B2 & X=$!; node go.mjs ${{ matrix.id }} v b.mp4 $B2 $B3; wait $X
+          mkdir -p out; mv a.mp4 out/${{ matrix.id }}-$((2*${{ matrix.p }})).mp4; mv b.mp4 out/${{ matrix.id }}-$((2*${{ matrix.p }}+1)).mp4
+      - uses: actions/upload-artifact@v4
+        with: {name: "p-${{ matrix.id }}-${{ matrix.p }}", path: projects/lote24/cena/out/, retention-days: 2}
+  junta:
+    needs: [lista, parte]
+    if: always()
+    runs-on: ubuntu-latest
+    strategy: {fail-fast: false, matrix: {id: "${{ fromJson(needs.lista.outputs.ids) }}"}}
+    defaults: {run: {working-directory: projects/lote24/cena}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "p-${{ matrix.id }}-*", path: projects/lote24/cena/out, merge-multiple: true}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-numpy) >/dev/null; (cd ../../.. && npm install --no-audit --no-fund); ln -sfn ../../../node_modules node_modules; python3 monta.py
+          export CHROME_PATH=$(which google-chrome); K=${{ matrix.id }}
+          node go.mjs $K meta d/$K/meta.json; node go.mjs $K c out/$K.jpg
+          D=$(python3 -c "import json;print(round(json.load(open('d/$K/meta.json'))['fim']*30)/30)")
+          /usr/bin/python3 som.py d/$K $D
+          for i in 0 1 2 3; do echo "file $K-$i.mp4"; done > out/l.txt
+          ffmpeg -y -loglevel error -f concat -i out/l.txt -i d/$K/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -t $D -movflags +faststart out/$K.mp4
+          ffprobe -v error -show_entries stream=codec_name,duration,nb_frames -of csv=p=0 out/$K.mp4; ls -la out; ffmpeg -hide_banner -i out/$K.mp4 -af ebur128 -f null - 2>&1 | grep -E "^ +I:"
+          gh release upload lote24 out/$K.mp4 out/$K.jpg --clobber
