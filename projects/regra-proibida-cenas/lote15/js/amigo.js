@@ -1,0 +1,14 @@
+const fc=(a,...r)=>fant(a,()=>C(...r));
+S(1,'dia','dormD',{z:[1.03,1.12],g:'d',T:['SÓ ELA ME VÊ!','#ffe27a',{d:.6}]},()=>{fc(.8,340,1880,1.45,'feliz','oi');pe(VIZ,830,1800,1.35,'feliz','n',{f:{v:-.4,px:-.8}})});
+S(3,'dia','rua',{z:[1.02,1.1],g:'d'},f=>{fc(.85,300,1870,1.35,'feliz','n');pe(VIZ,800,1790,1.35,'feliz','n');bola(550+Math.sin(t*3)*230,560-Math.abs(Math.cos(t*3))*230,70,t*4)});
+S(5,'dia','coz',{z:[1.05,1.15],T:['NEM OLHA!','#fff',{d:1.4,ln:'#c4102f'}]},()=>{pe(MBIA,250,1820,1.35,'serio','n',{f:{v:-.4,px:-.9}});fc(.7,760,1880,1.45,'triste','oi',{flip:1})});
+S(7,'dia','coz',{z:[1.1,1.2]},()=>{pe(VIZ,540,1790,1.65,'feliz','ap');mesa(1310);prato(540,1390,1.1,{luz:.6})});
+S(8,'dia','coz',{z:[1.1,1.2],T:['IMAGINÁRIO?','#7ff0d8',{d:1.6}]},()=>pe(MBIA,540,1880,1.55,'serio','ombro',{f:{sob:.4}}));
+S(9,'cel','focoA',{z:[1.1,1.4],T:['EU?!','#ffe27a',{d:.8}]},()=>fc(.6,540,1890,1.6,'susto','peito'));
+regra(11,[['QUANDO ELA'],['CRESCER',1],['EU SUMO',1]]);
+S(12,'ouro','dormD',{z:[1.0,1.12],g:'o'},f=>{fc(L(.8,.18,cl(f/3.8)),280,1880,1.35,'triste','n',{f:{px:.7,v:.3}});if(t<I(13)+.1)pe(VIZ,790,1790,1.4,'feliz','n',{f:{v:.4,px:.8}});else pe(ABIA,790,1880,1.35,'serio','n',{f:{v:.5,px:.9}})});
+S(15,'ouro','dormD',{z:[1.0,1.1],g:'o'},f=>{const q=L(1300,740,ss(f,0,1));fc(.3,250,1880,1.35,'susto','n',{f:{px:.8,v:.3,choro:.4}});pe(ABIA,q,1880,1.35,'feliz','segura',{f:{v:-.2}});pe(FBIA,q-70,1700,.85,'feliz','n',{f:{v:-.4,px:-.8}})});
+S(17,'ouro','dormD',{z:[1.15,1.3],x:620,g:'o',T:['ELA ME VIU!','#ffb0dc',{d:.5}]},()=>{const a=bo.g;pe(FBIA,620,1800,1.75,'susto','ap',{flip:1,f:{boca:a,sorri:.6}})});
+S(18,'ouro','dormD',{z:[1.03,1.12],g:'o'},f=>{fc(ss(t,I(19),I(20)+.6)*.75+.25,290,1880,1.4,'emo','peito');pe(ABIA,800,1880,1.35,'emo','n',{f:{v:-.4,px:-.7,boca:bo.m}});po(290,1000,cl((t-I(19))/1.4),1.6)});
+S(21,'ouro','ruaO',{z:[1.03,1.12],g:'o',T:['E O SEU?','#fff',{ln:'#c4102f'}]},()=>{fc(.85,330,1880,1.4,'feliz','oi');pe(FBIA,800,1790,1.4,'feliz','n',{f:{px:-.6,v:-.3}})});
+fim({l:'dia',bg:'dormD',o:{g:'d'},a:'SÓ ELA',b:'ME VÊ!',fn(){fc(.6,340,1860,1.6,'triste','n');pe(VIZ,830,1720,1.5,'feliz','n',{f:{v:-.4,px:-.8}})}});

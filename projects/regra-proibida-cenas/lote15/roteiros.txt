@@ -1,0 +1,187 @@
+#sombra
+c|A minha sombra chegou em casa antes de mim!
+c|Aqui na rua tem uma regra: nunca deixe a sua sombra sozinha.
+c|Eu vi ela passar pela janela. E eu ainda tava na calçada!
+c|Corri e abri a porta. Minha mãe tava servindo o jantar… pra ela.
+c|Mãe! Esse aí não sou eu!
+c|Ela nem piscou. Só olhou pro chão.
+m|Caio, a sua sombra tá esquisita hoje.
+c|Eu olhei pra minha mão. Ela tava preta. E lisa, igual ao chão!
+s|Relaxa. Agora é a sua vez de me seguir.
+c|Olha pra sua sombra agora. Ela se mexeu junto com você?
+#foto
+c|Nessa foto tem quatro pessoas. Ontem, eram só três!
+c|Atrás dela, tava escrito: nunca conte quem tá na foto.
+c|Só que eu contei. Minha mãe, meu irmão, eu… E ele, lá no fundo.
+c|No outro dia, ele tava mais perto.
+c|No outro, tava com a mão no meu ombro!
+c|Eu rasguei a foto. Joguei tudo no lixo!
+i|Caio… Por que você tá com uma mão aí?
+c|Eu fiquei gelado. No meu ombro, tinha uma marca de dedos!
+c|Aí eu olhei a foto de novo. Agora só tinha três pessoas.
+c|Quem faltava… Era eu!
+c|Quantas pessoas você contou nesse vídeo?
+#ligacao
+c|O meu celular tocou. E quem tava ligando… Era eu!
+c|Todo mundo aqui conhece a regra: se o seu número te ligar, atenda.
+s|Escuta bem. Não olha pra trás!
+c|Era a minha voz. Só que tremendo!
+c|Quem é você?
+s|Eu sou você, daqui a cinco minutos. Sai pela janela. Agora!
+c|Atrás de mim, a porta rangeu. Eu pulei!
+c|Corri até cansar. E olhei pra casa, lá de longe.
+c|Na janela, tinha alguém no meu lugar. Me dando tchau!
+c|Aí eu peguei o celular. Já tinham passado cinco minutos.
+c|Eu preciso ligar. Mas o que eu falo, pra mim mesmo?
+c|E você, o que falaria?
+#amigo
+c|Só uma pessoa no mundo consegue me ver. E ela tem cinco anos!
+c|O nome dela é Bia. A gente brinca todo dia.
+c|Mas a mãe dela nunca fala comigo. Nem olha!
+g|Mãe, põe um prato pro Caio também!
+m|Filha, você já tá grandinha pra ter amigo imaginário.
+c|Imaginário? Eu?
+c|Aí eu entendi a regra: quando ela crescer, eu desapareço.
+c|Os anos passaram. Ela parou de brincar. Parou de me ver.
+c|Um dia, ela voltou no quarto. Com uma menininha no colo.
+g|Mamãe, quem é aquele menino ali?
+m|Aquele? Aquele é o Caio. Ele cuida de você agora.
+c|E você, lembra o nome do seu?
+#relogio
+c|O relógio da escola parou. E todo mundo congelou, menos eu!
+c|Na parede tava a regra: quando o tempo parar, não se mexa.
+c|Aí eu ouvi passos. Alguém tava andando no corredor!
+c|Eu prendi a respiração. Ele entrou na sala, olhando um por um.
+c|Quem piscava… Sumia!
+c|Ele parou na minha frente. O meu olho começou a arder.
+c|Três. Dois. Um.
+c|O relógio voltou! Todo mundo voltou a falar.
+c|Só que tinha cinco cadeiras vazias. E ninguém lembrava de quem eram.
+c|Agora me fala a verdade. Você piscou nesse vídeo?
+s|Eu vi.
+#numero
+c|Todo mundo tem um número na cabeça. E o da minha mãe caiu pra um!
+c|Ninguém sabe o que o número significa. A única regra é: não conte pra pessoa.
+c|O do meu irmão é nove mil. O do vizinho, trezentos.
+c|E o da minha mãe era um. Só um!
+c|Eu achei que era o último dia dela.
+m|Filho, por que você tá chorando?
+c|Eu não falei nada. Só abracei ela, bem forte!
+c|E o número mudou. Foi pra cem. Pra mil. Pra dez mil!
+c|Não era quanto tempo ela tinha.
+c|Era quantos abraços ainda faltavam.
+c|E eu… Quase deixei acabar.
+c|Quem você precisa abraçar hoje?
+#palavras
+c|Aqui, cada pessoa só pode falar cem palavras por dia. E eu já gastei noventa e nove!
+c|Se passar de cem, a sua voz some. Pra sempre!
+c|Por isso, ninguém conversa. Ninguém dá bom dia.
+c|O meu irmão nunca fala nada. Eu achava que ele não gostava de mim.
+c|Aí eu vi. O armário tava caindo em cima dele!
+c|Eu só tinha uma palavra.
+c|Sai!
+c|Ele pulou. Foi por pouco!
+c|Aí ele olhou pra mim. E, pela primeira vez, falou.
+i|Eu guardei cem palavras pra você. Eu te amo, Caio. Você é o meu herói!
+c|Ele gastou todas comigo.
+c|Se você só tivesse uma palavra, qual seria?
+#sono
+c|Nessa cidade, quem dorme acorda no corpo de outra pessoa!
+c|Por isso, a regra é simples: nunca durma perto de ninguém.
+c|Mas eu tava com tanto sono… Eu fechei o olho por um segundo.
+c|Acordei na cozinha. De avental. E com a voz da minha mãe!
+m|Socorro! Eu virei a minha mãe!
+c|No bolso, tinha uma lista. Trabalhar, cozinhar, pagar conta, sorrir pro Caio.
+c|No fim, tava escrito: descansar. Com um risco em cima.
+c|Eu lavei a louça. Arrumei a casa. E dormi de novo.
+c|Acordei no meu corpo. E ela tava me olhando.
+m|Filho… Obrigada. Eu não dormia assim há dez anos.
+c|Se você acordasse como a sua mãe, o que fazia primeiro?
+#loja
+c|Eu vendi uma lembrança por um videogame!
+c|Nessa loja, tudo se paga com memória. E só tem uma regra: não pode escolher qual.
+v|Prontinho, menino. Você nem vai sentir falta.
+c|E eu não senti mesmo! Joguei o dia inteiro.
+c|Aí uma mulher entrou no meu quarto. Chorando!
+m|Filho, vem jantar.
+c|Moça… Quem é você?
+c|Na parede, tinha um monte de foto. Eu e ela. Ela e eu!
+c|Eu corri de volta. Bati na porta da loja, desesperado!
+c|Pega o videogame! Pega tudo! Eu quero a minha mãe!
+v|Ela já veio aqui, menino. E pagou com todas as lembranças dela. Só pra devolver a sua.
+c|Agora eu lembro de tudo. E ela… Tá aprendendo o meu nome.
+c|Você trocaria uma lembrança por quê?
+#desenho
+c|Tudo que eu desenho vira de verdade!
+c|Desenhei uma bola. Ela pulou do papel!
+c|Desenhei um bolo. E tava uma delícia!
+c|Mas esse lápis vem com uma regra: nunca desenhe uma pessoa.
+c|Por quê? Eu perguntei pra minha mãe. E ela ficou branca!
+m|Guarda isso, Caio. Agora!
+c|De noite, eu fui procurar no armário dela. Achei um caderno velho.
+c|A primeira página tava rasgada. Na segunda, tinha um menino.
+c|Moletom amarelo. Mecha vermelha. E uma data: o dia que eu nasci!
+c|Embaixo, a letra da minha mãe.
+m|Eu queria tanto um filho.
+c|E se alguém… Também desenhou você?
+#gato
+c|O meu gato falou comigo. E disse: não dorme hoje!
+c|Todo gato fala uma vez na vida. Essa é a regra. Uma vez só!
+c|Eu achei que tava ficando doido. Mas fiquei acordado.
+c|Duas da manhã. Ele pulou da cama, e ficou olhando pro armário.
+c|A porta abriu sozinha. Lá dentro, tinha dois olhos!
+c|O meu gato cresceu. Ficou do tamanho do quarto!
+c|Os olhos sumiram. E ele voltou a ser pequenininho.
+c|Aí eu entendi. Ele fazia isso toda noite.
+c|É por isso que gato dorme o dia inteiro!
+c|Fez carinho no seu hoje? Conta aqui o nome dele!
+#desejo
+s|Você tem três desejos. E já usou dois!
+c|Como assim? Eu acabei de achar essa lâmpada!
+s|No primeiro, você pediu pra ser o único no mundo.
+c|E o segundo?
+s|Pediu pra desfazer o primeiro. E pra esquecer de tudo.
+c|Não acredito! Então eu ainda tenho um?
+c|Ele sorriu. Eu peguei a lâmpada pra pensar.
+c|Embaixo dela, tinha uns riscos. Cinquenta riscos! E a minha letra.
+c|Tava escrito: não pede nada. Ele sempre volta pro começo!
+s|E então, menino? Qual é o seu desejo?
+c|Eu fiz mais um risco. E você, qual pedia?
+#escada
+c|A escada da minha casa tem treze degraus. De noite, tem quatorze!
+m|Filho, conta sempre os degraus. Se tiver um a mais, não pisa!
+c|Eu sempre contei. Menos ontem.
+c|Tava sem luz. Eu desci correndo, com sede.
+c|Um. Dois. Três. Quatro.
+c|O quinto degrau era macio. E tava quente!
+c|Eu parei. E o degrau… Respirou.
+c|Eu pulei até o chão. Acendi a luz! Treze degraus. Normal.
+c|Fui dormir aliviado. Deitei na minha cama.
+c|Ela tava macia. E quente!
+c|Hoje, antes de deitar… Conta quantos travesseiros você tem.
+#chamada
+c|A professora chamou um nome que ninguém conhece. E eu respondi!
+c|Na minha escola tem uma cadeira vazia. E uma regra: ninguém responde pelo Davi.
+p|Davi?
+c|Todo dia, silêncio. Mas eu quis ser engraçado.
+c|Presente!
+c|A sala inteira parou. A professora sorriu.
+p|Até que enfim, Davi. Senta no seu lugar!
+c|Meu nome é Caio! Eu gritei. E ninguém ouviu.
+c|A minha mochila tava com outro nome. O caderno também!
+c|E na minha cadeira, tinha um menino. Com o meu casaco!
+s|Obrigado, Davi. Eu esperei tanto.
+c|Agora, todo dia ela chama. Caio? E eu não posso responder.
+c|E você, já respondeu por alguém?
+#vela
+c|Hoje eu faço dez anos. Pela sétima vez!
+c|Toda vez que eu assopro a vela, o dia volta pro começo.
+c|O mesmo bolo. O mesmo balão estourando!
+c|Eu já tentei de tudo. Não assoprar. Fugir. Jogar o bolo no lixo!
+c|Aí eu vi. A minha mãe não olhou pro balão. Ela já sabia!
+c|Mãe… Você também lembra?
+m|Fui eu, filho. Eu pedi pra você nunca crescer.
+c|Mãe, eu vou crescer. Mas eu não vou embora!
+c|Ela chorou. E assoprou a vela comigo.
+c|No outro dia, eu acordei. E tinha onze velas no bolo!
+c|Se pudesse repetir um dia, qual seria?

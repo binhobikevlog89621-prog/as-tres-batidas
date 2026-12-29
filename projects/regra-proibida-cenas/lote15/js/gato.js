@@ -1,0 +1,14 @@
+const MG=(x,y,k,o={})=>gato(x,y,k,{v:'s',...o});
+const olhos=(x,y,k,a=1)=>{for(const s of[-1,1]){brilho(x+s*70*k,y,150*k,'#ff4a5a',.9*a);c.fillStyle='#ff4a5a';c.globalAlpha=a;c.fill(E(x+s*70*k,y,34*k,46*k));c.globalAlpha=1;c.fillStyle='#1a0214';c.fill(E(x+s*70*k,y,9*k,36*k))}};
+S(1,'noite','dorm',{z:[1.05,1.2],T:['ELE FALOU!','#ffe27a',{d:.6}]},()=>{gato(720,1500,1.25,{v:t>I(2)-.05?'c':'x',px:-.4});C(260,1890,1.35,'susto','n',{mudo:t>I(2),f:{v:.4,px:.8}})});
+S(2,'medo','dormE',{z:[1.3,1.6],y:900,T:['NÃO DORME!','#ff7a8a',{d:.9}]},()=>gato(540,1500,1.9,{v:'c',fino:1}));
+regra(3,[['GATO FALA'],['SÓ UMA VEZ',1],['NA VIDA']]);
+S(6,'noite','dormE',{z:[1.05,1.15]},()=>{C(430,1890,1.5,'sono','n',{f:{olho:.6+.3*Math.sin(t*2),olheira:1}});gato(860,1600,.85,{px:-.3})});
+S(8,'noite','dormE',{z:[1.0,1.1],T:['2 DA MANHÃ','#8fe4ff']},f=>{armario(790,1500,1.1,0);gato(L(200,360,ss(t,I(9),I(9)+.5)),1640-Math.sin(cl((t-I(9))/.5)*3.14)*230,1.0,{px:.8,fino:1});relogio(200,720,95,2,0,(t*6)%60)});
+S(10,'medo','dormE',{z:[1.05,1.4],x:620,g:'m',T:['O ARMÁRIO...','#ff4a5a',{ln:'#fff'}]},f=>{armario(640,1560,1.5,ss(f,.1,1.3),()=>{if(t>I(11)-.2)olhos(0,-430,.9,cl((t-I(11)+.2)/.3))});C(170,1920,1.1,'medo','n',{f:{v:.5,px:.9}})});
+S(12,'medo','dormE',{z:[1.0,1.08],sh:4,g:'m',T:['GIGANTE!','#ffe27a',{d:.5,ln:'#c4102f'}]},f=>{const k=L(1,3.1,ss(f,.1,1.3));brilho(540,900,900,'#ff9a3c',.5);gato(540,1900,k,{fino:1,iris:'#ffe14a'})});
+S(14,'noite','dorm',{z:[1.0,1.12]},f=>{const u=t-I(15);armario(820,1500,1.05,.25*Math.max(0,1-f));if(u<0)olhos(820,1060,.6,Math.max(0,1-f*1.4));gato(380,1650,L(2.2,1,ss(u,0,.7)),{px:.2});po(380,1350,cl(u/.9),1.6)});
+S(16,'ouro','dorm',{z:[1.05,1.2],g:'o',T:['TODA NOITE!','#fff',{d:1.1,ln:'#c4102f'}]},()=>{C(420,1890,1.5,'emo','abraca');gato(810,1560,1.0,{px:-.7,olho:.8})});
+S(18,'ouro','dormD',{z:[1.05,1.2],g:'o'},()=>{gato(540,1560,1.7,{olho:.05});for(let i=0;i<3;i++){const u=(t*.4+i/3)%1;c.globalAlpha=1-u;txt('Z',760+u*130,760-u*280,80+u*80,'#8fe4ff');c.globalAlpha=1}});
+S(19,'ouro','dormD',{z:[1.03,1.14],g:'o',T:['NOME DO SEU?','#ffe27a',{d:.6,ln:'#c4102f'}]},()=>{C(330,1890,1.42,'feliz','abraca',{f:{px:.3}});gato(740,1560,1.25,{olho:t>I(20)?1:.05,px:0})});
+fim({l:'noite',bg:'dormE',a:'MEU GATO',b:'FALOU!',fn(){bo.x=.9;gato(700,1500,1.75,{v:'x',px:-.3});lz('dia');C(250,1900,1.35,'medo','n',{f:{px:.8,v:.3}})}});

@@ -1,0 +1,14 @@
+const N0=t=>t<I(13)?1:t<I(14)?L(1,100,cl((t-I(13))/.9)):t<I(15)?100:t<I(16)?1000:10000;
+S(1,'dia','salaD',{z:[1.02,1.12],g:'d',T:['CAIU PRA 1!','#ff4a5a',{d:1.7,ln:'#fff',s:140}]},f=>{M(760,1870,1.38,'feliz','n',{f:{v:-.3,px:-.6}});num(760,415,170,t<I(2)+.8?'2':'1',t<I(2)+.8?'#7ff0d8':'#ff4a5a');C(290,1890,1.36,'susto','ap',{f:{v:.3,px:.6}})});
+regra(3,[['NÃO CONTE'],['O NÚMERO',1],['PRA PESSOA']]);
+S(5,'dia','rua',{z:[1.02,1.1],g:'d'},()=>{IR(290,1770,1.35,'feliz','oi');num(290,560,140,'9.000');if(t>I(6)-.1){pe(VEND,800,1870,1.35,'n','n',{mudo:1});num(800,505,150,'300','#ffd36a')}});
+S(7,'noite','sala',{z:[1.1,1.4],y:760},()=>{M(540,1890,1.5,'n','n',{f:{px:-.5}});num(540,300,210,'1','#ff4a5a')});
+S(9,'noite','focoA',{z:[1.1,1.25]},f=>C(540,1890,1.6,'choro','peito'));
+S(10,'dia','sala',{z:[1.1,1.2]},()=>{M(540,1880,1.52,'triste','abraca',{f:{choro:0}});num(540,290,170,'1','#ff4a5a')});
+S(11,'ouro','sala',{z:[1.0,1.18],g:'o',T:['ABRACEI!','#fff',{d:1.4,ln:'#c4102f'}]},()=>{M(610,1850,1.42,'susto','n',{f:{v:-.3}});C(420,1890,1.42,'choro','abraca',{hr:.16,f:{olho:.05,feliz:0}});num(640,445,150,'1','#ff4a5a')});
+S(13,'ouro','salaD',{z:[1.05,1.12],g:'o',sh:2},()=>{M(610,1850,1.42,'amor','abraca',{flip:1});C(400,1890,1.42,'emo','abraca',{hr:.16});const n=Math.round(N0(t));num(560,400,n>=1000?210:190,n>=1000?n.toLocaleString('pt-BR'):n,'#7ff0a8');po(560,500,cl((t-I(16))/1.1),2)});
+S(17,'ouro','focoO',{z:[1.05,1.15],g:'o'},()=>{relogio(540,850,280,(t*3)%12,(t*60)%60,0);if(t-I(17)>.7){c.lineCap='round';for(const[w,q]of[[90,'#fff'],[56,'#ff2f4f']]){c.lineWidth=w;c.strokeStyle=q;c.beginPath();c.moveTo(270,580);c.lineTo(810,1120);c.moveTo(810,580);c.lineTo(270,1120);c.stroke()}}});
+S(18,'ouro','focoO',{z:[1.05,1.2],g:'o',T:['ABRAÇOS!','#fff',{ln:'#c4102f'}]},()=>{M(620,1850,1.45,'amor','abraca',{flip:1});C(400,1890,1.42,'amor','abraca',{hr:.14})});
+S(19,'ouro','salaD',{z:[1.15,1.3],g:'o'},()=>C(540,1890,1.6,'emo','peito'));
+S(21,'ouro','ruaO',{z:[1.05,1.15],g:'o',T:['QUEM VOCÊ ABRAÇA?','#ffe27a',{ln:'#c4102f'}]},()=>{C(540,1890,1.52,'feliz','ombro');0});
+fim({l:'noite',bg:'sala',a:'O NÚMERO',b:'CAIU PRA 1!',fn(){M(740,1800,1.5,'feliz','n');num(740,300,230,'1','#ff4a5a');lz('dia');C(290,1880,1.5,'choro','n',{f:{px:.7}})}});

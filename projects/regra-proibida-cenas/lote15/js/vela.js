@@ -1,0 +1,15 @@
+const fes=(o={})=>{for(let i=0;i<9;i++)F(P(`M${-40+i*130} ${330+Math.sin(i*.8)*26}L${70+i*130} ${330+Math.sin(i*.8+.8)*26}L${15+i*130} ${440+Math.sin(i*.8)*26}Z`),['#ff4d6a','#ffd36a','#7ff0a8','#4aa8ff'][i%4],{k:7,w:8});if(o.b!==0){balao(90,760,'#ff4d6a',o.u||0);balao(1000,720,'#4aa8ff')}};
+const ms=(n=10,f=1)=>{mesa(1320);bolo(540,1430,1.05,{n:Math.min(n,11),fogo:f,fum:1})};
+S(1,'dia','coz',{z:[1.03,1.14],T:['7ª VEZ!','#ffe27a',{d:1.4,s:200}]},()=>{fes();C(540,1850,1.42,t>I(2)?'sono':'feliz','n');ms(10)});
+S(3,'dia','coz',{z:[1.05,1.12]},f=>{const u=t-I(3)-1.2;if(u>.1&&u<1.7){tela();c.fillStyle=RG(540,900,1300,[0,'#8a5aff'],[1,'#140a3a']);c.fillRect(0,0,W,H);relogio(540,860,320,(10-u*7+24)%12,((-u*420)%60+60)%60,0)}else{fes();C(540,1850,1.42,'n','n',{f:{boca:.35,larg:.4,py:.5}});ms(10,u>0?0:1)}});
+S(4,'dia','coz',{z:[1.0,1.08],T:['DE NOVO!','#ff7a8a',{d:1}]},()=>{fes({u:t>I(5)+.75?cl((t-I(5)-.75)/.35)+.01:0});C(540,1850,1.42,'sono','n');ms(10)});
+S(6,'dia','coz',{z:[1.03,1.12]},f=>{if(t<I(8)-.1){fes();C(540,1850,1.45,'bravo','n',{f:{boca:.02}});ms(10)}else if(t<I(9)-.1){tela();cam(1.05,540,960);rua(t);corre(CAIO,L(250,850,cl((t-I(8))/.9)),1760,1.3)}else{fes();C(340,1870,1.45,'bravo','abraca');c.save();const v=t-I(9);c.translate(560+v*330,1050-Math.sin(cl(v/1.2)*3.14)*300+v*v*120);c.rotate(v*2.4);bolo(0,60,.8,{n:3,fogo:0});c.restore();F(P('M760 1500L1040 1500L1000 1900L800 1900Z'),'#8fa0c8',{k:14,w:13})}});
+S(10,'medo','coz',{z:[1.05,1.35],x:760,y:860,g:'m',T:['ELA JÁ SABIA!','#ffe27a',{d:2.2,ln:'#c4102f'}]},()=>{fes({u:cl((t-I(11)-.3)/.35)});M(780,1840,1.42,'serio','n',{f:{px:.1,py:.1}});C(250,1870,1.35,'susto','n',{f:{v:.4,px:.8}});ms(10)});
+S(13,'noite','coz',{z:[1.15,1.3],T:['VOCÊ LEMBRA?','#ffe27a',{d:.9}]},()=>C(540,1890,1.58,'triste','peito'));
+S(15,'noite','coz',{z:[1.1,1.3],T:['PRA NÃO CRESCER','#7ff0d8',{d:1.8}]},()=>M(540,1880,1.55,'choro','peito'));
+S(17,'ouro','coz',{z:[1.03,1.15],g:'o'},()=>{M(740,1860,1.4,'choro','n',{f:{v:-.3,px:-.6}});C(330,1890,1.42,'emo','abraca',{f:{v:.3,px:.6}})});
+S(19,'ouro','coz',{z:[1.03,1.15],g:'o'},()=>{const s=t>I(20)+.7;M(770,1830,1.36,'emo','n',{f:{v:-.4,py:.6,boca:s?0:.35,larg:.4}});C(310,1860,1.38,'emo','n',{f:{v:.4,py:.6,boca:s?0:.35,larg:.4}});ms(10,s?0:1)});
+S(21,'ouro','dormD',{z:[1.05,1.15],g:'o'},()=>{C(540,1890,1.5,'susto','alto',{f:{sorri:1}})});
+S(22,'ouro','cozO',{z:[1.0,1.12],g:'o',T:['11 VELAS!','#fff',{d:.5,ln:'#c4102f'}]},()=>{fes();M(250,1800,1.3,'amor','n');C(620,1850,1.42,'feliz','n');ms(11);po(540,800,cl((t-I(22)-.4)/1.2),2.2)});
+S(23,'ouro','cozO',{z:[1.08,1.18],g:'o',T:['QUAL DIA?','#ffe27a',{ln:'#c4102f'}]},()=>{fes();C(540,1850,1.45,'feliz','n');ms(11)});
+fim({l:'dia',bg:'coz',a:'10 ANOS',b:'PELA 7ª VEZ!',fn(){fes();M(840,1700,1.25,'choro','n',{f:{px:-.5}});C(400,1760,1.5,'medo','n');mesa(1330);bolo(540,1420,1,{n:7})}});

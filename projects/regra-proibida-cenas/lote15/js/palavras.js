@@ -1,0 +1,15 @@
+const cont=(n,cr='#ffe27a')=>{tela();F(B(360,60,360,120,50),'#1a0f3a',{k:0,w:10});txt(n+'/100',540,122,84,cr,{w:0})};
+S(1,'dia','salaD',{z:[1.03,1.12],g:'d',T:['99 DE 100!','#ff4a5a',{d:2.4,ln:'#fff'}]},()=>{C(540,1890,1.5,t>I(2)?'medo':'n','ombro')});
+S(3,'medo','focoM',{z:[1.1,1.25],g:'m',T:['PRA SEMPRE!','#ff4a5a',{d:1.7,ln:'#fff'}]},f=>{C(540,1890,1.6,'medo','n',{f:{boca:.02}});F(B(400,836,280,92,30),'#fff',{k:8,w:11});c.lineWidth=9;c.strokeStyle='#ff2f4f';c.beginPath();c.moveTo(450,862);c.lineTo(490,902);c.moveTo(490,862);c.lineTo(450,902);c.moveTo(590,862);c.lineTo(630,902);c.moveTo(630,862);c.lineTo(590,902);c.stroke()});
+S(5,'noite','rua',{z:[1.02,1.1],g:'f'},()=>{pe(PROF,L(200,330,cl(t-I(5))),1850,1.25,'serio','n',{mudo:1,f:{v:-.5,px:-.8}});pe(VEND,800,1860,1.28,'serio','n',{mudo:1,f:{v:.5,px:.8}})});
+S(7,'noite','sala',{z:[1.03,1.15]},()=>{IR(800,1780,1.4,'serio','n',{f:{v:.5,px:.8}});C(330,1890,1.42,'triste','n',{f:{v:.2,px:.5}})});
+S(9,'medo','dormS',{z:[1.0,1.1],sh:2,g:'m',T:['CUIDADO!','#ff4a5a',{d:.7,ln:'#fff'}]},f=>{IR(810,1780,1.2,'n','n',{f:{v:.4,px:.7}});c.save();c.translate(130,1500);c.rotate(L(0,.36,ss(f,.3,2.4)));armario(150,0,1.25);c.restore()});
+S(11,'medo','focoM',{z:[1.3,1.6],y:850,g:'m'},()=>C(540,1890,1.6,'medo','n',{f:{boca:.05}}));
+S(12,'medo','foco',{z:[1.2,1.5],sh:10,g:'m'},()=>{linhas(540,820,'#fff',.6,t,460);C(540,1890,1.6,'bravo','frente',{f:{boca:.95,larg:1.4,arreg:.5}});tela();txt('SAI!',540,260,320,'#ffe27a',{k:pop((t-I(12)+.05)/.12),r:-.05,ln:'#c4102f',w:80})});
+S(13,'dia','dormS',{z:[1.03,1.08],sh:-2},f=>{c.save();c.translate(330,1560);c.rotate(1.35);armario(0,0,1.05);c.restore();for(let i=0;i<8;i++)brilho(150+i*110,1580-f*60,190,'#e8d8c0',.5*Math.max(0,1-f));pe(IRM,800,1640,1.25,'susto','alto')});
+S(15,'dia','sala',{z:[1.03,1.15]},()=>{IR(790,1780,1.45,'triste','n',{f:{v:-.4,px:-.8,choro:.3}});C(310,1890,1.4,'susto','n',{f:{v:.4,px:.7}})});
+S(17,'ouro','salaD',{z:[1.1,1.25],g:'o',T:['100 PALAVRAS!','#9fe88a',{d:.7}]},()=>IR(540,1810,1.8,'emo','peito'));
+S(18,'ouro','salaD',{z:[1.03,1.18],g:'o',T:['EU TE AMO!','#fff',{ln:'#c4102f'}]},()=>{IR(700,1740,1.45,'emo','abraca',{flip:1});C(370,1890,1.42,'emo','abraca')});
+S(20,'ouro','focoO',{z:[1.1,1.2],g:'o'},()=>{C(430,1890,1.42,'amor','abraca',{hr:.12});IR(720,1750,1.42,'amor','abraca',{flip:1})});
+S(21,'ouro','ruaO',{z:[1.05,1.15],g:'o',T:['QUAL PALAVRA?','#ffe27a',{ln:'#c4102f'}]},()=>C(540,1890,1.52,'n','ap',{f:{px:0}}));
+fim({l:'medo',bg:'focoM',a:'SÓ TENHO',b:'1 PALAVRA!',fn(){C(560,1880,1.62,'medo','n',{f:{boca:.02}});F(B(270,190,540,170,60),'#1a0f3a',{k:0,w:14});txt('99/100',540,278,130,'#ff4a5a',{w:0})}});

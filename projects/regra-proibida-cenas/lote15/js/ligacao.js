@@ -1,0 +1,15 @@
+const FX=x=>({l:0}),FT={...CAIO,pele:'#c98a70',roupa:'#d8a020'};voz(FT,'s');
+S(1,'cel','dormE',{z:[1.03,1.15],T:['ERA EU!','#ff4a5a',{d:1.7,ln:'#fff'}]},()=>{C(330,1890,1.45,'susto','n',{f:{px:.7,v:.3}});celular(790,1000,1.35,t,'EU',{foto:()=>C(0,560,1,'medo','n',{mudo:1})})});
+regra(4,[['SE O SEU'],['NÚMERO LIGAR'],['ATENDA!',1]]);
+S(5,'cel','focoA',{z:[1.05,1.25],sh:2,T:['NÃO OLHA!','#ff7a8a',{d:.9}]},()=>pe(FT,540,1880,1.6,'medo','n'));
+S(7,'cel','dormE',{z:[1.1,1.25]},()=>{C(540,1890,1.58,'medo','n',{bd:[70,-110,1],t2:'punho',a2:-.2,f:{px:.5}});F(B(690,820,60,150,16),'#2a2050',{k:6,w:9})});
+S(10,'cel','focoA',{z:[1.05,1.15],T:['DAQUI A 5 MIN!','#7ff0ff',{d:.7}]},()=>{pe(FT,430,1880,1.5,'medo','oi');relogio(850,760,130,11,(t-I(10))*4,(t*20)%60,{cor:'#ff4d6a'})});
+S(12,'medo','focoM',{z:[1.3,1.5],sh:7,g:'m',T:['AGORA!','#ff4a5a',{d:0,ln:'#fff'}]},()=>pe(FT,540,1880,1.6,'medo','frente'));
+S(13,'medo','dormE',{z:[1.02,1.12],g:'m'},f=>{porta(610,520,340,790,{cor:'#6a3050',abre:ss(f,.2,1.2),dentro:'#020110'});if(f>.6)vulto(780,1300,.92,t,{co:'#ff4a5a',olhos:ss(f,.6,.9)});C(300,1890,1.5,'medo','n',{f:{px:.9,v:.3}})});
+S(14,'cel','noite',{z:[1.05,1.1],sh:3,T:['PULEI!','#ffe27a']},f=>{F(B(640,300,400,560,10),'#4a3a8a',{k:16,w:13});F(B(680,340,320,480,4),'#ffc86a',{k:0,w:9});pessoa(CAIO,{x:L(760,300,f/.8),y:L(1000,1650,(f/.8)**2),k:.95,r:-.4,f:{arreg:1,boca:.9,sobY:1},be:[-190,-120],bd:[190,-120],t1:'aberta',t2:'aberta',pe:[-120,-60],pd:[120,-30]})});
+S(15,'noite','noite',{z:[1.03,1.08]},f=>{if(t<I(16))corre(CAIO,L(200,700,f/1.4),1750,1.3);else C(500,1890,1.5,'medo','peito',{f:{px:.8,v:.4,boca:.3}})});
+S(17,'medo','noite',{z:[1.0,1.35],y:850,g:'m',T:['QUEM É?!','#ff4a5a',{ln:'#fff'}]},()=>{F(B(140,260,800,900,14),'#4a3a8a',{k:20,w:14});c.save();c.clip(B(200,320,680,780));c.fillStyle='#ffc86a';c.fillRect(100,200,900,1000);pe({...CAIO,sinistro:1},540,1520,1.2,'n','oi',{bd:[140+Math.sin(t*9)*24,-120]});c.restore();c.lineWidth=14;c.strokeStyle=LN;c.stroke(B(200,320,680,780))});
+S(19,'cel','noite',{z:[1.05,1.15],T:['5 MINUTOS','#7ff0ff',{d:1}]},()=>{C(330,1890,1.45,'susto','n',{f:{px:.7,py:.3,v:.3}});relogio(800,950,190,11,5,(t*6)%60)});
+S(21,'cel','focoA',{z:[1.05,1.2]},()=>{C(400,1890,1.5,'medo','n',{f:{px:.4}});celular(850,1050,1.05,t,'EU',{foto:()=>C(0,560,1,'susto','n',{mudo:1})})});
+S(23,'cel','noite',{z:[1.1,1.2],T:['O QUE VOCÊ DIRIA?','#ffe27a',{ln:'#c4102f'}]},()=>C(540,1890,1.55,'susto','ap',{f:{px:0}}));
+fim({l:'cel',bg:'focoA',a:'EU LIGUEI',b:'PRA MIM!',fn(){C(330,1880,1.5,'medo','n',{f:{px:.6}});celular(800,900,1.45,0,'EU',{foto:()=>C(0,560,1,'medo','n')})}});

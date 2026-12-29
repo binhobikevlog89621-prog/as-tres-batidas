@@ -1,0 +1,17 @@
+const FM=(n,z=0)=>{lz('dia');M(-190,520,.72,'feliz','n',{mudo:1});IR(190,440,.74,'feliz','n',{mudo:1});C(0,560,.78,'feliz','n',{mudo:1})};
+const F4=(q,cn=1)=>{lz('dia');const X=[[300,200,.24],[250,330,.42],[95,520,.74]][q];if(q<2)vulto(...X,t,{co:'#ff4a5a',lw:20,borda:'#3a1f5a'});if(q===2)vulto(130,500,.84,t,{co:'#ff4a5a',riso:1,borda:'#3a1f5a'});M(-210,520,.72,'feliz','n',{mudo:1});if(q<2)IR(205,470,.62,'feliz','n',{mudo:1});if(cn)C(-20,560,.76,'feliz','n',{mudo:1});if(q===2){mao(66,150,-1.2,'#0c0626','aberta',.8)}};
+S(1,'noite','focoA',{z:[1,1.18],T:['4 PESSOAS?','#ffe27a',{d:.3}]},()=>fotoG(()=>F4(0)));
+S(2,'noite','focoA',{z:[1.35,1.75],x:820,y:850,g:'m',T:['ERAM SÓ 3!','#ff4a5a',{ln:'#fff'}]},()=>fotoG(()=>F4(0)));
+S(3,'medo','foco',{z:[1,1.12]},f=>papel(540,850,1.35,-.04,['Nunca','conte quem','tá na foto'],{n:Math.floor(f*17)}));
+S(4,'noite','dormS',{z:[1.05,1.15]},()=>{C(620,1890,1.5,'desc','ap',{flip:1,f:{px:.7}});foto(230,1050,.5,-.1,()=>F4(0),{cor:'#fff4dc'})});
+S(5,'noite','focoA',{z:[1.05,1.12]},f=>{fotoG(()=>F4(0));const a=t-I(5);[[-235,'1'],[230,'2'],[-22,'3']].forEach(([x,n],i)=>txt(n,540+x*1.12,620+(i===1?80:0),150,'#ffe27a',{k:pop((a-.1-i*.5)/.15)}))});
+S(6,'medo','focoM',{z:[1.6,2.3],x:850,y:830,g:'m',T:['E ELE...','#ff4a5a',{ln:'#fff'}]},()=>fotoG(()=>F4(0)));
+S(7,'medo','focoM',{z:[1.0,1.3],x:660,g:'m',T:['MAIS PERTO!','#ffe27a',{ln:'#c4102f'}]},()=>fotoG(()=>F4(1)));
+S(8,'medo','focoM',{z:[1.05,1.4],sh:-1.5,g:'m',T:['NO MEU OMBRO!','#ff4a5a',{ln:'#fff'}]},()=>fotoG(()=>F4(2)));
+S(9,'noite','dormS',{z:[1.05,1.15],sh:2,T:['RASGUEI!','#ffe27a']},f=>{C(540,1890,1.5,'bravo','alto');for(let i=0;i<12;i++){const u=(f*.6+i/12)%1;c.save();c.translate(150+i*72,500+u*1300);c.rotate(i+f*3);F(P('M-40 -30L44 -36L30 34L-34 28Z'),i%2?'#fff4dc':'#a8e0ff',{k:5,w:8});c.restore()}});
+S(11,'dia','dorm',{z:[1.1,1.2],T:['QUE MÃO É ESSA?','#9fe88a',{d:.6}]},()=>IR(540,1850,1.75,'susto','ap',{f:{v:-.2}}));
+S(13,'medo','dormE',{z:[1.1,1.3],g:'m'},()=>{C(540,1890,1.6,'medo','n',{f:{px:.8,py:.4,v:.2}});if(t>I(14))mancha(720,1140,1.25)});
+S(15,'noite','focoA',{z:[1,1.1]},()=>fotoG(()=>{lz('dia');M(-210,520,.72,'triste','n',{mudo:1});IR(205,440,.74,'triste','n',{mudo:1});vulto(0,520,.8,t,{co:'#ff4a5a',riso:t>I(17),borda:'#3a1f5a'})}));
+S(17,'medo','focoM',{z:[1.3,1.9],y:860,sh:2,g:'m',T:['ERA EU!','#ff4a5a',{d:.9,ln:'#fff'}]},()=>fotoG(()=>{lz('dia');M(-210,520,.72,'triste','n',{mudo:1});IR(205,440,.74,'triste','n',{mudo:1});vulto(0,520,.8,t,{co:'#ff4a5a',riso:1,borda:'#3a1f5a'})}));
+S(19,'medo','dormE',{z:[1.03,1.15],g:'m',T:['QUANTAS?','#ffe27a',{ln:'#c4102f'}]},()=>{vulto(850,1500,1.25,t,{co:'#ff4a5a',riso:1,borda:'#5a2f8a'});C(400,1890,1.5,'susto','n',{f:{px:.1}})});
+fim({l:'medo',bg:'focoM',a:'QUEM É',b:'O QUARTO?!',fn(){foto(540,760,1.12,-.03,()=>F4(2),{cor:'#fff4dc'})}});

@@ -1,0 +1,17 @@
+const HOM={...SOM,sinistro:0,iris:'#ff4a5a',pele:'#6a5a8a',cab:'#0b0524',mecha:null,roupa:'#0e0728',estilo:'nada'};
+const tur=(e={})=>{pe(VIZ,190,1650,1.15,'n','n',{f:{arreg:.3,...(e.a||{})}});pe(IRM,900,1650,1.15,'feliz','oi',{f:{...(e.b||{})}});carteira(190,1420,1.1);carteira(900,1420,1.1)};
+const hom=(x,y,k,e={})=>{pe(HOM,x,y,k,'bravo','n',{...e,f:{boca:.02,sorri:-1.2,...(e.f||{})}});F(B(x-190*k,y-905*k,380*k,40*k,14),'#0a0524',{k:4,w:10});F(B(x-125*k,y-1090*k,250*k,195*k,14),'#1a1040',{k:12,w:11})};
+S(1,'dia','esc',{z:[1.02,1.05],g:'d',T:['CONGELOU!','#7ff0ff',{d:1.6}]},f=>{if(t>I(2)-.1){c.fillStyle='#4a8adf55';c.fillRect(-300,-300,1800,2600)}tur();C(540,1890,1.4,t>I(2)?'susto':'n','n',{f:{px:Math.sin(t*3)}})});
+regra(3,[['O TEMPO PAROU?'],['NÃO SE',1],['MEXA!',1]]);
+S(4,'medo','corP',{z:[1.0,1.2],g:'n',T:['PASSOS...','#bcd0ff',{d:.5}]},f=>{const u=cl(f/3);hom(540,L(1420,1700,u),L(.45,.9,u))});
+S(6,'cel','escF',{z:[1.1,1.25],g:'f'},()=>C(540,1890,1.6,'medo','n',{f:{px:Math.sin(t*2)*.9,boca:0,larg:.5}}));
+S(7,'medo','escF',{z:[1.0,1.1],g:'f'},f=>{hom(L(1250,620,ss(f,0,1.8)),1650,1.25,{f:{v:-.4,px:-.8}});tur()});
+S(8,'medo','escF',{z:[1.2,1.35],x:300,y:850,g:'m',T:['SUMIA!','#ff4a5a',{d:.95,ln:'#fff'}]},f=>{const u=t-I(9);if(u<.1)pe(VIZ,320,1750,1.6,'susto','n',{f:{olho:t-I(8)>.6?.05:1}});po(320,900,cl(u/.9),1.8);carteira(320,1440,1.4)});
+S(10,'medo','focoM',{z:[1.0,1.15],g:'m'},()=>{hom(780,1800,1.45,{f:{v:-.5,px:-.9}});C(290,1890,1.45,'medo','n',{f:{px:.6,v:.4,boca:0}})});
+S(11,'medo','focoM',{z:[1.7,2.3],y:790,g:'m',T:['NÃO PISCA!','#ffe27a',{ln:'#c4102f'}]},()=>C(540,1870,1.5,'medo','n',{f:{arreg:1,brilha:1,choro:.25,boca:0,px:Math.sin(t*30)*.06}}));
+S(12,'medo','focoM',{z:[2.0,2.6],y:790,g:'m',sh:3},()=>{C(540,1870,1.5,'medo','n',{f:{arreg:1,brilha:1,choro:.4,boca:0,px:Math.sin(t*34)*.1}});tela();const n=t<I(13)?'3':t<I(14)?'2':'1',a=t-(n==='3'?I(12):n==='2'?I(13):I(14));txt(n,540,330,330,'#ff4a5a',{k:pop(a/.15),ln:'#fff',w:64})});
+S(15,'dia','esc',{z:[1.02,1.1],g:'d',T:['VOLTOU!','#fff',{ln:'#2f8f6a'}]},()=>{pe(IRM,900,1650,1.15,'feliz','alto');carteira(190,1420,1.1);carteira(900,1420,1.1);C(540,1890,1.4,'feliz','ombro')});
+S(17,'noite','escF',{z:[1.0,1.12],g:'f',T:['5 VAZIAS...','#7ff0ff',{d:.6}]},()=>{for(const[x,y,k]of[[180,1250,.8],[540,1250,.8],[900,1250,.8],[330,1480,1.05],[770,1480,1.05]])carteira(x,y,k)});
+S(19,'medo','focoM',{z:[1.1,1.35],g:'m',T:['VOCÊ PISCOU?','#ffe27a',{d:1,ln:'#c4102f'}]},()=>C(540,1890,1.6,'susto','ap',{f:{px:0}}));
+S(21,'medo','v',{z:[1.4,1.7],y:750,sh:3,g:'m',T:['EU VI.','#ff4a5a',{d:.1,ln:'#fff'}]},()=>{foco('#4a0a3a','#0a0214',0);hom(540,1870,1.6,{f:{px:0}})});
+fim({l:'medo',bg:'escF',o:{g:'m'},a:'NÃO PISQUE!',b:'ELE TÁ VENDO',fn(){hom(760,1700,1.5,{f:{v:-.4,px:-.9}});C(330,1870,1.5,'medo','n',{f:{px:.5,boca:0}})}});
