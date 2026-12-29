@@ -1,0 +1,3 @@
+{"frases":["n","n","n","n","r","n","n","n","r","n","n","a","n","r","n","n","n","n","n","r","n","n","n"],
+"vozes":{"r":{"voz":"pt-BR-AntonioNeural","tom":"-22Hz","velocidade":1.08},"a":{"voz":"pt-BR-FranciscaNeural","tom":"+8Hz","velocidade":1.18}},
+"pausas":{"ponto":0.24,"exclamacao":0.24,"pergunta":0.28,"reticencias":0.35}}
