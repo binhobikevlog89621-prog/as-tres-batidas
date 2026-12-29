@@ -9,4 +9,4 @@ J=[]
 for k in ordem:
     n,tag,e,_=arte.T[k]; a,p=fr[k]
     J.append(dict(id=k,conta="tiktok @criandoiav",text=f"The {n} alien {a} {e}👽\n1 ball has no mercy... Wait for the end! ⭐\n{p} 👇\n\n❤️ Like & follow for more aliens!\n#satisfying #brickbreaker #alien #{tag}",video=B+k+'.mp4',capa=B+k+'.jpg',thumbnailOffset=74900))
-json.dump(J,open('postagem.json','w'),ensure_ascii=False,indent=1); open('render.txt','w').write('\n'.join(ordem)+'\n'); print(len(J)); print(J[0]['text'])
+json.dump(J,open('postagem.json','w'),ensure_ascii=False,indent=1); print(len(J)); print(J[0]['text'])

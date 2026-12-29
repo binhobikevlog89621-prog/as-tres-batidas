@@ -216,7 +216,7 @@ def melhor(base,n=60):
         e=sum(abs((q<t).sum()/tot-p) for t,p in zip([12,20,30,40,50,57],[.03,.08,.16,.27,.42,.55]))
         # buracos longos sem quebrar nada são chatos
         gap=np.diff(np.concatenate([[0],q[q<tc]])).max()
-        e+=max(0,gap-1.6)*.25+abs(tf-64.5)*.06+abs(tc-57.5)*.05
+        e+=max(0,gap-1.6)*.25+abs(tf-64.5)*.06+abs(tc-57.5)*.05+max(0,tf-66)*.6
         if best is None or e<best[0]: best=(e,s,r,gap)
     return best
 if __name__=="__main__":
