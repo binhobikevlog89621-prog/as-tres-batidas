@@ -1,0 +1,1 @@
+../../lote24/cena/som24.py
