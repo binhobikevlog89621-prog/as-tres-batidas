@@ -1,0 +1,104 @@
+[
+ {
+  "n": 1,
+  "texto": "Esse cachorro esperou o dono por mais de nove anos!",
+  "inicio": 0,
+  "fim": 3.107
+ },
+ {
+  "n": 2,
+  "texto": "O nome dele era Hachiko, e ele morava em Tóquio.",
+  "inicio": 3.36,
+  "fim": 6.313
+ },
+ {
+  "n": 3,
+  "texto": "Todo dia, ele ia até a estação esperar o professor Ueno voltar do trabalho.",
+  "inicio": 6.56,
+  "fim": 11.052
+ },
+ {
+  "n": 4,
+  "texto": "Cheguei, Hachi!",
+  "inicio": 11.32,
+  "fim": 12.569
+ },
+ {
+  "n": 5,
+  "texto": "Mas um dia, o professor passou mal no trabalho, e morreu.",
+  "inicio": 12.8,
+  "fim": 16.555
+ },
+ {
+  "n": 6,
+  "texto": "O trem chegou.",
+  "inicio": 16.8,
+  "fim": 17.634
+ },
+ {
+  "n": 7,
+  "texto": "E ele não desceu.",
+  "inicio": 17.88,
+  "fim": 18.964
+ },
+ {
+  "n": 8,
+  "texto": "No dia seguinte, Hachiko voltou.",
+  "inicio": 19.19,
+  "fim": 21.399
+ },
+ {
+  "n": 9,
+  "texto": "E no outro também.",
+  "inicio": 21.64,
+  "fim": 22.724
+ },
+ {
+  "n": 10,
+  "texto": "Com sol, com chuva, com neve.",
+  "inicio": 22.96,
+  "fim": 25.429
+ },
+ {
+  "n": 11,
+  "texto": "Um ano, cinco anos, nove anos.",
+  "inicio": 25.63,
+  "fim": 28.356
+ },
+ {
+  "n": 12,
+  "texto": "As pessoas da estação começaram a levar comida pra ele.",
+  "inicio": 28.61,
+  "fim": 31.974
+ },
+ {
+  "n": 13,
+  "texto": "Toma, amiguinho!",
+  "inicio": 32.21,
+  "fim": 32.945
+ },
+ {
+  "n": 14,
+  "texto": "Um jornal contou a história, e o Japão inteiro se emocionou.",
+  "inicio": 33.19,
+  "fim": 36.85
+ },
+ {
+  "n": 15,
+  "texto": "Ele ganhou uma estátua, bem na porta da estação.",
+  "inicio": 37.1,
+  "fim": 39.839
+ },
+ {
+  "n": 16,
+  "texto": "E ele tava lá, na inauguração!",
+  "inicio": 40.08,
+  "fim": 42.201
+ },
+ {
+  "n": 17,
+  "texto": "E você, tem um amigo assim?",
+  "inicio": 42.43,
+  "fim": 44.33
+ }
+]

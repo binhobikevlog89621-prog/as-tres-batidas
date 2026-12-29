@@ -1,0 +1,587 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.242
+ },
+ {
+  "palavra": "bichinho",
+  "inicio": 0.255,
+  "fim": 0.716
+ },
+ {
+  "palavra": "sobreviveu",
+  "inicio": 0.729,
+  "fim": 1.308
+ },
+ {
+  "palavra": "no",
+  "inicio": 1.321,
+  "fim": 1.387
+ },
+ {
+  "palavra": "espaço,",
+  "inicio": 1.4,
+  "fim": 1.953
+ },
+ {
+  "palavra": "sem",
+  "inicio": 2.189,
+  "fim": 2.453
+ },
+ {
+  "palavra": "roupa",
+  "inicio": 2.466,
+  "fim": 2.782
+ },
+ {
+  "palavra": "nenhuma!",
+  "inicio": 2.795,
+  "fim": 3.295
+ },
+ {
+  "palavra": "E",
+  "inicio": 3.57,
+  "fim": 3.654
+ },
+ {
+  "palavra": "aí,",
+  "inicio": 3.664,
+  "fim": 3.895
+ },
+ {
+  "palavra": "Terra!",
+  "inicio": 3.961,
+  "fim": 4.344
+ },
+ {
+  "palavra": "É",
+  "inicio": 4.6,
+  "fim": 4.7
+ },
+ {
+  "palavra": "o",
+  "inicio": 4.714,
+  "fim": 4.793
+ },
+ {
+  "palavra": "tardígrado,",
+  "inicio": 4.806,
+  "fim": 5.503
+ },
+ {
+  "palavra": "o",
+  "inicio": 5.648,
+  "fim": 5.779
+ },
+ {
+  "palavra": "urso-d'água.",
+  "inicio": 5.793,
+  "fim": 6.648
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 6.9,
+  "fim": 7.066
+ },
+ {
+  "palavra": "é",
+  "inicio": 7.079,
+  "fim": 7.158
+ },
+ {
+  "palavra": "do",
+  "inicio": 7.172,
+  "fim": 7.303
+ },
+ {
+  "palavra": "tamanho",
+  "inicio": 7.316,
+  "fim": 7.816
+ },
+ {
+  "palavra": "de",
+  "inicio": 7.829,
+  "fim": 7.922
+ },
+ {
+  "palavra": "um",
+  "inicio": 7.935,
+  "fim": 8.04
+ },
+ {
+  "palavra": "grão",
+  "inicio": 8.053,
+  "fim": 8.316
+ },
+ {
+  "palavra": "de",
+  "inicio": 8.329,
+  "fim": 8.408
+ },
+ {
+  "palavra": "areia.",
+  "inicio": 8.422,
+  "fim": 8.816
+ },
+ {
+  "palavra": "Tem",
+  "inicio": 9.09,
+  "fim": 9.253
+ },
+ {
+  "palavra": "oito",
+  "inicio": 9.266,
+  "fim": 9.529
+ },
+ {
+  "palavra": "patinhas,",
+  "inicio": 9.543,
+  "fim": 10.161
+ },
+ {
+  "palavra": "e",
+  "inicio": 10.464,
+  "fim": 10.556
+ },
+ {
+  "palavra": "anda",
+  "inicio": 10.569,
+  "fim": 10.832
+ },
+ {
+  "palavra": "feito",
+  "inicio": 10.845,
+  "fim": 11.2
+ },
+ {
+  "palavra": "um",
+  "inicio": 11.214,
+  "fim": 11.332
+ },
+ {
+  "palavra": "ursinho.",
+  "inicio": 11.345,
+  "fim": 11.819
+ },
+ {
+  "palavra": "Quando",
+  "inicio": 12.06,
+  "fim": 12.308
+ },
+ {
+  "palavra": "falta",
+  "inicio": 12.322,
+  "fim": 12.677
+ },
+ {
+  "palavra": "água,",
+  "inicio": 12.69,
+  "fim": 13.085
+ },
+ {
+  "palavra": "ele",
+  "inicio": 13.308,
+  "fim": 13.453
+ },
+ {
+  "palavra": "se",
+  "inicio": 13.466,
+  "fim": 13.558
+ },
+ {
+  "palavra": "encolhe",
+  "inicio": 13.572,
+  "fim": 14.006
+ },
+ {
+  "palavra": "todo,",
+  "inicio": 14.019,
+  "fim": 14.387
+ },
+ {
+  "palavra": "e",
+  "inicio": 14.69,
+  "fim": 14.795
+ },
+ {
+  "palavra": "vira",
+  "inicio": 14.808,
+  "fim": 15.045
+ },
+ {
+  "palavra": "uma",
+  "inicio": 15.058,
+  "fim": 15.19
+ },
+ {
+  "palavra": "bolinha",
+  "inicio": 15.203,
+  "fim": 15.637
+ },
+ {
+  "palavra": "seca.",
+  "inicio": 15.651,
+  "fim": 16.098
+ },
+ {
+  "palavra": "Boa",
+  "inicio": 16.34,
+  "fim": 16.544
+ },
+ {
+  "palavra": "noite,",
+  "inicio": 16.555,
+  "fim": 16.939
+ },
+ {
+  "palavra": "volto",
+  "inicio": 17.005,
+  "fim": 17.29
+ },
+ {
+  "palavra": "em",
+  "inicio": 17.301,
+  "fim": 17.377
+ },
+ {
+  "palavra": "alguns",
+  "inicio": 17.388,
+  "fim": 17.663
+ },
+ {
+  "palavra": "anos!",
+  "inicio": 17.674,
+  "fim": 18.145
+ },
+ {
+  "palavra": "E",
+  "inicio": 18.4,
+  "fim": 18.471
+ },
+ {
+  "palavra": "ele",
+  "inicio": 18.484,
+  "fim": 18.642
+ },
+ {
+  "palavra": "pode",
+  "inicio": 18.655,
+  "fim": 18.892
+ },
+ {
+  "palavra": "esperar",
+  "inicio": 18.905,
+  "fim": 19.313
+ },
+ {
+  "palavra": "assim",
+  "inicio": 19.326,
+  "fim": 19.668
+ },
+ {
+  "palavra": "por",
+  "inicio": 19.682,
+  "fim": 19.866
+ },
+ {
+  "palavra": "anos.",
+  "inicio": 19.879,
+  "fim": 20.339
+ },
+ {
+  "palavra": "Aguenta",
+  "inicio": 20.58,
+  "fim": 21.006
+ },
+ {
+  "palavra": "um",
+  "inicio": 21.019,
+  "fim": 21.125
+ },
+ {
+  "palavra": "frio",
+  "inicio": 21.138,
+  "fim": 21.427
+ },
+ {
+  "palavra": "absurdo.",
+  "inicio": 21.441,
+  "fim": 22.085
+ },
+ {
+  "palavra": "Refrescante!",
+  "inicio": 22.34,
+  "fim": 23.104
+ },
+ {
+  "palavra": "E",
+  "inicio": 23.36,
+  "fim": 23.441
+ },
+ {
+  "palavra": "por",
+  "inicio": 23.454,
+  "fim": 23.612
+ },
+ {
+  "palavra": "um",
+  "inicio": 23.625,
+  "fim": 23.717
+ },
+ {
+  "palavra": "tempinho,",
+  "inicio": 23.731,
+  "fim": 24.283
+ },
+ {
+  "palavra": "aguenta",
+  "inicio": 24.546,
+  "fim": 24.967
+ },
+ {
+  "palavra": "até",
+  "inicio": 24.981,
+  "fim": 25.152
+ },
+ {
+  "palavra": "calor",
+  "inicio": 25.165,
+  "fim": 25.559
+ },
+ {
+  "palavra": "de",
+  "inicio": 25.573,
+  "fim": 25.691
+ },
+ {
+  "palavra": "fritar.",
+  "inicio": 25.704,
+  "fim": 26.125
+ },
+ {
+  "palavra": "Em",
+  "inicio": 26.46,
+  "fim": 26.544
+ },
+ {
+  "palavra": "dois",
+  "inicio": 26.557,
+  "fim": 26.794
+ },
+ {
+  "palavra": "mil",
+  "inicio": 26.807,
+  "fim": 26.939
+ },
+ {
+  "palavra": "e",
+  "inicio": 26.952,
+  "fim": 27.018
+ },
+ {
+  "palavra": "sete,",
+  "inicio": 27.031,
+  "fim": 27.478
+ },
+ {
+  "palavra": "cientistas",
+  "inicio": 27.781,
+  "fim": 28.439
+ },
+ {
+  "palavra": "mandaram",
+  "inicio": 28.452,
+  "fim": 28.965
+ },
+ {
+  "palavra": "alguns",
+  "inicio": 28.978,
+  "fim": 29.373
+ },
+ {
+  "palavra": "pro",
+  "inicio": 29.386,
+  "fim": 29.544
+ },
+ {
+  "palavra": "espaço.",
+  "inicio": 29.557,
+  "fim": 30.11
+ },
+ {
+  "palavra": "Sem",
+  "inicio": 30.34,
+  "fim": 30.654
+ },
+ {
+  "palavra": "ar,",
+  "inicio": 30.667,
+  "fim": 30.878
+ },
+ {
+  "palavra": "sem",
+  "inicio": 31.128,
+  "fim": 31.365
+ },
+ {
+  "palavra": "calor,",
+  "inicio": 31.378,
+  "fim": 31.852
+ },
+ {
+  "palavra": "e",
+  "inicio": 32.154,
+  "fim": 32.233
+ },
+ {
+  "palavra": "com",
+  "inicio": 32.246,
+  "fim": 32.457
+ },
+ {
+  "palavra": "radiação.",
+  "inicio": 32.47,
+  "fim": 33.167
+ },
+ {
+  "palavra": "E",
+  "inicio": 33.41,
+  "fim": 33.481
+ },
+ {
+  "palavra": "muitos",
+  "inicio": 33.494,
+  "fim": 34.021
+ },
+ {
+  "palavra": "voltaram",
+  "inicio": 34.034,
+  "fim": 34.573
+ },
+ {
+  "palavra": "vivos!",
+  "inicio": 34.586,
+  "fim": 35.165
+ },
+ {
+  "palavra": "E",
+  "inicio": 35.42,
+  "fim": 35.504
+ },
+ {
+  "palavra": "ainda",
+  "inicio": 35.517,
+  "fim": 35.873
+ },
+ {
+  "palavra": "tiveram",
+  "inicio": 35.886,
+  "fim": 36.307
+ },
+ {
+  "palavra": "filhotes.",
+  "inicio": 36.32,
+  "fim": 37.109
+ },
+ {
+  "palavra": "Quando",
+  "inicio": 37.36,
+  "fim": 37.566
+ },
+ {
+  "palavra": "é",
+  "inicio": 37.577,
+  "fim": 37.643
+ },
+ {
+  "palavra": "a",
+  "inicio": 37.654,
+  "fim": 37.709
+ },
+ {
+  "palavra": "próxima",
+  "inicio": 37.72,
+  "fim": 38.092
+ },
+ {
+  "palavra": "viagem?",
+  "inicio": 38.103,
+  "fim": 38.608
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 38.91,
+  "fim": 39.086
+ },
+ {
+  "palavra": "pode",
+  "inicio": 39.099,
+  "fim": 39.349
+ },
+ {
+  "palavra": "estar",
+  "inicio": 39.363,
+  "fim": 39.613
+ },
+ {
+  "palavra": "agora",
+  "inicio": 39.626,
+  "fim": 39.955
+ },
+ {
+  "palavra": "no",
+  "inicio": 39.968,
+  "fim": 40.06
+ },
+ {
+  "palavra": "musgo",
+  "inicio": 40.073,
+  "fim": 40.415
+ },
+ {
+  "palavra": "perto",
+  "inicio": 40.428,
+  "fim": 40.784
+ },
+ {
+  "palavra": "da",
+  "inicio": 40.797,
+  "fim": 40.902
+ },
+ {
+  "palavra": "sua",
+  "inicio": 40.915,
+  "fim": 41.178
+ },
+ {
+  "palavra": "casa.",
+  "inicio": 41.192,
+  "fim": 41.626
+ },
+ {
+  "palavra": "E",
+  "inicio": 41.89,
+  "fim": 41.961
+ },
+ {
+  "palavra": "você,",
+  "inicio": 41.974,
+  "fim": 42.487
+ },
+ {
+  "palavra": "encarava",
+  "inicio": 42.724,
+  "fim": 43.329
+ },
+ {
+  "palavra": "essa",
+  "inicio": 43.343,
+  "fim": 43.566
+ },
+ {
+  "palavra": "viagem?",
+  "inicio": 43.579,
+  "fim": 44.106
+ }
+]

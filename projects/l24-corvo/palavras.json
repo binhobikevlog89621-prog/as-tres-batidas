@@ -1,0 +1,542 @@
+[
+ {
+  "palavra": "Nunca",
+  "inicio": 0.0,
+  "fim": 0.397
+ },
+ {
+  "palavra": "mexa",
+  "inicio": 0.41,
+  "fim": 0.778
+ },
+ {
+  "palavra": "com",
+  "inicio": 0.792,
+  "fim": 0.923
+ },
+ {
+  "palavra": "um",
+  "inicio": 0.936,
+  "fim": 1.015
+ },
+ {
+  "palavra": "corvo,",
+  "inicio": 1.028,
+  "fim": 1.489
+ },
+ {
+  "palavra": "porque",
+  "inicio": 1.818,
+  "fim": 2.134
+ },
+ {
+  "palavra": "ele",
+  "inicio": 2.147,
+  "fim": 2.292
+ },
+ {
+  "palavra": "lembra",
+  "inicio": 2.305,
+  "fim": 2.66
+ },
+ {
+  "palavra": "da",
+  "inicio": 2.673,
+  "fim": 2.778
+ },
+ {
+  "palavra": "sua",
+  "inicio": 2.792,
+  "fim": 3.121
+ },
+ {
+  "palavra": "cara!",
+  "inicio": 3.134,
+  "fim": 3.528
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 3.79,
+  "fim": 3.953
+ },
+ {
+  "palavra": "tô",
+  "inicio": 3.965,
+  "fim": 4.138
+ },
+ {
+  "palavra": "te",
+  "inicio": 4.15,
+  "fim": 4.3
+ },
+ {
+  "palavra": "vendo!",
+  "inicio": 4.312,
+  "fim": 4.705
+ },
+ {
+  "palavra": "Nos",
+  "inicio": 4.94,
+  "fim": 5.087
+ },
+ {
+  "palavra": "Estados",
+  "inicio": 5.1,
+  "fim": 5.613
+ },
+ {
+  "palavra": "Unidos,",
+  "inicio": 5.626,
+  "fim": 6.192
+ },
+ {
+  "palavra": "cientistas",
+  "inicio": 6.468,
+  "fim": 7.205
+ },
+ {
+  "palavra": "fizeram",
+  "inicio": 7.218,
+  "fim": 7.653
+ },
+ {
+  "palavra": "um",
+  "inicio": 7.666,
+  "fim": 7.771
+ },
+ {
+  "palavra": "teste.",
+  "inicio": 7.784,
+  "fim": 8.271
+ },
+ {
+  "palavra": "Eles",
+  "inicio": 8.5,
+  "fim": 8.663
+ },
+ {
+  "palavra": "colocaram",
+  "inicio": 8.676,
+  "fim": 9.203
+ },
+ {
+  "palavra": "uma",
+  "inicio": 9.216,
+  "fim": 9.347
+ },
+ {
+  "palavra": "máscara",
+  "inicio": 9.361,
+  "fim": 9.861
+ },
+ {
+  "palavra": "feia,",
+  "inicio": 9.874,
+  "fim": 10.203
+ },
+ {
+  "palavra": "e",
+  "inicio": 10.492,
+  "fim": 10.584
+ },
+ {
+  "palavra": "pegaram",
+  "inicio": 10.597,
+  "fim": 11.032
+ },
+ {
+  "palavra": "alguns",
+  "inicio": 11.045,
+  "fim": 11.466
+ },
+ {
+  "palavra": "corvos.",
+  "inicio": 11.479,
+  "fim": 12.071
+ },
+ {
+  "palavra": "Só",
+  "inicio": 12.32,
+  "fim": 12.479
+ },
+ {
+  "palavra": "um",
+  "inicio": 12.49,
+  "fim": 12.566
+ },
+ {
+  "palavra": "minutinho,",
+  "inicio": 12.577,
+  "fim": 13.088
+ },
+ {
+  "palavra": "passarinho!",
+  "inicio": 13.338,
+  "fim": 13.957
+ },
+ {
+  "palavra": "Depois",
+  "inicio": 14.18,
+  "fim": 14.685
+ },
+ {
+  "palavra": "soltaram",
+  "inicio": 14.698,
+  "fim": 15.238
+ },
+ {
+  "palavra": "todos.",
+  "inicio": 15.251,
+  "fim": 15.79
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 16.04,
+  "fim": 16.216
+ },
+ {
+  "palavra": "os",
+  "inicio": 16.229,
+  "fim": 16.427
+ },
+ {
+  "palavra": "corvos",
+  "inicio": 16.44,
+  "fim": 16.94
+ },
+ {
+  "palavra": "não",
+  "inicio": 16.953,
+  "fim": 17.164
+ },
+ {
+  "palavra": "esqueceram.",
+  "inicio": 17.177,
+  "fim": 17.874
+ },
+ {
+  "palavra": "Quem",
+  "inicio": 18.12,
+  "fim": 18.323
+ },
+ {
+  "palavra": "passava",
+  "inicio": 18.336,
+  "fim": 18.902
+ },
+ {
+  "palavra": "com",
+  "inicio": 18.915,
+  "fim": 19.059
+ },
+ {
+  "palavra": "aquela",
+  "inicio": 19.073,
+  "fim": 19.349
+ },
+ {
+  "palavra": "máscara,",
+  "inicio": 19.362,
+  "fim": 19.875
+ },
+ {
+  "palavra": "levava",
+  "inicio": 20.112,
+  "fim": 20.678
+ },
+ {
+  "palavra": "bronca!",
+  "inicio": 20.691,
+  "fim": 21.178
+ },
+ {
+  "palavra": "É",
+  "inicio": 21.41,
+  "fim": 21.55
+ },
+ {
+  "palavra": "ele,",
+  "inicio": 21.561,
+  "fim": 21.943
+ },
+ {
+  "palavra": "é",
+  "inicio": 22.059,
+  "fim": 22.221
+ },
+ {
+  "palavra": "ele!",
+  "inicio": 22.233,
+  "fim": 22.61
+ },
+ {
+  "palavra": "Com",
+  "inicio": 22.81,
+  "fim": 23.003
+ },
+ {
+  "palavra": "outra",
+  "inicio": 23.016,
+  "fim": 23.318
+ },
+ {
+  "palavra": "máscara,",
+  "inicio": 23.332,
+  "fim": 23.792
+ },
+ {
+  "palavra": "quase",
+  "inicio": 24.029,
+  "fim": 24.411
+ },
+ {
+  "palavra": "nada",
+  "inicio": 24.424,
+  "fim": 24.739
+ },
+ {
+  "palavra": "acontecia.",
+  "inicio": 24.753,
+  "fim": 25.476
+ },
+ {
+  "palavra": "O",
+  "inicio": 25.73,
+  "fim": 25.827
+ },
+ {
+  "palavra": "pior",
+  "inicio": 25.841,
+  "fim": 26.262
+ },
+ {
+  "palavra": "é",
+  "inicio": 26.275,
+  "fim": 26.341
+ },
+ {
+  "palavra": "que",
+  "inicio": 26.354,
+  "fim": 26.446
+ },
+ {
+  "palavra": "a",
+  "inicio": 26.459,
+  "fim": 26.498
+ },
+ {
+  "palavra": "fofoca",
+  "inicio": 26.512,
+  "fim": 27.025
+ },
+ {
+  "palavra": "se",
+  "inicio": 27.038,
+  "fim": 27.156
+ },
+ {
+  "palavra": "espalhou.",
+  "inicio": 27.169,
+  "fim": 27.709
+ },
+ {
+  "palavra": "Aquele",
+  "inicio": 27.95,
+  "fim": 28.236
+ },
+ {
+  "palavra": "ali",
+  "inicio": 28.247,
+  "fim": 28.426
+ },
+ {
+  "palavra": "não",
+  "inicio": 28.437,
+  "fim": 28.593
+ },
+ {
+  "palavra": "presta!",
+  "inicio": 28.604,
+  "fim": 29.062
+ },
+ {
+  "palavra": "Corvos",
+  "inicio": 29.31,
+  "fim": 29.726
+ },
+ {
+  "palavra": "que",
+  "inicio": 29.739,
+  "fim": 29.858
+ },
+ {
+  "palavra": "nunca",
+  "inicio": 29.871,
+  "fim": 30.266
+ },
+ {
+  "palavra": "foram",
+  "inicio": 30.279,
+  "fim": 30.568
+ },
+ {
+  "palavra": "pegos",
+  "inicio": 30.582,
+  "fim": 30.924
+ },
+ {
+  "palavra": "também",
+  "inicio": 30.937,
+  "fim": 31.279
+ },
+ {
+  "palavra": "passaram",
+  "inicio": 31.292,
+  "fim": 31.818
+ },
+ {
+  "palavra": "a",
+  "inicio": 31.832,
+  "fim": 31.862
+ },
+ {
+  "palavra": "reclamar.",
+  "inicio": 31.871,
+  "fim": 32.397
+ },
+ {
+  "palavra": "E",
+  "inicio": 32.72,
+  "fim": 32.857
+ },
+ {
+  "palavra": "anos",
+  "inicio": 32.87,
+  "fim": 33.186
+ },
+ {
+  "palavra": "depois,",
+  "inicio": 33.199,
+  "fim": 33.738
+ },
+ {
+  "palavra": "eles",
+  "inicio": 34.015,
+  "fim": 34.199
+ },
+ {
+  "palavra": "ainda",
+  "inicio": 34.212,
+  "fim": 34.567
+ },
+ {
+  "palavra": "lembravam!",
+  "inicio": 34.581,
+  "fim": 35.252
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 35.49,
+  "fim": 35.782
+ },
+ {
+  "palavra": "se",
+  "inicio": 35.795,
+  "fim": 35.9
+ },
+ {
+  "palavra": "você",
+  "inicio": 35.913,
+  "fim": 36.176
+ },
+ {
+  "palavra": "for",
+  "inicio": 36.189,
+  "fim": 36.4
+ },
+ {
+  "palavra": "legal,",
+  "inicio": 36.413,
+  "fim": 36.847
+ },
+ {
+  "palavra": "tem",
+  "inicio": 37.15,
+  "fim": 37.308
+ },
+ {
+  "palavra": "corvo",
+  "inicio": 37.321,
+  "fim": 37.703
+ },
+ {
+  "palavra": "que",
+  "inicio": 37.716,
+  "fim": 37.808
+ },
+ {
+  "palavra": "até",
+  "inicio": 37.821,
+  "fim": 38.058
+ },
+ {
+  "palavra": "traz",
+  "inicio": 38.071,
+  "fim": 38.36
+ },
+ {
+  "palavra": "presentinho.",
+  "inicio": 38.374,
+  "fim": 39.071
+ },
+ {
+  "palavra": "Pra",
+  "inicio": 39.33,
+  "fim": 39.495
+ },
+ {
+  "palavra": "você!",
+  "inicio": 39.506,
+  "fim": 39.969
+ },
+ {
+  "palavra": "E",
+  "inicio": 40.2,
+  "fim": 40.258
+ },
+ {
+  "palavra": "você,",
+  "inicio": 40.271,
+  "fim": 40.771
+ },
+ {
+  "palavra": "tá",
+  "inicio": 41.061,
+  "fim": 41.218
+ },
+ {
+  "palavra": "de",
+  "inicio": 41.232,
+  "fim": 41.363
+ },
+ {
+  "palavra": "bem",
+  "inicio": 41.376,
+  "fim": 41.613
+ },
+ {
+  "palavra": "com",
+  "inicio": 41.626,
+  "fim": 41.771
+ },
+ {
+  "palavra": "os",
+  "inicio": 41.784,
+  "fim": 41.889
+ },
+ {
+  "palavra": "corvos?",
+  "inicio": 41.903,
+  "fim": 42.508
+ }
+]

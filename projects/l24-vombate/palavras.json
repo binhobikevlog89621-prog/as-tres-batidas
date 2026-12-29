@@ -1,0 +1,622 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.268
+ },
+ {
+  "palavra": "animal",
+  "inicio": 0.282,
+  "fim": 0.663
+ },
+ {
+  "palavra": "faz",
+  "inicio": 0.676,
+  "fim": 0.939
+ },
+ {
+  "palavra": "cocô",
+  "inicio": 0.953,
+  "fim": 1.282
+ },
+ {
+  "palavra": "em",
+  "inicio": 1.295,
+  "fim": 1.361
+ },
+ {
+  "palavra": "formato",
+  "inicio": 1.374,
+  "fim": 1.979
+ },
+ {
+  "palavra": "de",
+  "inicio": 1.992,
+  "fim": 2.124
+ },
+ {
+  "palavra": "cubo!",
+  "inicio": 2.137,
+  "fim": 2.558
+ },
+ {
+  "palavra": "Que",
+  "inicio": 2.82,
+  "fim": 2.948
+ },
+ {
+  "palavra": "foi,",
+  "inicio": 2.96,
+  "fim": 3.307
+ },
+ {
+  "palavra": "é",
+  "inicio": 3.411,
+  "fim": 3.527
+ },
+ {
+  "palavra": "arte!",
+  "inicio": 3.539,
+  "fim": 3.955
+ },
+ {
+  "palavra": "É",
+  "inicio": 4.19,
+  "fim": 4.274
+ },
+ {
+  "palavra": "o",
+  "inicio": 4.287,
+  "fim": 4.34
+ },
+ {
+  "palavra": "vombate,",
+  "inicio": 4.353,
+  "fim": 4.945
+ },
+ {
+  "palavra": "da",
+  "inicio": 5.143,
+  "fim": 5.248
+ },
+ {
+  "palavra": "Austrália.",
+  "inicio": 5.261,
+  "fim": 5.906
+ },
+ {
+  "palavra": "Numa",
+  "inicio": 6.17,
+  "fim": 6.425
+ },
+ {
+  "palavra": "noite,",
+  "inicio": 6.438,
+  "fim": 6.886
+ },
+ {
+  "palavra": "ele",
+  "inicio": 7.057,
+  "fim": 7.202
+ },
+ {
+  "palavra": "pode",
+  "inicio": 7.215,
+  "fim": 7.491
+ },
+ {
+  "palavra": "fazer",
+  "inicio": 7.504,
+  "fim": 7.794
+ },
+ {
+  "palavra": "até",
+  "inicio": 7.807,
+  "fim": 8.017
+ },
+ {
+  "palavra": "cem",
+  "inicio": 8.031,
+  "fim": 8.346
+ },
+ {
+  "palavra": "cubinhos.",
+  "inicio": 8.359,
+  "fim": 8.991
+ },
+ {
+  "palavra": "Noventa",
+  "inicio": 9.24,
+  "fim": 9.726
+ },
+ {
+  "palavra": "e",
+  "inicio": 9.737,
+  "fim": 9.772
+ },
+ {
+  "palavra": "oito,",
+  "inicio": 9.783,
+  "fim": 10.073
+ },
+ {
+  "palavra": "noventa",
+  "inicio": 10.27,
+  "fim": 10.698
+ },
+ {
+  "palavra": "e",
+  "inicio": 10.709,
+  "fim": 10.744
+ },
+ {
+  "palavra": "nove,",
+  "inicio": 10.756,
+  "fim": 11.103
+ },
+ {
+  "palavra": "cem!",
+  "inicio": 11.311,
+  "fim": 11.635
+ },
+ {
+  "palavra": "E",
+  "inicio": 11.87,
+  "fim": 11.941
+ },
+ {
+  "palavra": "não,",
+  "inicio": 11.954,
+  "fim": 12.283
+ },
+ {
+  "palavra": "o",
+  "inicio": 12.559,
+  "fim": 12.625
+ },
+ {
+  "palavra": "bumbum",
+  "inicio": 12.638,
+  "fim": 13.086
+ },
+ {
+  "palavra": "dele",
+  "inicio": 13.099,
+  "fim": 13.415
+ },
+ {
+  "palavra": "não",
+  "inicio": 13.428,
+  "fim": 13.638
+ },
+ {
+  "palavra": "é",
+  "inicio": 13.652,
+  "fim": 13.744
+ },
+ {
+  "palavra": "quadrado.",
+  "inicio": 13.757,
+  "fim": 14.362
+ },
+ {
+  "palavra": "Ei,",
+  "inicio": 14.63,
+  "fim": 14.816
+ },
+ {
+  "palavra": "olha",
+  "inicio": 15.036,
+  "fim": 15.268
+ },
+ {
+  "palavra": "o",
+  "inicio": 15.279,
+  "fim": 15.309
+ },
+ {
+  "palavra": "respeito!",
+  "inicio": 15.314,
+  "fim": 15.881
+ },
+ {
+  "palavra": "O",
+  "inicio": 16.1,
+  "fim": 16.171
+ },
+ {
+  "palavra": "segredo",
+  "inicio": 16.184,
+  "fim": 16.776
+ },
+ {
+  "palavra": "tá",
+  "inicio": 16.789,
+  "fim": 16.934
+ },
+ {
+  "palavra": "no",
+  "inicio": 16.947,
+  "fim": 17.013
+ },
+ {
+  "palavra": "intestino.",
+  "inicio": 17.026,
+  "fim": 17.711
+ },
+ {
+  "palavra": "Umas",
+  "inicio": 17.96,
+  "fim": 18.242
+ },
+ {
+  "palavra": "partes",
+  "inicio": 18.255,
+  "fim": 18.702
+ },
+ {
+  "palavra": "são",
+  "inicio": 18.715,
+  "fim": 18.847
+ },
+ {
+  "palavra": "mais",
+  "inicio": 18.86,
+  "fim": 19.097
+ },
+ {
+  "palavra": "duras,",
+  "inicio": 19.11,
+  "fim": 19.544
+ },
+ {
+  "palavra": "e",
+  "inicio": 19.768,
+  "fim": 19.886
+ },
+ {
+  "palavra": "outras",
+  "inicio": 19.899,
+  "fim": 20.215
+ },
+ {
+  "palavra": "esticam",
+  "inicio": 20.228,
+  "fim": 20.768
+ },
+ {
+  "palavra": "mais.",
+  "inicio": 20.781,
+  "fim": 21.242
+ },
+ {
+  "palavra": "É",
+  "inicio": 21.48,
+  "fim": 21.577
+ },
+ {
+  "palavra": "assim",
+  "inicio": 21.591,
+  "fim": 21.946
+ },
+ {
+  "palavra": "que",
+  "inicio": 21.959,
+  "fim": 22.038
+ },
+ {
+  "palavra": "o",
+  "inicio": 22.051,
+  "fim": 22.09
+ },
+ {
+  "palavra": "cocô",
+  "inicio": 22.104,
+  "fim": 22.419
+ },
+ {
+  "palavra": "ganha",
+  "inicio": 22.433,
+  "fim": 22.762
+ },
+ {
+  "palavra": "quinas.",
+  "inicio": 22.775,
+  "fim": 23.327
+ },
+ {
+  "palavra": "Depois",
+  "inicio": 23.57,
+  "fim": 23.996
+ },
+ {
+  "palavra": "ele",
+  "inicio": 24.009,
+  "fim": 24.273
+ },
+ {
+  "palavra": "deixa",
+  "inicio": 24.286,
+  "fim": 24.575
+ },
+ {
+  "palavra": "os",
+  "inicio": 24.588,
+  "fim": 24.707
+ },
+ {
+  "palavra": "cubos",
+  "inicio": 24.72,
+  "fim": 25.062
+ },
+ {
+  "palavra": "em",
+  "inicio": 25.075,
+  "fim": 25.259
+ },
+ {
+  "palavra": "cima",
+  "inicio": 25.273,
+  "fim": 25.615
+ },
+ {
+  "palavra": "de",
+  "inicio": 25.628,
+  "fim": 25.733
+ },
+ {
+  "palavra": "pedras",
+  "inicio": 25.746,
+  "fim": 26.154
+ },
+ {
+  "palavra": "e",
+  "inicio": 26.167,
+  "fim": 26.299
+ },
+ {
+  "palavra": "troncos.",
+  "inicio": 26.312,
+  "fim": 26.865
+ },
+ {
+  "palavra": "Os",
+  "inicio": 27.11,
+  "fim": 27.273
+ },
+ {
+  "palavra": "cientistas",
+  "inicio": 27.286,
+  "fim": 27.892
+ },
+ {
+  "palavra": "acham",
+  "inicio": 27.905,
+  "fim": 28.313
+ },
+ {
+  "palavra": "que",
+  "inicio": 28.326,
+  "fim": 28.418
+ },
+ {
+  "palavra": "a",
+  "inicio": 28.431,
+  "fim": 28.461
+ },
+ {
+  "palavra": "vantagem",
+  "inicio": 28.471,
+  "fim": 29.063
+ },
+ {
+  "palavra": "é",
+  "inicio": 29.076,
+  "fim": 29.115
+ },
+ {
+  "palavra": "simples,",
+  "inicio": 29.128,
+  "fim": 29.76
+ },
+ {
+  "palavra": "cubo",
+  "inicio": 30.023,
+  "fim": 30.299
+ },
+ {
+  "palavra": "não",
+  "inicio": 30.313,
+  "fim": 30.51
+ },
+ {
+  "palavra": "sai",
+  "inicio": 30.523,
+  "fim": 30.76
+ },
+ {
+  "palavra": "rolando.",
+  "inicio": 30.773,
+  "fim": 31.326
+ },
+ {
+  "palavra": "Assim,",
+  "inicio": 31.58,
+  "fim": 32.056
+ },
+ {
+  "palavra": "ele",
+  "inicio": 32.293,
+  "fim": 32.477
+ },
+ {
+  "palavra": "deixa",
+  "inicio": 32.49,
+  "fim": 32.832
+ },
+ {
+  "palavra": "um",
+  "inicio": 32.845,
+  "fim": 32.911
+ },
+ {
+  "palavra": "recado",
+  "inicio": 32.924,
+  "fim": 33.398
+ },
+ {
+  "palavra": "pros",
+  "inicio": 33.411,
+  "fim": 33.595
+ },
+ {
+  "palavra": "vizinhos.",
+  "inicio": 33.608,
+  "fim": 34.253
+ },
+ {
+  "palavra": "Opa,",
+  "inicio": 34.49,
+  "fim": 34.803
+ },
+ {
+  "palavra": "essa",
+  "inicio": 34.891,
+  "fim": 35.099
+ },
+ {
+  "palavra": "pedra",
+  "inicio": 35.11,
+  "fim": 35.406
+ },
+ {
+  "palavra": "já",
+  "inicio": 35.417,
+  "fim": 35.537
+ },
+ {
+  "palavra": "tem",
+  "inicio": 35.548,
+  "fim": 35.713
+ },
+ {
+  "palavra": "dono!",
+  "inicio": 35.724,
+  "fim": 36.075
+ },
+ {
+  "palavra": "Nenhum",
+  "inicio": 36.33,
+  "fim": 36.743
+ },
+ {
+  "palavra": "outro",
+  "inicio": 36.756,
+  "fim": 37.046
+ },
+ {
+  "palavra": "animal",
+  "inicio": 37.059,
+  "fim": 37.454
+ },
+ {
+  "palavra": "do",
+  "inicio": 37.467,
+  "fim": 37.559
+ },
+ {
+  "palavra": "mundo",
+  "inicio": 37.572,
+  "fim": 37.927
+ },
+ {
+  "palavra": "faz",
+  "inicio": 37.941,
+  "fim": 38.164
+ },
+ {
+  "palavra": "isso.",
+  "inicio": 38.177,
+  "fim": 38.638
+ },
+ {
+  "palavra": "E",
+  "inicio": 38.87,
+  "fim": 38.954
+ },
+ {
+  "palavra": "quem",
+  "inicio": 38.967,
+  "fim": 39.178
+ },
+ {
+  "palavra": "estudou",
+  "inicio": 39.191,
+  "fim": 39.678
+ },
+ {
+  "palavra": "esse",
+  "inicio": 39.691,
+  "fim": 39.875
+ },
+ {
+  "palavra": "cocô",
+  "inicio": 39.888,
+  "fim": 40.165
+ },
+ {
+  "palavra": "ganhou",
+  "inicio": 40.178,
+  "fim": 40.494
+ },
+ {
+  "palavra": "até",
+  "inicio": 40.507,
+  "fim": 40.717
+ },
+ {
+  "palavra": "um",
+  "inicio": 40.731,
+  "fim": 40.862
+ },
+ {
+  "palavra": "prêmio",
+  "inicio": 40.875,
+  "fim": 41.178
+ },
+ {
+  "palavra": "engraçado.",
+  "inicio": 41.191,
+  "fim": 41.902
+ },
+ {
+  "palavra": "E",
+  "inicio": 42.17,
+  "fim": 42.228
+ },
+ {
+  "palavra": "você,",
+  "inicio": 42.241,
+  "fim": 42.675
+ },
+ {
+  "palavra": "já",
+  "inicio": 43.004,
+  "fim": 43.188
+ },
+ {
+  "palavra": "conhecia",
+  "inicio": 43.202,
+  "fim": 43.702
+ },
+ {
+  "palavra": "o",
+  "inicio": 43.715,
+  "fim": 43.745
+ },
+ {
+  "palavra": "vombate?",
+  "inicio": 43.754,
+  "fim": 44.373
+ }
+]

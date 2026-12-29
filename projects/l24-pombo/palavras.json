@@ -1,0 +1,572 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.255
+ },
+ {
+  "palavra": "pombo",
+  "inicio": 0.268,
+  "fim": 0.584
+ },
+ {
+  "palavra": "ajudou",
+  "inicio": 0.597,
+  "fim": 0.966
+ },
+ {
+  "palavra": "a",
+  "inicio": 0.979,
+  "fim": 1.032
+ },
+ {
+  "palavra": "salvar",
+  "inicio": 1.045,
+  "fim": 1.492
+ },
+ {
+  "palavra": "quase",
+  "inicio": 1.505,
+  "fim": 1.913
+ },
+ {
+  "palavra": "duzentos",
+  "inicio": 1.926,
+  "fim": 2.479
+ },
+ {
+  "palavra": "soldados!",
+  "inicio": 2.492,
+  "fim": 3.176
+ },
+ {
+  "palavra": "Era",
+  "inicio": 3.43,
+  "fim": 3.636
+ },
+ {
+  "palavra": "mil",
+  "inicio": 3.649,
+  "fim": 3.82
+ },
+ {
+  "palavra": "novecentos",
+  "inicio": 3.833,
+  "fim": 4.425
+ },
+ {
+  "palavra": "e",
+  "inicio": 4.438,
+  "fim": 4.531
+ },
+ {
+  "palavra": "dezoito,",
+  "inicio": 4.544,
+  "fim": 5.083
+ },
+ {
+  "palavra": "na",
+  "inicio": 5.346,
+  "fim": 5.465
+ },
+ {
+  "palavra": "Primeira",
+  "inicio": 5.478,
+  "fim": 5.899
+ },
+ {
+  "palavra": "Guerra",
+  "inicio": 5.912,
+  "fim": 6.188
+ },
+ {
+  "palavra": "Mundial.",
+  "inicio": 6.202,
+  "fim": 6.767
+ },
+ {
+  "palavra": "Um",
+  "inicio": 7.02,
+  "fim": 7.157
+ },
+ {
+  "palavra": "grupo",
+  "inicio": 7.17,
+  "fim": 7.512
+ },
+ {
+  "palavra": "de",
+  "inicio": 7.525,
+  "fim": 7.617
+ },
+ {
+  "palavra": "soldados",
+  "inicio": 7.631,
+  "fim": 8.144
+ },
+ {
+  "palavra": "americanos",
+  "inicio": 8.157,
+  "fim": 8.88
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 8.894,
+  "fim": 9.209
+ },
+ {
+  "palavra": "cercado",
+  "inicio": 9.223,
+  "fim": 9.788
+ },
+ {
+  "palavra": "numa",
+  "inicio": 9.802,
+  "fim": 10.025
+ },
+ {
+  "palavra": "floresta.",
+  "inicio": 10.038,
+  "fim": 10.683
+ },
+ {
+  "palavra": "Pra",
+  "inicio": 10.95,
+  "fim": 11.09
+ },
+ {
+  "palavra": "piorar,",
+  "inicio": 11.103,
+  "fim": 11.564
+ },
+ {
+  "palavra": "o",
+  "inicio": 11.866,
+  "fim": 11.932
+ },
+ {
+  "palavra": "próprio",
+  "inicio": 11.945,
+  "fim": 12.366
+ },
+ {
+  "palavra": "lado",
+  "inicio": 12.379,
+  "fim": 12.708
+ },
+ {
+  "palavra": "deles",
+  "inicio": 12.722,
+  "fim": 13.011
+ },
+ {
+  "palavra": "começou",
+  "inicio": 13.024,
+  "fim": 13.485
+ },
+ {
+  "palavra": "a",
+  "inicio": 13.498,
+  "fim": 13.528
+ },
+ {
+  "palavra": "atirar",
+  "inicio": 13.537,
+  "fim": 13.958
+ },
+ {
+  "palavra": "neles,",
+  "inicio": 13.972,
+  "fim": 14.458
+ },
+ {
+  "palavra": "por",
+  "inicio": 14.708,
+  "fim": 14.853
+ },
+ {
+  "palavra": "engano!",
+  "inicio": 14.866,
+  "fim": 15.393
+ },
+ {
+  "palavra": "Somos",
+  "inicio": 15.61,
+  "fim": 15.987
+ },
+ {
+  "palavra": "nós,",
+  "inicio": 15.998,
+  "fim": 16.379
+ },
+ {
+  "palavra": "parem!",
+  "inicio": 16.618,
+  "fim": 17.009
+ },
+ {
+  "palavra": "Só",
+  "inicio": 17.23,
+  "fim": 17.409
+ },
+ {
+  "palavra": "restavam",
+  "inicio": 17.423,
+  "fim": 18.002
+ },
+ {
+  "palavra": "os",
+  "inicio": 18.015,
+  "fim": 18.173
+ },
+ {
+  "palavra": "pombos-correio.",
+  "inicio": 18.186,
+  "fim": 19.133
+ },
+ {
+  "palavra": "O",
+  "inicio": 19.39,
+  "fim": 19.474
+ },
+ {
+  "palavra": "primeiro",
+  "inicio": 19.487,
+  "fim": 19.935
+ },
+ {
+  "palavra": "caiu.",
+  "inicio": 19.948,
+  "fim": 20.356
+ },
+ {
+  "palavra": "O",
+  "inicio": 20.6,
+  "fim": 20.658
+ },
+ {
+  "palavra": "segundo",
+  "inicio": 20.671,
+  "fim": 21.224
+ },
+ {
+  "palavra": "também.",
+  "inicio": 21.237,
+  "fim": 21.71
+ },
+ {
+  "palavra": "Sobrou",
+  "inicio": 21.95,
+  "fim": 22.406
+ },
+ {
+  "palavra": "um,",
+  "inicio": 22.419,
+  "fim": 22.603
+ },
+ {
+  "palavra": "o",
+  "inicio": 22.893,
+  "fim": 22.945
+ },
+ {
+  "palavra": "Cher",
+  "inicio": 22.958,
+  "fim": 23.248
+ },
+ {
+  "palavra": "Ami.",
+  "inicio": 23.261,
+  "fim": 23.603
+ },
+ {
+  "palavra": "Voa,",
+  "inicio": 23.84,
+  "fim": 24.205
+ },
+ {
+  "palavra": "amigo!",
+  "inicio": 24.292,
+  "fim": 24.748
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 24.99,
+  "fim": 25.179
+ },
+ {
+  "palavra": "subiu,",
+  "inicio": 25.193,
+  "fim": 25.64
+ },
+ {
+  "palavra": "levou",
+  "inicio": 25.916,
+  "fim": 26.258
+ },
+ {
+  "palavra": "um",
+  "inicio": 26.272,
+  "fim": 26.39
+ },
+ {
+  "palavra": "tiro,",
+  "inicio": 26.403,
+  "fim": 26.811
+ },
+ {
+  "palavra": "e",
+  "inicio": 27.035,
+  "fim": 27.127
+ },
+ {
+  "palavra": "caiu.",
+  "inicio": 27.14,
+  "fim": 27.587
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 27.82,
+  "fim": 28.062
+ },
+ {
+  "palavra": "levantou",
+  "inicio": 28.075,
+  "fim": 28.707
+ },
+ {
+  "palavra": "voo",
+  "inicio": 28.72,
+  "fim": 29.049
+ },
+ {
+  "palavra": "de",
+  "inicio": 29.062,
+  "fim": 29.181
+ },
+ {
+  "palavra": "novo!",
+  "inicio": 29.194,
+  "fim": 29.628
+ },
+ {
+  "palavra": "Contam",
+  "inicio": 29.87,
+  "fim": 30.234
+ },
+ {
+  "palavra": "que",
+  "inicio": 30.247,
+  "fim": 30.352
+ },
+ {
+  "palavra": "ele",
+  "inicio": 30.365,
+  "fim": 30.51
+ },
+ {
+  "palavra": "voou",
+  "inicio": 30.523,
+  "fim": 30.813
+ },
+ {
+  "palavra": "quarenta",
+  "inicio": 30.826,
+  "fim": 31.299
+ },
+ {
+  "palavra": "quilômetros,",
+  "inicio": 31.313,
+  "fim": 32.01
+ },
+ {
+  "palavra": "em",
+  "inicio": 32.247,
+  "fim": 32.365
+ },
+ {
+  "palavra": "vinte",
+  "inicio": 32.378,
+  "fim": 32.655
+ },
+ {
+  "palavra": "e",
+  "inicio": 32.668,
+  "fim": 32.698
+ },
+ {
+  "palavra": "cinco",
+  "inicio": 32.707,
+  "fim": 32.984
+ },
+ {
+  "palavra": "minutos.",
+  "inicio": 32.997,
+  "fim": 33.615
+ },
+ {
+  "palavra": "Chegou",
+  "inicio": 33.85,
+  "fim": 34.26
+ },
+ {
+  "palavra": "ferido,",
+  "inicio": 34.273,
+  "fim": 34.76
+ },
+ {
+  "palavra": "com",
+  "inicio": 35.036,
+  "fim": 35.168
+ },
+ {
+  "palavra": "o",
+  "inicio": 35.181,
+  "fim": 35.22
+ },
+ {
+  "palavra": "recado",
+  "inicio": 35.234,
+  "fim": 35.76
+ },
+ {
+  "palavra": "preso",
+  "inicio": 35.773,
+  "fim": 36.128
+ },
+ {
+  "palavra": "na",
+  "inicio": 36.142,
+  "fim": 36.273
+ },
+ {
+  "palavra": "perna.",
+  "inicio": 36.286,
+  "fim": 36.734
+ },
+ {
+  "palavra": "Missão",
+  "inicio": 36.99,
+  "fim": 37.314
+ },
+ {
+  "palavra": "cumprida!",
+  "inicio": 37.325,
+  "fim": 37.862
+ },
+ {
+  "palavra": "Cento",
+  "inicio": 38.12,
+  "fim": 38.513
+ },
+ {
+  "palavra": "e",
+  "inicio": 38.526,
+  "fim": 38.553
+ },
+ {
+  "palavra": "noventa",
+  "inicio": 38.553,
+  "fim": 38.895
+ },
+ {
+  "palavra": "e",
+  "inicio": 38.908,
+  "fim": 38.938
+ },
+ {
+  "palavra": "quatro",
+  "inicio": 38.947,
+  "fim": 39.316
+ },
+ {
+  "palavra": "homens",
+  "inicio": 39.329,
+  "fim": 39.684
+ },
+ {
+  "palavra": "saíram",
+  "inicio": 39.697,
+  "fim": 40.132
+ },
+ {
+  "palavra": "vivos",
+  "inicio": 40.145,
+  "fim": 40.526
+ },
+ {
+  "palavra": "de",
+  "inicio": 40.539,
+  "fim": 40.632
+ },
+ {
+  "palavra": "lá.",
+  "inicio": 40.645,
+  "fim": 40.921
+ },
+ {
+  "palavra": "E",
+  "inicio": 41.17,
+  "fim": 41.244
+ },
+ {
+  "palavra": "o",
+  "inicio": 41.257,
+  "fim": 41.349
+ },
+ {
+  "palavra": "pombo",
+  "inicio": 41.363,
+  "fim": 41.757
+ },
+ {
+  "palavra": "ganhou",
+  "inicio": 41.771,
+  "fim": 42.126
+ },
+ {
+  "palavra": "até",
+  "inicio": 42.139,
+  "fim": 42.376
+ },
+ {
+  "palavra": "medalha.",
+  "inicio": 42.389,
+  "fim": 42.955
+ },
+ {
+  "palavra": "E",
+  "inicio": 43.23,
+  "fim": 43.288
+ },
+ {
+  "palavra": "você,",
+  "inicio": 43.301,
+  "fim": 43.735
+ },
+ {
+  "palavra": "já",
+  "inicio": 44.051,
+  "fim": 44.209
+ },
+ {
+  "palavra": "conhecia",
+  "inicio": 44.222,
+  "fim": 44.735
+ },
+ {
+  "palavra": "o",
+  "inicio": 44.748,
+  "fim": 44.778
+ },
+ {
+  "palavra": "Cher",
+  "inicio": 44.788,
+  "fim": 45.038
+ },
+ {
+  "palavra": "Ami?",
+  "inicio": 45.051,
+  "fim": 45.38
+ }
+]

@@ -1,0 +1,597 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.265
+ },
+ {
+  "palavra": "cachorro",
+  "inicio": 0.278,
+  "fim": 0.739
+ },
+ {
+  "palavra": "esperou",
+  "inicio": 0.752,
+  "fim": 1.107
+ },
+ {
+  "palavra": "o",
+  "inicio": 1.121,
+  "fim": 1.173
+ },
+ {
+  "palavra": "dono",
+  "inicio": 1.186,
+  "fim": 1.528
+ },
+ {
+  "palavra": "por",
+  "inicio": 1.542,
+  "fim": 1.739
+ },
+ {
+  "palavra": "mais",
+  "inicio": 1.752,
+  "fim": 2.081
+ },
+ {
+  "palavra": "de",
+  "inicio": 2.094,
+  "fim": 2.199
+ },
+ {
+  "palavra": "nove",
+  "inicio": 2.213,
+  "fim": 2.634
+ },
+ {
+  "palavra": "anos!",
+  "inicio": 2.647,
+  "fim": 3.107
+ },
+ {
+  "palavra": "O",
+  "inicio": 3.36,
+  "fim": 3.418
+ },
+ {
+  "palavra": "nome",
+  "inicio": 3.431,
+  "fim": 3.76
+ },
+ {
+  "palavra": "dele",
+  "inicio": 3.773,
+  "fim": 4.063
+ },
+ {
+  "palavra": "era",
+  "inicio": 4.076,
+  "fim": 4.221
+ },
+ {
+  "palavra": "Hachiko,",
+  "inicio": 4.234,
+  "fim": 4.734
+ },
+ {
+  "palavra": "e",
+  "inicio": 5.023,
+  "fim": 5.155
+ },
+ {
+  "palavra": "ele",
+  "inicio": 5.168,
+  "fim": 5.313
+ },
+ {
+  "palavra": "morava",
+  "inicio": 5.326,
+  "fim": 5.721
+ },
+ {
+  "palavra": "em",
+  "inicio": 5.734,
+  "fim": 5.839
+ },
+ {
+  "palavra": "Tóquio.",
+  "inicio": 5.852,
+  "fim": 6.313
+ },
+ {
+  "palavra": "Todo",
+  "inicio": 6.56,
+  "fim": 6.842
+ },
+ {
+  "palavra": "dia,",
+  "inicio": 6.855,
+  "fim": 7.184
+ },
+ {
+  "palavra": "ele",
+  "inicio": 7.434,
+  "fim": 7.644
+ },
+ {
+  "palavra": "ia",
+  "inicio": 7.657,
+  "fim": 7.855
+ },
+ {
+  "palavra": "até",
+  "inicio": 7.868,
+  "fim": 8.039
+ },
+ {
+  "palavra": "a",
+  "inicio": 8.052,
+  "fim": 8.092
+ },
+ {
+  "palavra": "estação",
+  "inicio": 8.105,
+  "fim": 8.578
+ },
+ {
+  "palavra": "esperar",
+  "inicio": 8.592,
+  "fim": 8.999
+ },
+ {
+  "palavra": "o",
+  "inicio": 9.013,
+  "fim": 9.065
+ },
+ {
+  "palavra": "professor",
+  "inicio": 9.078,
+  "fim": 9.631
+ },
+ {
+  "palavra": "Ueno",
+  "inicio": 9.644,
+  "fim": 9.894
+ },
+ {
+  "palavra": "voltar",
+  "inicio": 9.907,
+  "fim": 10.381
+ },
+ {
+  "palavra": "do",
+  "inicio": 10.394,
+  "fim": 10.526
+ },
+ {
+  "palavra": "trabalho.",
+  "inicio": 10.539,
+  "fim": 11.052
+ },
+ {
+  "palavra": "Cheguei,",
+  "inicio": 11.32,
+  "fim": 11.887
+ },
+ {
+  "palavra": "Hachi!",
+  "inicio": 12.107,
+  "fim": 12.569
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 12.8,
+  "fim": 12.963
+ },
+ {
+  "palavra": "um",
+  "inicio": 12.976,
+  "fim": 13.187
+ },
+ {
+  "palavra": "dia,",
+  "inicio": 13.2,
+  "fim": 13.542
+ },
+ {
+  "palavra": "o",
+  "inicio": 13.832,
+  "fim": 13.911
+ },
+ {
+  "palavra": "professor",
+  "inicio": 13.924,
+  "fim": 14.476
+ },
+ {
+  "palavra": "passou",
+  "inicio": 14.489,
+  "fim": 14.845
+ },
+ {
+  "palavra": "mal",
+  "inicio": 14.858,
+  "fim": 15.082
+ },
+ {
+  "palavra": "no",
+  "inicio": 15.095,
+  "fim": 15.2
+ },
+ {
+  "palavra": "trabalho,",
+  "inicio": 15.213,
+  "fim": 15.753
+ },
+ {
+  "palavra": "e",
+  "inicio": 16.003,
+  "fim": 16.082
+ },
+ {
+  "palavra": "morreu.",
+  "inicio": 16.095,
+  "fim": 16.555
+ },
+ {
+  "palavra": "O",
+  "inicio": 16.8,
+  "fim": 16.897
+ },
+ {
+  "palavra": "trem",
+  "inicio": 16.911,
+  "fim": 17.174
+ },
+ {
+  "palavra": "chegou.",
+  "inicio": 17.187,
+  "fim": 17.634
+ },
+ {
+  "palavra": "E",
+  "inicio": 17.88,
+  "fim": 17.977
+ },
+ {
+  "palavra": "ele",
+  "inicio": 17.991,
+  "fim": 18.162
+ },
+ {
+  "palavra": "não",
+  "inicio": 18.175,
+  "fim": 18.398
+ },
+ {
+  "palavra": "desceu.",
+  "inicio": 18.412,
+  "fim": 18.964
+ },
+ {
+  "palavra": "No",
+  "inicio": 19.19,
+  "fim": 19.347
+ },
+ {
+  "palavra": "dia",
+  "inicio": 19.36,
+  "fim": 19.571
+ },
+ {
+  "palavra": "seguinte,",
+  "inicio": 19.584,
+  "fim": 20.163
+ },
+ {
+  "palavra": "Hachiko",
+  "inicio": 20.426,
+  "fim": 20.913
+ },
+ {
+  "palavra": "voltou.",
+  "inicio": 20.926,
+  "fim": 21.399
+ },
+ {
+  "palavra": "E",
+  "inicio": 21.64,
+  "fim": 21.724
+ },
+ {
+  "palavra": "no",
+  "inicio": 21.737,
+  "fim": 21.882
+ },
+ {
+  "palavra": "outro",
+  "inicio": 21.895,
+  "fim": 22.237
+ },
+ {
+  "palavra": "também.",
+  "inicio": 22.251,
+  "fim": 22.724
+ },
+ {
+  "palavra": "Com",
+  "inicio": 22.96,
+  "fim": 23.126
+ },
+ {
+  "palavra": "sol,",
+  "inicio": 23.139,
+  "fim": 23.56
+ },
+ {
+  "palavra": "com",
+  "inicio": 23.784,
+  "fim": 24.008
+ },
+ {
+  "palavra": "chuva,",
+  "inicio": 24.021,
+  "fim": 24.508
+ },
+ {
+  "palavra": "com",
+  "inicio": 24.745,
+  "fim": 24.955
+ },
+ {
+  "palavra": "neve.",
+  "inicio": 24.968,
+  "fim": 25.429
+ },
+ {
+  "palavra": "Um",
+  "inicio": 25.63,
+  "fim": 25.803
+ },
+ {
+  "palavra": "ano,",
+  "inicio": 25.816,
+  "fim": 26.093
+ },
+ {
+  "palavra": "cinco",
+  "inicio": 26.382,
+  "fim": 26.856
+ },
+ {
+  "palavra": "anos,",
+  "inicio": 26.869,
+  "fim": 27.29
+ },
+ {
+  "palavra": "nove",
+  "inicio": 27.474,
+  "fim": 27.908
+ },
+ {
+  "palavra": "anos.",
+  "inicio": 27.922,
+  "fim": 28.356
+ },
+ {
+  "palavra": "As",
+  "inicio": 28.61,
+  "fim": 28.763
+ },
+ {
+  "palavra": "pessoas",
+  "inicio": 28.776,
+  "fim": 29.303
+ },
+ {
+  "palavra": "da",
+  "inicio": 29.316,
+  "fim": 29.395
+ },
+ {
+  "palavra": "estação",
+  "inicio": 29.408,
+  "fim": 29.96
+ },
+ {
+  "palavra": "começaram",
+  "inicio": 29.974,
+  "fim": 30.566
+ },
+ {
+  "palavra": "a",
+  "inicio": 30.579,
+  "fim": 30.609
+ },
+ {
+  "palavra": "levar",
+  "inicio": 30.618,
+  "fim": 30.921
+ },
+ {
+  "palavra": "comida",
+  "inicio": 30.934,
+  "fim": 31.421
+ },
+ {
+  "palavra": "pra",
+  "inicio": 31.434,
+  "fim": 31.658
+ },
+ {
+  "palavra": "ele.",
+  "inicio": 31.671,
+  "fim": 31.974
+ },
+ {
+  "palavra": "Toma,",
+  "inicio": 32.21,
+  "fim": 32.431
+ },
+ {
+  "palavra": "amiguinho!",
+  "inicio": 32.443,
+  "fim": 32.945
+ },
+ {
+  "palavra": "Um",
+  "inicio": 33.19,
+  "fim": 33.324
+ },
+ {
+  "palavra": "jornal",
+  "inicio": 33.337,
+  "fim": 33.837
+ },
+ {
+  "palavra": "contou",
+  "inicio": 33.85,
+  "fim": 34.218
+ },
+ {
+  "palavra": "a",
+  "inicio": 34.232,
+  "fim": 34.284
+ },
+ {
+  "palavra": "história,",
+  "inicio": 34.297,
+  "fim": 34.771
+ },
+ {
+  "palavra": "e",
+  "inicio": 35.1,
+  "fim": 35.192
+ },
+ {
+  "palavra": "o",
+  "inicio": 35.205,
+  "fim": 35.245
+ },
+ {
+  "palavra": "Japão",
+  "inicio": 35.258,
+  "fim": 35.718
+ },
+ {
+  "palavra": "inteiro",
+  "inicio": 35.732,
+  "fim": 36.126
+ },
+ {
+  "palavra": "se",
+  "inicio": 36.139,
+  "fim": 36.232
+ },
+ {
+  "palavra": "emocionou.",
+  "inicio": 36.245,
+  "fim": 36.85
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 37.1,
+  "fim": 37.247
+ },
+ {
+  "palavra": "ganhou",
+  "inicio": 37.26,
+  "fim": 37.536
+ },
+ {
+  "palavra": "uma",
+  "inicio": 37.549,
+  "fim": 37.655
+ },
+ {
+  "palavra": "estátua,",
+  "inicio": 37.668,
+  "fim": 38.194
+ },
+ {
+  "palavra": "bem",
+  "inicio": 38.444,
+  "fim": 38.655
+ },
+ {
+  "palavra": "na",
+  "inicio": 38.668,
+  "fim": 38.813
+ },
+ {
+  "palavra": "porta",
+  "inicio": 38.826,
+  "fim": 39.194
+ },
+ {
+  "palavra": "da",
+  "inicio": 39.207,
+  "fim": 39.286
+ },
+ {
+  "palavra": "estação.",
+  "inicio": 39.299,
+  "fim": 39.839
+ },
+ {
+  "palavra": "E",
+  "inicio": 40.08,
+  "fim": 40.174
+ },
+ {
+  "palavra": "ele",
+  "inicio": 40.187,
+  "fim": 40.385
+ },
+ {
+  "palavra": "tava",
+  "inicio": 40.398,
+  "fim": 40.687
+ },
+ {
+  "palavra": "lá,",
+  "inicio": 40.701,
+  "fim": 40.977
+ },
+ {
+  "palavra": "na",
+  "inicio": 41.174,
+  "fim": 41.319
+ },
+ {
+  "palavra": "inauguração!",
+  "inicio": 41.332,
+  "fim": 42.201
+ },
+ {
+  "palavra": "E",
+  "inicio": 42.43,
+  "fim": 42.501
+ },
+ {
+  "palavra": "você,",
+  "inicio": 42.514,
+  "fim": 42.975
+ },
+ {
+  "palavra": "tem",
+  "inicio": 43.304,
+  "fim": 43.448
+ },
+ {
+  "palavra": "um",
+  "inicio": 43.462,
+  "fim": 43.619
+ },
+ {
+  "palavra": "amigo",
+  "inicio": 43.633,
+  "fim": 43.922
+ },
+ {
+  "palavra": "assim?",
+  "inicio": 43.935,
+  "fim": 44.33
+ }
+]

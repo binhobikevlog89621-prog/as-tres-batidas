@@ -1,0 +1,597 @@
+[
+ {
+  "palavra": "Em",
+  "inicio": 0.0,
+  "fim": 0.124
+ },
+ {
+  "palavra": "mil",
+  "inicio": 0.137,
+  "fim": 0.36
+ },
+ {
+  "palavra": "quinhentos",
+  "inicio": 0.374,
+  "fim": 0.966
+ },
+ {
+  "palavra": "e",
+  "inicio": 0.979,
+  "fim": 1.097
+ },
+ {
+  "palavra": "dezoito,",
+  "inicio": 1.111,
+  "fim": 1.689
+ },
+ {
+  "palavra": "uma",
+  "inicio": 2.005,
+  "fim": 2.189
+ },
+ {
+  "palavra": "cidade",
+  "inicio": 2.203,
+  "fim": 2.689
+ },
+ {
+  "palavra": "começou",
+  "inicio": 2.703,
+  "fim": 3.176
+ },
+ {
+  "palavra": "a",
+  "inicio": 3.189,
+  "fim": 3.255
+ },
+ {
+  "palavra": "dançar,",
+  "inicio": 3.268,
+  "fim": 3.768
+ },
+ {
+  "palavra": "e",
+  "inicio": 4.045,
+  "fim": 4.111
+ },
+ {
+  "palavra": "não",
+  "inicio": 4.124,
+  "fim": 4.387
+ },
+ {
+  "palavra": "conseguia",
+  "inicio": 4.4,
+  "fim": 4.966
+ },
+ {
+  "palavra": "parar!",
+  "inicio": 4.979,
+  "fim": 5.347
+ },
+ {
+  "palavra": "Foi",
+  "inicio": 5.68,
+  "fim": 5.866
+ },
+ {
+  "palavra": "em",
+  "inicio": 5.879,
+  "fim": 6.011
+ },
+ {
+  "palavra": "Estrasburgo,",
+  "inicio": 6.024,
+  "fim": 6.8
+ },
+ {
+  "palavra": "na",
+  "inicio": 7.116,
+  "fim": 7.3
+ },
+ {
+  "palavra": "França",
+  "inicio": 7.313,
+  "fim": 7.8
+ },
+ {
+  "palavra": "de",
+  "inicio": 7.813,
+  "fim": 7.958
+ },
+ {
+  "palavra": "hoje.",
+  "inicio": 7.971,
+  "fim": 8.366
+ },
+ {
+  "palavra": "Uma",
+  "inicio": 8.61,
+  "fim": 8.76
+ },
+ {
+  "palavra": "mulher",
+  "inicio": 8.773,
+  "fim": 9.155
+ },
+ {
+  "palavra": "saiu",
+  "inicio": 9.168,
+  "fim": 9.497
+ },
+ {
+  "palavra": "de",
+  "inicio": 9.51,
+  "fim": 9.642
+ },
+ {
+  "palavra": "casa,",
+  "inicio": 9.655,
+  "fim": 10.063
+ },
+ {
+  "palavra": "e",
+  "inicio": 10.392,
+  "fim": 10.457
+ },
+ {
+  "palavra": "começou",
+  "inicio": 10.471,
+  "fim": 10.984
+ },
+ {
+  "palavra": "a",
+  "inicio": 10.997,
+  "fim": 11.049
+ },
+ {
+  "palavra": "dançar",
+  "inicio": 11.063,
+  "fim": 11.536
+ },
+ {
+  "palavra": "na",
+  "inicio": 11.549,
+  "fim": 11.668
+ },
+ {
+  "palavra": "rua.",
+  "inicio": 11.681,
+  "fim": 12.036
+ },
+ {
+  "palavra": "Sem",
+  "inicio": 12.31,
+  "fim": 12.558
+ },
+ {
+  "palavra": "música",
+  "inicio": 12.572,
+  "fim": 13.045
+ },
+ {
+  "palavra": "nenhuma.",
+  "inicio": 13.058,
+  "fim": 13.585
+ },
+ {
+  "palavra": "Mulher,",
+  "inicio": 13.85,
+  "fim": 14.268
+ },
+ {
+  "palavra": "para",
+  "inicio": 14.488,
+  "fim": 14.696
+ },
+ {
+  "palavra": "com",
+  "inicio": 14.707,
+  "fim": 14.893
+ },
+ {
+  "palavra": "isso!",
+  "inicio": 14.904,
+  "fim": 15.24
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 15.47,
+  "fim": 15.576
+ },
+ {
+  "palavra": "não",
+  "inicio": 15.587,
+  "fim": 15.766
+ },
+ {
+  "palavra": "consigo!",
+  "inicio": 15.777,
+  "fim": 16.302
+ },
+ {
+  "palavra": "Ela",
+  "inicio": 16.56,
+  "fim": 16.776
+ },
+ {
+  "palavra": "dançou",
+  "inicio": 16.789,
+  "fim": 17.289
+ },
+ {
+  "palavra": "por",
+  "inicio": 17.302,
+  "fim": 17.513
+ },
+ {
+  "palavra": "dias.",
+  "inicio": 17.526,
+  "fim": 18.052
+ },
+ {
+  "palavra": "Em",
+  "inicio": 18.31,
+  "fim": 18.407
+ },
+ {
+  "palavra": "uma",
+  "inicio": 18.421,
+  "fim": 18.592
+ },
+ {
+  "palavra": "semana,",
+  "inicio": 18.605,
+  "fim": 19.092
+ },
+ {
+  "palavra": "já",
+  "inicio": 19.407,
+  "fim": 19.552
+ },
+ {
+  "palavra": "eram",
+  "inicio": 19.565,
+  "fim": 19.828
+ },
+ {
+  "palavra": "mais",
+  "inicio": 19.842,
+  "fim": 20.118
+ },
+ {
+  "palavra": "de",
+  "inicio": 20.131,
+  "fim": 20.263
+ },
+ {
+  "palavra": "trinta",
+  "inicio": 20.276,
+  "fim": 20.618
+ },
+ {
+  "palavra": "pessoas.",
+  "inicio": 20.631,
+  "fim": 21.315
+ },
+ {
+  "palavra": "Em",
+  "inicio": 21.56,
+  "fim": 21.674
+ },
+ {
+  "palavra": "um",
+  "inicio": 21.687,
+  "fim": 21.818
+ },
+ {
+  "palavra": "mês,",
+  "inicio": 21.832,
+  "fim": 22.213
+ },
+ {
+  "palavra": "os",
+  "inicio": 22.555,
+  "fim": 22.647
+ },
+ {
+  "palavra": "relatos",
+  "inicio": 22.661,
+  "fim": 23.226
+ },
+ {
+  "palavra": "falam",
+  "inicio": 23.239,
+  "fim": 23.608
+ },
+ {
+  "palavra": "em",
+  "inicio": 23.621,
+  "fim": 23.739
+ },
+ {
+  "palavra": "até",
+  "inicio": 23.753,
+  "fim": 24.042
+ },
+ {
+  "palavra": "quatrocentas!",
+  "inicio": 24.055,
+  "fim": 25.055
+ },
+ {
+  "palavra": "E",
+  "inicio": 25.31,
+  "fim": 25.394
+ },
+ {
+  "palavra": "acharam",
+  "inicio": 25.407,
+  "fim": 25.894
+ },
+ {
+  "palavra": "que",
+  "inicio": 25.907,
+  "fim": 25.986
+ },
+ {
+  "palavra": "a",
+  "inicio": 25.999,
+  "fim": 26.065
+ },
+ {
+  "palavra": "cura",
+  "inicio": 26.078,
+  "fim": 26.394
+ },
+ {
+  "palavra": "era",
+  "inicio": 26.407,
+  "fim": 26.657
+ },
+ {
+  "palavra": "dançar",
+  "inicio": 26.671,
+  "fim": 27.144
+ },
+ {
+  "palavra": "mais.",
+  "inicio": 27.157,
+  "fim": 27.618
+ },
+ {
+  "palavra": "Toquem",
+  "inicio": 27.86,
+  "fim": 28.193
+ },
+ {
+  "palavra": "a",
+  "inicio": 28.204,
+  "fim": 28.258
+ },
+ {
+  "palavra": "música!",
+  "inicio": 28.269,
+  "fim": 28.758
+ },
+ {
+  "palavra": "A",
+  "inicio": 29.01,
+  "fim": 29.078
+ },
+ {
+  "palavra": "cidade",
+  "inicio": 29.091,
+  "fim": 29.591
+ },
+ {
+  "palavra": "montou",
+  "inicio": 29.604,
+  "fim": 29.933
+ },
+ {
+  "palavra": "um",
+  "inicio": 29.946,
+  "fim": 30.065
+ },
+ {
+  "palavra": "palco,",
+  "inicio": 30.078,
+  "fim": 30.512
+ },
+ {
+  "palavra": "e",
+  "inicio": 30.696,
+  "fim": 30.762
+ },
+ {
+  "palavra": "contratou",
+  "inicio": 30.775,
+  "fim": 31.341
+ },
+ {
+  "palavra": "músicos.",
+  "inicio": 31.354,
+  "fim": 32.025
+ },
+ {
+  "palavra": "Só",
+  "inicio": 32.27,
+  "fim": 32.528
+ },
+ {
+  "palavra": "piorou.",
+  "inicio": 32.542,
+  "fim": 33.042
+ },
+ {
+  "palavra": "Muitos",
+  "inicio": 33.27,
+  "fim": 33.654
+ },
+ {
+  "palavra": "caíram",
+  "inicio": 33.667,
+  "fim": 34.062
+ },
+ {
+  "palavra": "de",
+  "inicio": 34.075,
+  "fim": 34.18
+ },
+ {
+  "palavra": "cansaço,",
+  "inicio": 34.193,
+  "fim": 34.917
+ },
+ {
+  "palavra": "e",
+  "inicio": 35.18,
+  "fim": 35.298
+ },
+ {
+  "palavra": "contam",
+  "inicio": 35.312,
+  "fim": 35.719
+ },
+ {
+  "palavra": "que",
+  "inicio": 35.733,
+  "fim": 35.812
+ },
+ {
+  "palavra": "alguns",
+  "inicio": 35.825,
+  "fim": 36.154
+ },
+ {
+  "palavra": "morreram.",
+  "inicio": 36.167,
+  "fim": 36.706
+ },
+ {
+  "palavra": "Meses",
+  "inicio": 36.94,
+  "fim": 37.34
+ },
+ {
+  "palavra": "depois,",
+  "inicio": 37.353,
+  "fim": 37.919
+ },
+ {
+  "palavra": "parou",
+  "inicio": 38.156,
+  "fim": 38.524
+ },
+ {
+  "palavra": "do",
+  "inicio": 38.537,
+  "fim": 38.656
+ },
+ {
+  "palavra": "nada.",
+  "inicio": 38.669,
+  "fim": 39.037
+ },
+ {
+  "palavra": "A",
+  "inicio": 39.31,
+  "fim": 39.391
+ },
+ {
+  "palavra": "principal",
+  "inicio": 39.404,
+  "fim": 40.009
+ },
+ {
+  "palavra": "ideia",
+  "inicio": 40.023,
+  "fim": 40.365
+ },
+ {
+  "palavra": "é",
+  "inicio": 40.378,
+  "fim": 40.408
+ },
+ {
+  "palavra": "um",
+  "inicio": 40.417,
+  "fim": 40.562
+ },
+ {
+  "palavra": "pânico",
+  "inicio": 40.575,
+  "fim": 40.931
+ },
+ {
+  "palavra": "coletivo,",
+  "inicio": 40.944,
+  "fim": 41.575
+ },
+ {
+  "palavra": "numa",
+  "inicio": 41.878,
+  "fim": 42.128
+ },
+ {
+  "palavra": "época",
+  "inicio": 42.141,
+  "fim": 42.509
+ },
+ {
+  "palavra": "de",
+  "inicio": 42.523,
+  "fim": 42.628
+ },
+ {
+  "palavra": "fome",
+  "inicio": 42.641,
+  "fim": 43.023
+ },
+ {
+  "palavra": "e",
+  "inicio": 43.036,
+  "fim": 43.075
+ },
+ {
+  "palavra": "doença.",
+  "inicio": 43.088,
+  "fim": 43.615
+ },
+ {
+  "palavra": "E",
+  "inicio": 43.85,
+  "fim": 43.921
+ },
+ {
+  "palavra": "você,",
+  "inicio": 43.934,
+  "fim": 44.355
+ },
+ {
+  "palavra": "o",
+  "inicio": 44.671,
+  "fim": 44.776
+ },
+ {
+  "palavra": "que",
+  "inicio": 44.789,
+  "fim": 44.987
+ },
+ {
+  "palavra": "acha",
+  "inicio": 45.0,
+  "fim": 45.329
+ },
+ {
+  "palavra": "que",
+  "inicio": 45.342,
+  "fim": 45.408
+ },
+ {
+  "palavra": "aconteceu?",
+  "inicio": 45.421,
+  "fim": 46.079
+ }
+]

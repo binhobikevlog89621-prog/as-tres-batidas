@@ -1,0 +1,567 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.216
+ },
+ {
+  "palavra": "animal",
+  "inicio": 0.229,
+  "fim": 0.584
+ },
+ {
+  "palavra": "consegue",
+  "inicio": 0.597,
+  "fim": 1.124
+ },
+ {
+  "palavra": "fazer",
+  "inicio": 1.137,
+  "fim": 1.453
+ },
+ {
+  "palavra": "nascer",
+  "inicio": 1.466,
+  "fim": 1.821
+ },
+ {
+  "palavra": "um",
+  "inicio": 1.834,
+  "fim": 1.953
+ },
+ {
+  "palavra": "braço",
+  "inicio": 1.966,
+  "fim": 2.374
+ },
+ {
+  "palavra": "novo!",
+  "inicio": 2.387,
+  "fim": 2.808
+ },
+ {
+  "palavra": "Cadê",
+  "inicio": 3.06,
+  "fim": 3.317
+ },
+ {
+  "palavra": "o",
+  "inicio": 3.329,
+  "fim": 3.387
+ },
+ {
+  "palavra": "seu",
+  "inicio": 3.398,
+  "fim": 3.583
+ },
+ {
+  "palavra": "braço?",
+  "inicio": 3.595,
+  "fim": 4.035
+ },
+ {
+  "palavra": "Relaxa,",
+  "inicio": 4.34,
+  "fim": 4.851
+ },
+ {
+  "palavra": "já",
+  "inicio": 4.917,
+  "fim": 5.038
+ },
+ {
+  "palavra": "tá",
+  "inicio": 5.059,
+  "fim": 5.169
+ },
+ {
+  "palavra": "nascendo!",
+  "inicio": 5.18,
+  "fim": 5.695
+ },
+ {
+  "palavra": "É",
+  "inicio": 5.95,
+  "fim": 6.024
+ },
+ {
+  "palavra": "o",
+  "inicio": 6.037,
+  "fim": 6.09
+ },
+ {
+  "palavra": "axolote,",
+  "inicio": 6.103,
+  "fim": 6.761
+ },
+ {
+  "palavra": "lá",
+  "inicio": 7.024,
+  "fim": 7.222
+ },
+ {
+  "palavra": "do",
+  "inicio": 7.235,
+  "fim": 7.366
+ },
+ {
+  "palavra": "México.",
+  "inicio": 7.379,
+  "fim": 7.879
+ },
+ {
+  "palavra": "Se",
+  "inicio": 8.13,
+  "fim": 8.309
+ },
+ {
+  "palavra": "ele",
+  "inicio": 8.323,
+  "fim": 8.454
+ },
+ {
+  "palavra": "perde",
+  "inicio": 8.467,
+  "fim": 8.744
+ },
+ {
+  "palavra": "uma",
+  "inicio": 8.757,
+  "fim": 8.928
+ },
+ {
+  "palavra": "pata,",
+  "inicio": 8.941,
+  "fim": 9.323
+ },
+ {
+  "palavra": "em",
+  "inicio": 9.586,
+  "fim": 9.691
+ },
+ {
+  "palavra": "algumas",
+  "inicio": 9.704,
+  "fim": 10.125
+ },
+ {
+  "palavra": "semanas",
+  "inicio": 10.138,
+  "fim": 10.612
+ },
+ {
+  "palavra": "nasce",
+  "inicio": 10.625,
+  "fim": 10.981
+ },
+ {
+  "palavra": "outra",
+  "inicio": 10.994,
+  "fim": 11.27
+ },
+ {
+  "palavra": "igualzinha.",
+  "inicio": 11.283,
+  "fim": 11.915
+ },
+ {
+  "palavra": "Com",
+  "inicio": 12.17,
+  "fim": 12.402
+ },
+ {
+  "palavra": "osso,",
+  "inicio": 12.415,
+  "fim": 12.731
+ },
+ {
+  "palavra": "músculo",
+  "inicio": 12.955,
+  "fim": 13.455
+ },
+ {
+  "palavra": "e",
+  "inicio": 13.468,
+  "fim": 13.498
+ },
+ {
+  "palavra": "dedinhos.",
+  "inicio": 13.507,
+  "fim": 14.152
+ },
+ {
+  "palavra": "E",
+  "inicio": 14.39,
+  "fim": 14.461
+ },
+ {
+  "palavra": "não",
+  "inicio": 14.474,
+  "fim": 14.777
+ },
+ {
+  "palavra": "é",
+  "inicio": 14.79,
+  "fim": 14.856
+ },
+ {
+  "palavra": "só",
+  "inicio": 14.869,
+  "fim": 15.106
+ },
+ {
+  "palavra": "a",
+  "inicio": 15.119,
+  "fim": 15.185
+ },
+ {
+  "palavra": "pata.",
+  "inicio": 15.198,
+  "fim": 15.619
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 15.87,
+  "fim": 16.043
+ },
+ {
+  "palavra": "refaz",
+  "inicio": 16.056,
+  "fim": 16.491
+ },
+ {
+  "palavra": "o",
+  "inicio": 16.504,
+  "fim": 16.635
+ },
+ {
+  "palavra": "rabo,",
+  "inicio": 16.648,
+  "fim": 17.043
+ },
+ {
+  "palavra": "partes",
+  "inicio": 17.346,
+  "fim": 17.767
+ },
+ {
+  "palavra": "do",
+  "inicio": 17.78,
+  "fim": 17.898
+ },
+ {
+  "palavra": "coração,",
+  "inicio": 17.912,
+  "fim": 18.504
+ },
+ {
+  "palavra": "e",
+  "inicio": 18.833,
+  "fim": 18.938
+ },
+ {
+  "palavra": "até",
+  "inicio": 18.951,
+  "fim": 19.254
+ },
+ {
+  "palavra": "do",
+  "inicio": 19.267,
+  "fim": 19.385
+ },
+ {
+  "palavra": "cérebro!",
+  "inicio": 19.398,
+  "fim": 19.951
+ },
+ {
+  "palavra": "Cabeça",
+  "inicio": 20.22,
+  "fim": 20.568
+ },
+ {
+  "palavra": "nova,",
+  "inicio": 20.579,
+  "fim": 20.94
+ },
+ {
+  "palavra": "ideias",
+  "inicio": 20.962,
+  "fim": 21.335
+ },
+ {
+  "palavra": "novas!",
+  "inicio": 21.346,
+  "fim": 21.807
+ },
+ {
+  "palavra": "E",
+  "inicio": 22.07,
+  "fim": 22.164
+ },
+ {
+  "palavra": "quase",
+  "inicio": 22.177,
+  "fim": 22.598
+ },
+ {
+  "palavra": "nunca",
+  "inicio": 22.612,
+  "fim": 23.006
+ },
+ {
+  "palavra": "fica",
+  "inicio": 23.019,
+  "fim": 23.335
+ },
+ {
+  "palavra": "cicatriz.",
+  "inicio": 23.348,
+  "fim": 24.164
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 24.4,
+  "fim": 24.586
+ },
+ {
+  "palavra": "também",
+  "inicio": 24.599,
+  "fim": 24.994
+ },
+ {
+  "palavra": "passa",
+  "inicio": 25.007,
+  "fim": 25.336
+ },
+ {
+  "palavra": "a",
+  "inicio": 25.349,
+  "fim": 25.379
+ },
+ {
+  "palavra": "vida",
+  "inicio": 25.389,
+  "fim": 25.692
+ },
+ {
+  "palavra": "toda",
+  "inicio": 25.705,
+  "fim": 26.007
+ },
+ {
+  "palavra": "com",
+  "inicio": 26.021,
+  "fim": 26.218
+ },
+ {
+  "palavra": "cara",
+  "inicio": 26.231,
+  "fim": 26.494
+ },
+ {
+  "palavra": "de",
+  "inicio": 26.507,
+  "fim": 26.586
+ },
+ {
+  "palavra": "bebê.",
+  "inicio": 26.599,
+  "fim": 26.994
+ },
+ {
+  "palavra": "É",
+  "inicio": 27.27,
+  "fim": 27.354
+ },
+ {
+  "palavra": "o",
+  "inicio": 27.364,
+  "fim": 27.408
+ },
+ {
+  "palavra": "meu",
+  "inicio": 27.419,
+  "fim": 27.573
+ },
+ {
+  "palavra": "charme!",
+  "inicio": 27.584,
+  "fim": 28.033
+ },
+ {
+  "palavra": "Cientistas",
+  "inicio": 28.3,
+  "fim": 28.979
+ },
+ {
+  "palavra": "estudam",
+  "inicio": 28.993,
+  "fim": 29.585
+ },
+ {
+  "palavra": "ele",
+  "inicio": 29.598,
+  "fim": 29.808
+ },
+ {
+  "palavra": "pra",
+  "inicio": 29.822,
+  "fim": 29.979
+ },
+ {
+  "palavra": "tentar",
+  "inicio": 29.993,
+  "fim": 30.387
+ },
+ {
+  "palavra": "ajudar",
+  "inicio": 30.401,
+  "fim": 30.769
+ },
+ {
+  "palavra": "pessoas",
+  "inicio": 30.782,
+  "fim": 31.348
+ },
+ {
+  "palavra": "no",
+  "inicio": 31.361,
+  "fim": 31.453
+ },
+ {
+  "palavra": "futuro.",
+  "inicio": 31.466,
+  "fim": 31.979
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 32.24,
+  "fim": 32.469
+ },
+ {
+  "palavra": "na",
+  "inicio": 32.482,
+  "fim": 32.574
+ },
+ {
+  "palavra": "natureza,",
+  "inicio": 32.587,
+  "fim": 33.245
+ },
+ {
+  "palavra": "ele",
+  "inicio": 33.482,
+  "fim": 33.653
+ },
+ {
+  "palavra": "tá",
+  "inicio": 33.666,
+  "fim": 33.811
+ },
+ {
+  "palavra": "quase",
+  "inicio": 33.824,
+  "fim": 34.219
+ },
+ {
+  "palavra": "sumindo.",
+  "inicio": 34.232,
+  "fim": 34.811
+ },
+ {
+  "palavra": "Só",
+  "inicio": 35.06,
+  "fim": 35.289
+ },
+ {
+  "palavra": "sobraram",
+  "inicio": 35.302,
+  "fim": 35.815
+ },
+ {
+  "palavra": "alguns,",
+  "inicio": 35.828,
+  "fim": 36.328
+ },
+ {
+  "palavra": "nos",
+  "inicio": 36.513,
+  "fim": 36.684
+ },
+ {
+  "palavra": "canais",
+  "inicio": 36.697,
+  "fim": 37.131
+ },
+ {
+  "palavra": "da",
+  "inicio": 37.144,
+  "fim": 37.249
+ },
+ {
+  "palavra": "Cidade",
+  "inicio": 37.263,
+  "fim": 37.763
+ },
+ {
+  "palavra": "do",
+  "inicio": 37.776,
+  "fim": 37.868
+ },
+ {
+  "palavra": "México.",
+  "inicio": 37.881,
+  "fim": 38.434
+ },
+ {
+  "palavra": "E",
+  "inicio": 38.68,
+  "fim": 38.751
+ },
+ {
+  "palavra": "você,",
+  "inicio": 38.764,
+  "fim": 39.212
+ },
+ {
+  "palavra": "o",
+  "inicio": 39.554,
+  "fim": 39.659
+ },
+ {
+  "palavra": "que",
+  "inicio": 39.672,
+  "fim": 39.83
+ },
+ {
+  "palavra": "ia",
+  "inicio": 39.843,
+  "fim": 40.027
+ },
+ {
+  "palavra": "querer",
+  "inicio": 40.041,
+  "fim": 40.383
+ },
+ {
+  "palavra": "que",
+  "inicio": 40.396,
+  "fim": 40.501
+ },
+ {
+  "palavra": "nascesse",
+  "inicio": 40.514,
+  "fim": 40.962
+ },
+ {
+  "palavra": "de",
+  "inicio": 40.975,
+  "fim": 41.08
+ },
+ {
+  "palavra": "novo?",
+  "inicio": 41.093,
+  "fim": 41.475
+ }
+]

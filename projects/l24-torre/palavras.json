@@ -1,0 +1,642 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.321
+ },
+ {
+  "palavra": "homem",
+  "inicio": 0.334,
+  "fim": 0.637
+ },
+ {
+  "palavra": "vendeu",
+  "inicio": 0.65,
+  "fim": 1.071
+ },
+ {
+  "palavra": "a",
+  "inicio": 1.084,
+  "fim": 1.176
+ },
+ {
+  "palavra": "Torre",
+  "inicio": 1.189,
+  "fim": 1.505
+ },
+ {
+  "palavra": "Eiffel,",
+  "inicio": 1.518,
+  "fim": 1.979
+ },
+ {
+  "palavra": "e",
+  "inicio": 2.255,
+  "fim": 2.361
+ },
+ {
+  "palavra": "ela",
+  "inicio": 2.374,
+  "fim": 2.637
+ },
+ {
+  "palavra": "nem",
+  "inicio": 2.65,
+  "fim": 2.992
+ },
+ {
+  "palavra": "era",
+  "inicio": 3.005,
+  "fim": 3.242
+ },
+ {
+  "palavra": "dele!",
+  "inicio": 3.255,
+  "fim": 3.676
+ },
+ {
+  "palavra": "Negócio",
+  "inicio": 3.9,
+  "fim": 4.417
+ },
+ {
+  "palavra": "fechado!",
+  "inicio": 4.428,
+  "fim": 4.971
+ },
+ {
+  "palavra": "Paris,",
+  "inicio": 5.23,
+  "fim": 5.765
+ },
+ {
+  "palavra": "mil",
+  "inicio": 5.988,
+  "fim": 6.186
+ },
+ {
+  "palavra": "novecentos",
+  "inicio": 6.199,
+  "fim": 6.831
+ },
+ {
+  "palavra": "e",
+  "inicio": 6.844,
+  "fim": 6.988
+ },
+ {
+  "palavra": "vinte",
+  "inicio": 7.002,
+  "fim": 7.252
+ },
+ {
+  "palavra": "e",
+  "inicio": 7.265,
+  "fim": 7.295
+ },
+ {
+  "palavra": "cinco.",
+  "inicio": 7.304,
+  "fim": 7.725
+ },
+ {
+  "palavra": "Victor",
+  "inicio": 7.99,
+  "fim": 8.413
+ },
+ {
+  "palavra": "Lustig",
+  "inicio": 8.426,
+  "fim": 8.939
+ },
+ {
+  "palavra": "leu",
+  "inicio": 8.953,
+  "fim": 9.137
+ },
+ {
+  "palavra": "no",
+  "inicio": 9.15,
+  "fim": 9.255
+ },
+ {
+  "palavra": "jornal",
+  "inicio": 9.268,
+  "fim": 9.755
+ },
+ {
+  "palavra": "que",
+  "inicio": 9.768,
+  "fim": 9.874
+ },
+ {
+  "palavra": "a",
+  "inicio": 9.887,
+  "fim": 9.992
+ },
+ {
+  "palavra": "torre",
+  "inicio": 10.005,
+  "fim": 10.308
+ },
+ {
+  "palavra": "tava",
+  "inicio": 10.321,
+  "fim": 10.61
+ },
+ {
+  "palavra": "cara",
+  "inicio": 10.624,
+  "fim": 10.953
+ },
+ {
+  "palavra": "de",
+  "inicio": 10.966,
+  "fim": 11.058
+ },
+ {
+  "palavra": "manter.",
+  "inicio": 11.071,
+  "fim": 11.532
+ },
+ {
+  "palavra": "E",
+  "inicio": 11.84,
+  "fim": 11.937
+ },
+ {
+  "palavra": "teve",
+  "inicio": 11.951,
+  "fim": 12.253
+ },
+ {
+  "palavra": "uma",
+  "inicio": 12.266,
+  "fim": 12.398
+ },
+ {
+  "palavra": "ideia.",
+  "inicio": 12.411,
+  "fim": 12.872
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 13.14,
+  "fim": 13.316
+ },
+ {
+  "palavra": "fingiu",
+  "inicio": 13.329,
+  "fim": 13.816
+ },
+ {
+  "palavra": "que",
+  "inicio": 13.829,
+  "fim": 13.948
+ },
+ {
+  "palavra": "era",
+  "inicio": 13.961,
+  "fim": 14.145
+ },
+ {
+  "palavra": "do",
+  "inicio": 14.158,
+  "fim": 14.264
+ },
+ {
+  "palavra": "governo,",
+  "inicio": 14.277,
+  "fim": 14.829
+ },
+ {
+  "palavra": "e",
+  "inicio": 15.119,
+  "fim": 15.185
+ },
+ {
+  "palavra": "chamou",
+  "inicio": 15.198,
+  "fim": 15.593
+ },
+ {
+  "palavra": "donos",
+  "inicio": 15.606,
+  "fim": 15.961
+ },
+ {
+  "palavra": "de",
+  "inicio": 15.974,
+  "fim": 16.066
+ },
+ {
+  "palavra": "ferro-velho",
+  "inicio": 16.079,
+  "fim": 16.764
+ },
+ {
+  "palavra": "pra",
+  "inicio": 16.777,
+  "fim": 16.935
+ },
+ {
+  "palavra": "um",
+  "inicio": 16.948,
+  "fim": 17.066
+ },
+ {
+  "palavra": "hotel",
+  "inicio": 17.079,
+  "fim": 17.435
+ },
+ {
+  "palavra": "de",
+  "inicio": 17.448,
+  "fim": 17.553
+ },
+ {
+  "palavra": "luxo.",
+  "inicio": 17.566,
+  "fim": 17.974
+ },
+ {
+  "palavra": "Senhores,",
+  "inicio": 18.21,
+  "fim": 18.794
+ },
+ {
+  "palavra": "a",
+  "inicio": 18.946,
+  "fim": 19.066
+ },
+ {
+  "palavra": "torre",
+  "inicio": 19.077,
+  "fim": 19.37
+ },
+ {
+  "palavra": "vai",
+  "inicio": 19.381,
+  "fim": 19.511
+ },
+ {
+  "palavra": "virar",
+  "inicio": 19.522,
+  "fim": 19.75
+ },
+ {
+  "palavra": "sucata!",
+  "inicio": 19.761,
+  "fim": 20.272
+ },
+ {
+  "palavra": "E",
+  "inicio": 20.52,
+  "fim": 20.591
+ },
+ {
+  "palavra": "pediu",
+  "inicio": 20.604,
+  "fim": 20.907
+ },
+ {
+  "palavra": "segredo",
+  "inicio": 20.92,
+  "fim": 21.473
+ },
+ {
+  "palavra": "total.",
+  "inicio": 21.486,
+  "fim": 21.986
+ },
+ {
+  "palavra": "Um",
+  "inicio": 22.22,
+  "fim": 22.357
+ },
+ {
+  "palavra": "deles,",
+  "inicio": 22.37,
+  "fim": 22.883
+ },
+ {
+  "palavra": "o",
+  "inicio": 23.133,
+  "fim": 23.199
+ },
+ {
+  "palavra": "Poisson,",
+  "inicio": 23.212,
+  "fim": 23.712
+ },
+ {
+  "palavra": "acreditou.",
+  "inicio": 23.936,
+  "fim": 24.633
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 24.87,
+  "fim": 25.021
+ },
+ {
+  "palavra": "compro!",
+  "inicio": 25.033,
+  "fim": 25.484
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 25.73,
+  "fim": 25.903
+ },
+ {
+  "palavra": "pagou,",
+  "inicio": 25.916,
+  "fim": 26.364
+ },
+ {
+  "palavra": "e",
+  "inicio": 26.706,
+  "fim": 26.824
+ },
+ {
+  "palavra": "Victor",
+  "inicio": 26.837,
+  "fim": 27.18
+ },
+ {
+  "palavra": "fugiu",
+  "inicio": 27.193,
+  "fim": 27.601
+ },
+ {
+  "palavra": "com",
+  "inicio": 27.614,
+  "fim": 27.785
+ },
+ {
+  "palavra": "a",
+  "inicio": 27.798,
+  "fim": 27.837
+ },
+ {
+  "palavra": "mala",
+  "inicio": 27.851,
+  "fim": 28.153
+ },
+ {
+  "palavra": "de",
+  "inicio": 28.166,
+  "fim": 28.298
+ },
+ {
+  "palavra": "dinheiro.",
+  "inicio": 28.311,
+  "fim": 28.798
+ },
+ {
+  "palavra": "Todo",
+  "inicio": 29.07,
+  "fim": 29.312
+ },
+ {
+  "palavra": "dia,",
+  "inicio": 29.325,
+  "fim": 29.654
+ },
+ {
+  "palavra": "ele",
+  "inicio": 29.812,
+  "fim": 29.97
+ },
+ {
+  "palavra": "olhava",
+  "inicio": 29.983,
+  "fim": 30.325
+ },
+ {
+  "palavra": "o",
+  "inicio": 30.338,
+  "fim": 30.365
+ },
+ {
+  "palavra": "jornal,",
+  "inicio": 30.365,
+  "fim": 30.904
+ },
+ {
+  "palavra": "esperando",
+  "inicio": 31.181,
+  "fim": 31.681
+ },
+ {
+  "palavra": "o",
+  "inicio": 31.694,
+  "fim": 31.724
+ },
+ {
+  "palavra": "escândalo.",
+  "inicio": 31.733,
+  "fim": 32.299
+ },
+ {
+  "palavra": "E",
+  "inicio": 32.57,
+  "fim": 32.641
+ },
+ {
+  "palavra": "nada.",
+  "inicio": 32.654,
+  "fim": 33.102
+ },
+ {
+  "palavra": "A",
+  "inicio": 33.35,
+  "fim": 33.471
+ },
+ {
+  "palavra": "vítima",
+  "inicio": 33.484,
+  "fim": 33.97
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 33.984,
+  "fim": 34.273
+ },
+ {
+  "palavra": "com",
+  "inicio": 34.286,
+  "fim": 34.497
+ },
+ {
+  "palavra": "tanta",
+  "inicio": 34.51,
+  "fim": 34.839
+ },
+ {
+  "palavra": "vergonha,",
+  "inicio": 34.852,
+  "fim": 35.418
+ },
+ {
+  "palavra": "que",
+  "inicio": 35.642,
+  "fim": 35.813
+ },
+ {
+  "palavra": "não",
+  "inicio": 35.826,
+  "fim": 36.076
+ },
+ {
+  "palavra": "contou",
+  "inicio": 36.089,
+  "fim": 36.484
+ },
+ {
+  "palavra": "pra",
+  "inicio": 36.497,
+  "fim": 36.642
+ },
+ {
+  "palavra": "polícia!",
+  "inicio": 36.655,
+  "fim": 37.221
+ },
+ {
+  "palavra": "Ai,",
+  "inicio": 37.47,
+  "fim": 37.747
+ },
+ {
+  "palavra": "que",
+  "inicio": 37.932,
+  "fim": 38.071
+ },
+ {
+  "palavra": "vergonha!",
+  "inicio": 38.083,
+  "fim": 38.696
+ },
+ {
+  "palavra": "Então",
+  "inicio": 38.92,
+  "fim": 39.359
+ },
+ {
+  "palavra": "Victor",
+  "inicio": 39.373,
+  "fim": 39.741
+ },
+ {
+  "palavra": "voltou,",
+  "inicio": 39.754,
+  "fim": 40.281
+ },
+ {
+  "palavra": "e",
+  "inicio": 40.57,
+  "fim": 40.662
+ },
+ {
+  "palavra": "tentou",
+  "inicio": 40.675,
+  "fim": 41.057
+ },
+ {
+  "palavra": "vender",
+  "inicio": 41.07,
+  "fim": 41.452
+ },
+ {
+  "palavra": "a",
+  "inicio": 41.465,
+  "fim": 41.557
+ },
+ {
+  "palavra": "torre",
+  "inicio": 41.57,
+  "fim": 41.912
+ },
+ {
+  "palavra": "de",
+  "inicio": 41.925,
+  "fim": 42.031
+ },
+ {
+  "palavra": "novo!",
+  "inicio": 42.044,
+  "fim": 42.465
+ },
+ {
+  "palavra": "Dessa",
+  "inicio": 42.71,
+  "fim": 43.097
+ },
+ {
+  "palavra": "vez",
+  "inicio": 43.11,
+  "fim": 43.36
+ },
+ {
+  "palavra": "chamaram",
+  "inicio": 43.373,
+  "fim": 43.794
+ },
+ {
+  "palavra": "a",
+  "inicio": 43.807,
+  "fim": 43.86
+ },
+ {
+  "palavra": "polícia,",
+  "inicio": 43.873,
+  "fim": 44.413
+ },
+ {
+  "palavra": "e",
+  "inicio": 44.663,
+  "fim": 44.807
+ },
+ {
+  "palavra": "ele",
+  "inicio": 44.821,
+  "fim": 44.952
+ },
+ {
+  "palavra": "escapou.",
+  "inicio": 44.965,
+  "fim": 45.492
+ },
+ {
+  "palavra": "E",
+  "inicio": 45.74,
+  "fim": 45.798
+ },
+ {
+  "palavra": "você,",
+  "inicio": 45.811,
+  "fim": 46.324
+ },
+ {
+  "palavra": "ia",
+  "inicio": 46.469,
+  "fim": 46.719
+ },
+ {
+  "palavra": "cair",
+  "inicio": 46.732,
+  "fim": 47.048
+ },
+ {
+  "palavra": "nesse",
+  "inicio": 47.061,
+  "fim": 47.35
+ },
+ {
+  "palavra": "papo?",
+  "inicio": 47.364,
+  "fim": 47.785
+ }
+]
