@@ -1,0 +1,34 @@
+name: Aliens75 render
+on:
+  push:
+    branches: [claude/vinte-quatro-videos]
+    paths: ['projects/aliens75/render.txt']
+permissions: {contents: write}
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs: {ids: "${{ steps.i.outputs.ids }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: i
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          echo "ids=$(python3 -c "import json;print(json.dumps(open('projects/aliens75/render.txt').read().split()))")" >> $GITHUB_OUTPUT
+          gh release view aliens75 >/dev/null 2>&1 || gh release create aliens75 --prerelease --target "$GITHUB_SHA" --title "Aliens 75s" --notes "Vídeos prontos para o TikTok criandoiav"
+  video:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy: {fail-fast: false, matrix: {id: "${{ fromJson(needs.lista.outputs.ids) }}"}}
+    defaults: {run: {working-directory: projects/aliens75}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) >/dev/null; pip install -q numpy numba opencv-python-headless pillow
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          K=${{ matrix.id }}; for n in 1 2 3; do timeout 1000 python3 video.py $K out && break; done
+          ffprobe -v error -show_entries stream=codec_name,width,height,duration,nb_frames -of csv=p=0 out/$K.mp4; ls -la out; ffmpeg -hide_banner -i out/$K.mp4 -af ebur128 -f null - 2>&1 | grep -E "^ +I:"
+          gh release upload aliens75 out/$K.mp4 out/$K.jpg --clobber
