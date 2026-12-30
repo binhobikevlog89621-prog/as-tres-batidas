@@ -1,0 +1,128 @@
+[
+ {
+  "n": 1,
+  "texto": "São três da manhã, e o meu irmão tá roncando na cama de cima!",
+  "inicio": 0,
+  "fim": 3.186
+ },
+ {
+  "n": 2,
+  "texto": "Só que o meu irmão foi dormir na casa da vovó.",
+  "inicio": 3.43,
+  "fim": 5.56
+ },
+ {
+  "n": 3,
+  "texto": "O nosso beliche tem uma regra só: de noite, não responde a cama de cima.",
+  "inicio": 5.83,
+  "fim": 9.736
+ },
+ {
+  "n": 4,
+  "texto": "Caio…",
+  "inicio": 9.99,
+  "fim": 10.436
+ },
+ {
+  "n": 5,
+  "texto": "Tá acordado?",
+  "inicio": 10.8,
+  "fim": 11.652
+ },
+ {
+  "n": 6,
+  "texto": "Era a voz dele!",
+  "inicio": 11.98,
+  "fim": 12.88
+ },
+ {
+  "n": 7,
+  "texto": "Aí a cama rangeu.",
+  "inicio": 13.11,
+  "fim": 14.225
+ },
+ {
+  "n": 8,
+  "texto": "E uma mão desceu, bem devagar!",
+  "inicio": 14.47,
+  "fim": 16.135
+ },
+ {
+  "n": 9,
+  "texto": "Caio…",
+  "inicio": 16.46,
+  "fim": 16.906
+ },
+ {
+  "n": 10,
+  "texto": "Me dá a mão.",
+  "inicio": 17.27,
+  "fim": 18.101
+ },
+ {
+  "n": 11,
+  "texto": "Eu fechei o olho, e não respondi.",
+  "inicio": 18.34,
+  "fim": 20.306
+ },
+ {
+  "n": 12,
+  "texto": "A mão subiu de volta.",
+  "inicio": 20.56,
+  "fim": 21.675
+ },
+ {
+  "n": 13,
+  "texto": "Eu corri pro quarto da minha mãe!",
+  "inicio": 21.94,
+  "fim": 23.519
+ },
+ {
+  "n": 14,
+  "texto": "Mãe, tem alguém na cama de cima!",
+  "inicio": 23.76,
+  "fim": 25.554
+ },
+ {
+  "n": 15,
+  "texto": "Filho…",
+  "inicio": 25.81,
+  "fim": 26.22
+ },
+ {
+  "n": 16,
+  "texto": "Que cama de cima?",
+  "inicio": 26.58,
+  "fim": 27.466
+ },
+ {
+  "n": 17,
+  "texto": "A gente nunca teve beliche!",
+  "inicio": 27.78,
+  "fim": 29.175
+ },
+ {
+  "n": 18,
+  "texto": "Eu voltei correndo.",
+  "inicio": 29.45,
+  "fim": 30.382
+ },
+ {
+  "n": 19,
+  "texto": "Só tinha a minha cama.",
+  "inicio": 30.65,
+  "fim": 31.745
+ },
+ {
+  "n": 20,
+  "texto": "E, no teto, a marca de duas mãos!",
+  "inicio": 32.01,
+  "fim": 34.364
+ },
+ {
+  "n": 21,
+  "texto": "E você, respondia ou ficava quieto?",
+  "inicio": 34.62,
+  "fim": 36.77
+ }
+]
