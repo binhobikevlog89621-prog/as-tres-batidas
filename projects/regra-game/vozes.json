@@ -1,0 +1,1 @@
+{"frases": ["c", "c", "c", "c", "c", "c", "c", "c", "c", "c", "g", "c", "c", "c", "c", "c", "c", "c"], "vozes": {"c": {"voz": "pt-BR-AntonioNeural", "tom": "+14Hz", "velocidade": 1.16}, "g": {"voz": "pt-BR-AntonioNeural", "tom": "-34Hz", "velocidade": 0.9}}, "pausas": {"ponto": 0.22, "exclamacao": 0.22, "pergunta": 0.26, "reticencias": 0.32}}
