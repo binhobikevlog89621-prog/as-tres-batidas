@@ -1,0 +1,38 @@
+[
+ {
+  "n": 1,
+  "texto": "Eu tranquei a porta, e apaguei a luz.",
+  "inicio": 0,
+  "fim": 2.096
+ },
+ {
+  "n": 2,
+  "texto": "Aí a música parou.",
+  "inicio": 2.34,
+  "fim": 3.455
+ },
+ {
+  "n": 3,
+  "texto": "Ufa, ele foi embora!",
+  "inicio": 3.7,
+  "fim": 4.988
+ },
+ {
+  "n": 4,
+  "texto": "Eu abri a geladeira, pra beber água.",
+  "inicio": 5.25,
+  "fim": 7.12
+ },
+ {
+  "n": 5,
+  "texto": "E a musiquinha tocou lá dentro!",
+  "inicio": 7.39,
+  "fim": 8.915
+ },
+ {
+  "n": 6,
+  "texto": "E você, abria a porta ou se escondia?",
+  "inicio": 9.18,
+  "fim": 11.265
+ }
+]
