@@ -1,0 +1,38 @@
+[
+ {
+  "n": 1,
+  "texto": "Caio, o seu é de graça!",
+  "inicio": 0,
+  "fim": 1.75
+ },
+ {
+  "n": 2,
+  "texto": "Como ele sabe o meu nome?",
+  "inicio": 2,
+  "fim": 3.17
+ },
+ {
+  "n": 3,
+  "texto": "Eu olhei pela janela.",
+  "inicio": 3.46,
+  "fim": 4.5
+ },
+ {
+  "n": 4,
+  "texto": "Cada pote tinha o nome de uma criança!",
+  "inicio": 4.76,
+  "fim": 6.64
+ },
+ {
+  "n": 5,
+  "texto": "E tinha um pote vazio, escrito: Caio!",
+  "inicio": 6.89,
+  "fim": 9.341
+ },
+ {
+  "n": 6,
+  "texto": "Só falta o seu sabor!",
+  "inicio": 9.59,
+  "fim": 10.918
+ }
+]
