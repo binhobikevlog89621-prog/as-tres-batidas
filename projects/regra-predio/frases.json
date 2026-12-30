@@ -1,0 +1,104 @@
+[
+ {
+  "n": 1,
+  "texto": "São duas da manhã, e tem um menino acenando no prédio da frente!",
+  "inicio": 0,
+  "fim": 3.326
+ },
+ {
+  "n": 2,
+  "texto": "Só que aquele prédio tá vazio faz dez anos.",
+  "inicio": 3.59,
+  "fim": 5.762
+ },
+ {
+  "n": 3,
+  "texto": "A minha mãe tem uma regra só: se ele acenar, não acena de volta.",
+  "inicio": 6.02,
+  "fim": 9.484
+ },
+ {
+  "n": 4,
+  "texto": "Eu fui fechar a cortina, e levantei a mão.",
+  "inicio": 9.75,
+  "fim": 12.018
+ },
+ {
+  "n": 5,
+  "texto": "Ele achou que eu tava acenando!",
+  "inicio": 12.26,
+  "fim": 13.699
+ },
+ {
+  "n": 6,
+  "texto": "O menino sorriu, e sumiu da janela.",
+  "inicio": 13.97,
+  "fim": 15.958
+ },
+ {
+  "n": 7,
+  "texto": "Aí uma luz acendeu no primeiro andar.",
+  "inicio": 16.23,
+  "fim": 18.013
+ },
+ {
+  "n": 8,
+  "texto": "No segundo!",
+  "inicio": 18.34,
+  "fim": 19.024
+ },
+ {
+  "n": 9,
+  "texto": "No terceiro!",
+  "inicio": 19.29,
+  "fim": 20.028
+ },
+ {
+  "n": 10,
+  "texto": "Só que era no MEU prédio!",
+  "inicio": 20.31,
+  "fim": 21.545
+ },
+ {
+  "n": 11,
+  "texto": "Ele parou na porta do meu quarto.",
+  "inicio": 21.79,
+  "fim": 23.282
+ },
+ {
+  "n": 12,
+  "texto": "Posso entrar?",
+  "inicio": 23.54,
+  "fim": 24.268
+ },
+ {
+  "n": 13,
+  "texto": "Eu pisquei!",
+  "inicio": 24.68,
+  "fim": 25.321
+ },
+ {
+  "n": 14,
+  "texto": "E tava tudo escuro, e vazio.",
+  "inicio": 25.57,
+  "fim": 27.418
+ },
+ {
+  "n": 15,
+  "texto": "Eu tava no prédio da frente!",
+  "inicio": 27.67,
+  "fim": 29.066
+ },
+ {
+  "n": 16,
+  "texto": "E na minha janela, ele tava acenando pra mim!",
+  "inicio": 29.33,
+  "fim": 31.566
+ },
+ {
+  "n": 17,
+  "texto": "E você, acenava de volta ou fechava a cortina?",
+  "inicio": 31.82,
+  "fim": 34.4
+ }
+]
