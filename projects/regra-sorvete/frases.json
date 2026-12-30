@@ -1,0 +1,104 @@
+[
+ {
+  "n": 1,
+  "texto": "São duas da manhã, e o carrinho do sorvete tá tocando na minha rua!",
+  "inicio": 0,
+  "fim": 3.76
+ },
+ {
+  "n": 2,
+  "texto": "Só que ninguém vende sorvete de madrugada.",
+  "inicio": 4.18,
+  "fim": 7.02
+ },
+ {
+  "n": 3,
+  "texto": "O meu avô tem uma regra só: se ele parar na sua porta, não abre!",
+  "inicio": 7.44,
+  "fim": 11.18
+ },
+ {
+  "n": 4,
+  "texto": "A musiquinha chegou bem perto.",
+  "inicio": 11.7,
+  "fim": 13.56
+ },
+ {
+  "n": 5,
+  "texto": "E parou na minha porta!",
+  "inicio": 13.56,
+  "fim": 15.3
+ },
+ {
+  "n": 6,
+  "texto": "Caio, o seu é de graça!",
+  "inicio": 15.3,
+  "fim": 18
+ },
+ {
+  "n": 7,
+  "texto": "Como ele sabe o meu nome?",
+  "inicio": 18,
+  "fim": 19.38
+ },
+ {
+  "n": 8,
+  "texto": "Eu olhei pela janela.",
+  "inicio": 19.88,
+  "fim": 21.28
+ },
+ {
+  "n": 9,
+  "texto": "Cada pote tinha o nome de uma criança!",
+  "inicio": 21.72,
+  "fim": 24.02
+ },
+ {
+  "n": 10,
+  "texto": "E tinha um pote vazio, escrito: Caio!",
+  "inicio": 24.02,
+  "fim": 26.82
+ },
+ {
+  "n": 11,
+  "texto": "Só falta o seu sabor!",
+  "inicio": 26.82,
+  "fim": 28.48
+ },
+ {
+  "n": 12,
+  "texto": "Eu tranquei a porta, e apaguei a luz.",
+  "inicio": 29.1,
+  "fim": 31.14
+ },
+ {
+  "n": 13,
+  "texto": "Aí a música parou.",
+  "inicio": 31.74,
+  "fim": 32.82
+ },
+ {
+  "n": 14,
+  "texto": "Ufa, ele foi embora!",
+  "inicio": 33.3,
+  "fim": 34.74
+ },
+ {
+  "n": 15,
+  "texto": "Eu abri a geladeira, pra beber água.",
+  "inicio": 35.38,
+  "fim": 37.52
+ },
+ {
+  "n": 16,
+  "texto": "E a musiquinha tocou lá dentro!",
+  "inicio": 38.02,
+  "fim": 39.86
+ },
+ {
+  "n": 17,
+  "texto": "E você, abria a porta ou se escondia?",
+  "inicio": 40.36,
+  "fim": 42.76
+ }
+]
