@@ -1,0 +1,5 @@
+import p from 'puppeteer-core';import http from 'http';import fs from 'fs';
+const sv=http.createServer((q,a)=>{const f='.'+decodeURI(q.url.split('?')[0]);fs.readFile(f=='./'?'./index.html':f,(e,d)=>{if(e){a.writeHead(404);a.end();return}a.writeHead(200,{'content-type':/js$/.test(f)?'text/javascript':/ttf$/.test(f)?'font/ttf':'text/html'});a.end(d)})}).listen(0);
+const b=await p.launch({executablePath:'/usr/bin/google-chrome',headless:'new',args:['--no-sandbox','--enable-unsafe-swiftshader','--enable-webgl','--ignore-gpu-blocklist']});
+for(const id of process.argv.slice(2)){const g=await b.newPage();g.on('console',m=>{if(m.type()=='error'&&!/404/.test(m.text()))console.log(id,m.text().slice(0,300))});g.on('pageerror',e=>console.log(id,String(e.stack||e).slice(0,400)));await g.setViewport({width:1080,height:1920});await g.goto(`http://localhost:${sv.address().port}/?v=${id}`);try{await g.waitForFunction('window.ok',{timeout:60000});await g.evaluate(()=>renderAt());await g.screenshot({path:`out/${id}.png`})}catch(e){console.log(id,'ERRO',String(e).slice(0,300))}await g.close()}
+await b.close();sv.close();process.exit()
