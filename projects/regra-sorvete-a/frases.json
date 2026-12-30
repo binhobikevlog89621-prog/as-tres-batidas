@@ -1,0 +1,32 @@
+[
+ {
+  "n": 1,
+  "texto": "São duas da manhã, e o carrinho do sorvete tá tocando na minha rua!",
+  "inicio": 0,
+  "fim": 3.53
+ },
+ {
+  "n": 2,
+  "texto": "Só que ninguém vende sorvete de madrugada.",
+  "inicio": 3.79,
+  "fim": 5.876
+ },
+ {
+  "n": 3,
+  "texto": "O meu avô tem uma regra só: se ele parar na sua porta, não abre!",
+  "inicio": 6.15,
+  "fim": 9.733
+ },
+ {
+  "n": 4,
+  "texto": "A musiquinha chegou bem perto.",
+  "inicio": 9.99,
+  "fim": 11.375
+ },
+ {
+  "n": 5,
+  "texto": "E parou na minha porta!",
+  "inicio": 11.64,
+  "fim": 12.831
+ }
+]
