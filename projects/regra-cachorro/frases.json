@@ -1,0 +1,128 @@
+[
+ {
+  "n": 1,
+  "texto": "São três da manhã, e o meu cachorro tá latindo lá fora!",
+  "inicio": 0,
+  "fim": 2.937
+ },
+ {
+  "n": 2,
+  "texto": "Só que o meu cachorro tá dormindo, aqui no pé da minha cama.",
+  "inicio": 3.21,
+  "fim": 6.029
+ },
+ {
+  "n": 3,
+  "texto": "Na geladeira, tem uma regra só: de noite, ninguém abre a porta dos fundos.",
+  "inicio": 6.29,
+  "fim": 10.422
+ },
+ {
+  "n": 4,
+  "texto": "Eu fui até a janela.",
+  "inicio": 10.68,
+  "fim": 11.806
+ },
+ {
+  "n": 5,
+  "texto": "Era o Biscoito!",
+  "inicio": 12.08,
+  "fim": 12.904
+ },
+ {
+  "n": 6,
+  "texto": "A mesma orelha, a mesma coleira vermelha!",
+  "inicio": 13.16,
+  "fim": 15.352
+ },
+ {
+  "n": 7,
+  "texto": "Mãe, o Biscoito tá lá fora!",
+  "inicio": 15.61,
+  "fim": 17.275
+ },
+ {
+  "n": 8,
+  "texto": "Que isso, filho?",
+  "inicio": 17.55,
+  "fim": 18.392
+ },
+ {
+  "n": 9,
+  "texto": "Ele tá aí do seu lado!",
+  "inicio": 18.7,
+  "fim": 19.845
+ },
+ {
+  "n": 10,
+  "texto": "Aí eu olhei pra baixo.",
+  "inicio": 20.13,
+  "fim": 21.277
+ },
+ {
+  "n": 11,
+  "texto": "O cachorro da minha cama tava sem coleira.",
+  "inicio": 21.52,
+  "fim": 23.54
+ },
+ {
+  "n": 12,
+  "texto": "E ele tava sorrindo!",
+  "inicio": 23.81,
+  "fim": 24.871
+ },
+ {
+  "n": 13,
+  "texto": "Não abre, Caio…",
+  "inicio": 25.14,
+  "fim": 26.61
+ },
+ {
+  "n": 14,
+  "texto": "Tá frio lá fora.",
+  "inicio": 26.98,
+  "fim": 28.095
+ },
+ {
+  "n": 15,
+  "texto": "Eu corri, e abri a porta!",
+  "inicio": 28.38,
+  "fim": 30.099
+ },
+ {
+  "n": 16,
+  "texto": "O Biscoito entrou igual um foguete!",
+  "inicio": 30.36,
+  "fim": 32.025
+ },
+ {
+  "n": 17,
+  "texto": "E aquilo fugiu pela janela.",
+  "inicio": 32.28,
+  "fim": 33.708
+ },
+ {
+  "n": 18,
+  "texto": "Aí a minha mãe olhou pra geladeira.",
+  "inicio": 33.97,
+  "fim": 35.646
+ },
+ {
+  "n": 19,
+  "texto": "Caio…",
+  "inicio": 35.91,
+  "fim": 36.273
+ },
+ {
+  "n": 20,
+  "texto": "Eu nunca escrevi essa regra!",
+  "inicio": 36.64,
+  "fim": 38.046
+ },
+ {
+  "n": 21,
+  "texto": "E você, confiava no de dentro ou no de fora?",
+  "inicio": 38.32,
+  "fim": 40.772
+ }
+]
