@@ -1,0 +1,62 @@
+[
+ {
+  "n": 1,
+  "texto": "Nessa cidade é proibido comer doce!",
+  "inicio": 0,
+  "fim": 1.969
+ },
+ {
+  "n": 2,
+  "texto": "Quem come, vira doce na hora!",
+  "inicio": 2.23,
+  "fim": 4.036
+ },
+ {
+  "n": 3,
+  "texto": "O carteiro virou sorvete, e agora mora na geladeira!",
+  "inicio": 4.3,
+  "fim": 7.3
+ },
+ {
+  "n": 4,
+  "texto": "Só que ontem, eu achei uma bala no meu bolso.",
+  "inicio": 7.57,
+  "fim": 9.881
+ },
+ {
+  "n": 5,
+  "texto": "Era só uma balinha, ninguém ia ver.",
+  "inicio": 10.14,
+  "fim": 11.967
+ },
+ {
+  "n": 6,
+  "texto": "Eu comi, e o meu braço virou um pirulito!",
+  "inicio": 12.3,
+  "fim": 14.631
+ },
+ {
+  "n": 7,
+  "texto": "E o meu cabelo virou algodão doce!",
+  "inicio": 14.89,
+  "fim": 16.827
+ },
+ {
+  "n": 8,
+  "texto": "Aí eu ouvi um barulhinho no chão.",
+  "inicio": 17.08,
+  "fim": 18.656
+ },
+ {
+  "n": 9,
+  "texto": "Eram formigas, milhares de formigas!",
+  "inicio": 18.91,
+  "fim": 21.078
+ },
+ {
+  "n": 10,
+  "texto": "Hum, que cheirinho bom!",
+  "inicio": 21.34,
+  "fim": 22.38
+ }
+]
