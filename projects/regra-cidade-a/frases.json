@@ -1,0 +1,62 @@
+[
+ {
+  "n": 1,
+  "texto": "Nessa cidade, é proibido dizer não!",
+  "inicio": 0,
+  "fim": 2.013
+ },
+ {
+  "n": 2,
+  "texto": "Quem diz, vira estátua na hora!",
+  "inicio": 2.26,
+  "fim": 4.099
+ },
+ {
+  "n": 3,
+  "texto": "Olha essa praça: já são mais de cem!",
+  "inicio": 4.38,
+  "fim": 6.469
+ },
+ {
+  "n": 4,
+  "texto": "Eu me mudei pra cá hoje, e achei o máximo!",
+  "inicio": 6.72,
+  "fim": 9.073
+ },
+ {
+  "n": 5,
+  "texto": "Moço, me dá um sorvete de graça?",
+  "inicio": 9.32,
+  "fim": 11.289
+ },
+ {
+  "n": 6,
+  "texto": "Sim, claro!",
+  "inicio": 11.63,
+  "fim": 12.493
+ },
+ {
+  "n": 7,
+  "texto": "Mãe, posso faltar na escola pra sempre?",
+  "inicio": 12.75,
+  "fim": 14.796
+ },
+ {
+  "n": 8,
+  "texto": "Sim, meu filho!",
+  "inicio": 15.16,
+  "fim": 15.99
+ },
+ {
+  "n": 9,
+  "texto": "Era a melhor cidade do mundo!",
+  "inicio": 16.26,
+  "fim": 17.769
+ },
+ {
+  "n": 10,
+  "texto": "Até que uma senhora me parou na rua.",
+  "inicio": 18.03,
+  "fim": 19.769
+ }
+]

@@ -1,0 +1,317 @@
+[
+ {
+  "palavra": "Nessa",
+  "inicio": 0.0,
+  "fim": 0.259
+ },
+ {
+  "palavra": "cidade,",
+  "inicio": 0.27,
+  "fim": 0.708
+ },
+ {
+  "palavra": "é",
+  "inicio": 0.884,
+  "fim": 0.95
+ },
+ {
+  "palavra": "proibido",
+  "inicio": 0.961,
+  "fim": 1.421
+ },
+ {
+  "palavra": "dizer",
+  "inicio": 1.432,
+  "fim": 1.739
+ },
+ {
+  "palavra": "não!",
+  "inicio": 1.75,
+  "fim": 2.013
+ },
+ {
+  "palavra": "Quem",
+  "inicio": 2.26,
+  "fim": 2.443
+ },
+ {
+  "palavra": "diz,",
+  "inicio": 2.454,
+  "fim": 2.838
+ },
+ {
+  "palavra": "vira",
+  "inicio": 3.024,
+  "fim": 3.287
+ },
+ {
+  "palavra": "estátua",
+  "inicio": 3.298,
+  "fim": 3.671
+ },
+ {
+  "palavra": "na",
+  "inicio": 3.682,
+  "fim": 3.803
+ },
+ {
+  "palavra": "hora!",
+  "inicio": 3.814,
+  "fim": 4.099
+ },
+ {
+  "palavra": "Olha",
+  "inicio": 4.38,
+  "fim": 4.594
+ },
+ {
+  "palavra": "essa",
+  "inicio": 4.605,
+  "fim": 4.802
+ },
+ {
+  "palavra": "praça:",
+  "inicio": 4.813,
+  "fim": 5.197
+ },
+ {
+  "palavra": "já",
+  "inicio": 5.438,
+  "fim": 5.559
+ },
+ {
+  "palavra": "são",
+  "inicio": 5.57,
+  "fim": 5.778
+ },
+ {
+  "palavra": "mais",
+  "inicio": 5.789,
+  "fim": 6.063
+ },
+ {
+  "palavra": "de",
+  "inicio": 6.074,
+  "fim": 6.162
+ },
+ {
+  "palavra": "cem!",
+  "inicio": 6.173,
+  "fim": 6.469
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 6.72,
+  "fim": 6.836
+ },
+ {
+  "palavra": "me",
+  "inicio": 6.847,
+  "fim": 6.935
+ },
+ {
+  "palavra": "mudei",
+  "inicio": 6.946,
+  "fim": 7.231
+ },
+ {
+  "palavra": "pra",
+  "inicio": 7.242,
+  "fim": 7.407
+ },
+ {
+  "palavra": "cá",
+  "inicio": 7.418,
+  "fim": 7.549
+ },
+ {
+  "palavra": "hoje,",
+  "inicio": 7.56,
+  "fim": 7.911
+ },
+ {
+  "palavra": "e",
+  "inicio": 8.119,
+  "fim": 8.207
+ },
+ {
+  "palavra": "achei",
+  "inicio": 8.218,
+  "fim": 8.536
+ },
+ {
+  "palavra": "o",
+  "inicio": 8.547,
+  "fim": 8.602
+ },
+ {
+  "palavra": "máximo!",
+  "inicio": 8.613,
+  "fim": 9.073
+ },
+ {
+  "palavra": "Moço,",
+  "inicio": 9.32,
+  "fim": 9.71
+ },
+ {
+  "palavra": "me",
+  "inicio": 9.929,
+  "fim": 10.039
+ },
+ {
+  "palavra": "dá",
+  "inicio": 10.049,
+  "fim": 10.192
+ },
+ {
+  "palavra": "um",
+  "inicio": 10.203,
+  "fim": 10.291
+ },
+ {
+  "palavra": "sorvete",
+  "inicio": 10.302,
+  "fim": 10.762
+ },
+ {
+  "palavra": "de",
+  "inicio": 10.773,
+  "fim": 10.85
+ },
+ {
+  "palavra": "graça?",
+  "inicio": 10.861,
+  "fim": 11.289
+ },
+ {
+  "palavra": "Sim,",
+  "inicio": 11.63,
+  "fim": 11.959
+ },
+ {
+  "palavra": "claro!",
+  "inicio": 12.107,
+  "fim": 12.493
+ },
+ {
+  "palavra": "Mãe,",
+  "inicio": 12.75,
+  "fim": 12.998
+ },
+ {
+  "palavra": "posso",
+  "inicio": 13.184,
+  "fim": 13.459
+ },
+ {
+  "palavra": "faltar",
+  "inicio": 13.469,
+  "fim": 13.798
+ },
+ {
+  "palavra": "na",
+  "inicio": 13.809,
+  "fim": 13.864
+ },
+ {
+  "palavra": "escola",
+  "inicio": 13.875,
+  "fim": 14.215
+ },
+ {
+  "palavra": "pra",
+  "inicio": 14.226,
+  "fim": 14.369
+ },
+ {
+  "palavra": "sempre?",
+  "inicio": 14.38,
+  "fim": 14.796
+ },
+ {
+  "palavra": "Sim,",
+  "inicio": 15.16,
+  "fim": 15.422
+ },
+ {
+  "palavra": "meu",
+  "inicio": 15.445,
+  "fim": 15.57
+ },
+ {
+  "palavra": "filho!",
+  "inicio": 15.581,
+  "fim": 15.99
+ },
+ {
+  "palavra": "Era",
+  "inicio": 16.26,
+  "fim": 16.431
+ },
+ {
+  "palavra": "a",
+  "inicio": 16.442,
+  "fim": 16.472
+ },
+ {
+  "palavra": "melhor",
+  "inicio": 16.475,
+  "fim": 16.771
+ },
+ {
+  "palavra": "cidade",
+  "inicio": 16.782,
+  "fim": 17.254
+ },
+ {
+  "palavra": "do",
+  "inicio": 17.265,
+  "fim": 17.352
+ },
+ {
+  "palavra": "mundo!",
+  "inicio": 17.363,
+  "fim": 17.769
+ },
+ {
+  "palavra": "Até",
+  "inicio": 18.03,
+  "fim": 18.355
+ },
+ {
+  "palavra": "que",
+  "inicio": 18.366,
+  "fim": 18.431
+ },
+ {
+  "palavra": "uma",
+  "inicio": 18.442,
+  "fim": 18.563
+ },
+ {
+  "palavra": "senhora",
+  "inicio": 18.574,
+  "fim": 18.969
+ },
+ {
+  "palavra": "me",
+  "inicio": 18.98,
+  "fim": 19.078
+ },
+ {
+  "palavra": "parou",
+  "inicio": 19.089,
+  "fim": 19.331
+ },
+ {
+  "palavra": "na",
+  "inicio": 19.342,
+  "fim": 19.451
+ },
+ {
+  "palavra": "rua.",
+  "inicio": 19.462,
+  "fim": 19.769
+ }
+]
