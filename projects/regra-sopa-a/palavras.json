@@ -1,0 +1,337 @@
+[
+ {
+  "palavra": "A",
+  "inicio": 0.0,
+  "fim": 0.073
+ },
+ {
+  "palavra": "minha",
+  "inicio": 0.083,
+  "fim": 0.303
+ },
+ {
+  "palavra": "sopa",
+  "inicio": 0.314,
+  "fim": 0.61
+ },
+ {
+  "palavra": "escreveu",
+  "inicio": 0.621,
+  "fim": 1.07
+ },
+ {
+  "palavra": "o",
+  "inicio": 1.081,
+  "fim": 1.114
+ },
+ {
+  "palavra": "meu",
+  "inicio": 1.125,
+  "fim": 1.279
+ },
+ {
+  "palavra": "nome!",
+  "inicio": 1.29,
+  "fim": 1.641
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 1.87,
+  "fim": 1.996
+ },
+ {
+  "palavra": "mexi",
+  "inicio": 2.007,
+  "fim": 2.282
+ },
+ {
+  "palavra": "a",
+  "inicio": 2.292,
+  "fim": 2.347
+ },
+ {
+  "palavra": "colher,",
+  "inicio": 2.358,
+  "fim": 2.742
+ },
+ {
+  "palavra": "e",
+  "inicio": 2.994,
+  "fim": 3.038
+ },
+ {
+  "palavra": "ela",
+  "inicio": 3.049,
+  "fim": 3.192
+ },
+ {
+  "palavra": "escreveu:",
+  "inicio": 3.203,
+  "fim": 3.707
+ },
+ {
+  "palavra": "tem",
+  "inicio": 3.937,
+  "fim": 4.036
+ },
+ {
+  "palavra": "alguém",
+  "inicio": 4.047,
+  "fim": 4.343
+ },
+ {
+  "palavra": "atrás",
+  "inicio": 4.354,
+  "fim": 4.705
+ },
+ {
+  "palavra": "de",
+  "inicio": 4.716,
+  "fim": 4.792
+ },
+ {
+  "palavra": "você!",
+  "inicio": 4.803,
+  "fim": 5.231
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 5.49,
+  "fim": 5.617
+ },
+ {
+  "palavra": "virei",
+  "inicio": 5.628,
+  "fim": 5.881
+ },
+ {
+  "palavra": "bem",
+  "inicio": 5.892,
+  "fim": 6.089
+ },
+ {
+  "palavra": "devagar,",
+  "inicio": 6.1,
+  "fim": 6.538
+ },
+ {
+  "palavra": "e",
+  "inicio": 6.802,
+  "fim": 6.845
+ },
+ {
+  "palavra": "não",
+  "inicio": 6.856,
+  "fim": 7.021
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 7.032,
+  "fim": 7.273
+ },
+ {
+  "palavra": "ninguém.",
+  "inicio": 7.284,
+  "fim": 7.657
+ },
+ {
+  "palavra": "A",
+  "inicio": 7.93,
+  "fim": 8.003
+ },
+ {
+  "palavra": "minha",
+  "inicio": 8.014,
+  "fim": 8.189
+ },
+ {
+  "palavra": "avó",
+  "inicio": 8.2,
+  "fim": 8.408
+ },
+ {
+  "palavra": "tem",
+  "inicio": 8.419,
+  "fim": 8.562
+ },
+ {
+  "palavra": "uma",
+  "inicio": 8.573,
+  "fim": 8.704
+ },
+ {
+  "palavra": "regra",
+  "inicio": 8.715,
+  "fim": 9.022
+ },
+ {
+  "palavra": "só:",
+  "inicio": 9.033,
+  "fim": 9.329
+ },
+ {
+  "palavra": "nunca",
+  "inicio": 9.603,
+  "fim": 9.921
+ },
+ {
+  "palavra": "responde",
+  "inicio": 9.932,
+  "fim": 10.393
+ },
+ {
+  "palavra": "a",
+  "inicio": 10.404,
+  "fim": 10.448
+ },
+ {
+  "palavra": "sopa!",
+  "inicio": 10.459,
+  "fim": 10.886
+ },
+ {
+  "palavra": "Só",
+  "inicio": 11.14,
+  "fim": 11.367
+ },
+ {
+  "palavra": "que",
+  "inicio": 11.378,
+  "fim": 11.444
+ },
+ {
+  "palavra": "eu",
+  "inicio": 11.455,
+  "fim": 11.521
+ },
+ {
+  "palavra": "perguntei:",
+  "inicio": 11.532,
+  "fim": 12.124
+ },
+ {
+  "palavra": "quem",
+  "inicio": 12.354,
+  "fim": 12.584
+ },
+ {
+  "palavra": "é",
+  "inicio": 12.595,
+  "fim": 12.65
+ },
+ {
+  "palavra": "você?",
+  "inicio": 12.661,
+  "fim": 13.045
+ },
+ {
+  "palavra": "As",
+  "inicio": 13.39,
+  "fim": 13.528
+ },
+ {
+  "palavra": "letrinhas",
+  "inicio": 13.539,
+  "fim": 13.956
+ },
+ {
+  "palavra": "rodaram,",
+  "inicio": 13.967,
+  "fim": 14.427
+ },
+ {
+  "palavra": "rodaram,",
+  "inicio": 14.614,
+  "fim": 15.085
+ },
+ {
+  "palavra": "e",
+  "inicio": 15.327,
+  "fim": 15.403
+ },
+ {
+  "palavra": "pararam.",
+  "inicio": 15.414,
+  "fim": 15.864
+ },
+ {
+  "palavra": "Fome!",
+  "inicio": 16.13,
+  "fim": 16.534
+ },
+ {
+  "palavra": "Aí",
+  "inicio": 16.79,
+  "fim": 17.059
+ },
+ {
+  "palavra": "a",
+  "inicio": 17.07,
+  "fim": 17.136
+ },
+ {
+  "palavra": "colher",
+  "inicio": 17.147,
+  "fim": 17.432
+ },
+ {
+  "palavra": "afundou",
+  "inicio": 17.443,
+  "fim": 17.87
+ },
+ {
+  "palavra": "sozinha.",
+  "inicio": 17.881,
+  "fim": 18.419
+ },
+ {
+  "palavra": "Depois",
+  "inicio": 18.7,
+  "fim": 19.112
+ },
+ {
+  "palavra": "foi",
+  "inicio": 19.123,
+  "fim": 19.299
+ },
+ {
+  "palavra": "o",
+  "inicio": 19.31,
+  "fim": 19.376
+ },
+ {
+  "palavra": "pão.",
+  "inicio": 19.387,
+  "fim": 19.639
+ },
+ {
+  "palavra": "E",
+  "inicio": 19.92,
+  "fim": 19.992
+ },
+ {
+  "palavra": "ela",
+  "inicio": 20.003,
+  "fim": 20.244
+ },
+ {
+  "palavra": "foi",
+  "inicio": 20.255,
+  "fim": 20.397
+ },
+ {
+  "palavra": "crescendo,",
+  "inicio": 20.408,
+  "fim": 20.913
+ },
+ {
+  "palavra": "crescendo,",
+  "inicio": 21.088,
+  "fim": 21.658
+ },
+ {
+  "palavra": "crescendo!",
+  "inicio": 21.834,
+  "fim": 22.426
+ }
+]

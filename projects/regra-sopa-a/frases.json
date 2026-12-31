@@ -1,0 +1,62 @@
+[
+ {
+  "n": 1,
+  "texto": "A minha sopa escreveu o meu nome!",
+  "inicio": 0,
+  "fim": 1.641
+ },
+ {
+  "n": 2,
+  "texto": "Eu mexi a colher, e ela escreveu: tem alguém atrás de você!",
+  "inicio": 1.87,
+  "fim": 5.231
+ },
+ {
+  "n": 3,
+  "texto": "Eu virei bem devagar, e não tinha ninguém.",
+  "inicio": 5.49,
+  "fim": 7.657
+ },
+ {
+  "n": 4,
+  "texto": "A minha avó tem uma regra só: nunca responde a sopa!",
+  "inicio": 7.93,
+  "fim": 10.886
+ },
+ {
+  "n": 5,
+  "texto": "Só que eu perguntei: quem é você?",
+  "inicio": 11.14,
+  "fim": 13.045
+ },
+ {
+  "n": 6,
+  "texto": "As letrinhas rodaram, rodaram, e pararam.",
+  "inicio": 13.39,
+  "fim": 15.864
+ },
+ {
+  "n": 7,
+  "texto": "Fome!",
+  "inicio": 16.13,
+  "fim": 16.534
+ },
+ {
+  "n": 8,
+  "texto": "Aí a colher afundou sozinha.",
+  "inicio": 16.79,
+  "fim": 18.419
+ },
+ {
+  "n": 9,
+  "texto": "Depois foi o pão.",
+  "inicio": 18.7,
+  "fim": 19.639
+ },
+ {
+  "n": 10,
+  "texto": "E ela foi crescendo, crescendo, crescendo!",
+  "inicio": 19.92,
+  "fim": 22.426
+ }
+]
