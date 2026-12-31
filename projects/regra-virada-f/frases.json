@@ -1,0 +1,44 @@
+[
+ {
+  "n": 1,
+  "texto": "Nada, mãe.",
+  "inicio": 0,
+  "fim": 1.46
+ },
+ {
+  "n": 2,
+  "texto": "Feliz ano novo!",
+  "inicio": 1.46,
+  "fim": 2.6
+ },
+ {
+  "n": 3,
+  "texto": "Ela olhou pra porta, e sorriu.",
+  "inicio": 3.1,
+  "fim": 5.02
+ },
+ {
+  "n": 4,
+  "texto": "Eu sempre soube que era você.",
+  "inicio": 5.4,
+  "fim": 7.22
+ },
+ {
+  "n": 5,
+  "texto": "E quando eu olhei, não tinha mais ninguém lá.",
+  "inicio": 7.78,
+  "fim": 10.18
+ },
+ {
+  "n": 6,
+  "texto": "E se a sua mãe tá aí, vai lá abraçar ela.",
+  "inicio": 10.7,
+  "fim": 13.16
+ },
+ {
+  "n": 7,
+  "texto": "Agora!",
+  "inicio": 13.16,
+  "fim": 14.684
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "provedor": "kokoro",
+  "audio": "narracao.wav",
+  "duracao": 14.68,
+  "palavras": 38,
+  "frases": 7,
+  "reservaDe": "edge",
+  "motivoReserva": "vozes.json tem 5 falas, o texto tem 7",
+  "voz": "pm_alex",
+  "coberturaTempos": 0.947,
+  "tempoSintese": 5.03,
+  "geradoEm": "2026-12-31T00:49:10.155Z"
+}
