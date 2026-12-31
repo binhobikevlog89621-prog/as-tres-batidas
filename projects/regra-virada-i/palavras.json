@@ -1,0 +1,62 @@
+[
+ {
+  "palavra": "E",
+  "inicio": 0.0,
+  "fim": 0.095
+ },
+ {
+  "palavra": "se",
+  "inicio": 0.105,
+  "fim": 0.215
+ },
+ {
+  "palavra": "a",
+  "inicio": 0.226,
+  "fim": 0.27
+ },
+ {
+  "palavra": "sua",
+  "inicio": 0.281,
+  "fim": 0.511
+ },
+ {
+  "palavra": "mãe",
+  "inicio": 0.522,
+  "fim": 0.796
+ },
+ {
+  "palavra": "tá",
+  "inicio": 0.807,
+  "fim": 0.928
+ },
+ {
+  "palavra": "aí,",
+  "inicio": 0.939,
+  "fim": 1.136
+ },
+ {
+  "palavra": "vai",
+  "inicio": 1.377,
+  "fim": 1.52
+ },
+ {
+  "palavra": "lá",
+  "inicio": 1.531,
+  "fim": 1.684
+ },
+ {
+  "palavra": "abraçar",
+  "inicio": 1.695,
+  "fim": 2.068
+ },
+ {
+  "palavra": "ela",
+  "inicio": 2.079,
+  "fim": 2.189
+ },
+ {
+  "palavra": "agora!",
+  "inicio": 2.2,
+  "fim": 2.584
+ }
+]
