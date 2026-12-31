@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "texto": "Moça, por que não pode ter aniversário?",
+  "inicio": 0,
+  "fim": 2.156
+ },
+ {
+  "n": 2,
+  "texto": "Porque no meu, nunca veio ninguém.",
+  "inicio": 2.52,
+  "fim": 4.303
+ },
+ {
+  "n": 3,
+  "texto": "Ela fez um bolo, mandou cem convites, e esperou a noite inteira, sozinha.",
+  "inicio": 4.59,
+  "fim": 8.83
+ },
+ {
+  "n": 4,
+  "texto": "Aí ela jogou uma praga: se eu não tenho festa, ninguém tem!",
+  "inicio": 9.11,
+  "fim": 12.438
+ },
+ {
+  "n": 5,
+  "texto": "Eu já tava com um ano, e só consegui falar uma palavra.",
+  "inicio": 12.67,
+  "fim": 15.418
+ },
+ {
+  "n": 6,
+  "texto": "Festa!",
+  "inicio": 15.7,
+  "fim": 16.179
+ },
+ {
+  "n": 7,
+  "texto": "E a cidade inteira entendeu!",
+  "inicio": 16.45,
+  "fim": 17.871
+ },
+ {
+  "n": 8,
+  "texto": "Veio todo mundo, com balão, com chapéu, e com cem bebês engatinhando!",
+  "inicio": 18.11,
+  "fim": 22.426
+ }
+]
