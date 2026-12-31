@@ -1,0 +1,32 @@
+[
+ {
+  "n": 1,
+  "texto": "Nessa escola, é proibido tirar dez!",
+  "inicio": 0,
+  "fim": 2.222
+ },
+ {
+  "n": 2,
+  "texto": "Quem tira, vira professor na hora!",
+  "inicio": 2.49,
+  "fim": 4.417
+ },
+ {
+  "n": 3,
+  "texto": "O João tirou dez ontem, e hoje já tava de bigode!",
+  "inicio": 4.67,
+  "fim": 7.528
+ },
+ {
+  "n": 4,
+  "texto": "Por isso, todo mundo erra de propósito.",
+  "inicio": 7.78,
+  "fim": 9.86
+ },
+ {
+  "n": 5,
+  "texto": "Eu nem estudei, então chutei a prova inteira!",
+  "inicio": 10.13,
+  "fim": 12.516
+ }
+]
