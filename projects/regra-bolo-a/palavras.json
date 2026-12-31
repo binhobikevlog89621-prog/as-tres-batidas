@@ -1,0 +1,377 @@
+[
+ {
+  "palavra": "Nessa",
+  "inicio": 0.0,
+  "fim": 0.28
+ },
+ {
+  "palavra": "cidade",
+  "inicio": 0.291,
+  "fim": 0.686
+ },
+ {
+  "palavra": "é",
+  "inicio": 0.697,
+  "fim": 0.729
+ },
+ {
+  "palavra": "proibido",
+  "inicio": 0.74,
+  "fim": 1.19
+ },
+ {
+  "palavra": "fazer",
+  "inicio": 1.201,
+  "fim": 1.475
+ },
+ {
+  "palavra": "aniversário!",
+  "inicio": 1.486,
+  "fim": 2.144
+ },
+ {
+  "palavra": "Quem",
+  "inicio": 2.42,
+  "fim": 2.58
+ },
+ {
+  "palavra": "assopra",
+  "inicio": 2.591,
+  "fim": 3.019
+ },
+ {
+  "palavra": "a",
+  "inicio": 3.03,
+  "fim": 3.06
+ },
+ {
+  "palavra": "vela,",
+  "inicio": 3.063,
+  "fim": 3.381
+ },
+ {
+  "palavra": "vira",
+  "inicio": 3.6,
+  "fim": 3.808
+ },
+ {
+  "palavra": "bebê",
+  "inicio": 3.819,
+  "fim": 4.126
+ },
+ {
+  "palavra": "na",
+  "inicio": 4.137,
+  "fim": 4.269
+ },
+ {
+  "palavra": "hora!",
+  "inicio": 4.28,
+  "fim": 4.554
+ },
+ {
+  "palavra": "O",
+  "inicio": 4.82,
+  "fim": 4.904
+ },
+ {
+  "palavra": "padeiro",
+  "inicio": 4.914,
+  "fim": 5.298
+ },
+ {
+  "palavra": "virou",
+  "inicio": 5.309,
+  "fim": 5.518
+ },
+ {
+  "palavra": "bebê,",
+  "inicio": 5.529,
+  "fim": 5.857
+ },
+ {
+  "palavra": "o",
+  "inicio": 5.956,
+  "fim": 6.022
+ },
+ {
+  "palavra": "guarda",
+  "inicio": 6.033,
+  "fim": 6.362
+ },
+ {
+  "palavra": "virou",
+  "inicio": 6.373,
+  "fim": 6.559
+ },
+ {
+  "palavra": "bebê,",
+  "inicio": 6.57,
+  "fim": 6.954
+ },
+ {
+  "palavra": "e",
+  "inicio": 7.294,
+  "fim": 7.382
+ },
+ {
+  "palavra": "até",
+  "inicio": 7.393,
+  "fim": 7.634
+ },
+ {
+  "palavra": "o",
+  "inicio": 7.645,
+  "fim": 7.689
+ },
+ {
+  "palavra": "meu",
+  "inicio": 7.7,
+  "fim": 7.842
+ },
+ {
+  "palavra": "professor!",
+  "inicio": 7.853,
+  "fim": 8.379
+ },
+ {
+  "palavra": "Por",
+  "inicio": 8.68,
+  "fim": 8.808
+ },
+ {
+  "palavra": "isso,",
+  "inicio": 8.819,
+  "fim": 9.115
+ },
+ {
+  "palavra": "aqui",
+  "inicio": 9.313,
+  "fim": 9.543
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 9.554,
+  "fim": 9.894
+ },
+ {
+  "palavra": "fala",
+  "inicio": 9.905,
+  "fim": 10.146
+ },
+ {
+  "palavra": "a",
+  "inicio": 10.157,
+  "fim": 10.187
+ },
+ {
+  "palavra": "idade,",
+  "inicio": 10.19,
+  "fim": 10.563
+ },
+ {
+  "palavra": "e",
+  "inicio": 10.782,
+  "fim": 10.848
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 10.859,
+  "fim": 11.177
+ },
+ {
+  "palavra": "vende",
+  "inicio": 11.188,
+  "fim": 11.462
+ },
+ {
+  "palavra": "bolo.",
+  "inicio": 11.473,
+  "fim": 11.769
+ },
+ {
+  "palavra": "Só",
+  "inicio": 12.05,
+  "fim": 12.277
+ },
+ {
+  "palavra": "que",
+  "inicio": 12.288,
+  "fim": 12.42
+ },
+ {
+  "palavra": "hoje,",
+  "inicio": 12.431,
+  "fim": 12.759
+ },
+ {
+  "palavra": "eu",
+  "inicio": 12.869,
+  "fim": 12.968
+ },
+ {
+  "palavra": "faço",
+  "inicio": 12.979,
+  "fim": 13.352
+ },
+ {
+  "palavra": "dez",
+  "inicio": 13.363,
+  "fim": 13.571
+ },
+ {
+  "palavra": "anos!",
+  "inicio": 13.582,
+  "fim": 14.064
+ },
+ {
+  "palavra": "Filho,",
+  "inicio": 14.32,
+  "fim": 14.719
+ },
+ {
+  "palavra": "hoje",
+  "inicio": 14.764,
+  "fim": 15.014
+ },
+ {
+  "palavra": "você",
+  "inicio": 15.025,
+  "fim": 15.264
+ },
+ {
+  "palavra": "não",
+  "inicio": 15.275,
+  "fim": 15.412
+ },
+ {
+  "palavra": "sai",
+  "inicio": 15.423,
+  "fim": 15.605
+ },
+ {
+  "palavra": "de",
+  "inicio": 15.616,
+  "fim": 15.719
+ },
+ {
+  "palavra": "casa!",
+  "inicio": 15.73,
+  "fim": 16.139
+ },
+ {
+  "palavra": "Ela",
+  "inicio": 16.41,
+  "fim": 16.615
+ },
+ {
+  "palavra": "fechou",
+  "inicio": 16.626,
+  "fim": 16.955
+ },
+ {
+  "palavra": "a",
+  "inicio": 16.966,
+  "fim": 16.999
+ },
+ {
+  "palavra": "janela,",
+  "inicio": 17.01,
+  "fim": 17.47
+ },
+ {
+  "palavra": "trancou",
+  "inicio": 17.635,
+  "fim": 17.986
+ },
+ {
+  "palavra": "a",
+  "inicio": 17.997,
+  "fim": 18.073
+ },
+ {
+  "palavra": "porta,",
+  "inicio": 18.084,
+  "fim": 18.468
+ },
+ {
+  "palavra": "e",
+  "inicio": 18.677,
+  "fim": 18.742
+ },
+ {
+  "palavra": "escondeu",
+  "inicio": 18.753,
+  "fim": 19.192
+ },
+ {
+  "palavra": "até",
+  "inicio": 19.203,
+  "fim": 19.433
+ },
+ {
+  "palavra": "os",
+  "inicio": 19.444,
+  "fim": 19.554
+ },
+ {
+  "palavra": "fósforos!",
+  "inicio": 19.565,
+  "fim": 20.201
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 20.45,
+  "fim": 20.598
+ },
+ {
+  "palavra": "a",
+  "inicio": 20.609,
+  "fim": 20.73
+ },
+ {
+  "palavra": "minha",
+  "inicio": 20.741,
+  "fim": 20.905
+ },
+ {
+  "palavra": "avó",
+  "inicio": 20.916,
+  "fim": 21.103
+ },
+ {
+  "palavra": "é",
+  "inicio": 21.114,
+  "fim": 21.168
+ },
+ {
+  "palavra": "muito",
+  "inicio": 21.179,
+  "fim": 21.508
+ },
+ {
+  "palavra": "esquecida.",
+  "inicio": 21.519,
+  "fim": 22.079
+ },
+ {
+  "palavra": "Feliz",
+  "inicio": 22.36,
+  "fim": 22.75
+ },
+ {
+  "palavra": "aniversário,",
+  "inicio": 22.762,
+  "fim": 23.485
+ },
+ {
+  "palavra": "meu",
+  "inicio": 23.51,
+  "fim": 23.645
+ },
+ {
+  "palavra": "netinho!",
+  "inicio": 23.657,
+  "fim": 24.208
+ }
+]
