@@ -1,0 +1,1 @@
+{"frases": ["n", "d", "k", "n", "n", "d", "n", "n", "n", "n", "k", "n", "n", "d", "k", "n", "n", "n", "d", "k", "n", "d", "n", "n"], "vozes": {"d": {"voz": "pt-BR-AntonioNeural", "tom": "-14Hz", "velocidade": 1.12}, "k": {"voz": "pt-BR-FranciscaNeural", "tom": "+30Hz", "velocidade": 1.02}}, "pausas": {"ponto": 0.24, "exclamacao": 0.24, "pergunta": 0.28, "reticencias": 0.35}}
