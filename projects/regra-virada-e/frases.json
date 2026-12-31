@@ -1,0 +1,32 @@
+[
+ {
+  "n": 1,
+  "texto": "Ele não respondeu, só chorou.",
+  "inicio": 0,
+  "fim": 1.727
+ },
+ {
+  "n": 2,
+  "texto": "Não perde tempo, Caio.",
+  "inicio": 1.99,
+  "fim": 3.7
+ },
+ {
+  "n": 3,
+  "texto": "Eu olhei pra trás, e ela tava ali, rindo!",
+  "inicio": 4.01,
+  "fim": 6.516
+ },
+ {
+  "n": 4,
+  "texto": "Eu corri, e abracei ela com toda a força!",
+  "inicio": 6.79,
+  "fim": 9.341
+ },
+ {
+  "n": 5,
+  "texto": "Que foi, filho?",
+  "inicio": 9.59,
+  "fim": 10.393
+ }
+]
