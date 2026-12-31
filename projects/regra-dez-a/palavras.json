@@ -1,0 +1,367 @@
+[
+ {
+  "palavra": "Nessa",
+  "inicio": 0.0,
+  "fim": 0.26
+ },
+ {
+  "palavra": "escola,",
+  "inicio": 0.26,
+  "fim": 0.62
+ },
+ {
+  "palavra": "é",
+  "inicio": 0.62,
+  "fim": 0.98
+ },
+ {
+  "palavra": "proibido",
+  "inicio": 0.98,
+  "fim": 1.44
+ },
+ {
+  "palavra": "tirar",
+  "inicio": 1.44,
+  "fim": 1.78
+ },
+ {
+  "palavra": "dez!",
+  "inicio": 1.78,
+  "fim": 2.6
+ },
+ {
+  "palavra": "Quem",
+  "inicio": 2.6,
+  "fim": 2.84
+ },
+ {
+  "palavra": "tira,",
+  "inicio": 2.84,
+  "fim": 3.38
+ },
+ {
+  "palavra": "vira",
+  "inicio": 3.38,
+  "fim": 3.82
+ },
+ {
+  "palavra": "professor",
+  "inicio": 3.82,
+  "fim": 4.26
+ },
+ {
+  "palavra": "na",
+  "inicio": 4.26,
+  "fim": 4.6
+ },
+ {
+  "palavra": "hora!",
+  "inicio": 4.6,
+  "fim": 4.88
+ },
+ {
+  "palavra": "O",
+  "inicio": 5.36,
+  "fim": 5.44
+ },
+ {
+  "palavra": "João",
+  "inicio": 5.44,
+  "fim": 5.6
+ },
+ {
+  "palavra": "tirou",
+  "inicio": 5.6,
+  "fim": 5.98
+ },
+ {
+  "palavra": "dez",
+  "inicio": 5.98,
+  "fim": 6.258
+ },
+ {
+  "palavra": "ontem,",
+  "inicio": 6.258,
+  "fim": 6.72
+ },
+ {
+  "palavra": "e",
+  "inicio": 6.72,
+  "fim": 7.04
+ },
+ {
+  "palavra": "hoje",
+  "inicio": 7.04,
+  "fim": 7.32
+ },
+ {
+  "palavra": "já",
+  "inicio": 7.32,
+  "fim": 7.5
+ },
+ {
+  "palavra": "tava",
+  "inicio": 7.5,
+  "fim": 7.8
+ },
+ {
+  "palavra": "de",
+  "inicio": 7.8,
+  "fim": 7.98
+ },
+ {
+  "palavra": "bigode!",
+  "inicio": 7.98,
+  "fim": 8.48
+ },
+ {
+  "palavra": "Por",
+  "inicio": 8.88,
+  "fim": 9.12
+ },
+ {
+  "palavra": "isso,",
+  "inicio": 9.12,
+  "fim": 9.42
+ },
+ {
+  "palavra": "todo",
+  "inicio": 9.64,
+  "fim": 9.76
+ },
+ {
+  "palavra": "mundo",
+  "inicio": 9.76,
+  "fim": 10.1
+ },
+ {
+  "palavra": "erra",
+  "inicio": 10.1,
+  "fim": 10.44
+ },
+ {
+  "palavra": "de",
+  "inicio": 10.44,
+  "fim": 10.56
+ },
+ {
+  "palavra": "propósito.",
+  "inicio": 10.56,
+  "fim": 11.3
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 11.74,
+  "fim": 11.82
+ },
+ {
+  "palavra": "nem",
+  "inicio": 11.82,
+  "fim": 11.98
+ },
+ {
+  "palavra": "estudei,",
+  "inicio": 11.98,
+  "fim": 12.6
+ },
+ {
+  "palavra": "então",
+  "inicio": 12.74,
+  "fim": 13.04
+ },
+ {
+  "palavra": "chutei",
+  "inicio": 13.04,
+  "fim": 13.5
+ },
+ {
+  "palavra": "a",
+  "inicio": 13.5,
+  "fim": 13.6
+ },
+ {
+  "palavra": "prova",
+  "inicio": 13.6,
+  "fim": 13.78
+ },
+ {
+  "palavra": "inteira!",
+  "inicio": 13.78,
+  "fim": 14.32
+ },
+ {
+  "palavra": "Caio,",
+  "inicio": 14.86,
+  "fim": 15.14
+ },
+ {
+  "palavra": "parabéns!",
+  "inicio": 15.14,
+  "fim": 16.46
+ },
+ {
+  "palavra": "Você",
+  "inicio": 16.46,
+  "fim": 16.7
+ },
+ {
+  "palavra": "tirou",
+  "inicio": 16.7,
+  "fim": 17.16
+ },
+ {
+  "palavra": "dez!",
+  "inicio": 17.16,
+  "fim": 18.07
+ },
+ {
+  "palavra": "Dez!",
+  "inicio": 18.07,
+  "fim": 18.98
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 18.98,
+  "fim": 19.14
+ },
+ {
+  "palavra": "acertei",
+  "inicio": 19.14,
+  "fim": 19.66
+ },
+ {
+  "palavra": "tudo",
+  "inicio": 19.66,
+  "fim": 19.98
+ },
+ {
+  "palavra": "sem",
+  "inicio": 19.98,
+  "fim": 20.34
+ },
+ {
+  "palavra": "querer!",
+  "inicio": 20.34,
+  "fim": 20.78
+ },
+ {
+  "palavra": "O",
+  "inicio": 21.38,
+  "fim": 21.46
+ },
+ {
+  "palavra": "meu",
+  "inicio": 21.46,
+  "fim": 21.58
+ },
+ {
+  "palavra": "cabelo",
+  "inicio": 21.58,
+  "fim": 22.0
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 22.0,
+  "fim": 22.32
+ },
+ {
+  "palavra": "branco,",
+  "inicio": 22.48,
+  "fim": 22.86
+ },
+ {
+  "palavra": "e",
+  "inicio": 22.86,
+  "fim": 23.14
+ },
+ {
+  "palavra": "cresceu",
+  "inicio": 23.14,
+  "fim": 23.56
+ },
+ {
+  "palavra": "um",
+  "inicio": 23.56,
+  "fim": 23.74
+ },
+ {
+  "palavra": "bigode",
+  "inicio": 23.74,
+  "fim": 24.12
+ },
+ {
+  "palavra": "em",
+  "inicio": 24.12,
+  "fim": 24.32
+ },
+ {
+  "palavra": "mim!",
+  "inicio": 24.32,
+  "fim": 24.52
+ },
+ {
+  "palavra": "Silêncio,",
+  "inicio": 25.16,
+  "fim": 25.64
+ },
+ {
+  "palavra": "turma!",
+  "inicio": 25.64,
+  "fim": 26.22
+ },
+ {
+  "palavra": "Hoje",
+  "inicio": 26.66,
+  "fim": 26.98
+ },
+ {
+  "palavra": "tem",
+  "inicio": 26.98,
+  "fim": 27.26
+ },
+ {
+  "palavra": "prova",
+  "inicio": 27.26,
+  "fim": 27.64
+ },
+ {
+  "palavra": "surpresa!",
+  "inicio": 27.64,
+  "fim": 28.36
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 28.36,
+  "fim": 29.0
+ },
+ {
+  "palavra": "não",
+  "inicio": 29.0,
+  "fim": 29.18
+ },
+ {
+  "palavra": "conseguia",
+  "inicio": 29.18,
+  "fim": 29.86
+ },
+ {
+  "palavra": "parar",
+  "inicio": 29.86,
+  "fim": 30.16
+ },
+ {
+  "palavra": "de",
+  "inicio": 30.16,
+  "fim": 30.42
+ },
+ {
+  "palavra": "falar",
+  "inicio": 30.42,
+  "fim": 30.74
+ },
+ {
+  "palavra": "isso!",
+  "inicio": 30.74,
+  "fim": 31.26
+ }
+]
