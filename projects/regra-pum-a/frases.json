@@ -1,0 +1,62 @@
+[
+ {
+  "n": 1,
+  "texto": "Nessa cidade é proibido soltar pum!",
+  "inicio": 0,
+  "fim": 1.904
+ },
+ {
+  "n": 2,
+  "texto": "Quem solta, sai voando igual foguete!",
+  "inicio": 2.14,
+  "fim": 4.231
+ },
+ {
+  "n": 3,
+  "texto": "O meu vizinho voou ontem, e até agora não desceu.",
+  "inicio": 4.48,
+  "fim": 7.118
+ },
+ {
+  "n": 4,
+  "texto": "Por isso, aqui ninguém come feijão.",
+  "inicio": 7.4,
+  "fim": 9.261
+ },
+ {
+  "n": 5,
+  "texto": "Só que a minha avó fez feijoada.",
+  "inicio": 9.52,
+  "fim": 11.052
+ },
+ {
+  "n": 6,
+  "texto": "Come tudo, meu netinho!",
+  "inicio": 11.34,
+  "fim": 12.625
+ },
+ {
+  "n": 7,
+  "texto": "Eu comi três pratos, e a minha barriga começou a roncar.",
+  "inicio": 12.9,
+  "fim": 15.703
+ },
+ {
+  "n": 8,
+  "texto": "Bem no meio do discurso do prefeito!",
+  "inicio": 16.05,
+  "fim": 17.91
+ },
+ {
+  "n": 9,
+  "texto": "Eu segurei, eu suei, e eu fiquei roxo!",
+  "inicio": 18.18,
+  "fim": 20.499
+ },
+ {
+  "n": 10,
+  "texto": "Aí veio um meteoro, direto pra cidade!",
+  "inicio": 20.76,
+  "fim": 23.124
+ }
+]
