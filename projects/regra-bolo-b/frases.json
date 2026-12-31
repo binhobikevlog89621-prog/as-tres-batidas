@@ -1,0 +1,56 @@
+[
+ {
+  "n": 1,
+  "texto": "Ela entrou com um bolo enorme, e a vela tava acesa!",
+  "inicio": 0,
+  "fim": 2.87
+ },
+ {
+  "n": 2,
+  "texto": "Eu tampei a boca, e segurei o ar!",
+  "inicio": 3.14,
+  "fim": 5.098
+ },
+ {
+  "n": 3,
+  "texto": "Aí o meu nariz começou a coçar.",
+  "inicio": 5.41,
+  "fim": 7.105
+ },
+ {
+  "n": 4,
+  "texto": "E eu espirrei bem em cima da vela!",
+  "inicio": 7.44,
+  "fim": 9.366
+ },
+ {
+  "n": 5,
+  "texto": "A vela apagou, e a minha mão começou a encolher!",
+  "inicio": 9.61,
+  "fim": 12.28
+ },
+ {
+  "n": 6,
+  "texto": "Corre, Caio, só a prefeita pode desfazer isso!",
+  "inicio": 12.59,
+  "fim": 14.942
+ },
+ {
+  "n": 7,
+  "texto": "Eu corri, e a cada passo eu ficava menor!",
+  "inicio": 15.22,
+  "fim": 17.605
+ },
+ {
+  "n": 8,
+  "texto": "A minha calça caiu no meio da rua!",
+  "inicio": 17.92,
+  "fim": 19.769
+ },
+ {
+  "n": 9,
+  "texto": "Quando eu cheguei na prefeitura, eu já tinha três anos.",
+  "inicio": 20.02,
+  "fim": 22.614
+ }
+]
