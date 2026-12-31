@@ -1,0 +1,62 @@
+[
+ {
+  "n": 1,
+  "texto": "Menino, me dá a sua bicicleta?",
+  "inicio": 0,
+  "fim": 1.769
+ },
+ {
+  "n": 2,
+  "texto": "Eu não podia dizer não!",
+  "inicio": 2.12,
+  "fim": 3.388
+ },
+ {
+  "n": 3,
+  "texto": "E o seu quarto, posso morar nele?",
+  "inicio": 3.62,
+  "fim": 5.485
+ },
+ {
+  "n": 4,
+  "texto": "Em uma hora, eu já não tinha mais nada!",
+  "inicio": 5.84,
+  "fim": 7.754
+ },
+ {
+  "n": 5,
+  "texto": "Aí chegou o prefeito, o homem que inventou essa lei.",
+  "inicio": 8.03,
+  "fim": 10.636
+ },
+ {
+  "n": 6,
+  "texto": "Caio, quer trabalhar de graça pra mim, pra sempre?",
+  "inicio": 10.89,
+  "fim": 13.963
+ },
+ {
+  "n": 7,
+  "texto": "Eu abri a boca pra dizer não, e o meu pé virou pedra!",
+  "inicio": 14.33,
+  "fim": 17.307
+ },
+ {
+  "n": 8,
+  "texto": "A pedra foi subindo: perna, barriga, pescoço!",
+  "inicio": 17.58,
+  "fim": 20.766
+ },
+ {
+  "n": 9,
+  "texto": "Foi aí que eu tive uma ideia.",
+  "inicio": 21.02,
+  "fim": 22.323
+ },
+ {
+  "n": 10,
+  "texto": "Prefeito, posso ser o prefeito no seu lugar?",
+  "inicio": 22.63,
+  "fim": 24.831
+ }
+]
