@@ -1,0 +1,62 @@
+[
+ {
+  "n": 1,
+  "texto": "A cidade inteira parou pra ouvir.",
+  "inicio": 0,
+  "fim": 1.619
+ },
+ {
+  "n": 2,
+  "texto": "Ele suou, ele tremeu, e não tinha saída.",
+  "inicio": 1.94,
+  "fim": 4.413
+ },
+ {
+  "n": 3,
+  "texto": "Sim, pode ser!",
+  "inicio": 4.7,
+  "fim": 5.938
+ },
+ {
+  "n": 4,
+  "texto": "Então a minha primeira lei é: aqui, todo mundo pode dizer não!",
+  "inicio": 6.26,
+  "fim": 9.819
+ },
+ {
+  "n": 5,
+  "texto": "As estátuas racharam, uma por uma!",
+  "inicio": 10.06,
+  "fim": 11.975
+ },
+ {
+  "n": 6,
+  "texto": "E cem pessoas gritaram juntas: não!",
+  "inicio": 12.23,
+  "fim": 14.386
+ },
+ {
+  "n": 7,
+  "texto": "Eu salvei a cidade inteira!",
+  "inicio": 14.62,
+  "fim": 16.04
+ },
+ {
+  "n": 8,
+  "texto": "Mãe, agora faz um lanche pra mim?",
+  "inicio": 16.31,
+  "fim": 18.093
+ },
+ {
+  "n": 9,
+  "texto": "Não!",
+  "inicio": 18.42,
+  "fim": 18.78
+ },
+ {
+  "n": 10,
+  "texto": "Se você assistiu até aqui, comenta: não!",
+  "inicio": 19.05,
+  "fim": 21.667
+ }
+]
