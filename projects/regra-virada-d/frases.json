@@ -1,0 +1,32 @@
+[
+ {
+  "n": 1,
+  "texto": "Eu voltava, todo ano, só pra abraçar a minha mãe mais uma vez!",
+  "inicio": 0,
+  "fim": 3.746
+ },
+ {
+  "n": 2,
+  "texto": "Eu daria tudo pra ouvir ela brigar comigo de novo.",
+  "inicio": 4,
+  "fim": 6.736
+ },
+ {
+  "n": 3,
+  "texto": "Só que ele vinha cada vez mais novo.",
+  "inicio": 7.02,
+  "fim": 8.706
+ },
+ {
+  "n": 4,
+  "texto": "E esse tinha quase a minha idade!",
+  "inicio": 8.98,
+  "fim": 10.511
+ },
+ {
+  "n": 5,
+  "texto": "Quanto tempo eu ainda tenho?",
+  "inicio": 10.78,
+  "fim": 12.082
+ }
+]
