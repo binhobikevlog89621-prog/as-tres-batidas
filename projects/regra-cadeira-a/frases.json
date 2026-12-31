@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "texto": "Quem senta nessa cadeira, some!",
+  "inicio": 0,
+  "fim": 1.839
+ },
+ {
+  "n": 2,
+  "texto": "E hoje, só sobrou ela pra mim.",
+  "inicio": 2.08,
+  "fim": 3.819
+ },
+ {
+  "n": 3,
+  "texto": "A professora tem uma regra só: quem senta ali, não volta pra casa!",
+  "inicio": 4.09,
+  "fim": 7.966
+ },
+ {
+  "n": 4,
+  "texto": "Eu cheguei atrasado, e tava todo mundo sentado.",
+  "inicio": 8.24,
+  "fim": 10.758
+ },
+ {
+  "n": 5,
+  "texto": "Caio, você fica em pé!",
+  "inicio": 11.06,
+  "fim": 12.343
+ },
+ {
+  "n": 6,
+  "texto": "Duas horas em pé, e a minha perna tremendo.",
+  "inicio": 12.63,
+  "fim": 14.95
+ },
+ {
+  "n": 7,
+  "texto": "Quando ela virou pro quadro, eu sentei.",
+  "inicio": 15.23,
+  "fim": 17.079
+ },
+ {
+  "n": 8,
+  "texto": "Só um pouquinho!",
+  "inicio": 17.34,
+  "fim": 18.225
+ },
+ {
+  "n": 9,
+  "texto": "Aí a sala inteira ficou gelada.",
+  "inicio": 18.47,
+  "fim": 20.209
+ },
+ {
+  "n": 10,
+  "texto": "E ninguém mais olhou pra mim.",
+  "inicio": 20.5,
+  "fim": 21.855
+ },
+ {
+  "n": 11,
+  "texto": "Professora, posso ir no banheiro?",
+  "inicio": 22.12,
+  "fim": 23.915
+ },
+ {
+  "n": 12,
+  "texto": "Ela não respondeu.",
+  "inicio": 24.28,
+  "fim": 25.306
+ }
+]

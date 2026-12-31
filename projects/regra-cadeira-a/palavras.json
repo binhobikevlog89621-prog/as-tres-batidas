@@ -1,0 +1,387 @@
+[
+ {
+  "palavra": "Quem",
+  "inicio": 0.0,
+  "fim": 0.172
+ },
+ {
+  "palavra": "senta",
+  "inicio": 0.183,
+  "fim": 0.545
+ },
+ {
+  "palavra": "nessa",
+  "inicio": 0.556,
+  "fim": 0.797
+ },
+ {
+  "palavra": "cadeira,",
+  "inicio": 0.808,
+  "fim": 1.214
+ },
+ {
+  "palavra": "some!",
+  "inicio": 1.411,
+  "fim": 1.839
+ },
+ {
+  "palavra": "E",
+  "inicio": 2.08,
+  "fim": 2.207
+ },
+ {
+  "palavra": "hoje,",
+  "inicio": 2.218,
+  "fim": 2.514
+ },
+ {
+  "palavra": "só",
+  "inicio": 2.734,
+  "fim": 2.898
+ },
+ {
+  "palavra": "sobrou",
+  "inicio": 2.909,
+  "fim": 3.249
+ },
+ {
+  "palavra": "ela",
+  "inicio": 3.26,
+  "fim": 3.424
+ },
+ {
+  "palavra": "pra",
+  "inicio": 3.435,
+  "fim": 3.578
+ },
+ {
+  "palavra": "mim.",
+  "inicio": 3.589,
+  "fim": 3.819
+ },
+ {
+  "palavra": "A",
+  "inicio": 4.09,
+  "fim": 4.173
+ },
+ {
+  "palavra": "professora",
+  "inicio": 4.183,
+  "fim": 4.743
+ },
+ {
+  "palavra": "tem",
+  "inicio": 4.754,
+  "fim": 4.874
+ },
+ {
+  "palavra": "uma",
+  "inicio": 4.885,
+  "fim": 5.017
+ },
+ {
+  "palavra": "regra",
+  "inicio": 5.028,
+  "fim": 5.335
+ },
+ {
+  "palavra": "só:",
+  "inicio": 5.346,
+  "fim": 5.675
+ },
+ {
+  "palavra": "quem",
+  "inicio": 5.883,
+  "fim": 6.069
+ },
+ {
+  "palavra": "senta",
+  "inicio": 6.08,
+  "fim": 6.409
+ },
+ {
+  "palavra": "ali,",
+  "inicio": 6.42,
+  "fim": 6.662
+ },
+ {
+  "palavra": "não",
+  "inicio": 6.859,
+  "fim": 7.133
+ },
+ {
+  "palavra": "volta",
+  "inicio": 7.144,
+  "fim": 7.462
+ },
+ {
+  "palavra": "pra",
+  "inicio": 7.473,
+  "fim": 7.605
+ },
+ {
+  "palavra": "casa!",
+  "inicio": 7.616,
+  "fim": 7.966
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 8.24,
+  "fim": 8.345
+ },
+ {
+  "palavra": "cheguei",
+  "inicio": 8.356,
+  "fim": 8.652
+ },
+ {
+  "palavra": "atrasado,",
+  "inicio": 8.663,
+  "fim": 9.19
+ },
+ {
+  "palavra": "e",
+  "inicio": 9.343,
+  "fim": 9.431
+ },
+ {
+  "palavra": "tava",
+  "inicio": 9.442,
+  "fim": 9.705
+ },
+ {
+  "palavra": "todo",
+  "inicio": 9.716,
+  "fim": 9.979
+ },
+ {
+  "palavra": "mundo",
+  "inicio": 9.99,
+  "fim": 10.231
+ },
+ {
+  "palavra": "sentado.",
+  "inicio": 10.242,
+  "fim": 10.758
+ },
+ {
+  "palavra": "Caio,",
+  "inicio": 11.06,
+  "fim": 11.35
+ },
+ {
+  "palavra": "você",
+  "inicio": 11.436,
+  "fim": 11.693
+ },
+ {
+  "palavra": "fica",
+  "inicio": 11.705,
+  "fim": 11.95
+ },
+ {
+  "palavra": "em",
+  "inicio": 11.963,
+  "fim": 12.048
+ },
+ {
+  "palavra": "pé!",
+  "inicio": 12.061,
+  "fim": 12.343
+ },
+ {
+  "palavra": "Duas",
+  "inicio": 12.63,
+  "fim": 12.856
+ },
+ {
+  "palavra": "horas",
+  "inicio": 12.867,
+  "fim": 13.152
+ },
+ {
+  "palavra": "em",
+  "inicio": 13.163,
+  "fim": 13.317
+ },
+ {
+  "palavra": "pé,",
+  "inicio": 13.328,
+  "fim": 13.569
+ },
+ {
+  "palavra": "e",
+  "inicio": 13.832,
+  "fim": 13.92
+ },
+ {
+  "palavra": "a",
+  "inicio": 13.931,
+  "fim": 13.996
+ },
+ {
+  "palavra": "minha",
+  "inicio": 14.007,
+  "fim": 14.205
+ },
+ {
+  "palavra": "perna",
+  "inicio": 14.216,
+  "fim": 14.49
+ },
+ {
+  "palavra": "tremendo.",
+  "inicio": 14.501,
+  "fim": 14.95
+ },
+ {
+  "palavra": "Quando",
+  "inicio": 15.23,
+  "fim": 15.456
+ },
+ {
+  "palavra": "ela",
+  "inicio": 15.467,
+  "fim": 15.61
+ },
+ {
+  "palavra": "virou",
+  "inicio": 15.621,
+  "fim": 15.818
+ },
+ {
+  "palavra": "pro",
+  "inicio": 15.829,
+  "fim": 15.96
+ },
+ {
+  "palavra": "quadro,",
+  "inicio": 15.971,
+  "fim": 16.366
+ },
+ {
+  "palavra": "eu",
+  "inicio": 16.509,
+  "fim": 16.618
+ },
+ {
+  "palavra": "sentei.",
+  "inicio": 16.629,
+  "fim": 17.079
+ },
+ {
+  "palavra": "Só",
+  "inicio": 17.34,
+  "fim": 17.545
+ },
+ {
+  "palavra": "um",
+  "inicio": 17.556,
+  "fim": 17.677
+ },
+ {
+  "palavra": "pouquinho!",
+  "inicio": 17.688,
+  "fim": 18.225
+ },
+ {
+  "palavra": "Aí",
+  "inicio": 18.47,
+  "fim": 18.751
+ },
+ {
+  "palavra": "a",
+  "inicio": 18.762,
+  "fim": 18.817
+ },
+ {
+  "palavra": "sala",
+  "inicio": 18.828,
+  "fim": 19.08
+ },
+ {
+  "palavra": "inteira",
+  "inicio": 19.091,
+  "fim": 19.453
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 19.464,
+  "fim": 19.727
+ },
+ {
+  "palavra": "gelada.",
+  "inicio": 19.738,
+  "fim": 20.209
+ },
+ {
+  "palavra": "E",
+  "inicio": 20.5,
+  "fim": 20.573
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 20.584,
+  "fim": 20.956
+ },
+ {
+  "palavra": "mais",
+  "inicio": 20.967,
+  "fim": 21.187
+ },
+ {
+  "palavra": "olhou",
+  "inicio": 21.198,
+  "fim": 21.472
+ },
+ {
+  "palavra": "pra",
+  "inicio": 21.483,
+  "fim": 21.614
+ },
+ {
+  "palavra": "mim.",
+  "inicio": 21.625,
+  "fim": 21.855
+ },
+ {
+  "palavra": "Professora,",
+  "inicio": 22.12,
+  "fim": 22.709
+ },
+ {
+  "palavra": "posso",
+  "inicio": 22.939,
+  "fim": 23.268
+ },
+ {
+  "palavra": "ir",
+  "inicio": 23.279,
+  "fim": 23.411
+ },
+ {
+  "palavra": "no",
+  "inicio": 23.422,
+  "fim": 23.509
+ },
+ {
+  "palavra": "banheiro?",
+  "inicio": 23.52,
+  "fim": 23.915
+ },
+ {
+  "palavra": "Ela",
+  "inicio": 24.28,
+  "fim": 24.484
+ },
+ {
+  "palavra": "não",
+  "inicio": 24.495,
+  "fim": 24.703
+ },
+ {
+  "palavra": "respondeu.",
+  "inicio": 24.714,
+  "fim": 25.306
+ }
+]
