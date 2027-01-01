@@ -1,0 +1,3 @@
+# O peixe que mora no bumbum do pepino-do-mar
+Viral de base: "Fish That Lives Inside a Sea Cucumber..." (7,6 mi de views em 2 meses, YouTube Shorts).
+Fatos: pepino-do-mar respira pela cloaca; peixe-perola (Carapidae) segue a corrente de agua, espera abrir e entra; se abriga de predadores de dia e sai a noite pra comer; algumas especies de pepino tem dentes anais; 15 peixes-perola achados em um unico pepino (National Geographic, 2016); algumas especies de peixe sao parasitas e comem gonadas. Fontes: National Geographic, Smithsonian Ocean, Live Science, Popular Science, Australian Geographic. Dialogos sao invencao.
