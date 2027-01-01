@@ -1,0 +1,205 @@
+[
+[
+"pisca light=night",
+"Se o seu reflexo piscar, saia do elevador.",
+"alex",
+0.4,
+"pisca"
+],
+[
+"ficou light=night",
+"Você não saiu.",
+"susp",
+0.4,
+"ficou"
+],
+[
+"entrega light=night",
+"Última entrega da noite.",
+"alex",
+0.15,
+"entrega"
+],
+[
+"braco light=night",
+"Três regras, rapaz.",
+"porteiro",
+0.15,
+"braco"
+],
+[
+"r1 light=night",
+"Um: não suba sozinho.",
+"porteiro",
+0.15,
+"r1"
+],
+[
+"r2 light=night",
+"Dois: não existe andar treze.",
+"porteiro",
+0.1,
+"r2"
+],
+[
+"r2b light=night",
+"Se parar lá, não saia.",
+"porteiro",
+0.2,
+"r2b"
+],
+[
+"r3 light=night",
+"Três: se o reflexo piscar, saia.",
+"porteiro",
+0.35,
+"r3"
+],
+[
+"sobe light=night",
+"Você ri. E sobe sozinho.",
+"alex",
+0.25,
+"sobe"
+],
+[
+"conta light=night",
+"Dez. Onze. Doze.",
+"susp",
+0.2,
+"conta"
+],
+[
+"treze light=night",
+"Treze.",
+"susp",
+0.7,
+"treze"
+],
+[
+"abre light=night",
+"A porta abre. E o seu reflexo pisca.",
+"susp",
+0.45,
+"abre"
+],
+[
+"dilema light=night",
+"Regra dois: não saia. Regra três: saia.",
+"alex",
+0.25,
+"dilema"
+],
+[
+"corredor light=night",
+"Tem alguém no corredor.",
+"susp",
+0.3,
+"corredor"
+],
+[
+"roupa light=night",
+"Com a sua roupa.",
+"susp",
+0.4,
+"roupa"
+],
+[
+"perto light=night",
+"A cada piscada da luz, ele chega mais perto.",
+"alex",
+0.25,
+"perto"
+],
+[
+"botao light=night",
+"Fecha, fecha, fecha!",
+"voce",
+0.15,
+"botao"
+],
+[
+"fechou light=night",
+"Fechou.",
+"susp",
+0.5,
+"fechou"
+],
+[
+"apaga light=night",
+"A luz apaga.",
+"susp",
+1.3,
+"apaga"
+],
+[
+"volta light=night",
+"E volta.",
+"susp",
+0.6,
+"volta"
+],
+[
+"sorri light=night",
+"O seu reflexo sorri.",
+"susp",
+0.4,
+"sorri"
+],
+[
+"naosorri light=night",
+"Você, não.",
+"susp",
+0.45,
+"naosorri"
+],
+[
+"sai light=night",
+"Térreo. A porta abre. E ele sai.",
+"alex",
+0.4,
+"sai"
+],
+[
+"vidro light=night",
+"Você bate no vidro.",
+"susp",
+0.55,
+"vidro"
+],
+[
+"camisa light=night",
+"Olha a sua camisa.",
+"alex",
+0.12,
+"camisa"
+],
+[
+"letras light=night",
+"As letras estão ao contrário.",
+"alex",
+0.6,
+"letras"
+],
+[
+"pergunta light=night",
+"Em que segundo vocês trocaram?",
+"alex",
+0.4,
+"pergunta"
+],
+[
+"proximo light=night",
+"Amanhã, alguém vai entrar aqui.",
+"susp",
+0.25,
+"proximo"
+],
+[
+"final light=night",
+"Pisque.",
+"susp",
+0.9,
+"final"
+]
+]
