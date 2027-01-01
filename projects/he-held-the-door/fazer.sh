@@ -9,7 +9,7 @@ pids=; for i in 0 1 2 3; do FAIXA=$i/4 $B filme.py --project $W --output $W/p$i.
 printf "file p%d.mp4\n" 0 1 2 3 > $W/l.txt; ffmpeg -v error -y -f concat -i $W/l.txt -c copy $W/picture.mp4
 $B acabamento.py --project $W; T=$(python3 -c "import json;print(json.load(open('$W/request.json'))['seconds'])")
 $P sons.py $W
-ffmpeg -v error -y -i $W/final.mp4 -i $W/musica.wav -i $W/sons.wav -filter_complex "[1:a]anull[m];[2:a]volume=-4dB[s];[0:a]asplit[a][k];[m][k]sidechaincompress=threshold=0.05:ratio=4:attack=15:release=350[d];[a][d][s]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.8:level=0,aresample=48000[o]" -map 0:v -map "[o]" -c:v copy -c:a aac -b:a 192k -movflags +faststart render/video.mp4
+ffmpeg -v error -y -i $W/final.mp4 -i $W/musica.wav -i $W/sons.wav -filter_complex "[1:a]anull[m];[2:a]volume=-4dB[s];[0:a]asplit[a][k];[m][k]sidechaincompress=threshold=0.05:ratio=6:attack=10:release=300[d];[a][d][s]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.8:level=0,aresample=48000[o]" -map 0:v -map "[o]" -c:v copy -c:a aac -b:a 192k -movflags +faststart render/video.mp4
 cp $W/final.srt render/legendas.srt
 C=$(python3 -c "import json;print([c['start']+(c['end']-c['start'])*.72 for c in json.load(open('$W/cues.json')) if c['id']=='bracos'][0])")
 ffmpeg -v error -y -ss $C -i $W/picture.mp4 -frames:v 1 $W/capa_a.png

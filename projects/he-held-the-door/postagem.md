@@ -3,7 +3,7 @@
 **Description:**
 He saved ninety-nine people. Nobody looked back... until three small knocks.
 
-Who would you go back for? Comment their name. 👇
+Who would come back for you?
 
 Animated fictional story.
 Music by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: "Impact Moderato", "Heartbreaking", "Five Armies" (edited)

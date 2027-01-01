@@ -31,26 +31,30 @@ def q(i): return I[i],F[i]
 def golpe(t,g,tom=.6): poe(t,k('impactMetal_heavy',1,tom),g); grave(t,g*.75)
 # gancho: ferro rangendo, tremor e passos
 ronco(0,F['gancho3'],.34); golpe(.0,.3,.55); range_(.1,.9,.2,.4); passos(I['gancho1']+.3,F['gancho2'],.085,.17); pedras(0,F['gancho3'],.45,.2); golpe(I['gancho2']+(F['gancho2']-I['gancho2'])*.57,.4); range_(I['gancho3']+.2,.9,.12,.38)
+for j in range(6):   # alarme distante
+    x=j*.62; u=np.arange(int(.3*R))/R; poe(x,np.sin(2*np.pi*(620 if j%2 else 780)*u)*np.minimum(1,np.minimum(u/.02,(.3-u)/.05)),.05)
 # a rachadura: estalos no silêncio
-for d,g in ((.02,.5),(.22,.3),(.4,.42),(.62,.5),(.85,.35)): poe(I['rachadura']+d,k('impactPlank_medium',int(d*10)%5,.55),g); poe(I['rachadura']+d+.03,k('impactMining',int(d*7)%5,1.2),g*.4)
-ronco(I['rachadura']+.7,F['rachadura'],.25)
+tr=(F['rachadura']-I['rachadura'])*.42
+for d,g in ((.02,.5),(.2,.3),(.36,.42),(.55,.5),(.75,.35)): d+=tr; poe(I['rachadura']+d,k('impactPlank_medium',int(d*10)%5,.55),g); poe(I['rachadura']+d+.03,k('impactMining',int(d*7)%5,1.2),g*.4)
+ronco(I['rachadura']+tr+.3,F['rachadura'],.25)
 ronco(I['desaba'],F['pega'],.4); t=I['desaba']+.15; poe(t,k('impactMining',1,.45),.5); grave(t,.5); pedras(*q('desaba'),.16,.4); poe(F['desaba']-.16,k('impactMining',3,.4),.6); grave(F['desaba']-.16,.55)
 pedras(I['saida'],F['fechando'],.3,.28); passos(I['saida'],F['fechando'],.09,.15); range_(I['saida']+.2,F['fechando']-I['saida']-.2,.2,.42)
 for j in range(4): poe(I['saida']+.1+j*.4,k('impactBell_heavy',1,1.9),.1)
 golpe(I['pega']+.3,.55,.5); poe(I['pega']+.3,k('impactPlate_heavy',1,.55),.5); range_(I['pega']+.45,.5,.15)
 ronco(I['vai'],F['bracos'],.3); pedras(I['vai'],F['bracos'],.5,.2)
 for c in ('dez','cinquenta','noventa'): passos(*q(c),.085 if c!='noventa' else .055,.17); poe(I[c],k('impactBell_heavy',0,1.25),.14)
-range_(I['noventa']+.1,.8,.14)
+x=I['noventa']+(F['noventa']-I['noventa'])*.36; golpe(x,.5,.5); range_(x,.5,.2)
 t=I['travada']+(F['travada']-I['travada'])*.45+.13; poe(t,k('impactMining',2,.7),.55); grave(t,.3)
 passos(I['todos99']+.02,I['todos99']+.55,.11,.24); poe(I['todos99']+(F['todos99']-I['todos99'])*.35,k('impactBell_heavy',2,1.5),.22)
+for d in (0,.2,.72,.92): grave(I['exceto']+.05+d,.38,58,.35)
 passos(*q('fogem'),.065,.2,'grass'); range_(I['bracos']+.2,F['bracos']-I['bracos'],.24,.4)
 t=F['bate']-24/30   # a porta bate, e a música some junto
 range_(I['bate'],t-I['bate'],.14,.4)
 for n,i,tom,g in (('impactMetal_heavy',2,.42,.95),('impactPlate_heavy',1,.5,.85),('impactMining',3,.5,.5)): poe(t,k(n,i,tom),g)
 grave(t,1,70,1.9); pedras(t+.3,t+.8,.25,.16)
-ronco(F['bate']-.2,F['batidas'],.07)
-for a in ('chama','ninguem'):   # coração no escuro
-    x=I[a]+.1
+ronco(F['bate']-.2,I['segurou']+.3,.11)
+for a in ('chama',):   # coração no escuro
+    x=I[a]+.75
     while x<F[a]-.3: grave(x,.4,58,.35); grave(x+.2,.28,58,.35); x+=.85
 for j in range(3): poe(I['chama']+.12+j*.34,k('impactPunch_heavy',j,.7),.3)
 b=F['batidas']-52/30
@@ -59,8 +63,11 @@ poe(I['seguro']+.95,k('impactSoft_medium',1),.3); range_(I['puxa']+.15,1.3,.18,.
 passos(I['viram'],I['viram']+1.0,.1,.13,'grass')
 golpe(I['mao1']+.12,.4,.8); poe(I['mao1']+.12,k('impactPlate_medium',1,.8),.5)
 for j in range(9): poe(I['mao10']+(3+2.4*j)/30,k('impactPlate_medium',j%5,.7+.05*j),.36)
-passos(I['mao99'],I['mao99']+.9,.06,.18,'grass'); ronco(I['mao99']+.4,F['sobe']-.5,.26); range_(I['mao99']+.5,F['sobe']-I['mao99']-1.1,.26,.5)
-poe(F['sobe']-.55,k('impactMetal_heavy',4,.55),.55); grave(F['sobe']-.55,.45); passos(F['sobe']-.9,F['sobe']-.1,.12,.2); poe(I['abraco']+.05,k('impactSoft_heavy',1),.3)
+passos(I['mao99'],I['mao99']+.9,.06,.18,'grass'); ronco(I['mao99']+.4,I['sobe']+1.2,.26)
+nj=F['junto']-I['junto']; ns=F['sobe']-I['sobe']; topo=I['sobe']+ns*.52
+for x in (I['junto']+nj*.5,I['junto']+nj*.76,I['sobe']+.1,I['sobe']+.4): golpe(x,.42,.62); range_(x,.25,.22,.5)   # a porta sobe aos trancos
+range_(I['sobe']+.66,ns*.52-.6,.3,.55)
+poe(topo,k('impactMetal_heavy',4,.55),.55); grave(topo,.45); passos(I['sobe']+ns*.56,I['sobe']+ns*.86,.11,.24); poe(I['abraco']+.05,k('impactSoft_heavy',1),.3)
 sf.write(w/'sons.wav',np.tanh(o[:T*R]*.9)*.8,R)
 # trilha por momento: tensão -> silêncio no escuro -> piano triste -> orquestra -> piano
 m=np.zeros((T*R,2))
@@ -69,6 +76,6 @@ def musica(n,ss,t0,t1,nivel,ent,sai):
     a=np.frombuffer(raw,np.float32).reshape(-1,2).copy(); a*=nivel/np.sqrt(np.mean(a**2)); u=np.arange(len(a))/R; a*=(np.minimum(1,u/ent)*np.minimum(1,np.maximum(0,d-u)/sai))[:,None]
     i=int(t0*R); a=a[:len(m)-i]; m[i:i+len(a)]+=a
 bt=F['bate']-24/30
-musica('impact-moderato',5,0,I['rachadura']+.1,.085,.02,.12); musica('impact-moderato',12,I['desaba']-.1,bt+.02,.095,.15,.03)
-musica('heartbreaking',0,b+1.2,I['mao1']+.4,.08,.8,.5); musica('five-armies',27,I['mao1'],I['abraco']+.9,.105,.35,1.1); musica('heartbreaking',30,I['abraco']-.1,T,.1,.9,.9)
+musica('impact-moderato',5,0,I['rachadura']+.1,.085,.02,.12); musica('impact-moderato',12,I['desaba']-.1,I['exceto']+.1,.085,.15,.35); musica('impact-moderato',30,I['fogem'],bt+.02,.09,.25,.03)
+musica('heartbreaking',0,b+.8,I['mao1']+.4,.08,.8,.5); x=I['sobe']+.55; musica('five-armies',27,I['mao1'],x+.25,.07,.35,.25); musica('five-armies',27+x-I['mao1'],x,I['abraco']+.9,.13,.25,1.1); musica('heartbreaking',30,I['abraco']-.1,T,.1,.9,.9)
 sf.write(w/'musica.wav',np.clip(m,-1,1),R)

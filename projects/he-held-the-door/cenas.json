@@ -10,33 +10,33 @@
 "gancho2 light=day",
 "ninety-nine people die.",
 "alex",
-0.2,
+0.1,
 "gancho2"
 ],
 [
 "gancho3 light=day",
 "But who holds the door for him?",
 "susp",
-0.15,
+0.1,
 "gancho3"
 ],
 [
 "rachadura light=day",
-"It started with one crack.",
+"Ninety-nine people. One crack.",
 "alex",
-0.2,
+0.1,
 "rachadura"
 ],
 [
 "desaba light=day",
-"Then the ceiling came down.",
+"The ceiling came down.",
 "alex",
-0.15,
+0.12,
 "desaba"
 ],
 [
 "saida light=day",
-"There was one way out,",
+"One way out,",
 "alex",
 0,
 "saida"
@@ -52,14 +52,14 @@
 "pega light=day",
 "So he caught it.",
 "alex",
-0.3,
+0.25,
 "pega"
 ],
 [
 "vai light=day",
 "\"Go! I'm right behind you!\"",
 "heroi",
-0.15,
+0.08,
 "vai"
 ],
 [
@@ -85,86 +85,86 @@
 ],
 [
 "menor light=day",
-"The last one was the smallest.",
+"One left. The smallest.",
 "alex",
-0.12,
+0.1,
 "menor"
 ],
 [
 "travada light=day",
 "She couldn't move.",
 "alex",
-0.25,
+0.12,
 "travada"
 ],
 [
 "olha light=day",
 "\"Hey. Look at me. Run!\"",
 "heroi2",
-0.15,
+0.1,
 "olha"
 ],
 [
 "todos99 light=day",
-"Ninety-nine.",
+"All ninety-nine were safe.",
 "alex",
-0.35,
+0.15,
 "todos99"
+],
+[
+"exceto light=day",
+"Except him.",
+"susp",
+0.28,
+"exceto"
 ],
 [
 "fogem light=day",
 "Nobody looked back.",
 "alex",
-0.2,
+0.1,
 "fogem"
 ],
 [
 "bracos light=day",
 "Then his arms gave out.",
 "alex",
-0.15,
+0.1,
 "bracos"
 ],
 [
 "bate light=day",
 "The door slammed shut.",
 "alex",
-0.75,
+0.6,
 "bate"
 ],
 [
 "chama light=day",
-"He called out.",
+"He called. Nobody came.",
 "susp",
-0.2,
+0.4,
 "chama"
-],
-[
-"ninguem light=day",
-"Nobody answered.",
-"susp",
-0.55,
-"ninguem"
 ],
 [
 "batidas light=day",
 "Then, three small knocks.",
 "susp",
-1.45,
+1.32,
 "batidas"
 ],
 [
 "segurou light=day",
 "\"You held it for me.\"",
 "ana",
-0.15,
+0.08,
 "segurou"
 ],
 [
 "seguro light=day",
 "\"Now I hold it for you.\"",
 "ana",
-0.2,
+0.1,
 "seguro"
 ],
 [
@@ -178,14 +178,14 @@
 "naomexe light=day",
 "It didn't move.",
 "alex",
-0.25,
+0.1,
 "naomexe"
 ],
 [
 "grito light=day",
 "So she screamed.",
 "alex",
-0.12,
+0.05,
 "grito"
 ],
 [
@@ -197,58 +197,58 @@
 ],
 [
 "viram light=day",
-"And one by one, they turned around.",
+"One by one, they turned around.",
 "alex",
-0.2,
+0.05,
 "viram"
 ],
 [
 "mao1 light=day",
 "One hand.",
 "alex",
-0.25,
+0.12,
 "mao1"
 ],
 [
 "mao10 light=day",
 "Then ten.",
 "alex",
-0.15,
+0.12,
 "mao10"
 ],
 [
 "mao99 light=day",
 "Then all ninety-nine.",
 "alex",
-0.35,
+0.08,
 "mao99"
 ],
 [
+"junto light=day",
+"Together,",
+"susp",
+0.65,
+"junto"
+],
+[
 "sobe light=day",
-"And the door came up.",
-"alex",
-0.75,
+"they lifted it.",
+"susp",
+1.5,
 "sobe"
 ],
 [
 "abraco light=sunset",
 "It only took one to turn around.",
 "susp",
-0.4,
+0.3,
 "abraco"
 ],
 [
-"final1 light=sunset",
-"Who would you go back for?",
-"alex",
-0.15,
-"final1"
-],
-[
-"final2 light=sunset",
-"Comment their name.",
-"alex",
-0.35,
-"final2"
+"final light=sunset",
+"Who would come back for you?",
+"susp",
+0.75,
+"final"
 ]
 ]
