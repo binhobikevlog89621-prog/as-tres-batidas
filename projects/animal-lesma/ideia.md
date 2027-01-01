@@ -1,0 +1,3 @@
+# Lesma-do-mar arranca a própria cabeça e cresce um corpo novo
+Molde: água-viva do canal (37 s, mãe/filho conversando, mar, transformação nos 3 primeiros segundos).
+Fatos (Elysia cf. marginata, Mitoh e Yusa, Current Biology 2021; EurekAlert, Science News, Smithsonian, Phys.org): a cabeça se separa e anda na hora; em horas volta a comer alga; coração começa a se refazer em cerca de 7 dias; corpo inteiro em cerca de 20 dias (lesmas jovens; as velhas não conseguem); o corpo largado reage e se mexe por dias ou até meses, sem criar cabeça; livrar-se de parasitas é hipótese. Diálogos e a perseguição são invenção.
