@@ -1,0 +1,80 @@
+[
+ {
+  "n": 1,
+  "texto": "Ele ligou o aspirador, e a minha cor foi sumindo.",
+  "inicio": 0,
+  "fim": 2.44
+ },
+ {
+  "n": 2,
+  "texto": "Só que o aspirador começou a tremer.",
+  "inicio": 2.72,
+  "fim": 4.419
+ },
+ {
+  "n": 3,
+  "texto": "Era aura demais!",
+  "inicio": 4.75,
+  "fim": 5.919
+ },
+ {
+  "n": 4,
+  "texto": "Ele explodiu, e a aura voltou pra todo mundo!",
+  "inicio": 6.18,
+  "fim": 8.718
+ },
+ {
+  "n": 5,
+  "texto": "Aí eu vi o prefeito sentado no chão, quase chorando.",
+  "inicio": 8.97,
+  "fim": 11.766
+ },
+ {
+  "n": 6,
+  "texto": "Eu nunca tive nem um pinguinho de aura.",
+  "inicio": 12.06,
+  "fim": 14.403
+ },
+ {
+  "n": 7,
+  "texto": "Ele tirava dos outros, porque nunca teve a dele.",
+  "inicio": 14.7,
+  "fim": 17.183
+ },
+ {
+  "n": 8,
+  "texto": "Aí eu botei os meus óculos nele.",
+  "inicio": 17.46,
+  "fim": 19.168
+ },
+ {
+  "n": 9,
+  "texto": "Faz assim, ó!",
+  "inicio": 19.45,
+  "fim": 20.451
+ },
+ {
+  "n": 10,
+  "texto": "Ele fez a pose, e a cidade inteira gritou!",
+  "inicio": 20.69,
+  "fim": 23.045
+ },
+ {
+  "n": 11,
+  "texto": "Eu tenho aura!",
+  "inicio": 23.3,
+  "fim": 24.279
+ },
+ {
+  "n": 12,
+  "texto": "Hoje a regra mudou: é proibido andar sem aura!",
+  "inicio": 24.53,
+  "fim": 27.165
+ },
+ {
+  "n": 13,
+  "texto": "Se você assistiu até aqui, comenta: aura!",
+  "inicio": 27.42,
+  "fim": 30.012
+ }
+]
