@@ -1,0 +1,3 @@
+# Tente construir um animal que voa parado no ar (beija-flor)
+Referência de formato: "Tente construir um animal mais rápido que um lobo" (Beasts & Bolts, ~10 mi em 6 dias).
+Fatos: outras aves se sustentam só na descida da asa, beija-flor tem sustentação também na subida (Scientific American, Live Science); até 80 batidas/s e açúcar equivalente a uma lata de refrigerante por minuto em escala humana (American Scientist); ~30% do peso em músculo de voo, asa em forma de oito (Stanford); coração 1.260 -> 50 a 180 bpm no torpor (National Geographic); "parecem mortos", frios (Smithsonian); não consegue andar (Tucson.com).
