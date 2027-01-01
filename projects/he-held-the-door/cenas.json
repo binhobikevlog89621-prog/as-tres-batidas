@@ -1,0 +1,164 @@
+[
+[
+"segura light=day state=a mood=tense shake=.5",
+"He saved ninety-nine people.",
+"alex",
+0.12
+],
+[
+"pequena light=night state=b camera=push",
+"Only one came back.",
+"alex",
+0.35
+],
+[
+"desaba light=day shake=1.5",
+"The ceiling was falling.",
+"alex",
+0.12
+],
+[
+"saida light=day camera=push shake=.6",
+"There was one way out.",
+"alex",
+0.2
+],
+[
+"segura light=day state=open shake=.8",
+"The door was closing,",
+"alex",
+0
+],
+[
+"segura light=day state=b shake=1",
+"so he held it.",
+"alex",
+0.25
+],
+[
+"rosto light=day state=a shake=.5 camera=push",
+"\"Go! I'm right behind you!\"",
+"alex",
+0.25
+],
+[
+"segura light=day state=on label=10 shake=.5",
+"Ten got out.",
+"alex",
+0.1
+],
+[
+"segura light=day state=on label=50 shake=.6 zoom=1.08",
+"Then fifty.",
+"alex",
+0.1
+],
+[
+"segura light=day state=on label=99 shake=.7 zoom=1.14",
+"Then all ninety-nine.",
+"alex",
+0.25
+],
+[
+"fogem light=day",
+"Nobody looked back.",
+"alex",
+0.35
+],
+[
+"rosto light=day state=b shake=.8 camera=push",
+"His arms gave up.",
+"alex",
+0.15
+],
+[
+"bate light=day shake=1.6",
+"The door slammed shut.",
+"alex",
+0.6
+],
+[
+"escuro light=night camera=pull",
+"He was alone in the dark.",
+"alex",
+0.8
+],
+[
+"escuro light=night state=a",
+"Then, three small knocks.",
+"alex",
+2.15
+],
+[
+"pequena light=day camera=push",
+"It was the smallest one.",
+"alex",
+0.15
+],
+[
+"pequena light=day state=a",
+"The one everybody forgot.",
+"alex",
+0.5
+],
+[
+"pequena light=day state=turn",
+"\"You held it for me.",
+"alex",
+0.15
+],
+[
+"pequena light=day state=put camera=push",
+"Now I hold it for you.\"",
+"alex",
+0.55
+],
+[
+"ergue light=night",
+"He pulled.",
+"alex",
+0.15
+],
+[
+"ergue light=night state=a shake=.5",
+"It didn't move.",
+"alex",
+0.6
+],
+[
+"dedos light=night",
+"Then another hand.",
+"alex",
+0.15
+],
+[
+"dedos light=night state=a",
+"And another.",
+"alex",
+0.5
+],
+[
+"todos light=day camera=pull",
+"All ninety-nine had come back.",
+"alex",
+1.1
+],
+[
+"abraco light=sunset camera=push",
+"One person turning around is enough.",
+"alex",
+0.7
+],
+[
+"final light=sunset",
+"Who would you go back for?",
+"alex",
+0.15
+],
+[
+"final light=sunset state=a camera=push",
+"Comment their name.",
+"alex",
+0.9
+]
+]
