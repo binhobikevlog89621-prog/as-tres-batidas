@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "texto": "São quatro da manhã, e a minha mãe tá me acordando!",
+  "inicio": 0,
+  "fim": 2.545
+ },
+ {
+  "n": 2,
+  "texto": "Ela quer que eu vá pra escola, só que eu tô de férias.",
+  "inicio": 2.74,
+  "fim": 5.295
+ },
+ {
+  "n": 3,
+  "texto": "A minha avó deixou uma regra só: se te chamarem antes do sol, não levanta!",
+  "inicio": 5.52,
+  "fim": 9.367
+ },
+ {
+  "n": 4,
+  "texto": "Levanta, Caio, o ônibus já chegou!",
+  "inicio": 9.57,
+  "fim": 11.635
+ },
+ {
+  "n": 5,
+  "texto": "O rosto era igual, e a voz também.",
+  "inicio": 11.86,
+  "fim": 13.769
+ },
+ {
+  "n": 6,
+  "texto": "Aí eu olhei pela janela, e tinha um ônibus mesmo!",
+  "inicio": 13.98,
+  "fim": 16.472
+ },
+ {
+  "n": 7,
+  "texto": "Cheio de criança de pijama, todas de olho fechado!",
+  "inicio": 16.67,
+  "fim": 19.36
+ },
+ {
+  "n": 8,
+  "texto": "Vem, filho, só falta você!",
+  "inicio": 19.58,
+  "fim": 21.362
+ }
+]
