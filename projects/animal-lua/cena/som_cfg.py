@@ -1,0 +1,12 @@
+exec(open('som_kit.py').read())
+curioso(0,.8,1);ding(.1,90,.25);ding(.3,94,.2);boom(.85,1.5);stab(.87,.5);aura(.9,.3);tum(1.05,2.2);curioso(.95,B(2)-.05,1)
+cur(2,1.05);[pop(B(2)+.1+k*.3,800+k*60,.3) for k in range(4)];ale(3);boom(B(3)+.05,1.1);tum(B(3)+.75,2)
+cur(4);pop(B(4)+.1,700,.6);ding(B(4)+.75,86,.25);magico(B(5)-.05,B(6)-.1,1.1);aura(B(5)+.05,.25);stab(B(5)+1.2,.3)
+cur(6,1.1);errado(B(6)+.25,.28)
+D=B(8)-B(7);sobe(B(7)+.2,D-.7,120,1500,.3);[tick(B(7)+.25+k*.12,.6,500+k*55) for k in range(int((D-.7)/.12))];rolha(B(7)+.25+(D-.7)*.5);boom(B(8)-.45,1.3);cur(7)
+cur(8);rolha(B(8)+.85);stab(B(8)+.87,.35);aura(B(8)+2,.2)
+cur(9,1.1);errado(B(9)+.3,.35);ale(10);boing(B(10)+.3,.45)
+medo(B(11),B(13)-.1);stab(B(12),.55)
+magico(B(13)-.05,B(14)-.1,1.1);rolha(B(13)+1.15);[pop(B(13)+1.15+k*.05,500+(k*211)%900,.4) for k in range(24)];aura(B(14)-.5,.25)
+cur(14,1.1);[pop(B(14)+k*.09,600+k*70,.6) for k in range(9)]
+ale(15);[boing(B(15)+.2+k*.55,.25) for k in range(3)];fim(16)
