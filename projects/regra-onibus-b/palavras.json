@@ -1,0 +1,312 @@
+[
+ {
+  "palavra": "Ela",
+  "inicio": 0.0,
+  "fim": 0.2
+ },
+ {
+  "palavra": "me",
+  "inicio": 0.211,
+  "fim": 0.315
+ },
+ {
+  "palavra": "puxou,",
+  "inicio": 0.325,
+  "fim": 0.752
+ },
+ {
+  "palavra": "e",
+  "inicio": 1.044,
+  "fim": 1.127
+ },
+ {
+  "palavra": "o",
+  "inicio": 1.138,
+  "fim": 1.169
+ },
+ {
+  "palavra": "meu",
+  "inicio": 1.18,
+  "fim": 1.357
+ },
+ {
+  "palavra": "pé",
+  "inicio": 1.367,
+  "fim": 1.544
+ },
+ {
+  "palavra": "foi",
+  "inicio": 1.555,
+  "fim": 1.732
+ },
+ {
+  "palavra": "andando",
+  "inicio": 1.742,
+  "fim": 2.065
+ },
+ {
+  "palavra": "sozinho.",
+  "inicio": 2.075,
+  "fim": 2.586
+ },
+ {
+  "palavra": "Aí,",
+  "inicio": 2.79,
+  "fim": 3.084
+ },
+ {
+  "palavra": "uma",
+  "inicio": 3.282,
+  "fim": 3.48
+ },
+ {
+  "palavra": "outra",
+  "inicio": 3.49,
+  "fim": 3.74
+ },
+ {
+  "palavra": "mão",
+  "inicio": 3.751,
+  "fim": 3.938
+ },
+ {
+  "palavra": "me",
+  "inicio": 3.949,
+  "fim": 4.032
+ },
+ {
+  "palavra": "segurou.",
+  "inicio": 4.043,
+  "fim": 4.449
+ },
+ {
+  "palavra": "Caio,",
+  "inicio": 4.67,
+  "fim": 4.979
+ },
+ {
+  "palavra": "acorda,",
+  "inicio": 5.01,
+  "fim": 5.512
+ },
+ {
+  "palavra": "abre",
+  "inicio": 5.583,
+  "fim": 5.758
+ },
+ {
+  "palavra": "o",
+  "inicio": 5.768,
+  "fim": 5.829
+ },
+ {
+  "palavra": "olho!",
+  "inicio": 5.84,
+  "fim": 6.116
+ },
+ {
+  "palavra": "Era",
+  "inicio": 6.33,
+  "fim": 6.51
+ },
+ {
+  "palavra": "a",
+  "inicio": 6.52,
+  "fim": 6.55
+ },
+ {
+  "palavra": "minha",
+  "inicio": 6.551,
+  "fim": 6.728
+ },
+ {
+  "palavra": "mãe,",
+  "inicio": 6.739,
+  "fim": 7.02
+ },
+ {
+  "palavra": "a",
+  "inicio": 7.176,
+  "fim": 7.27
+ },
+ {
+  "palavra": "de",
+  "inicio": 7.28,
+  "fim": 7.385
+ },
+ {
+  "palavra": "verdade!",
+  "inicio": 7.395,
+  "fim": 7.895
+ },
+ {
+  "palavra": "E",
+  "inicio": 8.12,
+  "fim": 8.206
+ },
+ {
+  "palavra": "aí",
+  "inicio": 8.217,
+  "fim": 8.415
+ },
+ {
+  "palavra": "eu",
+  "inicio": 8.425,
+  "fim": 8.519
+ },
+ {
+  "palavra": "entendi:",
+  "inicio": 8.529,
+  "fim": 9.008
+ },
+ {
+  "palavra": "eu",
+  "inicio": 9.175,
+  "fim": 9.3
+ },
+ {
+  "palavra": "nunca",
+  "inicio": 9.31,
+  "fim": 9.665
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 9.675,
+  "fim": 9.862
+ },
+ {
+  "palavra": "acordado!",
+  "inicio": 9.873,
+  "fim": 10.404
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 10.62,
+  "fim": 10.758
+ },
+ {
+  "palavra": "tava",
+  "inicio": 10.769,
+  "fim": 11.029
+ },
+ {
+  "palavra": "na",
+  "inicio": 11.04,
+  "fim": 11.144
+ },
+ {
+  "palavra": "rua,",
+  "inicio": 11.154,
+  "fim": 11.394
+ },
+ {
+  "palavra": "de",
+  "inicio": 11.581,
+  "fim": 11.685
+ },
+ {
+  "palavra": "pijama,",
+  "inicio": 11.696,
+  "fim": 12.144
+ },
+ {
+  "palavra": "com",
+  "inicio": 12.342,
+  "fim": 12.456
+ },
+ {
+  "palavra": "um",
+  "inicio": 12.467,
+  "fim": 12.529
+ },
+ {
+  "palavra": "pé",
+  "inicio": 12.54,
+  "fim": 12.696
+ },
+ {
+  "palavra": "dentro",
+  "inicio": 12.706,
+  "fim": 13.04
+ },
+ {
+  "palavra": "do",
+  "inicio": 13.05,
+  "fim": 13.154
+ },
+ {
+  "palavra": "ônibus!",
+  "inicio": 13.165,
+  "fim": 13.623
+ },
+ {
+  "palavra": "Tudo",
+  "inicio": 13.81,
+  "fim": 14.036
+ },
+ {
+  "palavra": "bem,",
+  "inicio": 14.049,
+  "fim": 14.312
+ },
+ {
+  "palavra": "amanhã",
+  "inicio": 14.575,
+  "fim": 14.996
+ },
+ {
+  "palavra": "eu",
+  "inicio": 15.009,
+  "fim": 15.141
+ },
+ {
+  "palavra": "passo",
+  "inicio": 15.154,
+  "fim": 15.509
+ },
+ {
+  "palavra": "de",
+  "inicio": 15.523,
+  "fim": 15.628
+ },
+ {
+  "palavra": "novo.",
+  "inicio": 15.641,
+  "fim": 16.009
+ },
+ {
+  "palavra": "Se",
+  "inicio": 16.22,
+  "fim": 16.359
+ },
+ {
+  "palavra": "você",
+  "inicio": 16.369,
+  "fim": 16.65
+ },
+ {
+  "palavra": "assistiu",
+  "inicio": 16.661,
+  "fim": 17.067
+ },
+ {
+  "palavra": "até",
+  "inicio": 17.078,
+  "fim": 17.286
+ },
+ {
+  "palavra": "aqui,",
+  "inicio": 17.296,
+  "fim": 17.598
+ },
+ {
+  "palavra": "comenta:",
+  "inicio": 17.775,
+  "fim": 18.296
+ },
+ {
+  "palavra": "ônibus!",
+  "inicio": 18.557,
+  "fim": 19.067
+ }
+]

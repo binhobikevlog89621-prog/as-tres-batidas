@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "texto": "Ela me puxou, e o meu pé foi andando sozinho.",
+  "inicio": 0,
+  "fim": 2.586
+ },
+ {
+  "n": 2,
+  "texto": "Aí, uma outra mão me segurou.",
+  "inicio": 2.79,
+  "fim": 4.449
+ },
+ {
+  "n": 3,
+  "texto": "Caio, acorda, abre o olho!",
+  "inicio": 4.67,
+  "fim": 6.116
+ },
+ {
+  "n": 4,
+  "texto": "Era a minha mãe, a de verdade!",
+  "inicio": 6.33,
+  "fim": 7.895
+ },
+ {
+  "n": 5,
+  "texto": "E aí eu entendi: eu nunca tinha acordado!",
+  "inicio": 8.12,
+  "fim": 10.404
+ },
+ {
+  "n": 6,
+  "texto": "Eu tava na rua, de pijama, com um pé dentro do ônibus!",
+  "inicio": 10.62,
+  "fim": 13.623
+ },
+ {
+  "n": 7,
+  "texto": "Tudo bem, amanhã eu passo de novo.",
+  "inicio": 13.81,
+  "fim": 16.009
+ },
+ {
+  "n": 8,
+  "texto": "Se você assistiu até aqui, comenta: ônibus!",
+  "inicio": 16.22,
+  "fim": 19.067
+ }
+]
