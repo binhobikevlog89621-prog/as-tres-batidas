@@ -1,0 +1,194 @@
+[
+[
+"barco light=day weather=clear state=b",
+"Ele saiu pra pescar e voltar no outro dia.",
+"alex",
+0.2
+],
+[
+"longe light=sunset camera=pull",
+"E só pisou em terra",
+"alex",
+0
+],
+[
+"rosto light=sunset day=438 mood=oh fx=thud",
+"438 dias depois.",
+"alex",
+0.5
+],
+[
+"mapa light=day day=1 state=a",
+"México, 2012.",
+"alex",
+0.2
+],
+[
+"barco light=day day=1 state=normal",
+"Salvador sai num barquinho aberto,",
+"alex",
+0
+],
+[
+"barco light=day day=1 state=b camera=push",
+"com um ajudante, o Ezequiel.",
+"alex",
+0.3
+],
+[
+"barco light=night weather=storm day=1 state=turn shake=1.4 fx=thud",
+"Aí vem uma tempestade.",
+"alex",
+0.3
+],
+[
+"objeto prop=radio light=night weather=storm day=2 fx=radio",
+"Ele pede socorro pelo rádio,",
+"alex",
+0
+],
+[
+"rosto light=night weather=storm day=2 mood=wide fx=click",
+"e a bateria acaba.",
+"alex",
+0.4
+],
+[
+"longe light=night weather=rain day=3",
+"Sem vela, sem remo, sem motor.",
+"alex",
+0.25
+],
+[
+"longe light=day day=5 camera=pull zoom=1.1",
+"O barco some no maior oceano do mundo.",
+"alex",
+0.4
+],
+[
+"peixe light=day day=12",
+"Pra viver, ele pega peixe e pássaro com a mão.",
+"alex",
+0.25
+],
+[
+"chuva light=night weather=rain day=30",
+"Bebe água da chuva.",
+"alex",
+0.25
+],
+[
+"tartaruga light=sunset day=48",
+"E até sangue de tartaruga.",
+"alex",
+0.4
+],
+[
+"caixa light=day day=70",
+"Pra fugir do sol, os dois se escondem",
+"alex",
+0
+],
+[
+"caixa light=day day=71 state=a camera=push",
+"dentro da caixa de gelo.",
+"alex",
+0.35
+],
+[
+"barco light=sunset day=118 state=calm",
+"Depois de uns quatro meses,",
+"alex",
+0
+],
+[
+"barco light=sunset day=119 state=calm camera=push zoom=1.1",
+"Ezequiel para de comer.",
+"alex",
+0.35
+],
+[
+"barco light=night day=120 state=empty camera=pull fx=none",
+"E ele morre.",
+"alex",
+0.7
+],
+[
+"rosto light=night day=121 mood=line",
+"Só que o Salvador não aceita.",
+"alex",
+0.3
+],
+[
+"barco light=night day=123 state=put",
+"Ele continua conversando com o amigo morto.",
+"alex",
+0.35
+],
+[
+"rosto light=sunset day=126 mood=line camera=push zoom=1.1",
+"Por seis dias.",
+"alex",
+0.7
+],
+[
+"navio light=day day=210",
+"Navios passam ao longe. Ele grita, acena…",
+"alex",
+0.15
+],
+[
+"navio light=sunset day=290 state=a",
+"nenhum para.",
+"alex",
+0.45
+],
+[
+"mapa light=day day=400",
+"Ele cruza mais de dez mil quilômetros.",
+"alex",
+0.35
+],
+[
+"rosto light=day day=438 mood=oh state=on",
+"Até que um dia… terra.",
+"alex",
+0.4
+],
+[
+"ilha light=day day=438",
+"Uma ilha, do outro lado do Pacífico.",
+"alex",
+0.3
+],
+[
+"ilha light=day day=438 state=a camera=push",
+"Ele chega vivo, só de cueca rasgada.",
+"alex",
+0.4
+],
+[
+"jornal light=day label=MENTIRA?",
+"Muita gente achou que era mentira.",
+"alex",
+0.3
+],
+[
+"jornal light=day state=a label=\"ERA ELE!\" fx=paper",
+"Mas a família confirmou: era ele mesmo.",
+"alex",
+0.45
+],
+[
+"longe light=sunset camera=push state=a",
+"E você? Aguentaria quantos dias no mar?",
+"alex",
+0.3
+],
+[
+"rosto light=sunset mood=smile",
+"Comenta aqui embaixo.",
+"alex",
+0.9
+]
+]
