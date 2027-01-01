@@ -1,0 +1,177 @@
+[
+[
+"nunca light=day",
+"For forty years, this light never went out.",
+"alex",
+0.25,
+"nunca"
+],
+[
+"apaga light=day",
+"Tonight, it did.",
+"susp",
+0.55,
+"apaga"
+],
+[
+"nomar light=day",
+"And he was out at sea.",
+"susp",
+0.4,
+"nomar"
+],
+[
+"escada light=day",
+"Every night, he climbed the tower.",
+"alex",
+0.1,
+"escada"
+],
+[
+"guia light=day",
+"Every night, he guided them home.",
+"alex",
+0.15,
+"guia"
+],
+[
+"cais light=day",
+"Nobody ever thanked him.",
+"susp",
+0.3,
+"cais"
+],
+[
+"janela light=day",
+"Except one little girl.",
+"alex",
+0.15,
+"janela"
+],
+[
+"pisca light=day",
+"Two blinks. Goodnight.",
+"susp",
+1.55,
+"pisca"
+],
+[
+"pai light=day",
+"Then her father's boat didn't come back.",
+"alex",
+0.5,
+"pai"
+],
+[
+"parte light=day",
+"So the old man went to get him.",
+"alex",
+0.45,
+"parte"
+],
+[
+"acha light=day",
+"\"I've got you!\"",
+"velho",
+0.35,
+"acha"
+],
+[
+"raio light=day",
+"Then lightning hit the tower.",
+"alex",
+1.15,
+"raio"
+],
+[
+"breu light=day",
+"No light. Only rocks.",
+"susp",
+0.45,
+"breu"
+],
+[
+"sinal light=day",
+"She blinked her lamp. Twice.",
+"alex",
+0.35,
+"sinal"
+],
+[
+"pequeno light=day",
+"It was too small.",
+"susp",
+0.4,
+"pequeno"
+],
+[
+"portas light=day",
+"So she knocked on every door.",
+"alex",
+0.2,
+"portas"
+],
+[
+"luz1 light=day",
+"One window.",
+"alex",
+0.25,
+"luz1"
+],
+[
+"luz2 light=day",
+"One street.",
+"alex",
+0.25,
+"luz2"
+],
+[
+"luz3 light=day",
+"The whole town.",
+"alex",
+0.5,
+"luz3"
+],
+[
+"ve light=day",
+"And out in the dark, he saw it.",
+"susp",
+0.6,
+"ve"
+],
+[
+"duas light=day",
+"Two blinks.",
+"susp",
+2.0,
+"duas"
+],
+[
+"volta light=day",
+"He knew the way home.",
+"alex",
+0.8,
+"volta"
+],
+[
+"trouxe light=day",
+"For forty years, he brought them home.",
+"alex",
+1.0,
+"trouxe"
+],
+[
+"trouxeram light=day",
+"That night, they brought him.",
+"susp",
+1.2,
+"trouxeram"
+],
+[
+"final light=day",
+"Who leaves a light on for you?",
+"susp",
+1.2,
+"final"
+]
+]
