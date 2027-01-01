@@ -1,0 +1,26 @@
+exec(open('bicho_som.py').read())
+def sir(t,d=1.2,g=.12):q=T(d);f=620+240*np.sin(q*7);put(x,np.sin(6.2832*np.cumsum(f)/SR)*np.sin(np.pi*q/d)**.5,t,g)
+def chiado(t,d=.5,g=.25):put(x,ns(d,1)*np.minimum(1,T(d)*14)*np.minimum(1,(d-T(d))*6),t,g)
+def chocalho(a,b,g=.1):
+    k=0
+    while a+k*.045<b:tick(a+k*.045,g,2600+(k%2)*500);k+=1
+def pio(t,g=.2):
+    for k in range(3):put(x,sw(2300,3300,.07),t+k*.12,g)
+chiado(.02,.5,.3);tum(.05,1.2);stab(.06,.25);curioso(.3,B(2)-.05,1.2)
+alegre(B(2)-.02,B(3)-.1,1);chiado(B(2)+.05,.3,.2);boing(B(2)+.1,.3)
+magico(B(3)-.05,B(4)-.1,1);bolhas(B(3)+.3,5,.1);tum(B(3)+.7,1);curioso(B(3)+.2,B(4)-.1,.8)
+[pop(B(4)+.05+k*.1,420+k*60,.4) for k in range(9)];[tick(B(4)+.2+k*.06,.3,1500) for k in range(20)];curioso(B(4)-.05,B(5)-.1,1.1);tum(B(4)+1.9,1.2);chocalho(B(4)+2,B(4)+3.4,.07)
+alegre(B(5)-.05,B(6)-.1,1);tick(B(5)+.95,.9,1900);put(x,ns(.08,2)*np.exp(-T(.08)*40),B(5)+.95,.4)
+tum(B(6)+.1,1.5);stab(B(6)+.1,.3);errado(B(6)+.12,.45);curioso(B(6)+.3,B(7)-.1,1);chocalho(B(6)+1,B(6)+2.2,.07)
+sir(B(7)-.05,1.1,.1);tum(B(7),1.2);errado(B(7)+.1,.3)
+magico(B(8)-.1,B(9)-.1,1.2);sino(B(8)+.1,(76,72,69),.18)
+put(x,ns(2.4,12)*np.sin(np.pi*T(2.4)/2.4),B(9),.35);curioso(B(9)-.05,B(10)-.1,1);bolhas(B(9)+.4,10,.14);tum(B(9)+1.95,1.3);errado(B(9)+2,.35)
+stab(B(10),.28);boing(B(10)+.1,.4);boing(B(10)+.6,.3);curioso(B(10)+.1,B(11)-.1,.8)
+curioso(B(11)-.05,B(12)-.1,1.15);errado(B(11)+.3,.3);pio(B(11)+2.6);pio(B(11)+3.4);whoosh(B(11)+2.5,1,.3)
+alegre(B(12)-.05,B(13)-.1,1);pio(B(12)+.1,.16);horror(B(13)-.1,B(14)-.05);stab(B(13)+.05,.4);tum(B(13)+.05,1.3)
+pio(B(14)+.1);[whoosh(B(14)+.2+k*.3,.25,.25) for k in range(6)];curioso(B(14)-.05,B(15)-.1,1);pio(B(14)+1.2,.14)
+horror(B(15)-.1,B(16)-.1);chiado(B(15)+.1,.7,.3);bolhas(B(15)+.3,10,.16);tum(B(15)+1.8,1.4);stab(B(15)+1.82,.3);chocalho(B(15)+.5,B(15)+3.2,.07)
+magico(B(16)-.1,B(17)-.05,1);heart(B(16)+.3,.9);heart(B(16)+1.2,.9);tum(B(17)+.05,1.4);stab(B(17)+.05,.3);errado(B(17)+.1,.3)
+magico(B(17)-.05,B(18)+2.9,1);horror(B(18)+2.9,B(19)-.1);tum(B(18)+3.0,1.3);stab(B(18)+3.02,.3);whoosh(B(18)+3.6,.8,.5)
+chiado(B(19)+.02,.6,.35);tum(B(19),1.3);chocalho(B(19),B(20)-.1,.1);curioso(B(19),B(20)-.1,1)
+alegre(B(20)-.05,DUR-.4,1.15);pop(B(20)+1.35,560,.5);sino(B(20)+2.0,(76,79,84),.24);tum(DUR-.6,.9)
