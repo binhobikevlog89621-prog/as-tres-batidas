@@ -1,4 +1,4 @@
-Tente construir um animal que voa parado no ar!
+Tente construir um animal que voa parado!
 Parece fácil: um corpinho, e duas asas.
 Ai, minha cabeça!
 Caiu, porque asa de passarinho só segura o peso quando desce.
