@@ -14,7 +14,7 @@ def encurta(a,sr,maximo=.3):
     return a[fica]
 linhas=['@title He Held The Door For Everyone','@language en','@scene place=harbor role=h weather=clear']
 cenas=json.loads((aqui/'cenas.json').read_text()); tot=0; rng=np.random.default_rng(3)
-for i,(op,tx,v,gap) in enumerate(cenas):
+for i,(op,tx,v,gap,_) in enumerate(cenas):
     a,sr=sf.read(aqui/'render'/'vozes'/f'{i:02d}.wav')
     idx=np.where(abs(a)>.01)[0]; segue=not gap   # a frase continua na cena seguinte: não mexer no corte
     a=a[max(0,idx[0]-int(.02*sr)) if not i or cenas[i-1][3] else 0:len(a) if segue else idx[-1]+int(.05*sr)]
@@ -33,11 +33,11 @@ for i,(op,tx,v,gap) in enumerate(cenas):
 (out/'request.json').write_text(json.dumps(dict(style='B14',ratio='9:16',seconds=tot//30,story=' '.join(c[1] for c in cenas)),ensure_ascii=False,indent=1))
 import textwrap
 ini=0; cues=[]
-for (op,tx,v,gap),l in zip(cenas,linhas[3:]):
+for (op,tx,v,gap,nome),l in zip(cenas,linhas[3:]):
     h=int(l.split('hold=')[1].split()[0]); ls=[tx]
     if len(tx)>24:
         w=tx.split(); n=min(range(1,len(w)),key=lambda j:abs(len(' '.join(w[:j]))-len(' '.join(w[j:])))-(14 if w[j-1][-1] in '.,?:' else 0))
         ls=[' '.join(w[:n]),' '.join(w[n:])]
-    cues.append(dict(start=round(ini/30,3),end=round((ini+h)/30,3),text=tx,lines=ls)); ini+=h
+    cues.append(dict(id=nome,start=round(ini/30,3),end=round((ini+h)/30,3),text=tx,lines=ls)); ini+=h
 (out/'cues.json').write_text(json.dumps(cues,ensure_ascii=False,indent=1))
 print('segundos',tot/30)

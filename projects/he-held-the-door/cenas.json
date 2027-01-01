@@ -1,164 +1,254 @@
 [
 [
-"segura light=day state=a mood=tense shake=.5",
-"He saved ninety-nine people.",
+"gancho1 light=day",
+"If he lets go,",
 "alex",
-0.12
+0,
+"gancho1"
 ],
 [
-"pequena light=night state=b camera=push",
-"Only one came back.",
+"gancho2 light=day",
+"ninety-nine people die.",
 "alex",
-0.35
+0.2,
+"gancho2"
 ],
 [
-"desaba light=day shake=1.5",
-"The ceiling was falling.",
-"alex",
-0.12
+"gancho3 light=day",
+"But who holds the door for him?",
+"susp",
+0.15,
+"gancho3"
 ],
 [
-"saida light=day camera=push shake=.6",
-"There was one way out.",
+"rachadura light=day",
+"It started with one crack.",
 "alex",
-0.2
+0.2,
+"rachadura"
 ],
 [
-"segura light=day state=open shake=.8",
-"The door was closing,",
+"desaba light=day",
+"Then the ceiling came down.",
 "alex",
-0
+0.15,
+"desaba"
 ],
 [
-"segura light=day state=b shake=1",
-"so he held it.",
+"saida light=day",
+"There was one way out,",
 "alex",
-0.25
+0,
+"saida"
 ],
 [
-"rosto light=day state=a shake=.5 camera=push",
+"fechando light=day",
+"and it was closing.",
+"alex",
+0.1,
+"fechando"
+],
+[
+"pega light=day",
+"So he caught it.",
+"alex",
+0.3,
+"pega"
+],
+[
+"vai light=day",
 "\"Go! I'm right behind you!\"",
-"alex",
-0.25
+"heroi",
+0.15,
+"vai"
 ],
 [
-"segura light=day state=on label=10 shake=.5",
+"dez light=day",
 "Ten got out.",
 "alex",
-0.1
+0.08,
+"dez"
 ],
 [
-"segura light=day state=on label=50 shake=.6 zoom=1.08",
+"cinquenta light=day",
 "Then fifty.",
 "alex",
-0.1
+0.08,
+"cinquenta"
 ],
 [
-"segura light=day state=on label=99 shake=.7 zoom=1.14",
-"Then all ninety-nine.",
+"noventa light=day",
+"Then ninety-eight.",
 "alex",
-0.25
+0.2,
+"noventa"
+],
+[
+"menor light=day",
+"The last one was the smallest.",
+"alex",
+0.12,
+"menor"
+],
+[
+"travada light=day",
+"She couldn't move.",
+"alex",
+0.25,
+"travada"
+],
+[
+"olha light=day",
+"\"Hey. Look at me. Run!\"",
+"heroi2",
+0.15,
+"olha"
+],
+[
+"todos99 light=day",
+"Ninety-nine.",
+"alex",
+0.35,
+"todos99"
 ],
 [
 "fogem light=day",
 "Nobody looked back.",
 "alex",
-0.35
+0.2,
+"fogem"
 ],
 [
-"rosto light=day state=b shake=.8 camera=push",
-"His arms gave up.",
+"bracos light=day",
+"Then his arms gave out.",
 "alex",
-0.15
+0.15,
+"bracos"
 ],
 [
-"bate light=day shake=1.6",
+"bate light=day",
 "The door slammed shut.",
 "alex",
-0.6
+0.75,
+"bate"
 ],
 [
-"escuro light=night camera=pull",
-"He was alone in the dark.",
-"alex",
-0.8
+"chama light=day",
+"He called out.",
+"susp",
+0.2,
+"chama"
 ],
 [
-"escuro light=night state=a",
+"ninguem light=day",
+"Nobody answered.",
+"susp",
+0.55,
+"ninguem"
+],
+[
+"batidas light=day",
 "Then, three small knocks.",
-"alex",
-2.15
+"susp",
+1.45,
+"batidas"
 ],
 [
-"pequena light=day camera=push",
-"It was the smallest one.",
-"alex",
-0.15
+"segurou light=day",
+"\"You held it for me.\"",
+"ana",
+0.15,
+"segurou"
 ],
 [
-"pequena light=day state=a",
-"The one everybody forgot.",
-"alex",
-0.5
+"seguro light=day",
+"\"Now I hold it for you.\"",
+"ana",
+0.2,
+"seguro"
 ],
 [
-"pequena light=day state=turn",
-"\"You held it for me.",
+"puxa light=day",
+"She pulled. He pushed.",
 "alex",
-0.15
+0.1,
+"puxa"
 ],
 [
-"pequena light=day state=put camera=push",
-"Now I hold it for you.\"",
-"alex",
-0.55
-],
-[
-"ergue light=night",
-"He pulled.",
-"alex",
-0.15
-],
-[
-"ergue light=night state=a shake=.5",
+"naomexe light=day",
 "It didn't move.",
 "alex",
-0.6
+0.25,
+"naomexe"
 ],
 [
-"dedos light=night",
-"Then another hand.",
+"grito light=day",
+"So she screamed.",
 "alex",
-0.15
+0.12,
+"grito"
 ],
 [
-"dedos light=night state=a",
-"And another.",
+"volta light=day",
+"\"Come back!\"",
+"anagrito",
+0.3,
+"volta"
+],
+[
+"viram light=day",
+"And one by one, they turned around.",
 "alex",
-0.5
+0.2,
+"viram"
 ],
 [
-"todos light=day camera=pull",
-"All ninety-nine had come back.",
+"mao1 light=day",
+"One hand.",
 "alex",
-1.1
+0.25,
+"mao1"
 ],
 [
-"abraco light=sunset camera=push",
-"One person turning around is enough.",
+"mao10 light=day",
+"Then ten.",
 "alex",
-0.7
+0.15,
+"mao10"
 ],
 [
-"final light=sunset",
+"mao99 light=day",
+"Then all ninety-nine.",
+"alex",
+0.35,
+"mao99"
+],
+[
+"sobe light=day",
+"And the door came up.",
+"alex",
+0.75,
+"sobe"
+],
+[
+"abraco light=sunset",
+"It only took one to turn around.",
+"susp",
+0.4,
+"abraco"
+],
+[
+"final1 light=sunset",
 "Who would you go back for?",
 "alex",
-0.15
+0.15,
+"final1"
 ],
 [
-"final light=sunset state=a camera=push",
+"final2 light=sunset",
 "Comment their name.",
 "alex",
-0.9
+0.35,
+"final2"
 ]
 ]

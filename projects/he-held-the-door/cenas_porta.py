@@ -1,15 +1,14 @@
 """Cenas próprias: sala desabando e porta de aço que cai (a skill não é alterada).
 No quadro vertical aparecem x de 164 a 316 e y de 0 a 270."""
+import json,wave
+from pathlib import Path
 from people42 import *
-import movie42,story42
+from film42 import basecam
+import cv2,movie42,story42
 GENTE=('red','rose','old','driver','green','plum')
 ACO,ACO2,BORDA='6f7d86','55626b','3a444c'
 def escurece(k,azul=1.15):
     a=p.A[:,:,:3].astype(np.float32)*k; a[:,:,0]*=azul; p.A[:,:,:3]=np.clip(a,0,255).astype(np.uint8)
-def aflito(x,y,z,t,d,m,look,tilt=0,**k):
-    """O herói fazendo força: sobrancelhas de esforço, sem cara de bravo."""
-    c=person(x,y,z,t,'h',d,'idle',m,0,look,tilt,**k)[2]; gx=look[0]*d+.5; h=look[1]
-    for j in (-1,1): L([c(gx+j*8.6,h-2.7),c(gx+j*3.1,h-4.9)],K,1.15*z)
 def ceu(t,y=150,tarde=False):
     p.sky(*(('e79a6a','fbd9a0') if tarde else ('7fb9d6','f6e6bd'))); D(286,42,17,'fff1c0'); p.glow(286,42,80,'ffd98a',.5)
     for j in range(3): O(190+j*45+3*sin(t*.01+j),34+j*17,20,4.5,'fff6df',None)
@@ -31,9 +30,9 @@ def poeira(f,n=16):
     for j in range(n): D(164+(j*47+f*.5)%152,(j*53+f*1.2)%215,.8+(j%3)*.5,'e7dcc5')
 def entulho(y=222,n=9):
     for j in range(n): rocha(160+j*20,y+4*sin(j*2.3),8+4*sin(j*1.7)**2,j,('8d8377','7c7268','9b9184')[j%3])
-def parede(f,rach=1):
-    p.sky('a39a8b','8b8174')
-    for j in range(7):
+def parede(f,rach=1,top=('a39a8b','8b8174')):
+    p.sky(*top)
+    for j in range(-3,7):
         y=8+j*29; L([(100,y),(380,y)],'857b6e',1)
         for k in range(6): L([(150+k*36+(j%2)*18,y),(150+k*36+(j%2)*18,y+29)],'857b6e',1)
     if rach:
@@ -60,71 +59,6 @@ def corre(x0,y0,z0,x1,y1,z1,v,t,r,passos=9,pace=.7):
     tr=lambda k:(x0+(x1-x0)*k/passos,y0+(y1-y0)*k/passos,z0+(z1-z0)*k/passos)
     k=max(0,min(passos,v*passos)); x,y,z=tr(k); person(x,y,z,t,r,1 if x1>x0 else -1,'run','oh',.6,(1.5,0),track=tr,gait=(k,26,pace,1))
 XA,XB=178,302
-def segura(q,t):
-    f=t-q.start; s=q.state; ceu(t,140); D(214,150,30,'fff3cf'); p.glow(222,150,90,'fff0c0',.55)
-    yb=97+1.2*sin(f*.9)
-    if s=='open': yb=-10+100*e(f,0,q.n)
-    if s=='b': yb=90+12*e(f,0,5)-5*e(f,5,11)+1.3*sin(f*.9)
-    ab=s in ('a','on')
-    def leva(fundo):
-        if not ab: return
-        for j in range(8):
-            v=(f*.021*(1.25 if q.label=='99' else 1)+j/8+.07*(j%2))
-            if s=='on' and q.label=='99' and v>1.05: continue
-            v%=1
-            if (v>.6)!=fundo: continue
-            x0=150 if j%2 else 196; corre(x0,246,1.05,216-8*(j%2),172,.5,v,t+j*9,GENTE[(j+(0 if q.label=='10' else 2))%6])
-        if s=='on' and q.label=='99' and not fundo:
-            v=e(f,q.n*.30,q.n*1.25); corre(152,240,.72,206,182,.42,min(.59,v),t,'j',10)
-    leva(True)
-    # parede com o vão
-    for a,b in ((60,XA-11),(XB+11,420)): B(a,-60,b-a,270,'968c7e',None)
-    for j in range(8): L([(60,8+j*27),(XA-11,8+j*27)],'857b6e',1); L([(XB+11,8+j*27),(420,8+j*27)],'857b6e',1)
-    P([(60,200),(XA,200),(XA-4,206),(XB+4,206),(XB,200),(420,200),(420,300),(60,300)],'7d7264',None); L([(60,200),(XA-11,200)],K,1.5); L([(XB+11,200),(420,200)],K,1.5)
-    P([(XA+4,202),(XB-4,202),(XB+22,290),(XA-34,290)],'bfae86',None)   # luz no chão
-    folha(XA,XB,yb); batente(XA,XB,0,204)
-    if s=='open':
-        u=e(f,q.n*.35,q.n*.95); tr=lambda k:(330-64*k/5,222-8*k/5,1); person(330-64*u,222-8*u,1,t,'h',-1,'run','wide',.6,(1,-1),track=tr,gait=(u*5,26,.7,1-u))
-        for j in range(3): person(190+j*24,232+j*3,.95,t+j*7,GENTE[j],1,'point' if j==1 else 'cover','wide',1,(1,-1.5))
-        for m in (-1,1): L([(240+m*40,yb+9),(240+m*40,yb+22)],'f6ead0',2); L([(240+m*40-4,yb+17),(240+m*40,yb+23),(240+m*40+4,yb+17)],'f6ead0',2)
-    else:
-        x=262; treme=.8*sin(f*1.9); d=5+(6*e(f,0,5)-4*e(f,6,13) if s=='b' else 1.5*sin(f*.25))
-        m='oh' if (f//12)%3==1 else 'line'
-        aflito(x+treme*.4,212,1.08,t,-1,m,(1,-.2),.05*sin(f*.3),down=d,targets={0:(x-17,yb+1),1:(x+19,yb+1)})
-        for j in range(3): k=(f*1.6+j*15)%40; L([(x+(j-1)*19,yb+14+k*.5),(x+(j-1)*21,yb+18+k*.5)],'bfe3ee',1.8)
-        if s=='b':
-            k=e(f,2,14); [D(x+m*(12+34*k),yb+3,(5-4*k),'e7dcc5') for m in (-1,1)] if k<1 else None
-    leva(False)
-    queda(f,5,sem=(190,290)); poeira(f); 
-    if s=='on':
-        u=e(f,0,6); z=1+.45*sin(pi*u); B(203,30-9*z,74,19+12*z,'1b1618','ffd34d',2); txt(240,41,q.label+' / 99',21*z,'ffd34d',70)
-def desaba(q,t):
-    f=t-q.start; parede(f); chao()
-    for j in range(7): person(176+j*21,205+8*(j%2),.72+.1*(j%2),t+j*11,GENTE[j%6],1 if j<4 else -1,'cover','wide',1,(0,-2),.07*sin(f*.3+j))
-    person(232,236,1.1,t,'h',1,'cover' if f<22 else 'point','wide',1,(1,-1.6 if f<22 else 0)); person(190,238,.74,t,'j',1,'cover','wide',1,(1,-2))
-    u=e(f,3,26)**2   # a laje quebra e desce
-    P([(150,-40),(262,-40),(256,8+34*u),(214,14+50*u),(150,6+22*u)],'746a5e',K,2.2); P([(262,-40),(330,-40),(330,8+40*u),(290,4+26*u),(268,10+52*u)],'82776a',K,2.2)
-    for x in (192,240,284): L([(x,0),(x+4,24+40*u)],'b4552f',2.2)
-    queda(f,13,s=1.15); poeira(f,26)
-def saida(q,t):
-    f=t-q.start; p.sky('4a433d','5b5249'); cx,cy=240,104
-    for k in (2.6,1.75,1.18,.8):
-        P([(cx-62*k,cy-58*k),(cx+62*k,cy-58*k),(cx+62*k,cy+48*k),(cx-62*k,cy+48*k)],{2.6:'6a6157',1.75:'7a7064',1.18:'8a8072',.8:'998e7f'}[k],K,1.5)
-    P([(cx-24,cy+34),(cx+24,cy+34),(cx+120,290),(cx-120,290)],'cdbb8e',None)
-    B(216,64,48,74,'fff3cf',None); yb=72+26*e(f,0,q.n*1.4); folha(216,264,yb,60); B(209,58,7,80,ACO2,K,1.2); B(264,58,7,80,ACO2,K,1.2); p.glow(240,118,95,'fff0c0',.8)
-    B(221,40,38,14,'2f6b3c',K,1.2); txt(240,47,'EXIT',10,'f4fff0',34)
-    for j in range(7): v=min(1,f*.012+j*.07); corre(168+j*23,262-5*(j%3),1.1,222+j*6,158,.42,v*.8,t+j*8,GENTE[j%6] if j!=3 else 'h')
-    queda(f,8,chao=230); poeira(f)
-def rosto(q,t):
-    f=t-q.start; b=q.state=='b'; parede(f); u=e(f,4,q.n*.75) if b else 0; yb=34+22*u+1.4*sin(f*(1.6 if b else .9))
-    z=2.35; y=z*93+98+18*u
-    p.glow(190,120,110,'fff0c0',.35)
-    falando=not b and (f//5)%2==0
-    aflito(240+1.3*sin(f*1.7),y,z,t,-1,'oh' if (falando if not b else u>.55) else 'line',(1.4,.6),.05*sin(f*.3)+.06*u,down=10*u,targets={0:(192,yb+2),1:(290,yb+2)})
-    folha(150,330,yb)
-    for j in range(4):
-        k=(f*1.7+j*21)%70; x=(208,274,262,216)[j]; O(x,y-z*93-2+k,2,3.6,'a9dcee',K,.7)
-    queda(f,4,sem=(195,285),chao=230); poeira(f)
 def fora(t,y0=-60,abre=0,tarde=False,z=1,cx=240,yc=178):
     """A porta vista de fora: bloco de concreto num campo claro. abre = quanto a porta subiu."""
     ceu(t,yc-8,tarde); w,h=62*z,118*z
@@ -134,68 +68,6 @@ def fora(t,y0=-60,abre=0,tarde=False,z=1,cx=240,yc=178):
 def porta_fora(t,abre,z=1,cx=240,yc=178):
     w,h=62*z,118*z; folha(cx-w,cx+w,yc-abre,yc-h); B(cx-w-9*z,yc-h-9*z,2*w+18*z,10*z,ACO2,K,1.6)
     for s in (-1,1): B(cx+s*(w+4.5*z)-4.5*z,yc-h,9*z,h,ACO2,K,1.6)
-def fogem(q,t):
-    f=t-q.start; z=.72; fora(t,z=z,yc=128,cx=240); yb=46*1
-    aflito(252,128,.4,t,-1,'oh',(1,0),0,targets={0:(246,128-yb+1),1:(259,128-yb+1)}); porta_fora(t,yb,z,yc=128)
-    for j in sorted(range(13),key=lambda j:(f*.012+j*.0769)%1):
-        v=(f*.012+j*.0769)%1; x1=(150,214,278,330,182,246,310)[j%7]; r=GENTE[j%6]
-        corre(240,134,.34,x1,262,1.25,v**1.3,t+j*7,r,12)
-def bate(q,t):
-    f=t-q.start; ceu(t,140); h=q.n-20; u=min(1,.16*e(f,0,h-7)+.84*min(1,max(0,(f-h+7)/7))**2); yb=92+112*u
-    for a,b in ((60,XA-11),(XB+11,420)): B(a,-60,b-a,270,'968c7e',None)
-    B(60,200,360,110,'7d7264',None); L([(60,204),(420,204)],K,1.5)
-    folha(XA,XB,yb); batente(XA,XB,0,204)
-    c=e(f,h-6,h+2); person(262+22*c,222,1.08,t,'h',-1,'cover' if f>h-6 else 'idle','wide',1,(1,0),.1*c,down=4+13*c)
-    if f>=h:
-        k=(f-h)/18
-        if k<1:
-            for j in range(16): a=pi*j/15; D(240+(62+50*k)*cos(a),206-22*sin(a)*k,(9+j%4*2)*(1-k),'d9ccb4')
-            for s in (-1,1): L([(240+s*70,196),(240+s*(84+22*k),186-14*k)],'fff6df',2.6*(1-k)+.2)
-    queda(f,6,sem=(190,290)); entulho(244); poeira(f,22)
-    if f>=h: escurece(1-.5*e(f,h,h+12))
-def batidas(q,f):
-    """força de cada uma das três batidas neste quadro"""
-    return [max(0,1-(f-a)/9) if f>=a else 0 for a in q.batidas]
-def escuro(q,t):
-    f=t-q.start; a=q.state=='a'; parede(f); B(60,200,360,110,'7d7264',None)
-    bt=batidas(q,f) if a else []; k=max(bt or [0]); trem=1.2*k*sin(f*3)
-    folha(XA+trem,XB+trem,204); batente(XA,XB,0,204); entulho(250,9)
-    up=e(f,q.batidas[0]+3,q.batidas[0]+10) if a and q.batidas else 0
-    person(214,234,1.12,t,'h',1,'cover' if not a else 'idle','line' if up<.5 else 'oh',1-up,(2,1.8-2.8*up),.24*(1-up)-.05*up,down=20-5*up)
-    escurece(.30,1.35)
-    L([(XA+2,206),(XB-2,206)],'ffe9a8',2.4); p.glow(240,210,70,'ffe2a0',.55); p.glow(222,140,80,'9db4d6',.28)
-    for j in range(8): D(190+(j*31+f*.3)%110,80+(j*37+f*.5)%120,.9,'a9b3bd')
-    if k>0:
-        i=max(range(len(bt)),key=lambda j:bt[j]); x,y=276,168
-        for j in range(3): r=(7+j*8)*(1.25-.35*k); L([(x+r*cos(-1+m*.25),y+r*sin(-1+m*.25)) for m in range(9)],'ffe9a8',2.2*k+.3); L([(x-r*cos(-1+m*.25),y+r*sin(-1+m*.25)) for m in range(9)],'ffe9a8',2.2*k+.3)
-    if a:
-        n=sum(f>=b for b in q.batidas)
-        for j in range(n): txt(212+j*28,52,'KNOCK',10+6*max(0,bt[j]),'fff6df',27)
-def pequena(q,t):
-    f=t-q.start; s=q.state
-    if s=='b':    # gancho: silhueta na contraluz, voltando sozinha
-        p.sky('2a2430','3d3340'); P([(206,64),(274,64),(330,290),(150,290)],'8a7350',None); B(206,40,68,124,'fff3cf',None); p.glow(240,110,120,'ffe2a0',.9)
-        folha(206,274,70,20); B(197,20,9,144,ACO2,K,1.4); B(274,20,9,144,ACO2,K,1.4)
-        u=e(f,0,q.n); tr=lambda k:(240,160+5*k,.6+.075*k); person(*tr(u*6),t,'j',1,'idle','line',0,(.3,0),track=tr,gait=(u*6,26,0,1)); return
-    if s=='a':    # de perto
-        fora(t,z=2.1,yc=262); porta_fora(t,0,2.1,yc=262); z=2.1
-        person(236,z*93+88,z,t,'j',1,'idle','line',0,(1.3-1.6*e(f,10,24),-1+2.6*e(f,10,24)),.05*sin(f*.1)); return
-    z=1.12; ab=0; fora(t,z=z,yc=190); porta_fora(t,0,z,yc=190); k=0
-    if s=='normal': # minúscula diante da porta, batendo
-        v=abs(sin(f*.28)); person(222,204,.64,t,'j',1,'idle','line',0,(1.5,-1),.03,targets={1:(243-5*v,160)})
-        for j in range(2): r=5+j*6; L([(247+r*cos(-.9+m*.3),160+r*sin(-.9+m*.3)) for m in range(7)],'fff6df',1.8*(1-v)+.2)
-    elif s=='turn': # encosta a mão e fala com a porta
-        person(214,214,1.02,t,'j',1,'idle','oh' if (f//5)%2 else 'soft',0,(1.8,-.6),.04,targets={1:(252,138),0:(240,146)})
-    else:           # agacha e agarra a borda
-        u=e(f,3,14); ty=188-2*u; person(216,216,1.02,t,'j',1,'idle','oh' if (f//5)%2 else 'line',0,(2,1),.10*u,down=20*u,targets={1:(252,150+38*u),0:(238,150+38*u)})
-def ergue(q,t):
-    f=t-q.start; a=q.state=='a'; parede(f); B(60,200,360,110,'7d7264',None); u=e(f,0,9) if not a else 1
-    tr=(1.1*sin(f*2.1) if a else .5*sin(f*1.7)*u); folha(XA,XB,203-.9*u+tr*.3); batente(XA,XB,0,204); entulho(252,9)
-    cansa=e(f,q.n*.55,q.n*.8) if a else 0
-    aflito(238+tr,226,1.18,t,1,'line',(1,1.6),.07+.12*cansa,down=23*u-4*cansa,targets={0:(222+tr,199),1:(262+tr,199)})
-    escurece(.42,1.3); L([(XA+2,206),(XB-2,206)],'ffe9a8',2.6+u); p.glow(240,210,80,'ffe2a0',.6)
-    if cansa<.5:
-        for j in range(3): k=(f*1.8+j*13)%38; O(224+j*17,112+k,1.6,3,'a9dcee',None)
 def mao(x,y,z,c,u):
     """Quatro dedos que entram por baixo da porta e agarram a borda."""
     if u<=0: return
@@ -203,45 +75,376 @@ def mao(x,y,z,c,u):
         xx=x+(j-1.5)*6.4*z; h=(15+(3 if j in (1,2) else 0))*z*u; L([(xx,y+3),(xx+.5*z,y-h)],K,7.6*z); L([(xx,y+3),(xx+.5*z,y-h)],c,5*z)
     L([(x-15*z,y+4),(x-10*z,y-6*z*u)],K,7.4*z); L([(x-15*z,y+4),(x-10*z,y-6*z*u)],c,4.8*z)
 CORES=('ffe9cc','fff9e9','e8c39c','c89a70','f3d9b8','9a6b48','fff9e9','e0b48c','7d5439')
-def dedos(q,t):
-    f=t-q.start; a=q.state=='a'; n=9 if a else 2; p.sky('3a3436','2b2628')
-    sobe=10+(9*e(f,0,q.n) if a else 1.5*e(f,8,16)); yb=168-sobe+.5*sin(f*1.8)
-    B(60,yb,360,200,'fff0c0',None); P([(60,176),(420,176),(420,300),(60,300)],'6b6155',None); P([(150,176),(330,176),(360,300),(120,300)],'c8b17a',None)
-    folha(100,380,yb); p.glow(240,172,130,'ffe2a0',.55)
-    mao(190,yb,.72,'ffe9cc',1)
-    lug=[(258,1.15),(302,1.0),(222,1.05),(173,.95),(284,1.2),(238,.95),(312,1.1),(204,1.15),(268,.9)]
-    for j in range(n-1 if a else 1):
-        x,z=lug[j]; at=(-9 if a and j==0 else 2+(j-(1 if a else 0))*4); mao(x,yb,z,CORES[(j+1)%9],e(f,at,at+5))
-def multidao(t,f,linhas,act,m='tense',mao_y=None,yporta=None):
+
+# ---------- direção: câmera, foco, luz e transições ----------
+def pista(f,pts):
+    """Valor (ou tupla) entre quadros-chave, com aceleração suave."""
+    if f<=pts[0][0]: return pts[0][1:]
+    for a,b in zip(pts,pts[1:]):
+        if f<=b[0]: u=e(f,a[0],b[0]); return tuple(x+(y-x)*u for x,y in zip(a[1:],b[1:]))
+    return pts[-1][1:]
+def camera(f,pts,tr=0):
+    """pts=(quadro,x,y,aproximação). tr = tremor de câmera na mão."""
+    x,y,k=pista(f,pts); k=max(1,k); mx,my=76-76/k,135-135/k
+    x+=tr*sin(f*1.9)/k; y+=tr*cos(f*2.7)/k
+    basecam(x,max(135-my-60,min(135+my+14,y)),16/9*k)
+def desfoca(r):
+    """Fundo fora de foco (profundidade de campo)."""
+    n=int(r*p.A.shape[1]/270)*2+1; p.A[:]=cv2.GaussianBlur(p.A,(n,n),0)
+def clareia(k,cor=(214,240,255)):
+    a=p.A[:,:,:3].astype(np.float32); p.A[:,:,:3]=np.clip(a+(np.float32(cor)-a)*k,0,255).astype(np.uint8)
+def chicote(k):
+    n=int(k*p.A.shape[1]*.22)*2+1; p.A[:]=cv2.blur(p.A,(n,1))
+def transicao(q,f):
+    fim=q.n-1-f; a,b=ENTRA.get(q.view),SAI.get(q.view)
+    if a=='chicote' and f<4: chicote((4-f)/4)
+    if b=='chicote' and fim<3: chicote((3-fim)/3)
+    if a=='clarao' and f<8: clareia(.95*(1-f/8)**1.5)
+    if b=='clarao' and fim<12: clareia((1-fim/12)**1.5)
+    if b=='pedra' and fim<5:
+        basecam(240,135,16/9); u=(5-fim)/5; rocha(240,-130+265*u,190,.4,'6b6156')
+    if a=='pedra' and f<9:
+        basecam(240,135,16/9); u=f/9
+        for j in range(16): D(160+(j*47)%165,(j*61)%280+20*u,52*(1-u)**1.2,('b9ad99','c9bca6','a89c8a')[j%3],None)
+        desfoca(9*(1-u))
+ENTRA=dict(rachadura='clarao',desaba='chicote',saida='pedra',menor='chicote',fogem='chicote',abraco='clarao',viram='chicote')
+SAI=dict(volta='chicote',rachadura='chicote',desaba='pedra',noventa='chicote',todos99='chicote',sobe='clarao')
+# ---------- atuação: olhos, sobrancelhas e boca sincronizada com a voz ----------
+PELE=dict(j='ffedd8')
+def traco(c,q,cor,g):
+    """Linha ou forma curva no espaço do rosto."""
+    fecha=q[0]==q[-1]; n=len(q); o=[]
+    for i in range(n-1):
+        a,b=q[i],q[i+1]; p0=q[i-1] if i else (q[-2] if fecha else a); p3=q[i+2] if i+2<n else (q[1] if fecha else b)
+        for k in range(4):
+            v=k/4; o.append(c(*[.5*(2*a[m]+(b[m]-p0[m])*v+(2*p0[m]-5*a[m]+4*b[m]-p3[m])*v*v+(3*a[m]-p0[m]-3*b[m]+p3[m])*v**3) for m in (0,1)]))
+    o.append(c(*q[-1]))
+    if cor and not fecha: L(o,cor,g)
+    elif cor: P(o,cor,K if g else None,g)
+    else: L(o,K,g)
+def cara(c,r,z,d,look,humor,f,b=0):
+    """Desenha a expressão por cima do rosto do personagem. b = abertura da boca vinda do volume da voz."""
+    w=lambda q,cor=None,g=1.2: traco(c,q,cor,g*.9*z); pele=PELE.get(r,'fffaf0'); gx=d*look[0]; h=look[1]; E=[gx-5.56,gx+5.56]; my=6.9+h*.45
+    h0=h
+    if r=='h' and humor in ('medo','surpresa'): h+=2.6   # desce do boné para a sobrancelha aparecer
+    def olho(x,a,bb,cor=K): c.eye(x,h,a,bb,cor)
+    def tapa(x): w([(x-2.9,h0),(x-2,h0-3.1),(x,h0-3.4),(x+2,h0-3.1),(x+2.9,h0),(x+2,h0+3.3),(x,h0+3.7),(x-2,h0+3.3),(x-2.9,h0)],pele,0)
+    def sobr(x,i,dentro,fora,g=1.15): w([(x+i*3.1,h-fora),(x,h-(dentro+fora)/2-.5),(x-i*2.9,h-dentro)],None,g)
+    pisca=(f+(23 if r=='j' else 0))%71 in (40,41,42) and humor!='surpresa'
+    if humor in ('medo','surpresa'):
+        g=1 if humor=='medo' else 1.14; tr=.35*sin(f*2.3) if humor=='medo' else 0
+        for x in E:
+            tapa(x)
+            if pisca: w([(x-2.6,h),(x,h+.5),(x+2.6,h)],None,1.2)
+            else: olho(x,3.8*g,4.3*g); olho(x,3.*g,3.5*g,'ffffff'); c.eye(x+.75*gx/4+tr,h+.3*h,1.35,1.75)
+        for i,x in zip((-1,1),E): sobr(x,i,7.9,5.7) if humor=='medo' else sobr(x,i,7.6,7.3)
+    elif humor=='forca':       # um olho espremido, sobrancelhas de sofrimento
+        a=(f//48)%2
+        for n,(i,x) in enumerate(zip((-1,1),E)):
+            tapa(x)
+            if n==a: w([(x-2.6,h-1.9),(x+1.9*-i,h),(x-2.6,h+1.9)] if i<0 else [(x+2.6,h-1.9),(x-1.9,h),(x+2.6,h+1.9)],None,1.25)
+            else: c.eye(x,h,1.5,2.1); w([(x-2.3,h+3.1),(x,h+3.6),(x+2.3,h+3.1)],None,.6)
+            sobr(x,i,5.6,3.9,1.35)
+    elif humor=='triste':
+        for i,x in zip((-1,1),E):
+            sobr(x,i,6.2,3.7); 
+            if pisca: tapa(x); w([(x-2.2,h+.5),(x,h+1),(x+2.2,h+.5)],None,1.15)
+            else: w([(x-2.2,h-2.5),(x,h-2.9),(x+2.2,h-2.5)],pele,1.4)
+    elif humor in ('alivio','grito'):
+        for i,x in zip((-1,1),E):
+            tapa(x)
+            if humor=='alivio': w([(x-2.7,h+.7),(x-1.3,h-1),(x,h-1.4),(x+1.3,h-1),(x+2.7,h+.7)],None,1.35); sobr(x,i,6,4.9)
+            else: w([(x-i*-2.7,h-2),(x-i*1.7,h),(x+i*2.7,h+2)],None,1.4); sobr(x,i,5,4.6,1.35)
+    elif humor in ('calma','sorriso'):
+        for i,x in zip((-1,1),E):
+            if pisca: tapa(x); w([(x-2.2,h),(x,h+.6),(x+2.2,h)],None,1.15)
+            else: c.eye(x+.5,h-.9,.5,.6,'ffffff')
+            sobr(x,i,6.2,5.6 if humor=='calma' else 5.9,.95)
+    # boca
+    if b>.1 or humor=='grito':
+        b=max(b,.75+.2*sin(f*1.3)) if humor=='grito' else b; redondo=.5+.5*sin(f*.83+(3 if r=='j' else 0))
+        a=(3.5-1.3*redondo)*(1.25 if humor=='grito' else 1); bb=.55+(3.6 if humor!='grito' else 4.6)*b; y=my+.5+bb*.25
+        pts=[(gx+a*cos(k*pi/6),y+bb*sin(k*pi/6)*(1 if k<=6 else .72)) for k in range(12)]; w(pts+[pts[0]],'6e2529',1.15)
+        if bb>1.9: c.eye(gx,y+bb*.5,a*.52,bb*.32,'e0807a')
+        if bb>1.3: w([(gx-a*.6,y-bb*.5),(gx+a*.6,y-bb*.5)],'fffdf6',.9)
+    elif humor=='forca':
+        y=my+.3+.25*sin(f*1.9); pts=[(gx-4.2,y-1.5),(gx,y-1.9),(gx+4.2,y-1.5),(gx+4.5,y+.4),(gx+3.9,y+1.9),(gx,y+2.1),(gx-3.9,y+1.9),(gx-4.5,y+.4)]; w(pts+[pts[0]],'fffdf6',1.1)
+        w([(gx-4,y+.1),(gx+4,y+.1)],None,.6); [w([(gx+o,y-1.6),(gx+o,y+1.8)],None,.5) for o in (-2,0,2)]
+    elif humor=='medo': w([(gx-2.9,my+1.5),(gx-1.5,my-.2+.3*sin(f*1.7)),(gx+.2,my+.9),(gx+1.5,my-.1),(gx+2.9,my+1.4)],None,1.2)
+    elif humor=='surpresa': c.eye(gx,my+.7,1.9,2.5,'6e2529'); 
+    elif humor=='triste': w([(gx-3,my+1.9),(gx-1.4,my+.3),(gx+1.4,my+.3),(gx+3,my+1.9)],None,1.2)
+    elif humor=='alivio': w([(gx-3.9,my-.9),(gx-1.8,my+1.5),(gx+1.8,my+1.5),(gx+3.9,my-.9)],None,1.3)
+    elif humor=='sorriso': pts=[(gx-4.7,my-1.4),(gx,my-.6),(gx+4.7,my-1.4),(gx+2.9,my+2.9),(gx,my+3.9),(gx-2.9,my+2.9)]; w([pts[0],pts[1],pts[2],pts[3],pts[4],pts[5],pts[0]],'6e2529',1.2); c.eye(gx,my+2.2,1.9,1,'e0807a')
+    else: w([(gx-3,my-.4),(gx-1.2,my+.7),(gx+1.2,my+.7),(gx+3,my-.4)],None,1.2)
+def ator(r,x,y,z,t,f,d,humor,look,tilt=0,b=0,act='idle',u=0,lagrima=0,**k):
+    out=person(x,y,z,t,r,d,act,'nada',u,look,tilt,pose=(0,0,0,0),**k); c=out[2]; cara(c,r,z,d,look,humor,f,b)
+    if lagrima:
+        gx=d*look[0]
+        for i in (-1,1):
+            v=((f*.035+(.5 if i>0 else 0))%1); c.eye(gx+i*6.4,look[1]+4+v*9,1.25,1.9,K); c.eye(gx+i*6.4,look[1]+4+v*9,.85,1.45,'a9dcee')
+    return out
+def boca(q,f): return q.fala[min(f,len(q.fala)-1)] if q.fala else 0
+def suor(x,y,z,f,n=3):
+    for j in range(n):
+        k=(f*1.5+j*17)%46; s=(-1,1,-1,1)[j%4]; O(x+s*(17+k*.13)*z,y-8*z+k*.8*z,1.1*z,1.9*z,'a9dcee',K,.5*z)
+def gritos(x,y,f,r0=12,lados=(0,)):
+    for l in lados:
+        for j in range(3):
+            v=((f*.07+j/3)%1); r=r0+34*v; L([(x+r*cos(l-.5+m*.125),y+r*sin(l-.5+m*.125)) for m in range(9)],'fffbe8',2.6*(1-v)+.3)
+# ---------- cenários ----------
+def paredao():
+    for a,b in ((0,XA-11),(XB+11,480)): B(a,-90,b-a,300,'968c7e',None)
+    for j in range(-3,8): L([(0,8+j*27),(XA-11,8+j*27)],'857b6e',1); L([(XB+11,8+j*27),(480,8+j*27)],'857b6e',1)
+    P([(0,200),(XA,200),(XA-4,206),(XB+4,206),(XB,200),(480,200),(480,330),(0,330)],'7d7264',None); L([(0,200),(XA-11,200)],K,1.5); L([(XB+11,200),(480,200)],K,1.5)
+XA,XB=178,302
+def vao(t,yb,tras=None,foco=0,luz=1):
+    """Vista de dentro: o vão da porta, com o lado de fora claro atrás."""
+    ceu(t,140); p.glow(222,150,105,'fffdf0',.95)
+    if tras: tras()
+    if foco: desfoca(foco)
+    paredao(); P([(XA+4,202),(XB-4,202),(XB+22,290),(XA-34,290)],'bfae86',None); folha(XA,XB,yb); batente(XA,XB,0,204)
+def leva(t,f,n,ritmo,fundo,ult=99):
+    for j in range(n):
+        v=f*.021*ritmo+j/n+.07*(j%2)
+        if v>ult: continue
+        v%=1
+        if (v>.6)!=fundo: continue
+        x0=150 if j%2 else 194; corre(x0,246,1.05,216-8*(j%2),172,.5,v,t+j*9,GENTE[j%6])
+def heroi(t,f,yb,humor,look,b=0,peso=5,x=262,tilt=0,**k):
+    """Ele segurando a porta acima da cabeça: joelhos dobram com o peso."""
+    tr=.8*sin(f*1.9); ator('h',x+tr*.4,212,1.08,t,f,-1,humor,look,tilt+.04*sin(f*.3),b,down=peso+1.2*sin(f*.25),targets={0:(x-17,yb+1),1:(x+19,yb+1)},**k)
+    mao(x-17,yb,.4,'fffaf0',1); mao(x+19,yb,.4,'fffaf0',1); suor(x-1,212-88*1.08+peso*1.4,1.0,f)
+def placa(f,txt_,y=41):
+    u=e(f,0,7); z=1+.45*sin(pi*u); B(203,y-11-9*(z-1)-0,74,19+12*(z-1),'1b1618','ffd34d',2); txt(240,y,txt_+' / 99',21*z*.75,'ffd34d',70)
+def tremula(f,a=1): return a*(1.1*sin(f*.9)+.5*sin(f*2.3))
+# 1. gancho
+def gancho1(q,t):
+    f=t-q.start; yb=97+tremula(f); vao(t,yb,lambda:leva(t,f,7,1.2,True),3.5)
+    camera(f,[(0,258,128,2.7),(q.n,258,126,2.45)],1.2); vao(t,yb,lambda:leva(t,f,7,1.2,True),3.5)
+    heroi(t,f,yb,'forca',(1,.4),peso=6); queda(f,4,sem=(225,290)); poeira(f)
+def gancho2(q,t):
+    f=t-q.start; g=f+23; yb=97+tremula(g)+4*e(f,q.n*.55,q.n*.62)-3*e(f,q.n*.68,q.n*.85)
+    camera(f,[(0,258,126,2.45),(13,240,135,1),(q.n,240,137,1.06)],1.6*(1+2*e(f,q.n*.55,q.n*.6)*(1-e(f,q.n*.7,q.n*.9))))
+    vao(t,yb,lambda:leva(t,g,9,1.2,True)); heroi(t,g,yb,'forca' if f<q.n*.55 else 'medo',(1,.2),peso=6+4*e(f,q.n*.55,q.n*.62)); leva(t,g,9,1.2,False); queda(g,7,sem=(200,290)); poeira(g)
+def gancho3(q,t):
+    f=t-q.start; yb=98+tremula(f,.8); camera(f,[(0,246,140,1.35),(q.n,258,128,2.25)],.8)
+    vao(t,yb,lambda:leva(t,f+70,6,1.1,True,2.6),1.5); olhar=pista(f,[(0,2.6,.6),(q.n*.5,2.6,.6),(q.n*.68,.1,0)])
+    heroi(t,f,yb,'triste' if f>q.n*.5 else 'forca',olhar,peso=9); queda(f,4,sem=(225,290)); poeira(f)
+# 2. a sala
+def lampada(f,a=.05):
+    x=240+26*sin(a*f); L([(240,-60),(x,34)],K,1.4); P([(x-13,42),(x-5,32),(x+5,32),(x+13,42)],'566d83',K,1.5); D(x,44,4,'fff3c0',K,.8); p.glow(x,52,110,'ffdf9a',.5)
+def rachadura(q,t):
+    f=t-q.start; u=.16+.84*e(f,-2,q.n*.55); camera(f,[(0,236,46,2.3),(q.n*.3,234,54,2.2),(q.n*.66,240,138,1.15),(q.n,240,140,1.22)],.5+1.2*e(f,q.n*.5,q.n))
+    parede(f,0,('c2b6a0','a39781')); chao(); lampada(f,.05+.02*u)
+    a=[(244,-12),(238,0),(246,10),(231,24),(240,36),(224,52),(232,70),(214,84),(220,100)]; n=1+u*(len(a)-1); b=a[:int(n)+1]
+    if int(n)+1<len(a): i=int(n); w=n-i; b=a[:i+1]+[(a[i][0]+(a[i+1][0]-a[i][0])*w,a[i][1]+(a[i+1][1]-a[i][1])*w)]
+    L(b,K,2.6)
+    for i in (2,4,6):
+        if n>i+.3: w=min(1,n-i-.3); s=1 if i%4 else -1; L([a[i],(a[i][0]+s*17*w,a[i][1]+9*w),(a[i][0]+s*25*w,a[i][1]+22*w)],K,1.5)
+    for j in range(10): k=(f*2.2+j*19)%90; D(222+(j*7)%22,40+k*1.4,1.2+j%3*.5,'e7dcc5') if f>6 else None
+    viu=q.n*.5
+    for j,(x,r,d) in enumerate(((172,'rose',1),(196,'old',-1),(284,'plum',1),(308,'driver',-1))):
+        s=f>viu+j*2; person(x,206,.8,t+j*9,r,d,'idle' if s else ('point' if j%2 else 'idle'),'wide' if s else ('oh' if (f//5+j)%2 else 'line'),0 if s else .5,(.4,-3.4) if s else (1.5,0),-.07*d if s else 0)
+    s=f>viu; ator('j',224,222,.72,t,f,1,'surpresa' if s else 'calma',(.4,-3) if s else (1.2,-.6)); ator('h',254,224,1.1,t,f,-1,'surpresa' if s else 'calma',(.5,-3) if s else (1.2,.8),.06 if s else 0)
+def desaba(q,t):
+    f=t-q.start; camera(f,[(0,240,128,1.25),(q.n,240,140,1.1)],3.2*(1-.5*e(f,0,q.n))); parede(f); chao()
+    for j in range(7): person(170+j*23,205+8*(j%2),.72+.1*(j%2),t+j*11,GENTE[j%6],1 if j<4 else -1,'cover','wide',1,(0,-2),.07*sin(f*.3+j))
+    u=e(f,0,22)**2; P([(150,-60),(262,-60),(256,8+40*u),(214,14+62*u),(150,6+28*u)],'746a5e',K,2.2); P([(262,-60),(330,-60),(330,8+46*u),(290,4+30*u),(268,10+66*u)],'82776a',K,2.2)
+    for x in (192,240,284): L([(x,-20),(x+4,24+46*u)],'b4552f',2.2)
+    queda(f,13,s=1.15,sem=(208,262)); g=e(f,3,11)   # ele se curva por cima da menina
+    ator('j',222,238,.72,t,f,1,'medo',(1,-1.4),.05*sin(f*.9),down=7*g,act='cover',u=1); ator('h',250-8*g,238,1.12,t,f,-1,'medo',(1.4,1.6-2*(1-g)),.16*g,down=6*g,targets={0:(214,166),1:(238,164)})
+    for j in range(3):
+        k=(f-9-j*5)/9
+        if 0<k<1: rocha(262+j*9+30*k,150-26*sin(pi*k)+70*k*k,6,k*5+j)   # pedra que quica nas costas dele
+    poeira(f,26)
+def corredor(f,t,g,yb):
+    p.sky('4a433d','5b5249'); cx,cy=240,104
+    for k in (2.6,1.75,1.18,.8): P([(cx-62*k,cy-58*k),(cx+62*k,cy-58*k),(cx+62*k,cy+48*k),(cx-62*k,cy+48*k)],{2.6:'6a6157',1.75:'7a7064',1.18:'8a8072',.8:'998e7f'}[k],K,1.5)
+    P([(cx-24,cy+34),(cx+24,cy+34),(cx+120,300),(cx-120,300)],'cdbb8e',None); B(216,64,48,74,'fff3cf',None); folha(216,264,yb,60); B(209,58,7,80,ACO2,K,1.2); B(264,58,7,80,ACO2,K,1.2); p.glow(240,118,95,'fff0c0',.8)
+    lig=(g//6)%2; B(221,40,38,14,'2f8b46' if lig else '24502f',K,1.2); txt(240,47,'EXIT',10,'f4fff0' if lig else '9fc0a5',34)
+    if lig: p.glow(240,47,45,'7dffa0',.3)
+def saida(q,t,g0=0):
+    f=t-q.start; g=f+g0; yb=70+38*e(g,8,62); corredor(f,t,g,yb)
+    camera(g,[(0,240,135,1),(31,240,116,1.35),(64,240,100,1.85)],1.5); corredor(f,t,g,yb)
+    for j in range(7): v=min(.98,g*.011+j*.06); corre(166+j*24,266-5*(j%3),1.1,226+j*4,162,.44,v,t+j*8,GENTE[j%6] if j!=3 else 'h')
+    queda(g,8,chao=230,sem=(215,265)); poeira(g)
+def fechando(q,t): saida(q,t,31)
+def pega(q,t):
+    f=t-q.start; h=9; yb=-4+104*min(1,f/h)**1.6 if f<h else 97+9*max(0,1-(f-h)/5)+tremula(f,.8)
+    camera(f,[(0,240,135,1),(h-1,240,135,1.05),(h+2,256,134,1.75),(q.n,256,132,1.95)],1+5*max(0,1-abs(f-h-1)/7) if f>=h else .6)
+    fundo=lambda:[person(184+j*17,182,.55,t+j*7,GENTE[j],1,'point' if j==1 else 'cover','wide',1,(1,-1.5)) for j in range(3)]
+    vao(t,yb,fundo)
+    if f<h: x=322-60*e(f,0,h-1); tr=lambda k:(322-60*k/4,212,1.08); person(x,212,1.08,t,'h',-1,'idle','wide',0,(1,-2),track=tr,gait=(e(f,0,h-1)*4,26,.7,1),targets={0:(x-15,112-10*e(f,3,8)),1:(x+15,112-10*e(f,3,8))} if f>2 else None)
+    else:
+        heroi(t,f,max(yb,97) if f>=h else 97,'surpresa' if f<h+3 else 'forca',(.8,-1.5 if f<h+4 else .3),peso=3+15*e(f,h-1,h+2)-8*e(f,h+5,h+14))
+        k=(f-h)/12
+        if 0<=k<1: [D(262+m*(14+50*k),yb+2-9*k*abs(m),6*(1-k),'e7dcc5') for m in (-1,-.6,.6,1)]; [L([(262+m*26,yb-6),(262+m*(34+24*k),yb-16-12*k)],'fff6df',2.4*(1-k)+.2) for m in (-1,1)]
+    queda(f,5,sem=(195,290)); poeira(f)
+def vai(q,t):
+    f=t-q.start; yb=97+tremula(f); camera(f,[(0,250,134,1.8),(q.n,254,130,2.35)],1); vao(t,yb,lambda:leva(t,f+9,8,1.3,True),2.2)
+    b=boca(q,f); heroi(t,f,yb,'medo' if b>.1 else 'forca',(2.2,.3),b,peso=6,tilt=-.05*b); leva(t,f+9,8,1.3,False); queda(f,4,sem=(210,290)); poeira(f)
+def conta(q,t,n,cam,peso,humor,ritmo,g0):
+    f=t-q.start; g=f+g0; yb=97+tremula(g,1+peso*.04); camera(f,cam,1+peso*.08); vao(t,yb,lambda:leva(t,g,9,ritmo,True)); heroi(t,g,yb,humor,(1.6,.5),peso=peso); leva(t,g,9,ritmo,False)
+    queda(g,5,sem=(200,290)); poeira(g); placa(f,n,40 if cam[0][3]<1.3 else 66)
+def dez(q,t): conta(q,t,'10',[(0,240,135,1),(q.n,240,133,1.06)],5,'forca',1.2,0)
+def cinquenta(q,t): conta(q,t,'50',[(0,240,128,1.3),(q.n,240,128,1.36)],9,'forca',1.6,24)
+def noventa(q,t): conta(q,t,'98',[(0,242,122,1.5),(q.n,244,122,1.6)],14,'medo',2.1,50)
+# 3. a menina
+def dupla(q,t,f,cam,tr,mh,lh,bh,mj,lj,peso=12,jx=212,saiu=None,treme=1,tilt=0,foco=0):
+    yb=99+tremula(f); camera(f,cam,tr); vao(t,yb,None,foco); heroi(t,f,yb,mh,lh,bh,peso=peso,tilt=tilt)
+    if saiu is None: ator('j',jx+.9*treme*sin(f*2.1),216,.68,t,f,1,mj,lj,.03*sin(f*.7),act='cover' if treme else 'idle',u=.55 if treme else 0)
+    queda(f,5,sem=(196,290)); poeira(f)
+def menor(q,t):
+    f=t-q.start; dupla(q,t,f,[(0,240,135,1.02),(q.n*.35,238,140,1.1),(q.n,216,164,2.1)],1,'forca',(2.2,1.4),0,'medo',(1.4,-1.8))
+def travada(q,t):
+    f=t-q.start; cai=q.n*.45; camera(f,[(0,213,164,2.7),(q.n,212,162,3.0)],.8+4*max(0,1-abs(f-cai-5)/6)); yb=99+tremula(f); vao(t,yb,None,3); k=min(1,max(0,(f-cai+4)/8))
+    s=f>cai+3; ator('j',212+1.1*sin(f*2.1)+5*e(f,cai+2,cai+6),216,.68,t,f,1,'medo',(-1.5,1.6) if s else (1.3,-1.6),.12*e(f,cai+2,cai+6),act='cover',u=.55+.45*e(f,cai+1,cai+5),down=7*e(f,cai+1,cai+5),lagrima=1)
+    rocha(193,60+150*k*k,9,f*.1 if k<1 else 1)
+    if k>=1: v=(f-cai-4)/12; [D(193+m*(8+16*v),206-8*v,5*(1-v),'e7dcc5') for m in (-1,-.4,.4,1)] if v<1 else None
+    poeira(f)
+def olha(q,t):
+    f=t-q.start; b=boca(q,f); u=f/q.n; corre_=u>.8
+    dupla(q,t,f,[(0,238,142,1.5),(q.n*.55,240,140,1.72),(q.n,238,142,1.6)],.6,'calma' if .1<u<.8 else 'forca',(2.6,3.2),b,'medo' if u<.5 else 'surpresa' if u<.72 else 'calma',(2.2,-2.6),peso=11,treme=max(0,1-u*1.6) if u<.62 else 0,tilt=-.10)
+def todos99(q,t):
+    f=t-q.start; yb=99+tremula(f); v=e(f,0,q.n*.85); camera(f,[(0,232,146,1.45),(q.n*.5,232,132,1.4),(q.n,246,126,1.6)],.8)
+    def sai():
+        if v>.45: corre(212,216,.68,206,166,.34,v,t,'j',10)
+    vao(t,yb,sai); heroi(t,f,yb,'forca' if f<q.n*.4 else 'alivio',(2.4,1.2),peso=13)
+    if v<=.45: corre(212,216,.68,206,166,.34,v,t,'j',10)
+    queda(f,5,sem=(190,290)); poeira(f); placa(f-int(q.n*.35),'99' if f>=q.n*.35 else '98',66)
+def fogem(q,t):
+    f=t-q.start; z=.72; camera(f,[(0,250,104,2.3),(q.n*.25,250,106,2.2),(q.n*.7,240,135,1),(q.n,240,137,1)],.6); fora(t,z=z,yc=128); yb=46
+    ator('h',252,128,.4,t,f,-1,'medo',(1,0),targets={0:(246,83),1:(259,83)}); porta_fora(t,yb,z,yc=128)
+    L_=[((f*.012+j*.0769)%1,j) for j in range(13)]
+    for v,j in sorted(L_):
+        x1=(150,214,278,330,182,246,310)[j%7]; r='j' if j==9 else GENTE[j%6]; s=.62 if r=='j' else 1
+        if f<q.n*.3 and v>.45 and 200<240+(x1-240)*v<300: continue
+        corre(240,134,.34*s,x1,262,1.25*s,v**1.3,t+j*7,r,12)
+def bracos(q,t):
+    f=t-q.start; u=e(f,q.n*.25,q.n*.95); yb=98+26*u+tremula(f,1.2+u); camera(f,[(0,256,128,2.1),(q.n,258,146,2.4)],1+2.5*u); vao(t,yb,None,2.5)
+    heroi(t,f,yb,'forca' if f<q.n*.45 else 'medo',(.8-.6*u,.4-1.6*u),peso=8+19*u,tilt=.03*u); queda(f,4,sem=(220,295)); poeira(f)
+def bate(q,t):
+    f=t-q.start; h=q.n-24; u=min(1,.16*e(f,0,h-7)+.84*min(1,max(0,(f-h+7)/7))**2); yb=118+86*u
+    camera(f,[(0,250,150,1.35),(h-2,248,150,1.25),(h+1,240,140,1.0),(q.n,240,140,1.04)],.8+(7*max(0,1-(f-h)/11) if f>=h else 0)); ceu(t,140); paredao(); folha(XA,XB,yb); batente(XA,XB,0,204)
+    c=e(f,h-6,h+2); seg=f<h-6; ator('h',262+20*c,216,1.08,t,f,-1,'medo' if seg else 'surpresa',(.6+.9*c,-1+1.4*c),.12*c,act='idle' if seg else 'cover',u=c,down=22+6*e(f,0,h-6) if seg else 24-4*c,targets={0:(245,yb+1),1:(281,yb+1)} if seg else None)
+    if seg: mao(245,yb,.4,'fffaf0',1); mao(281,yb,.4,'fffaf0',1); suor(261,140,1,f)
+    if f>=h:
+        k=(f-h)/20
+        if k<1:
+            for j in range(18): a=pi*j/17; D(240+(62+58*k)*cos(a),206-26*sin(a)*k,(10+j%4*2)*(1-k),'d9ccb4')
+            for s in (-1,1): L([(240+s*70,196),(240+s*(84+22*k),186-14*k)],'fff6df',2.6*(1-k)+.2)
+    queda(f,6,sem=(190,300)); entulho(250); poeira(f,22)
+    if f>=h: escurece(1-.62*e(f,h+4,h+20),1+.25*e(f,h+4,h+20))
+    if h<=f<h+3: clareia(.5-.16*(f-h))
+# 4. o escuro
+def breu(t,f,tr=0):
+    parede(f); B(0,200,480,130,'7d7264',None); folha(XA+tr,XB+tr,204); batente(XA,XB,0,204); entulho(250,9)
+def penumbra(luz=1):
+    escurece(.34,1.35); L([(XA+2,206),(XB-2,206)],'ffe9a8',2.4); p.glow(240,210,70*luz,'ffe2a0',.55); p.glow(228,140,85,'9db4d6',.34)
+def chama(q,t):
+    f=t-q.start; b=boca(q,f); soco=max(0,sin(f*.62)); camera(f,[(0,240,150,1.5),(q.n,242,146,1.75)],.5+1.5*soco); breu(t,f,.8*soco*sin(f*3))
+    g=max(0,1-abs(f-q.n*.62)/(q.n*.34)); ator('h',228,228,1.15,t,f,1,'medo',(1.6,-.6),.05*soco,max(.15*soco,g*.95),targets={1:(262-4*soco,120+3*soco),0:(246+5*soco,134)}); penumbra(); gritos(252,126,f,14,(0,)) if g>.2 else None
+def ninguem(q,t):
+    f=t-q.start; u=e(f,4,q.n*.6); camera(f,[(0,240,146,1.7),(q.n,240,138,1.0)],.3); breu(t,f)
+    ator('h',232-4*u,230,1.13,t,f,1,'triste',(1.3-.8*u,1+1.6*u),.10*u,down=3+25*u,lagrima=f>q.n*.4); penumbra()
+    for j in range(8): D(190+(j*31+f*.3)%110,80+(j*37+f*.5)%120,.9,'a9b3bd')
+def batidas(q,t):
+    f=t-q.start; bt=[max(0,1-(f-a)/10) if f>=a else 0 for a in q.batidas]; k=max(bt); a0=q.batidas[0]; up=e(f,a0+2,a0+9)
+    camera(f,[(0,240,140,1.25),(a0,242,146,1.4),(a0+12,243,146,1.55),(q.n,238,146,1.85)],.3+1.6*k); breu(t,f,1.3*k*sin(f*3))
+    ator('h',222,230,1.13,t,f,1,'triste' if f<a0+2 else 'surpresa',(.5+1.6*up,2.6-2.6*up),.10*(1-up),down=28-8*up,lagrima=f<a0); penumbra(1+.5*k)
+    for i,(v,kk) in enumerate(zip(q.batidas,bt)):
+        if kk>0: x,y=262,160; [L([(x+s*(6+j*8)*(1.3-.4*kk)*cos(-.9+m*.25),y+(6+j*8)*(1.3-.4*kk)*sin(-.9+m*.25)) for m in range(8)],'ffe9a8',2.2*kk+.3) for j in range(3) for s in (-1,1)]
+# 5. ela voltou
+Z=1.12
+def la_fora(t,ab=0,foco=0,tarde=False): fora(t,z=Z,yc=190,tarde=tarde); porta_fora(t,ab,Z,yc=190); desfoca(foco) if foco else None
+def segurou(q,t):
+    f=t-q.start; b=boca(q,f); camera(f,[(0,232,152,1.25),(q.n*.5,224,142,2.0),(q.n,224,141,2.2)],.3); la_fora(t,0,1.2)
+    ator('j',216,212,.9,t,f,1,'triste',(1.9,-.2),.03*sin(f*.15),b,targets={1:(252,136),0:(244,150)},lagrima=1); D(253,135,3.6,'ffedd8',K,1.2); D(245,149,3.6,'ffedd8',K,1.2)
+def seguro(q,t):
+    f=t-q.start; b=boca(q,f); u=e(f,q.n*.3,q.n*.62); camera(f,[(0,224,142,2.1),(q.n*.5,228,160,1.8),(q.n,230,164,1.95)],.3); la_fora(t,0,1.2)
+    ator('j',216+4*u,212,.9,t,f,1,'calma' if u<.5 else 'forca' if f>q.n*.8 and b<.1 else 'calma',(1.8,-.2+1.6*u),.10*u,b,down=21*u,targets={1:(252,138+51*u),0:(238,146+43*u)})
+    if u<=.7: D(253,137+51*u,3.6,'ffedd8',K,1.2); D(239,145+43*u,3.6,'ffedd8',K,1.2)
+    if u>.7: mao(252,190,.34,'ffedd8',1); mao(238,190,.34,'ffedd8',1)
+def dividida(q,t,para):
+    """Tela dividida pela própria porta: ela puxa por fora, ele empurra por dentro."""
+    f=t-q.start; a=e(f,2,8) if not para else 1; meio=q.n*.42 if not para else 0; h2=p.A.shape[0]//2; c=e(f,q.n*.45,q.n*.75) if para else 0; u=min(1,f/max(1,q.n)); tr=tremula(f,.5*(1-c))
+    camera(f,[(0,236,206,1.52),(q.n,236,206,1.62)],.5*(1-c)); la_fora(t,0,1.2)
+    ator('j',220-3*a+tr,212,.9,t,f,1,'forca' if c<.5 else 'triste',(1.6,1.2),.10-.24*a*(1-c),down=20,targets={1:(252,189),0:(238,189)}); mao(252,190,.34,'ffedd8',1); mao(238,190,.34,'ffedd8',1); suor(222,136,.8,f,2) if c<.5 else None
+    cima=p.A[:h2].copy(); b=e(f,meio,meio+7)
+    camera(f,[(0,240,118,1.2),(q.n,240,118,1.3)],.5*(1-c)); breu(t,f,tr*.3*b); ator('h',238+tr*b,226,1.18,t,f,1,'forca' if b>.3 and c<.5 else 'triste',(1.2,1.4),.05+.08*b,down=23,targets={0:(222,199),1:(262,199)}); penumbra(); suor(246,142,1.1,f,2) if b>.5 and c<.5 else None
+    p.A[:h2]=cima; basecam(240,135,16/9); B(150,131.5,180,7,'f0b52e',K,1.6); [P([(150+j*18,138),(157+j*18,138),(165+j*18,132),(158+j*18,132)],'2b2320',None) for j in range(10)]
+def puxa(q,t): dividida(q,t,False)
+def naomexe(q,t): dividida(q,t,True)
+def grito(q,t):
+    f=t-q.start; v=e(f,2,9); camera(f,[(0,230,146,1.6),(q.n,232,138,2.2)],.3); la_fora(t,0,2)   # larga a porta, vira e toma fôlego
+    if f<5: ator('j',222,212,.9,t,f,1,'triste',(1.6-2*v,1),.1,down=14*(1-v),lagrima=1)
+    else: u=e(f,9,q.n); ator('j',232,212,.9,t,f,-1,'medo',(1.2-.6*u,-.3-.8*u),-.10*u,.45*e(f,q.n-8,q.n),down=6*(1-v)-3*u,lagrima=1)
+def volta(q,t):
+    f=t-q.start; b=boca(q,f); g=e(f,0,4); camera(f,[(0,232,138,2.2),(5,230,136,2.6),(q.n,230,138,2.0)],3*g*(b>.05)+.3); la_fora(t,0,2); cheio=max(q.fala[max(0,f-5):f+5] or [0])>.05
+    ator('j',232,212,.9,t,f,-1,'grito' if cheio else 'triste',(.6,-1.6*g),.14*g,b,down=3*(1-g),targets={1:(210,147),0:(254,147)},lagrima=1)
+    if cheio: gritos(230,130,f,17,(0,pi))
+def viram(q,t):
+    f=t-q.start; ceu(t,120); camera(f,[(0,232,140,1.15),(q.n*.45,236,138,1.3),(q.n,244,140,1.12)],.6); ceu(t,120); [O(150+j*40,150,34,9,'98b06e',None) for j in range(6)]
+    pes=[(238,232,1.12,'old',.20),(196,214,.95,'red',.34),(282,216,.95,'plum',.42),(168,236,1.12,'driver',.52),(308,238,1.12,'rose',.58),(220,188,.66,'green',.5),(258,186,.66,'rose',.62),(300,184,.62,'red',.68),(180,186,.64,'plum',.72)]
+    for j,(x,y,z,r,a) in sorted(enumerate(pes),key=lambda v:v[1][1]):
+        T=a*q.n; 
+        if f<T: tr=lambda k,x=x,y=y,z=z:(x-k*6+T*.9,y,z); k=f*.15; person(x+(T-f)*.9,y,z,t+j*7,r,-1,'run','oh',.6,(1.5,0),track=lambda k,x=x,y=y,z=z:(x+T*.9-k*6,y,z),gait=(k,26,.7,1))
+        else:
+            v=f-T; w=e(v,0,6); ator(r,x,y-5*sin(pi*min(1,v/6)),z,t+j*7,f+j*9,1,'surpresa' if v<13 else 'medo',(1.9,-.2),-.06*w)
+# 6. as mãos
+def dedos(q,t,n,g0=0):
+    f=t-q.start; camera(f,[(0,240,158,1.5),(3,240,156,1.62),(q.n,240,156,1.7)] if n<3 else [(0,240,156,1.45),(q.n,240,154,1.15)],.4+(3*max(0,1-abs(f-5)/5) if n<3 else 1.6)); p.sky('3a3436','2b2628')
+    sobe=10+(9*e(f,0,q.n) if n>2 else 2*e(f,5,11)); yb=168-sobe+tremula(f,.3); B(0,yb,480,200,'fff0c0',None); P([(0,176),(480,176),(480,330),(0,330)],'6b6155',None); P([(150,176),(330,176),(360,320),(120,320)],'c8b17a',None)
+    folha(100,380,yb); p.glow(240,172,130,'ffe2a0',.55); mao(206,yb,.72,'ffedd8',1)
+    lug=[(252,1.15),(298,1.0),(178,1.0),(230,.95),(276,1.2),(318,1.05),(192,1.15),(216,1.1),(264,.9)]
+    for j in range(n-1): x,z=lug[j]; at=(-9 if n>2 and j==0 else 2+(j-(1 if n>2 else 0))*2.4); mao(x,yb,z,CORES[(j+1)%9],e(f,at,at+4))
+CORES=('ffe9cc','fff9e9','e8c39c','c89a70','f3d9b8','9a6b48','fff9e9','e0b48c','7d5439')
+def mao1(q,t): dedos(q,t,2)
+def mao10(q,t): dedos(q,t,10)
+def multidao(t,f,linhas,act,m='tense',mao_y=None):
     for k,(y,z,n,x0,x1) in enumerate(linhas):
         for i in range(n):
-            x=x0+(x1-x0)*i/max(1,n-1)+3*sin(i*4.1+k); r=GENTE[(i*5+k*2)%6]
-            kw=dict(targets={0:(x-9*z,mao_y),1:(x+10*z,mao_y)}) if mao_y and k==0 else {}
+            x=x0+(x1-x0)*i/max(1,n-1)+3*sin(i*4.1+k); r=GENTE[(i*5+k*2)%6]; kw=dict(targets={0:(x-9*z,mao_y),1:(x+10*z,mao_y)}) if mao_y and k==0 else {}
             person(x,y+2*sin(i*3.3),z,t+13*i+7*k,r,1 if x<240 else -1,act,m,1,(1,-.6),.04*sin(f*.3+i),**kw)
-def todos(q,t):
-    f=t-q.start; z=1.12; u=e(f,6,q.n*.85); ab=10+74*u; w,h=fora(t,z=z,yc=172)
-    B(240-w,172-h,2*w,h,'3a3230',None); p.glow(240,150,60,'ffe2a0',.35)
-    (lambda *a,**k: aflito(*a[:4],1,'line',(0,-.2),**k) if u<.8 else person(*a,**k))(240,180,.84,t,'h',1,'idle','smile',0,(0,-.4),down=34*(1-u)+2,targets={0:(226,172-ab+1),1:(254,172-ab+1)})
-    porta_fora(t,ab,z,yc=172)
-    for a,b in ((170,206),(272,310)): multidao(t,f,((186,.72,3,a,b),),'idle','line' if u<.8 else 'smile',172-ab+2)
-    person(217,200,.62,t,'j',1,'idle','oh' if u<.8 else 'smile',0,(1,-1),targets={1:(226,172-ab*.6),0:(212,172-ab*.6)})
-    multidao(t,f,((212,.76,2,162,190),(214,.76,2,288,318),(262,.86,7,158,322),(284,1.0,6,170,314)),'reach' if u<.8 else 'wave2','oh' if u<.8 else 'smile')
+def mao99(q,t):
+    f=t-q.start; camera(f,[(0,236,172,1.9),(q.n*.75,240,140,1),(q.n,240,139,1)],1.2); u=e(f,q.n*.3,q.n); ab=8+20*u+tremula(f,.5); w,h=fora(t,z=Z,yc=172); B(240-w,172-h,2*w,h,'3a3230',None); p.glow(240,165,50,'ffe2a0',.35); porta_fora(t,ab,Z,yc=172)
+    for a,b in ((170,206),(262,310)): multidao(t,f,((188,.74,3 if a<200 else 4,a,b),),'idle','line',172-ab+2)
+    ator('j',228,200,.66,t,f,1,'forca',(1,.5),.05,down=10,targets={1:(240,172-ab),0:(222,172-ab)})
+    multidao(t,f,((222,.84,3,162,190),(224,.84,3,284,318),(262,.98,7,158,322)),'reach','oh')
+# 7. a porta sobe
+def sobe(q,t):
+    f=t-q.start; u=e(f,2,q.n*.62); yb=194-100*u+tremula(f,.9*(1-u)); camera(f,[(0,240,196,1.7),(q.n*.35,236,176,1.4),(q.n*.62,228,146,1.5),(q.n,226,140,1.9)],1.6*(1-u)+.2)
+    def povo():
+        D(240,150,46,'fff3cf'); p.glow(240,150,120,'fff0c0',.8)
+        for j,x in enumerate((188,210,256,276,294)): person(x,203+j%2*3,.86,t+j*9,GENTE[(j*5)%6],1 if x<240 else -1,'idle','line' if u<.9 else 'smile',0,(1,-.4),targets={0:(x-7,yb+1),1:(x+8,yb+1)})
+    vao(t,yb,povo); [mao(x+s,yb,.34,CORES[(j*2+1)%9],1) for j,x in enumerate((188,210,256,276,294)) for s in (-7,8)]
+    chegou=e(f,q.n*.6,q.n*.95); v=e(f,0,10)
+    cobre=e(f,q.n*.12,q.n*.3)*(1-e(f,q.n*.5,q.n*.66)); ator('h',218,234,1.15,t,f,1,'triste' if f<5 else 'surpresa' if f<q.n*.66 else 'alivio',(1.5,.4),.08*(1-u)-.04*cobre,down=22*(1-e(f,q.n*.2,q.n*.6)),targets={1:(246-6*cobre,140-22*cobre),0:None} if 0 else ({1:(244,128)} if cobre>.15 else None),lagrima=f>q.n*.62)
+    escurece(.34+.66*u,1.35-.35*u)
+    if chegou>0: corre(286,206,.66,250,232,.74,min(.97,chegou),t,'j',5)
+    p.glow(240,170,150,'fff0c0',.35*u)
 def abraco(q,t):
-    f=t-q.start; z=1.0; w,h=fora(t,tarde=True,z=z,yc=158); porta_fora(t,96,z,yc=158); p.glow(240,120,110,'ffd98a',.45)
-    multidao(t,f,((172,.66,9,160,320),),'idle','smile')
-    u=e(f,2,20); xk=192+27*u; yk=226
-    person(262,236,1.38,t,'h',-1,'idle','soft',0,(1.2,1.6),.13*u,down=22*u,targets={1:(xk-8*u,186),0:(xk+3,196)} if u>.55 else None)
-    tr=lambda k:(192+27*k/4,yk,1.0); person(xk,yk,1.0,t,'j',1,'idle','smile',0,(1.4,-.8),.1*u,**(dict(track=tr,gait=(u*4,26,.5,1)) if u<.98 else {}),targets={1:(260,170),0:(252,180)} if u>.55 else None)
+    f=t-q.start; camera(f,[(0,232,160,1.35),(q.n,230,154,1.85)],.15); fora(t,tarde=True,z=1,yc=158); porta_fora(t,96,1,yc=158); p.glow(240,120,110,'ffd98a',.45)
+    multidao(t,f,((174,.66,9,160,320),),'idle','smile'); desfoca(1.1); u=.82+.18*e(f,0,10); bal=.025*sin(f*.13)
+    ator('h',258,236,1.38,t,f,-1,'alivio',(1.2,1.2),.13*u+bal,down=24*u,targets={1:(206,184),0:(214,196)},lagrima=1); ator('j',218,230,1.0,t,f,1,'alivio',(1.2,-.6),.10*u+bal,targets={1:(256,172),0:(250,182)})
     for j in range(9): D(168+(j*53+f*.35)%146,(200-(f*.6+j*31)%190),1.3,'fff0b8')
-def final(q,t):
-    f=t-q.start; fora(t,tarde=True,z=.9,yc=140); porta_fora(t,84,.9,yc=140); p.glow(240,110,120,'ffd98a',.4)
-    multidao(t,f,((158,.6,10,158,322),(176,.78,8,160,320)),'idle' if q.state!='a' else 'wave','smile')
-    person(264,246,1.62,t,'h',-1,'point' if 0 else ('wave' if q.state=='a' else 'idle'),'smile' if q.state=='a' else 'soft',e(f,2,12),(.6,.2),.03*sin(f*.1),targets=None if q.state=='a' else {1:(216,206)})
-    person(204,250,1.08,t,'j',1,'wave' if q.state=='a' else 'idle','smile',e(f,5,15),(.6,0),.04*sin(f*.12))
-NOVAS=dict(segura=segura,desaba=desaba,saida=saida,rosto=rosto,fogem=fogem,bate=bate,escuro=escuro,pequena=pequena,ergue=ergue,dedos=dedos,todos=todos,abraco=abraco,final=final)
-movie42.DIRECT.update(NOVAS); story42.RULES['view']+=list(NOVAS)
+def final(q,t,g0=0):
+    f=t-q.start; g=f+g0; camera(g,[(0,238,146,1.3),(37,238,146,1.34),(99,238,142,1.62)],.15); fora(t,tarde=True,z=.9,yc=140); porta_fora(t,84,.9,yc=140); p.glow(240,110,120,'ffd98a',.4); multidao(t,f,((160,.6,10,158,322),(180,.78,8,160,320)),'idle','smile'); desfoca(1)
+    v=e(g,0,12); w=e(g,40,50); ator('h',262,246,1.55,t,g,-1,'calma' if w<.5 else 'sorriso',(1.8-1.5*v,.9-.7*v),.03*sin(g*.1),targets={0:(214,176),1:(270+18*w,176-46*w)} if w>.02 else {0:(214,176)})
+    ator('j',208,250,1.05,t,g,1,'calma' if w<.3 else 'sorriso',(1.8-1.6*v,-1.3+1.3*v),.04*sin(g*.12),act='wave' if w>.1 else 'idle',u=w)
+def final1(q,t): final(q,t)
+def final2(q,t): final(q,t,37)
+ids=[c[4] for c in json.loads((Path(__file__).parent/'cenas.json').read_text())]
+def com_transicao(fn):
+    def roda(q,t): fn(q,t); transicao(q,t-q.start)
+    return roda
+NOVAS={n:com_transicao(globals()[n]) for n in ids}
+movie42.DIRECT.update(NOVAS); story42.RULES['view']+=ids
+def volume(i):
+    """Abertura da boca, quadro a quadro, medida no áudio da própria fala."""
+    w=wave.open(str(Path(__file__).parent/'render'/'b14'/'voice'/f'{i:02d}.wav')); a=np.frombuffer(w.readframes(w.getnframes()),np.int16)/32768.; s=np.where(abs(a)>.002)[0]; a=a[max(0,s[0]-576):]; n=w.getframerate()//30
+    v=np.array([np.sqrt(np.mean(a[k*n:(k+1)*n]**2)) for k in range(len(a)//n)]); v=np.clip(v/np.percentile(v,92),0,1); return [float(x) if x>.14 else 0. for x in v]+[0.]*90
 def direcao(rows,orig=story42.direct):
     orig(rows)
-    for r in rows:
-        r['batidas']=[r['n']-62+j*13 for j in range(3)] if r['view']=='escuro' and r['state']=='a' else []
-        r['events']=[]   # os sons deste vídeo são feitos em sons.py
+    for i,r in enumerate(rows):
+        r['batidas']=[r['n']-52+j*13 for j in range(3)]; r['events']=[]; r['fala']=volume(i)   # os sons são feitos em sons.py

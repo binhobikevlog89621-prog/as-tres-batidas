@@ -3,7 +3,8 @@ import asyncio,json,os,subprocess
 from pathlib import Path
 import edge_tts,numpy as np,soundfile as sf
 aqui=Path(__file__).resolve().parent; d=aqui/'render'/'vozes'; d.mkdir(parents=True,exist_ok=True)
-V={'alex':('en-US-AndrewNeural','+0%','+0Hz')}
+A='en-US-AndrewNeural'   # narrador; o herói é a mesma voz com mais energia; a menina tem voz de criança
+V={'alex':(A,'+4%','+0Hz'),'susp':(A,'-5%','-3Hz'),'heroi':(A,'+12%','+9Hz'),'heroi2':(A,'-2%','+6Hz'),'anagrito':('en-US-AnaNeural','-12%','+22Hz'),'ana':('en-US-AnaNeural','-4%','+0Hz')}
 
 cenas=json.loads((aqui/'cenas.json').read_text())
 grupos=[]
@@ -32,6 +33,7 @@ async def frase(g,vez):
         if i!=g[-1]:
             lo,hi=int((pal[n-1][1]-.05)*sr),int((pal[n][0]+.03)*sr); e=np.convolve(a[lo:hi]**2,np.ones(480)/480,'same'); fim=lo+int(np.argmin(e))
         sf.write(d/f'{i:02d}.wav',a[ant:fim],sr); ant=fim
+grupos=[g for g in grupos if not all((d/f'{i:02d}.wav').exists() for i in g)]   # só grava o que falta
 async def main():
     vez=asyncio.Semaphore(3); await asyncio.gather(*(frase(g,vez) for g in grupos))
 asyncio.run(main()); print('falas prontas')

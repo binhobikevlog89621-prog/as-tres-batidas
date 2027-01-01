@@ -6,7 +6,7 @@ from scipy.signal import butter,sosfilt
 S=Path(os.environ.get('SKILL',Path.home()/'.claude/skills/directing-stickman-videos'))/'assets/b-audio-library/audio'
 w=Path(sys.argv[1]); R=48000; cues=json.load(open(w/'cues.json')); T=json.load(open(w/'request.json'))['seconds']
 o=np.zeros(T*R+R); rng=np.random.default_rng(7)
-I=[c['start'] for c in cues]+[T]
+I={c["id"]:c["start"] for c in cues}; F={c["id"]:c["end"] for c in cues}
 def le(n,tom=1.0):
     raw=subprocess.run(['ffmpeg','-v','error','-i',str(S/n),'-af',f'asetrate={int(44100*tom)},aresample={R}','-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout
     a=np.frombuffer(raw,np.float32).copy(); return a/max(1e-6,abs(a).max())
@@ -27,24 +27,48 @@ def pedras(t0,t1,cada,g):
 def passos(t0,t1,cada,g,piso='concrete'):
     t=t0
     while t<t1-.05: poe(t,k('footstep_'+piso,rng.integers(0,5)),g*(.6+.4*rng.random())); t+=cada*(.7+.6*rng.random())
-def seg(a,b): return I[a],I[b+1]
-ronco(*seg(0,0),.30); passos(*seg(0,0),.1,.16); pedras(*seg(0,0),.5,.2)
-ronco(I[2],I[10],.34); ronco(*seg(11,11),.34)
-poe(I[2]+.1,k('impactMining',1,.45),.4); grave(I[2]+.1,.35); pedras(*seg(2,3),.2,.33); pedras(*seg(4,9),.45,.24); pedras(*seg(11,11),.35,.25)
-range_(I[4],I[5]-I[4],.24); poe(I[5]+.08,k('impactMetal_heavy',1,.6),.45); grave(I[5]+.08,.35); range_(I[5]+.3,.6,.1)
-for c in (7,8,9): passos(*seg(c,c),.085,.17); poe(I[c],k('impactBell_heavy',0,1.25),.14)
-passos(*seg(10,10),.07,.2,'grass'); range_(*(I[11],I[12]-I[11]),.22,.4)
-t=I[13]-20/30   # a porta bate
-for n,i,tom,g in (('impactMetal_heavy',2,.42,.9),('impactPlate_heavy',1,.5,.8),('impactMining',3,.5,.5)): poe(t,k(n,i,tom),g)
-grave(t,.95,70,1.8); range_(I[12],t-I[12],.12,.4); pedras(t+.3,t+.9,.25,.18)
-for j in range(3):   # coração no escuro
-    for d in (0,.2): grave(I[13]+.15+j*.85+d,.42 if d==0 else .3,58,.35)
-b=(I[15]-I[14])*30
-for j in range(3): x=I[14]+(round(b)-62+13*j)/30; poe(x,k('impactMetal_medium',j,.72),.5); poe(x,k('impactWood_heavy',1,.8),.4)
-for j in range(3): poe(I[15]+.25+j*.37,k('impactMetal_light',j,.9),.16)
-poe(I[18]+.35,k('impactSoft_medium',1),.3); range_(I[19]+.25,.5,.16); range_(I[20]+.1,.9,.2,.35); poe(I[20]+1.1,k('impactMetal_heavy',3,.6),.3)
-poe(I[21]+.12,k('impactPlate_medium',1,.8),.45)
-for j in range(8): poe(I[22]+(2+4*j)/30,k('impactPlate_medium',j%5,.75+.06*j),.34)
-range_(I[23]+.1,I[24]-I[23]-.5,.3,.5); ronco(I[23],I[24],.22); passos(I[23],I[23]+.5,.07,.18,'grass'); poe(I[24]-.45,k('impactMetal_heavy',4,.55),.5); grave(I[24]-.45,.4)
-poe(I[24]+.6,k('impactSoft_heavy',1),.3); poe(I[24]+.1,k('impactBell_heavy',2,1.0),.16)
+def q(i): return I[i],F[i]
+def golpe(t,g,tom=.6): poe(t,k('impactMetal_heavy',1,tom),g); grave(t,g*.75)
+# gancho: ferro rangendo, tremor e passos
+ronco(0,F['gancho3'],.34); golpe(.0,.3,.55); range_(.1,.9,.2,.4); passos(I['gancho1']+.3,F['gancho2'],.085,.17); pedras(0,F['gancho3'],.45,.2); golpe(I['gancho2']+(F['gancho2']-I['gancho2'])*.57,.4); range_(I['gancho3']+.2,.9,.12,.38)
+# a rachadura: estalos no silêncio
+for d,g in ((.02,.5),(.22,.3),(.4,.42),(.62,.5),(.85,.35)): poe(I['rachadura']+d,k('impactPlank_medium',int(d*10)%5,.55),g); poe(I['rachadura']+d+.03,k('impactMining',int(d*7)%5,1.2),g*.4)
+ronco(I['rachadura']+.7,F['rachadura'],.25)
+ronco(I['desaba'],F['pega'],.4); t=I['desaba']+.15; poe(t,k('impactMining',1,.45),.5); grave(t,.5); pedras(*q('desaba'),.16,.4); poe(F['desaba']-.16,k('impactMining',3,.4),.6); grave(F['desaba']-.16,.55)
+pedras(I['saida'],F['fechando'],.3,.28); passos(I['saida'],F['fechando'],.09,.15); range_(I['saida']+.2,F['fechando']-I['saida']-.2,.2,.42)
+for j in range(4): poe(I['saida']+.1+j*.4,k('impactBell_heavy',1,1.9),.1)
+golpe(I['pega']+.3,.55,.5); poe(I['pega']+.3,k('impactPlate_heavy',1,.55),.5); range_(I['pega']+.45,.5,.15)
+ronco(I['vai'],F['bracos'],.3); pedras(I['vai'],F['bracos'],.5,.2)
+for c in ('dez','cinquenta','noventa'): passos(*q(c),.085 if c!='noventa' else .055,.17); poe(I[c],k('impactBell_heavy',0,1.25),.14)
+range_(I['noventa']+.1,.8,.14)
+t=I['travada']+(F['travada']-I['travada'])*.45+.13; poe(t,k('impactMining',2,.7),.55); grave(t,.3)
+passos(I['todos99']+.02,I['todos99']+.55,.11,.24); poe(I['todos99']+(F['todos99']-I['todos99'])*.35,k('impactBell_heavy',2,1.5),.22)
+passos(*q('fogem'),.065,.2,'grass'); range_(I['bracos']+.2,F['bracos']-I['bracos'],.24,.4)
+t=F['bate']-24/30   # a porta bate, e a música some junto
+range_(I['bate'],t-I['bate'],.14,.4)
+for n,i,tom,g in (('impactMetal_heavy',2,.42,.95),('impactPlate_heavy',1,.5,.85),('impactMining',3,.5,.5)): poe(t,k(n,i,tom),g)
+grave(t,1,70,1.9); pedras(t+.3,t+.8,.25,.16)
+ronco(F['bate']-.2,F['batidas'],.07)
+for a in ('chama','ninguem'):   # coração no escuro
+    x=I[a]+.1
+    while x<F[a]-.3: grave(x,.4,58,.35); grave(x+.2,.28,58,.35); x+=.85
+for j in range(3): poe(I['chama']+.12+j*.34,k('impactPunch_heavy',j,.7),.3)
+b=F['batidas']-52/30
+for j in range(3): x=b+13*j/30; poe(x,k('impactMetal_medium',j,.72),.55); poe(x,k('impactWood_heavy',1,.8),.42)
+poe(I['seguro']+.95,k('impactSoft_medium',1),.3); range_(I['puxa']+.15,1.3,.18,.4); range_(I['naomexe'],.6,.14,.34); poe(I['naomexe']+.62,k('impactMetal_heavy',3,.6),.35)
+passos(I['viram'],I['viram']+1.0,.1,.13,'grass')
+golpe(I['mao1']+.12,.4,.8); poe(I['mao1']+.12,k('impactPlate_medium',1,.8),.5)
+for j in range(9): poe(I['mao10']+(3+2.4*j)/30,k('impactPlate_medium',j%5,.7+.05*j),.36)
+passos(I['mao99'],I['mao99']+.9,.06,.18,'grass'); ronco(I['mao99']+.4,F['sobe']-.5,.26); range_(I['mao99']+.5,F['sobe']-I['mao99']-1.1,.26,.5)
+poe(F['sobe']-.55,k('impactMetal_heavy',4,.55),.55); grave(F['sobe']-.55,.45); passos(F['sobe']-.9,F['sobe']-.1,.12,.2); poe(I['abraco']+.05,k('impactSoft_heavy',1),.3)
 sf.write(w/'sons.wav',np.tanh(o[:T*R]*.9)*.8,R)
+# trilha por momento: tensão -> silêncio no escuro -> piano triste -> orquestra -> piano
+m=np.zeros((T*R,2))
+def musica(n,ss,t0,t1,nivel,ent,sai):
+    d=t1-t0; raw=subprocess.run(['ffmpeg','-v','error','-ss',str(ss),'-t',str(d),'-i',str(S/f'music/bgm-{n}.mp3'),'-ac','2','-ar',str(R),'-f','f32le','-'],capture_output=True,check=True).stdout
+    a=np.frombuffer(raw,np.float32).reshape(-1,2).copy(); a*=nivel/np.sqrt(np.mean(a**2)); u=np.arange(len(a))/R; a*=(np.minimum(1,u/ent)*np.minimum(1,np.maximum(0,d-u)/sai))[:,None]
+    i=int(t0*R); a=a[:len(m)-i]; m[i:i+len(a)]+=a
+bt=F['bate']-24/30
+musica('impact-moderato',5,0,I['rachadura']+.1,.085,.02,.12); musica('impact-moderato',12,I['desaba']-.1,bt+.02,.095,.15,.03)
+musica('heartbreaking',0,b+1.2,I['mao1']+.4,.08,.8,.5); musica('five-armies',27,I['mao1'],I['abraco']+.9,.105,.35,1.1); musica('heartbreaking',30,I['abraco']-.1,T,.1,.9,.9)
+sf.write(w/'musica.wav',np.clip(m,-1,1),R)
