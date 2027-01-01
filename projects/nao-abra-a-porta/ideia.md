@@ -9,6 +9,6 @@ História original de ficção, 62 s, vertical, estilo B14 da skill directing-st
 Aproveitado: premissa e formato. Roteiro, falas, viradas e final são próprios.
 
 ## Refazer
-`bash fazer.sh` (precisa da skill instalada com o estilo B14 preparado e da voz Kokoro em `.voz/`).
+`bash fazer.sh` (precisa da skill instalada com o estilo B14 preparado e do `edge-tts` em `.voz/venv`, com acesso a speech.platform.bing.com).
 
 Falas e cenas ficam em `cenas.json`.

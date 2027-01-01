@@ -3,7 +3,8 @@
 set -e; cd "$(dirname "$0")"
 S=${SKILL:-$HOME/.claude/skills/directing-stickman-videos}; B=$(ls $HOME/.local/share/directing-stickman-videos/runtime-v1/*/b14/bin/python)
 W=render/b14; mkdir -p $W; rm -f $W/*.mp4 $W/cues.json $W/effects.json $W/voice/*.wav
-../../.voz/venv/bin/python montar.py
+P=../../.voz/venv/bin/python; [ -f render/vozes/23.wav ] || $P vozes.py   # apague render/vozes para gerar falas novas
+$P montar.py
 pids=; for i in 0 1 2 3; do FAIXA=$i/4 $B filme.py --project $W --output $W/p$i.mp4 & pids="$pids $!"; done; for p in $pids; do wait $p; done
 printf "file p%d.mp4\n" 0 1 2 3 > $W/l.txt; ffmpeg -v error -y -f concat -i $W/l.txt -c copy $W/picture.mp4
 $B acabamento.py --project $W; T=$(python3 -c "import json;print(json.load(open('$W/request.json'))['seconds'])")

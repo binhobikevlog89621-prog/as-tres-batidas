@@ -1,19 +1,23 @@
-"""Gera vozes (Kokoro) e monta film.ngi + request.json a partir de cenas.json."""
+"""Trata as falas de render/vozes e monta film.ngi + request.json a partir de cenas.json."""
 import json,math,sys
 from pathlib import Path
 import numpy as np, soundfile as sf
 from scipy.signal import butter,sosfilt,resample_poly
-from kokoro_onnx import Kokoro
-aqui=Path(__file__).resolve().parent; raiz=aqui.parents[1]; out=aqui/'render'/'b14'
+aqui=Path(__file__).resolve().parent; out=aqui/'render'/'b14'
 (out/'voice').mkdir(parents=True,exist_ok=True)
-V={'alex':('pm_alex',.95),'radio':('pm_santa',.95),'porta':('pf_dora',.85),'fone':('pf_dora',1.0)}
-k=Kokoro(str(raiz/'.voz/modelos/kokoro-v1.0.onnx'),str(raiz/'.voz/modelos/voices-v1.0.bin'))
 banda=lambda a,sr,lo,hi:sosfilt(butter(3,[lo,hi],fs=sr,btype='band',output='sos'),a)
+def encurta(a,sr,maximo=.3):
+    """Pausas internas longas demais viram pausas de `maximo` segundos."""
+    som=np.where(abs(a)>.01)[0]; fica=np.ones(len(a),bool)
+    for p in np.where(np.diff(som)>maximo*sr)[0]:
+        meio=int(maximo*sr/2); fica[som[p]+meio:som[p+1]-meio]=False
+    return a[fica]
 linhas=['@title Nao Abra a Porta','@language en','@scene place=market role=h weather=clear']
 cenas=json.loads((aqui/'cenas.json').read_text()); tot=0; rng=np.random.default_rng(3)
 for i,(op,tx,v,gap) in enumerate(cenas):
-    voz,vel=V[v]; a,sr=k.create(tx,voice=voz,speed=vel,lang='pt-br')
-    idx=np.where(abs(a)>.01)[0]; a=a[max(0,idx[0]-480):idx[-1]+1200]
+    a,sr=sf.read(aqui/'render'/'vozes'/f'{i:02d}.wav')
+    idx=np.where(abs(a)>.01)[0]; a=a[max(0,idx[0]-int(.02*sr)):idx[-1]+int(.05*sr)]
+    a=encurta(a,sr)
     if v=='radio': a=np.tanh(banda(a,sr,450,2700)*5)*.5+banda(rng.standard_normal(len(a)),sr,800,3000)*.02
     if v=='fone': a=np.tanh(banda(a,sr,350,3300)*3)*.5
     if v=='porta':
