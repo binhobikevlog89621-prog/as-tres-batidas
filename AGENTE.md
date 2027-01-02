@@ -9,6 +9,8 @@ Transformar uma ideia em um **vídeo vertical (1080×1920) de animação 3D simp
 
 **Padrão de qualidade (vale para QUALQUER tema, sempre):** entregue **o melhor vídeo que você conseguir, logo de cara**. Ele é **100% animado**: todo processo explicado **acontece na tela** (material caindo, líquido sendo espalhado, peças girando, coisas sendo construídas, pessoas trabalhando), com um **cenário real ao fundo** (campo, cidade, floresta, deserto, litoral, indústria ou uma sala), **colorido e alegre**, nunca técnico, escuro ou com fundo de cor sólida. Uma cena que "parece uma foto" (objeto parado + câmera girando + boneco falando) está **errada**. Leia `docs/processos.md` antes de montar qualquer storyboard.
 
+**Padrão obrigatório de curtos:** `docs/qualidade-curtos.md` vale para **todo projeto novo** e ganha de qualquer outro guia em caso de conflito: humor com 30–42 s, sem pausa morta, micro-gancho a cada 3–5 s, toda referência paga na tela, ninguém congelado, final na punchline e QA aprovado antes de entregar. Leia antes de escrever o roteiro.
+
 Regras de conduta (valem sempre):
 
 1. Fale **português do Brasil**, curto e direto, sem jargão. **Não despeje código, JSON nem logs no chat**: resuma o que fez e o que falta.
@@ -32,6 +34,7 @@ Regras de conduta (valem sempre):
 | `docs/roteiro-viral.md` | como escrever o roteiro que prende e gera comentário |
 | `docs/voz.md` | voz grátis (Kokoro + Whisper) ou paga (ElevenLabs) |
 | `docs/processos.md` | **obrigatório**: como mostrar qualquer processo em animação (plano de animação, vocabulário visual, receitas) |
+| `docs/qualidade-curtos.md` | **obrigatório**: ritmo, payoff visual, atores vivos, fechamento e QA de todo vídeo curto |
 | `docs/postagem.md` | capa, título, descrição, comentário fixado |
 | `config/canal.json` | identidade do canal (criada na primeira vez) |
 | `config/voz.json` | voz escolhida (criada pelos comandos de voz) |
@@ -70,26 +73,27 @@ Diga: "Tudo pronto! Me conta a ideia do vídeo e quanto tempo ele deve ter." (Se
 
 ## 3. Criar um vídeo (com portões de aprovação)
 
-Entrada: **ideia** + **duração** (se não disser, use `duracaoPadraoSegundos`). Se o criador já trouxer um roteiro aprovado, pule para a etapa 4.
+Entrada: **ideia** + **duração** (se não disser: humor = 30–42 s; outros formatos = `duracaoPadraoSegundos`). Se o criador já trouxer um roteiro aprovado, pule para a etapa 4.
 
 1. **Projeto.** `node tools/novo-projeto.mjs "<título>"` cria `projects/<nome>/`.
 2. **Pesquisa.** Levante os fatos do tema (busca na web se tiver; senão, apenas o que você sabe com segurança). Anote fatos e fontes em `ideia.md`. Descarte o que for incerto.
 3. **Sinopse → PORTÃO 1.** Apresente em poucas linhas: **gancho** (primeira frase), **cadeia de capítulos** (problema → solução), **reviravolta**, **pergunta final** e a contagem aproximada de cenas. **Espere a aprovação** (ou os ajustes) antes de continuar. **Exceção:** se o criador pediu **modo automático**, não espere: siga até entregar o vídeo pronto (e pule também o portão 2).
 4. **Narração.** Escreva `narracao.txt` seguindo `docs/roteiro-viral.md` (só o texto falado; ≈ duração × 2,6 palavras). Rode o checklist daquele arquivo.
 5. **Voz.** `node tools/voz.mjs gerar projects/<nome>`. Confira: duração próxima do pedido (±15%) e `coberturaTempos` ≥ 0,9. Se a duração ficou longe, ajuste o texto ou use `--velocidade`.
-6. **Plano de animação → Storyboard.** Leia `catalog/RESUMO.md`, `docs/processos.md` e `docs/storyboard.md` (uma vez por sessão). **Primeiro** escreva `projects/<nome>/plano-animacao.md`: uma linha por frase (de `frases.json`) dizendo **o que se move, o que flui, o que se transforma, quem faz a ação e qual cenário/plano**; nenhuma linha pode ficar vazia. **Depois** monte `storyboard.json` seguindo esse plano: **uma cena para uma ou duas frases**, 3–5 s por cena, cobrindo todo o áudio, **cada cena com pelo menos 2 tipos de animação** (movimento, fluxo, transformação, máquina, ação). `duracao` = duração do áudio + ~0,5 s. Aplique as regras da seção 5.
+6. **Plano de animação → Storyboard.** Leia `catalog/RESUMO.md`, `docs/processos.md` e `docs/storyboard.md` (uma vez por sessão). **Primeiro** escreva `projects/<nome>/plano-animacao.md`: uma linha por frase (de `frases.json`) dizendo **o que se move, o que flui, o que se transforma, quem faz a ação e qual cenário/plano**; nenhuma linha pode ficar vazia. **Depois** monte `storyboard.json` seguindo esse plano: **uma cena para uma ou duas frases**, 3–5 s por cena, cobrindo todo o áudio, **cada cena com pelo menos 2 tipos de animação** (movimento, fluxo, transformação, máquina, ação). `duracao` = fim da última palavra + até 0,35 s. Aplique as regras da seção 5.
 7. **Validar.** `node tools/validar.mjs projects/<nome>` até **zerar os erros**; leia e trate os avisos de qualidade.
 8. **Olhar os quadros.** `node tools/render.mjs projects/<nome> --quadros` gera 2 imagens por cena em `render/quadros/`. **Abra e olhe cada uma** com a checklist da seção 6; corrija e repita (até 3 rodadas).
 9. **Prévia → PORTÃO 2 (opcional).** `node tools/render.mjs projects/<nome> --previa` (rápido) e peça para o criador assistir `render/previa.mp4`. Se ele preferir o modo automático, pule.
 10. **Render final.** `node tools/render.mjs projects/<nome>` (1080×1920, 30 fps). Leva de 1 a poucos minutos.
 11. **Capa e postagem.** `node tools/render.mjs projects/<nome> --capa <segundos>` e escreva `postagem.md` (modelo em `docs/postagem.md`).
-12. **Entrega.** Diga onde estão `render/video.mp4`, `render/capa.png` e `postagem.md`, em 3–5 linhas, e pergunte se quer ajustes ou o próximo vídeo.
+12. **QA final (obrigatório).** Transcreva a voz final e rode `node tools/qa.mjs <video> --roteiro <falas> --transcricao <ouvido> --voz <voz>` (com `--humor` se for humor). Corrija até **zero erro** e passe a checklist de `docs/qualidade-curtos.md`.
+13. **Entrega.** Diga onde estão `render/video.mp4`, `render/capa.png` e `postagem.md`, em 3–5 linhas, e pergunte se quer ajustes ou o próximo vídeo.
 
 ## 4. Regras de roteiro (resumo — o detalhe está em `docs/roteiro-viral.md`)
 
 - **Gancho nas primeiras 15 palavras**: crença errada, pergunta com tensão, "você vai…" ou número surpreendente. Sem "oi pessoal", sem nome do canal.
 - **Cadeia problema → solução**, falando com **"você"**; cada capítulo cria o problema do próximo.
-- **Gancho interno a cada 8–12 s** (pergunta, número, "e o mais estranho é…") e **o dado mais surpreendente depois da metade**.
+- **Micro-gancho ou virada a cada 3–5 s** (pergunta, número, "e o mais estranho é…") e **o dado mais surpreendente depois da metade**.
 - Frases de **até ~15 palavras**; texto escrito para ser falado, sem símbolos; números por extenso.
 - **Fechamento:** paga o gancho + **uma pergunta específica e fácil de responder** + convite a comentar (+ vídeo relacionado, se houver). A mesma pergunta aparece na tela (`pergunta`) e no comentário fixado.
 - **O gancho prometido precisa ser entregue.** Nada de clickbait falso.
@@ -114,6 +118,7 @@ Entrada: **ideia** + **duração** (se não disser, use `duracaoPadraoSegundos`)
 
 ## 6. Checklist ao olhar os quadros (`render/quadros/`)
 
+- [ ] Toda referência da fala tem payoff visual; quem não fala também reage; nada importante sob os botões do app (`docs/qualidade-curtos.md`).
 - [ ] O objeto principal da cena está inteiro e **em foco** (nada cortado, câmera não está dentro de parede).
 - [ ] O personagem que fala está de frente e **visível**; o rosto não é coberto pela legenda.
 - [ ] O texto de título/destaque está dentro da zona e legível; não há dois textos brigando; a legenda (uma palavra) não está tapando o rosto nem um elemento.
@@ -134,7 +139,7 @@ Entrada: **ideia** + **duração** (se não disser, use `duracaoPadraoSegundos`)
 | Cena sem nada | objeto não listado nessa cena | repetir os objetos na cena |
 | "asset não existe" | nome errado | procurar em `catalog/RESUMO.md` |
 | Legenda atrasada | número/nome difícil na narração | escrever por extenso e gerar a voz de novo |
-| Áudio cortado | `duracao` menor que o áudio | `duracao` = áudio + 0,5 s |
+| Áudio cortado | `duracao` menor que o áudio | `duracao` = fim da última palavra + até 0,35 s |
 | Render falha "navegador" | sem Chrome/Edge/Brave | instalar um ou definir `CHROME_PATH` |
 | Render falha "ffmpeg" | ffmpeg ausente | instalar o ffmpeg |
 | Validador: "pouca animação" / "densidade baixa" | cenas só com objeto parado, câmera e fala | acrescentar fluxos, movimento, `etapa`/`anim`, máquina animada ou ação (veja `docs/processos.md`) |
@@ -151,6 +156,7 @@ node tools/render.mjs projects/<nome> --quadros  # olhar cena por cena
 node tools/render.mjs projects/<nome> --previa   # 540×960 rápido
 node tools/render.mjs projects/<nome>            # final 1080×1920
 node tools/render.mjs projects/<nome> --capa 1.2 # capa em PNG
+node tools/qa.mjs <video.mp4> --humor --roteiro f.txt --transcricao t.txt --voz v.wav  # QA final
 npm run preview                                  # ver assets e o player no navegador
 npm run check                                    # testa o pack todo
 ```

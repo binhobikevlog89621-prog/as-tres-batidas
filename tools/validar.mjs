@@ -35,6 +35,7 @@ const f = sb.formato || {};
 if (!num(f.largura) || !num(f.altura) || !num(f.fps)) E('"formato" precisa de largura, altura e fps (ex.: 1080, 1920, 30).');
 else if (f.largura > f.altura) A('O formato está na horizontal; Shorts/Reels/TikTok são verticais (1080×1920).');
 if (!num(sb.duracao) || sb.duracao <= 0) E('"duracao" deve ser um número de segundos > 0.');
+else if (sb.tipo === 'humor' && (sb.duracao < 30 || sb.duracao > 42)) A(`Humor com ${sb.duracao}s: o padrão é 30–42s (docs/qualidade-curtos.md).`);
 else if (sb.duracao > 180) A(`Duração de ${sb.duracao}s: Shorts vão até 3 min, e vídeos longos perdem retenção.`);
 
 // ---- áudio e palavras ----
@@ -57,6 +58,9 @@ if (sb.palavras) {
   else {
     try { palavras = JSON.parse(fs.readFileSync(arq, 'utf8')); } catch { E(`"${sb.palavras}" não é um JSON válido.`); }
     if (palavras.length && num(sb.duracao) && palavras[palavras.length - 1].fim > sb.duracao + TOL) E('A última palavra termina depois do fim do vídeo.');
+    const mortas = palavras.slice(1).map((p, i) => [palavras[i].fim, p.inicio - palavras[i].fim]).filter(([, d]) => d > 0.6);
+    if (mortas.length) A(`Pausas mortas na fala (acima de 0,6s) em ${mortas.map(([t]) => `${t.toFixed(1)}s`).join(', ')}: corte ou ponha uma piada visual ali.`);
+    if (palavras.length && num(sb.duracao) && sb.duracao - palavras[palavras.length - 1].fim > 0.5) A(`Sobram ${(sb.duracao - palavras[palavras.length - 1].fim).toFixed(1)}s depois da última palavra: acabe na punchline (até 0,35s).`);
     if (palavras.length && palavras[0].inicio > 1.2) A(`A narração só começa em ${palavras[0].inicio}s: o gancho precisa abrir nos primeiros 1–2 s.`);
   }
 } else A('Sem "palavras": o vídeo não terá legendas.');

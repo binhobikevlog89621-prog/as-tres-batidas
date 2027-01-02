@@ -2,6 +2,8 @@
 
 Princípio central: **cada frase tem que dar um motivo para ouvir a próxima.** O vídeo é uma cadeia de promessas pagas: abre uma curiosidade, entrega a resposta, e a resposta abre a curiosidade seguinte. No final entrega tudo que prometeu e devolve uma pergunta ao espectador.
 
+> **Antes de tudo:** siga `docs/qualidade-curtos.md` (duração, ritmo, payoff visual, fechamento e QA). Em humor, mire em 30–42 s e acabe na punchline.
+
 ## Estrutura (adapte ao tempo pedido)
 
 | Parte | Quando | O que faz |
@@ -41,13 +43,15 @@ Fale **com** a pessoa: "você corta o bloco", "você puxa o trenó". Isso transf
 ## Ritmo e retenção
 
 - Frases curtas: **no máximo ~15 palavras**, uma ideia por frase. Fale como se contasse a um amigo.
-- A cada **8–12 s**, um novo gancho interno: uma pergunta, um número, "e o mais estranho é…". Isso renova a atenção.
+- A cada **3–5 s**, um micro-gancho ou uma virada: uma pergunta, um número, "e o mais estranho é…". Isso renova a atenção.
 - Detalhe específico vale mais que adjetivo: nomes, números, "um estudo mostrou", "há 4 mil anos".
 - Perguntas diretas ao espectador no meio ("Você sabe o que segura essa parede?") aumentam a atenção e geram comentário.
 - Nada de enrolação: cada frase ou informa ou aumenta a tensão.
 - Termine capítulos com um "gancho de ponte" para o próximo.
 
 ## Fechamento que gera comentário
+
+(Para vídeos explicativos. No humor, acabe no pico da piada e deixe a pergunta no comentário fixado.)
 
 1. **Pague o gancho** em uma frase clara.
 2. Faça **uma pergunta específica e fácil de responder** (de preferência com opções: "foi A ou B?", "qual você achava?", "você já viu isso na sua cidade?"). Perguntas abertas demais ("o que você acha?") rendem pouco.
@@ -82,4 +86,6 @@ A mesma pergunta vai (1) no painel `pergunta` da última cena, (2) falada na nar
 - [ ] O fato mais surpreendente está depois da metade.
 - [ ] O final paga o gancho e termina com **uma** pergunta fácil de responder.
 - [ ] Frases curtas, texto falado, sem símbolos.
-- [ ] Tamanho: palavras ≈ duração × 2,6.
+- [ ] Tamanho: palavras ≈ duração × 2,6; humor entre 30 e 42 s.
+- [ ] Há um micro-gancho ou uma virada a cada 3–5 s, e nenhuma frase sobrando.
+- [ ] Cada lugar, bicho, objeto ou mudança de luz citado tem um payoff visual anotado.

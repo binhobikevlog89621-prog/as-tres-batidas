@@ -22,7 +22,7 @@ Todos os tempos são em **segundos desde o início do vídeo** (não desde o in�
 
 | Campo | Valores |
 |---|---|
-| `duracao` | segundos; use a duração do áudio + 0,3 a 1 s de folga (`voz.json` e `frases.json` ajudam) |
+| `duracao` | segundos; use o fim da última palavra + até 0,35 s, sem cauda de silêncio (`voz.json` e `frases.json` ajudam) |
 | `audio` / `palavras` | nomes dos arquivos gerados por `node tools/voz.mjs gerar` (ficam na pasta do projeto) |
 | `legendas` | padrão: **uma palavra por vez**, branca com contorno preto, pequena, no terço inferior (como nos Shorts de referência). Opções: `palavrasPorBloco` (1 a 3), `maiusculas` (false), `corDestaque` (cor da palavra falada; padrão branca), `posicaoY` (0.68), `tamanho` (1) |
 | `ambiente.horario` | `dia`, `tarde`, `nublado` |

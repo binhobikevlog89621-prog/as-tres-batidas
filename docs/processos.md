@@ -17,6 +17,8 @@ Crie `projects/<nome>/plano-animacao.md` com **uma linha por frase** da narraç�
 |---|---|---|---|---|---|---|
 | "Então você espalha pedra britada..." | caminhão despeja brita | caminhão recua e levanta a caçamba | brita cai da caçamba no chão | o monte cresce | servente espalha com a pá | obra, plano geral → close |
 
+Acrescente a coluna **Payoff visual** (o que aparece na tela quando a fala cita um lugar, bicho, objeto, clima ou luz) e o segundo de cada micro-gancho; ver `docs/qualidade-curtos.md`.
+
 Se uma linha tiver as colunas vazias, **invente a ação**: toda frase tem um jeito de ser mostrada. Cada **substantivo e verbo** da frase é uma oportunidade de animação (o que é? de onde vem? para onde vai? o que acontece depois?).
 
 ## 2. Vocabulário visual: o que você quer mostrar → qual recurso usar
